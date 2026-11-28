@@ -4,6 +4,12 @@
 The certificates below specialize standard ideal, étale-algebra and
 length arguments.
 
+## Pure leading powers and coefficient fields
+
+Division by the monic rows bounds the spanning monomials by \(0\le a_i<m_i\) in every variable. The leading monomials are pairwise coprime, so their S-pairs reduce to zero by the product criterion. Thus these monomials form a basis for the quotient by the rows alone. Additional equations can only reduce the length. For the two-variable case, invert the coefficient matrix of the two degree-\(m\) homogeneous parts and use a degree-compatible order. For \(m=3\) the bound is nine.
+
+A tuple of rational functions over \(\overline{\mathbf F}_q\) has one least finite coefficient field, obtained using coprime numerator and monic denominator in every coordinate. Its distinct coefficient-Frobenius conjugates give distinct solutions. Their number is that field degree and is bounded by the geometric length.
+
 ## Stop from a known colength
 
 For M=(LM(g):g in G), certified membership G subset I gives

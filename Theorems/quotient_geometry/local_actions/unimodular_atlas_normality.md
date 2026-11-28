@@ -33,8 +33,6 @@ to be etale atlases.
 For the prospective first large genus-nine signature, (p,m,E)=(5,7,1000),
 one gets c=143, nabla V=2U^143, and deg(pi)=112000. This is an equivalence
 of geometric conditions, not existence of U,V with the local-normality
-property on the fixed curve. Verification: major audit PASS,
-`/root/cored_ring_normality_major_check`, 2026-09-06; a nonbreaking
-quotient-stack wording clarification was incorporated in the proof.
+property on the fixed curve.
 
 [Proof](../../../Proofs/quotient_geometry/local_actions/unimodular_atlas_normality.md).

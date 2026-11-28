@@ -14,5 +14,4 @@ Wild stabilizers and non-Galois original legs are allowed.
 The core hypothesis is essential to this construction; this is not
 a simultaneous-Galois-closure assertion for arbitrary spans.
 
-Evidence: author proof, `/root/x_elliptic_quotient_maps`, 2026-09-05,
-using the cited core theorem. [Proof](../../Proofs/quotient_geometry/cored_orbifold_bridge.md).
+[Proof](../../Proofs/quotient_geometry/cored_orbifold_bridge.md).

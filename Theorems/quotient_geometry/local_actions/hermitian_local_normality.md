@@ -46,9 +46,4 @@ For p=5,t=8 or24, (E,delta,D)=(1000,1143,1149) or (3000,3143,3149).
 Only six source-coordinate coefficients occur in each finite equivalence
 test. The scalar is identified modulo mu_3 for t=8 and uniquely for t=24.
 
-Major independent audit PASS, /root/hermitian_fixed_base_major_audit,
-2026-09-06; the infinity-stabilizer subgroup wording was clarified.
-No global quotient identification, atlas
-existence, or Litt3 exclusion is asserted.
-
 [Proof](../../../Proofs/quotient_geometry/local_actions/hermitian_local_normality.md).

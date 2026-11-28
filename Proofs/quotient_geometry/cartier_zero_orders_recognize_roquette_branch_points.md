@@ -1,0 +1,7 @@
+# Recognizing the branch set by orders of exact differentials
+
+Put \(M=(q-3)/2,\ s=(p-3)/2,\ \eta=dx/y\). A basis of regular forms is \(x^i\eta,\ 0\le i\le M\). Cartier on \(x^i\eta\) is \(1/y\) times Cartier on \(x^i(x^q-x)^{(p-1)/2}dx\). The exponents added to \(i\) have residues \(0,\ldots,(p-1)/2\), each with nonzero coefficient. Cartier selects exponents congruent to \(p-1\). Surviving terms from different basis vectors cannot cancel since successive added exponents differ by \(q-1>M\). Thus the kernel consists of the forms \(\sum_{j=0}^s x^j A_j(x)^p\eta\) of the indicated degree bound. This calculation also holds for \(p=3\) when the curve has genus at least two.
+
+Away from the branch set, \(t=x-c\) is a parameter and \(\eta\) is a unit differential. Expanding in \(t\) rewrites the coefficient as \(\sum_{j=0}^s t^j B_j(t)^p\). Its nonzero terms have distinct valuation residues, so the order has residue at most \(s\). At a finite branch point over \(c\), the killed form \((x-c)^s\eta\) has order \(2s=p-3\). At infinity the killed form \(x^{(q-p)/2}\eta\) has the same order, since \(\operatorname{div}\eta=(q-3)\infty\) and \((q-p)/2\) is divisible by \(p\). For \(p\ge5\), \(s<p-3<p\), which distinguishes the branch set.
+
+An étale pullback commutes with Cartier and preserves the exact local order. For an étale map \(R_q\to R_r\) of degree \(d\), the \(r+1\) distinguished target fibres therefore give \((r+1)d\le q+1\). Hurwitz gives \((r-3)d=q-3\). Subtracting gives \(4d\le4\). Hence \(d=1\) and \(q=r\).

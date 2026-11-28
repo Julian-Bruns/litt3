@@ -1,9 +1,5 @@
 # Unimodular two-branch rings and the local-normality obstruction
 
-Author: `/root`, 2026-09-06. Status: major independent audit PASS,
-`/root/cored_ring_normality_major_check`, 2026-09-06. The nonbreaking
-quotient-stack wording clarification is incorporated below.
-[Audit record](../../../Research/audits/CORED_RING_AND_LOCAL_NORMALITY_MAJOR_AUDIT_2026_09_06.md).
 Canonical statement: [unimodular_atlas_normality](../../../Theorems/quotient_geometry/local_actions/unimodular_atlas_normality.md).
 
 ## 1. The entire abstract canonical ring has two generators

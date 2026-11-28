@@ -35,6 +35,4 @@ quartic F have a genus-five common etale cover of degrees four and two.
 Q is superspecial. Thus these two large quotient cases belong to ONE
 known common-cover class, and ordinarity alone cannot exclude that class.
 
-Audited PASS, /root/completed_local_global_major_audit, 2026-09-06;
-no breaking issue or required correction. Audit metadata is in the library.
 [Proof](../../../Proofs/quotient_geometry/local_actions/completed_local_orbifold_rigidity.md).

@@ -29,8 +29,4 @@ nonempty for an actual cover, not merely a formal bundle test. In genus2
 the criterion has8 variables and13 equations. Acyclicity alone cannot
 be strengthened into an atlas exclusion.
 
-Version2: full five-point realization added. Status: author proof and
-exact small computation,2026-09-07; not an
-independent audit. This test curve does not replace the fixed pair in
-Litt3, and this result excludes no common cover.
 [Proof](../../Proofs/examples/hermitian_genus_two_test.md).

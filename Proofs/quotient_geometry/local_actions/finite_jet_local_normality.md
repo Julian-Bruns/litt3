@@ -1,6 +1,6 @@
 # Proof: controlled determinacy and finite local Galois tests
 
-[Statement and audit metadata](../../../Theorems/quotient_geometry/local_actions/finite_jet_local_normality.md).
+[Statement](../../../Theorems/quotient_geometry/local_actions/finite_jet_local_normality.md).
 Write v for z-adic order, e=v(f), δ=v(f′),
 N=max(δ+2,2δ−e+3) and q=N−δ≥2.
 
@@ -11,7 +11,7 @@ For v(x)=1 and v(u)=r≥2 this gives
 
     v(f(x+u)−f(x)−f′(x)u)≥e−2+2r.                         (1)
 
-For2≤j≤e use e−j+jr≥e−2+2r; for j>e use jr≥e−2+2r.
+For 2≤j≤e use e−j+jr≥e−2+2r; for j>e use jr≥e−2+2r.
 The latter also handles e=1; zero derivatives cause no difficulty.
 
 Start x_0=z. If the error has finite order n_i≥N, put
@@ -29,10 +29,10 @@ with no root extraction; the correction works over any coefficient field.
 
 ## 2. Approximate jets recover exactly the automorphism group
 
-For ψ∈A_N(f)(k), take its polynomial representative and apply Section1
+For ψ∈A_N(f)(k), take its polynomial representative and apply Section 1
 to F=f∘ψ and g=f. The orders of F,F′ are e,δ by the chain rule.
 It gives η≡id mod z^q with F∘η=f; thus ρ=ψ∘η is an exact
-k((f))-automorphism with the same(q−1)-jet as ψ.
+k((f))-automorphism with the same (q−1)-jet as ψ.
 
 Conversely every exact automorphism supplies such a jet, and two exact
 automorphisms with the same truncation are equal by uniqueness.
@@ -53,17 +53,7 @@ truncation image give a finite algebraic test, with no small-runtime claim.
 
 ## 3. Target tails and the determinacy reference
 
-For h(t)=t+O(t²), v(h(f)−f)≥2e, so correction applies if2e≥N.
-As δ≥e−1, the sufficient condition3e>2δ+2 bounds both terms of N
-by2e. It gives N=1289,3289 and q=146 for the stated two examples.
-A target scaling h(t)=at, a≠1, is NOT absorbed; comparing several
-extensions still requires the SAME fixed target field.
-
-The bound2δ−e+2 for right determinacy is Boubakri–Greuel–Markwig's,
-recalled in [Nguyen, Remark2.6(c), p.240](https://www.journalofsing.org/volume10/nguyen.pdf).
-A d-jet includes degree d, so N=d+1. Nguyen's Definition2.1 and
-Proposition2.8 give a sharper support-dependent bound; its upper-bound
-proof on p.241 successively removes coefficients by source changes.
-The controlled proof here additionally gives the correction order and
-uniqueness needed for the Galois certificate. Matching different
-exponents alone never proves local normality or an actual atlas.
+For h(t)=t+O(t²), v(h(f)−f)≥2e, so correction applies if 2e≥N.
+As δ≥e−1, the sufficient condition 3e>2δ+2 bounds both terms of N
+by 2e.
+In general a target scaling must be tested in the same fixed-base equations.

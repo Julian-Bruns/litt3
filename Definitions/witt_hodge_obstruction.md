@@ -29,4 +29,4 @@ linearization over the perfect field may be used to compute their ranks.
 This definition at later levels requires an already existing compatible
 previous flow. A mod-five connection alone does not define an arbitrary
 all-level sequence of obstruction classes. See
-[the higher construction](../Proofs/deformations/forced_canonical_witt_endpoint.md).
+[the higher construction](https://github.com/Julian-Bruns/litt3/blob/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Proofs/deformations/forced_canonical_witt_endpoint.md).

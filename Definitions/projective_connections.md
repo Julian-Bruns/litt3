@@ -21,7 +21,7 @@ connections, Q(C)=H^0(C,omega²)^F for the Frobenius twist of the quadratic
 differentials, and V_C:S(C)→Q(C) for Verschiebung, the determinant of
 p-curvature. The nilpotent scheme is N(C)=V_C^(-1)(0). These are the
 fixed-curve fibers of his S_(g,0), Q_(g,0), V_(g,0) and N_(g,0); see
-[the scalar model](../Theorems/projective_connections/nilpotent_scalar_model.md).
+the scalar model.
 
 For actual finite etale f:Z→X and g:Z→Y, their common regular-connection
 space is the intersection of the two affine pullback spaces on the SAME Z.
@@ -33,7 +33,7 @@ The following tensor formulas are in characteristic five.
 For an admissible normalized quartic s with div(s)=2E, its Hasse root
 class is L_s=O(E) tensor omega^(-2), with its square trivialization from s.
 Here E is Hoshi's supersingular divisor. The
-[Hasse–Cartier criterion](../Theorems/projective_connections/hasse_cartier_criterion.md)
+Hasse–Cartier criterion
 uses this divisor to test ordinary status in every odd characteristic.
 Its canonical double torsor is Spec(O plus L_s); a trivial class gives
 the split torsor, not a connected degree-two curve. On the torsor the

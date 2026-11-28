@@ -1,0 +1,5 @@
+# Simultaneous descent of pointed primary étale towers
+
+For a smooth projective geometrically connected curve \(X/\mathbf F_q\) and a prime \(\ell\), let \(m\) be the Frobenius order on the geometric points \(JX[\ell]\), taking order one for the trivial group. Over \(K=\bigcup_a\mathbf F_{q^{m\ell^a}}\), one choice of geometric base point and splitting gives compatible models for the entire pointed geometric tower of connected finite étale covers with \(\ell\)-group Galois closure. Tower morphisms and geometric deck actions descend simultaneously, and all geometric \(\ell\)-power torsion points of the Jacobian of every such model are \(K\)-rational. Each finite diagram with a finite torsion level descends over a finite stage. This includes \(\ell=\operatorname{char}\mathbf F_q\), with geometric torsion points.
+
+If a fixed rational base point is supplied over \(\mathbf F_{q^m}\), it may be used throughout. The theorem concerns the tower on this endpoint. An unrelated map out of its source needs its own descent argument. [Proof](../../Proofs/curve_arithmetic/simultaneous_descent_of_pointed_primary_etale_towers.md).

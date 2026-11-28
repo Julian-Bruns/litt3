@@ -84,7 +84,7 @@ With \(n=4t^4+(b_0+b_1t+b_2t^2)F\), dormancy is the vanishing of
 \[
 F^2n''-4FF'n'+(6(F')^2-2FF'')n-3n^2.
 \]
-Its short [Sage script](../../scripts/atlases/opers/genus_two_hermitian_opers.sage) checks
+Its short [Sage script](https://github.com/Julian-Bruns/litt3/blob/60a44898e86b672c8797eb45f719ce38ba6092bb/scripts/atlases/opers/genus_two_hermitian_opers.sage) checks
 the full coefficient ideal, its five points and rank3 Jacobians,
 and checks the quotient potential in k(H), not just at sample points.
 The lexicographic ideal is

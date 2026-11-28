@@ -1,7 +1,10 @@
 # Exact stopping, reduced-root extraction, and completeness certificates
 
-Version4. Use [finite-algebra conventions](../../../Definitions/finite_algebra_certificates.md).
-Suppose dim_K(R/I)=D is independently known.
+Version 5. Use [finite-algebra conventions](../../../Definitions/finite_algebra_certificates.md).
+
+**Obtaining the length from leading powers.** In \(K[z_1,\ldots,z_r]\), if verified rows of \(I\) have leading monomials \(z_i^{m_i}\) for all \(i\) in a common monomial order, the residue algebra has length at most \(\prod_i m_i\). Equality holds if those rows generate \(I\). This includes two degree-\(m\) equations whose top parts independently span \(x^m,y^m\) after row reduction, giving length \(m^2\) for the pair alone. Over \(K=\mathbf F_q(t)\) any solution in \(\overline{\mathbf F}_q(t)^r\) has constant-field degree at most the length. This bounds only the coefficients of that solution.
+
+With independently known length \(D=\dim_K(R/I)\), the following tests certify a complete answer.
 
 1. If G is a finite set of derived polynomials in I and the ideal generated
    by their leading monomials has at most D standard monomials, then it has

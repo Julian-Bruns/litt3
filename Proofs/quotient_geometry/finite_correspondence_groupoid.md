@@ -1,8 +1,7 @@
 # Proof: a finite relation gives an effective orbifold
 
-[Statement and audit evidence](../../Theorems/quotient_geometry/finite_correspondence_groupoid.md).
-Construction: /root/finite_correspondence_groupoid_envelope; original
-consolidation: /root,2026-09-06. Characteristic is arbitrary.
+[Statement](../../Theorems/quotient_geometry/finite_correspondence_groupoid.md).
+Characteristic is arbitrary.
 
 ## 1. Compose on entire normalizations
 

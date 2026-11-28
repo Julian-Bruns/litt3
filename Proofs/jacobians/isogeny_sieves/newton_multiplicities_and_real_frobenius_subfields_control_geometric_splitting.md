@@ -1,0 +1,7 @@
+# Proof
+
+[Statement](../../../Theorems/jacobians/isogeny_sieves/newton_multiplicities_and_real_frobenius_subfields_control_geometric_splitting.md). Every \(K_n=\mathbf Q(\pi^n)\) is CM. Indeed a real conjugate of a Weil power equals \(\pm q^{n/2}\), which would make all slopes \(1/2\). Complex conjugation restricts to the CM involution on \(K_n\), so \(K_n^+\subset K^+\) and \([K:K_n]=[K^+:K_n^+]\). Over \(\mathbf F_{q^n}\) the conjugates of \(\pi^n\) each occur \([K:K_n]\) times, since all embeddings of \(K_n\) extend equally often. The normalized slopes do not change on extending the field. Thus this index divides each \(m_\lambda\).
+
+Two conjugates coincide after taking some common power precisely when their ratio is a root of unity. Taking the stated \(N\) realizes all such collisions simultaneously and bounds their number for every \(n\). Since \(K_{Nn}\subset K_N\) has the same degree, \(K_{Nn}=K_N\subset K_n\). This identifies the index with the number of embeddings in the fibre over \(\pi^N\).
+
+By the finite-field isogeny classification a power of one irreducible Frobenius polynomial gives a single isotypic isogeny class over that field. Take a multiple of \(N\) over which a geometric simple-factor decomposition and all its factors are defined. The polynomial there is still an \(e\)-th power; thus the geometric factors are isogenous, and their number with multiplicity divides \(e\). In particular for \(e=1\) irreducibility already forces geometric simplicity.

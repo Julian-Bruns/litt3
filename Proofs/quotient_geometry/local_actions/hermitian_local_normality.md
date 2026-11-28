@@ -1,6 +1,6 @@
 # Proof: Hermitian local rigidity with the target retained
 
-[Statement and audit metadata](../../../Theorems/quotient_geometry/local_actions/hermitian_local_normality.md).
+[Statement](../../../Theorems/quotient_geometry/local_actions/hermitian_local_normality.md).
 Use its p,t,E,A,B,δ,r,D. The action is faithful, with |P|=p³,
 |I_2|=⋯=|I_(p+1)|=p, I_(p+2)=1 and t>p+1 prime to p.
 
@@ -113,6 +113,6 @@ Finally equality of J aligns several resulting extensions over their
 SAME target field. No global quotient or atlas is inferred merely from
 the local test.
 
-The [local jet verifier](../../../scripts/orbifolds/verify_local_normality_jets.sage)
+The [local jet verifier](https://github.com/Julian-Bruns/litt3/blob/60a44898e86b672c8797eb45f719ce38ba6092bb/scripts/orbifolds/verify_local_normality_jets.sage)
 checks the characteristic-five cases t=8,24 and bounded Newton-correction
 examples; the argument above supplies the general statement.

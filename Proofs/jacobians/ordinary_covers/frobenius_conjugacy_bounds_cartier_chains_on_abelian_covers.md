@@ -1,0 +1,7 @@
+# A periodic zero in a cycle of character lines
+
+Work on \(H^1(\mathcal O)\), dual to Cartier on regular differentials. The abelian-cover decomposition gives a summand \(H^1(X,L)\) for each \(L\in\Lambda\). For nontrivial \(L\) this is a line by Riemann–Roch in genus two. Frobenius sends it to \(H^1(X,L^p)\). Whether this arrow is zero depends only on \(X,L\): it is induced by taking \(p\)-th powers, up to the harmless scalar identifying the summands. Field conjugation preserves its vanishing.
+
+On a \(p\)-power orbit of character labels the zero pattern therefore repeats after \(k\) arrows. If none vanishes the orbit is bijective. Otherwise every string of \(k\) consecutive arrows contains a zero, so the \(k\)-fold iterate vanishes on the entire orbit. Duality gives the same bounds for Cartier. The trivial character contributes precisely the base.
+
+For \(B:y^2=x^5-x\) the Cartier matrix is zero: the coefficients at degrees \(3,4,8,9\) in \((x^5-x)^2\) all vanish. Thus \(B\) has five-rank zero, so every connected geometric abelian étale cover has order prime to five. Over \(\mathbf F_{25}\) the curve has six points: a nonzero \(u=x^5-x\) satisfies \(u^5=-u\) and \(u^{12}=-1\), so it is nonsquare. All four Frobenius eigenvalues are \(5\) by equality in the Weil bound, and semisimplicity gives \(\mathrm{Fr}_{25}=[5]\) on \(JB\). Thus \(L^5\) is a conjugate of every character line. The bound with \(k=1\) holds on the base and on all remaining summands.

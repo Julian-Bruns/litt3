@@ -1,0 +1,15 @@
+# Trace homomorphisms at two and the branch permutation
+
+Let \(\tau\) be the free involution, \(\sigma_S,\sigma_T=\tau\sigma_S\) the other two, \(q_i:C\to Y_i=C/\sigma_i\), and \(F=f_*\). For a Weierstrass point of \(Y_i\), its two lifts to \(C\) are exchanged by \(\tau\): the two branch parts on the rational line are disjoint. Their images on \(B\) are hyperelliptic conjugates, so their sum as a divisor is always in the same degree-two pencil. In particular \(Fq_i^*\) kills the differences of the Weierstrass points, which generate all of \(JY_i[2]\). In odd characteristic this includes the whole group scheme. Hence \(Fq_i^*=2u_i\) for a unique integral homomorphism, defined over the same field as \(Fq_i^*\) by uniqueness. No rational Weierstrass base point or rational choice of signs in the norm construction is required.
+
+Use the canonical principal polarizations. The double cover norm identity gives \(q_i^*q_{i*}=1+\sigma_i\); also \(F\tau=-F\). Therefore
+\[
+4\sum_i u_i u_i^\dagger
+  = F(2+\sigma_S+\tau\sigma_S)F^\dagger
+  =2 F F^\dagger=[2d].
+\]
+Cancel two in the torsion-free homomorphism group. If \(d\) were odd, evaluation on geometric two-torsion would give zero equal to the identity. For \(d/2\) odd, the map \(v\mapsto(u_S^\dagger v,u_T^\dagger v)\) modulo two has adjoint a left inverse, proving the symplectic assertion.
+
+For general \(N\), multiplication by \(d/2\) is a unit on \(JB[N]\) if coprime to \(N\); its inverse times the adjoint splits the inclusion there. The identity with the polarized adjoint gives the stated pairing multiplier, including for nonreduced group schemes. Descent depends only on the unordered pair of involutions: the two quotient factors and their canonical Hom maps are permuted together. If some \(\gamma\) swaps the factors, a fixed vector in their direct sum has second component equal to the transported first component. On two fixed vectors the two pairing values are identical, so their sum is zero modulo two. Otherwise apply the [fixed branch pairing lemma](../../jacobians/torsion/weil_pairing_on_fixed_two_torsion_from_branch_orbits.md) to each factor separately. A symplectic subspace cannot have larger restricted pairing rank than the ambient fixed space.
+
+For an actual degree-two span for \(O,B\), the [ordinary companion criterion](ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md) gives \(f\tau=\iota_B f\) and \(d=122\). The two other quotient genera sum to 61 and are unequal, so if the maps descend then Frobenius cannot exchange their involutions. The branch points of \(O\) are the roots of unity of order 27 or 189. The order of five modulo each is 18: one checks the order modulo 27 directly and that its order modulo seven is six. Thus every branch cycle of the standard \(O\) is even under every odd power of the prime-field Frobenius. Exactly one of the two part sizes can be divisible by four, since the total is 126. Their two fixed-space pairing ranks therefore sum to at most two. All of \(JB[2]\) is rational already over \(\mathbf F_5\), with pairing rank four. This is the contradiction.

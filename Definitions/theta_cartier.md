@@ -23,7 +23,7 @@ J[2]-linearized bundle O_J(2Theta)⊗H⁰(2Theta)^* descends under [2] to M,
 and R_kappa=gamma_kappa^*M⊗kappa^-1; see
 [Pauly, Section2.2](https://arxiv.org/pdf/0804.3001#page=5).
 Its relation to bundles without theta is proved in
-[the rank-four theorem](../Theorems/jacobians/theta_divisors/genus_two_rank_four_theta.md).
+[the rank-four theorem (archive)](https://github.com/Julian-Bruns/litt3/blob/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Theorems/jacobians/theta_divisors/genus_two_rank_four_theta.md).
 
 Theta_C denotes Raynaud's effective determinant divisor for B_(1,C), with support
 

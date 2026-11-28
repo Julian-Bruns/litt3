@@ -1,6 +1,6 @@
 # Proof: completed branch extensions determine the effective orbifold
 
-[Statement and audit metadata](../../../Theorems/quotient_geometry/local_actions/completed_local_orbifold_rigidity.md).
+[Statement](../../../Theorems/quotient_geometry/local_actions/completed_local_orbifold_rigidity.md).
 All stacks below are effective proper orbifold curves admitting an
 actual finite étale atlas by a smooth projective scheme curve.
 

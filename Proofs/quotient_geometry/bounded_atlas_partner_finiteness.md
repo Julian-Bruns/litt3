@@ -71,31 +71,7 @@ gives both actual atlases from every cored bi-etale span. The count
 therefore includes every cored partner; it does not require the
 original two legs to be Galois.
 
-## A parameter avoiding every cored partner
-
-Let X/F_q and h=2 be as in the statement. The finite partner set is
-stable under coefficient q-Frobenius, so every geometric moduli orbit
-in that set has length at most K.
-
-The family Y_t is smooth for t outside{0,1,2,3}. It is ordinary for
-t!=4: its Hasse--Witt matrix has entries
-
-    [-2t^2-t+1   -2t^2-2t]
-    [  -2t-2      t^2-t-2],      determinant=3(t+1)^4.
-
-The [affine branch-family invariant](../curve_arithmetic/prime_field_branch_family.md)
-identifies the moduli orbit of Y_t with that of
-I_t=((1/(t−4))^5−1/(t−4))^4. A prime parameter degree r>5 gives
-full moduli orbit length r. Since K≥3^64, choosing r>K excludes
-Y_t from the Frobenius-stable partner set. It also puts t outside F5,
-so smoothness and ordinarity hold. Irreducible polynomials of every
-positive degree exist over a finite field; the deterministic prescription
-in the statement terminates.
-
-This proves no restriction on coreless spans and no simplicity assertion
-for J(Y_t).
-
-## Fixed quotients and the selected Hermitian avoidance
+## Fixed quotients
 
 For \(\mathcal S=[D/G]\), the actual torsor \(D\to\mathcal S\)
 is finite étale of degree \(|G|\), even if the action has fixed
@@ -112,21 +88,12 @@ Every connected degree-\(n\) cover is counted by a transitive
 homomorphism to \(S_n\), so \((n!)^a\) bounds the number of
 isomorphism classes of its source curves. Frobenius permutes the
 finite set because the quotient is defined over \(\mathbf F_q\).
-The prime-degree parameter argument above, with the additional
-fiber bound \(c\), proves avoidance for a finite list of targets.
-
-For the Hermitian sextic, the standard genus and group-order
-formulas give \(d=10\) and
-\(|\operatorname{PGU}_3(5)|=5^3(5^3+1)(5^2-1)=378000\)
-([Montanucci--Zini, Sections 1--2](https://arxiv.org/pdf/1804.03398)).
-Thus \(n=42000\) and \(a=20+18=38\), also with wild unitary
-stabilizers. The established [branch-family theorem](../curve_arithmetic/prime_field_branch_family.md)
-makes the moduli orbit of a prime-degree parameter \(t\) have full
-length once that degree exceeds five. In the displayed \(K\), the
-exponent \(2G+L\) on \(42000!\) exceeds 38; hence the already
-selected \(r>K\) excludes every atlas to \([H/G]\). For a subgroup
-\(G'\le G\), the quotient map \([H/G']\to[H/G]\) is representable
-finite étale by pulling it back to \(H\), where it is the constant
-coset cover. Composing gives the same exclusion for all \(G'\).
-This uses an atlas on \(Y_t\) itself; an atlas upstairs on a
-further cover need not descend.
+For each geometric class in the finite union of atlases under
+consideration, at most \(c\) parameters of the family define it.
+The union therefore has at most \(c\) times the sum of the atlas bounds
+as parameter preimages, and is Frobenius-stable. If the prime parameter
+degree exceeds \(c\) and that sum, a moduli class from a parameter of
+that degree cannot be among the excluded classes. Indeed its orbit
+would have this prime length, or it would be Frobenius-fixed. The
+latter would put all parameters in the parameter's orbit in the same
+fibre of cardinality at most \(c\).

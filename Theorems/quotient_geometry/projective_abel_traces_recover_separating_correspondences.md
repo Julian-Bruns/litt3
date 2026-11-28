@@ -1,0 +1,5 @@
+# Projective Abel traces recover separating correspondences
+
+Fix smooth projective connected curves \(D,Z\) over an algebraically closed field of characteristic \(p>0\), with \(g(Z)\ge2\). Consider correspondences \(D\leftarrow L\to Z\) with both legs finite separable, the endpoint fields generating \(k(L)\), and \(\deg(L/D)\le e\). If \(\operatorname{gon}(Z)>2e\), a single projective differential of the Abel trace determines the correspondence over both endpoints. There are at most \((p^s-1)/(p-1)\) such correspondences across all these degrees, where \(s=\operatorname{rank}_{\mathbf Z}\operatorname{Hom}(JD,JZ)\).
+
+More locally, it suffices that canonical evaluation be independent on the union of the geometric generic supports of any two candidates and on each individual support. This only requires a condition on the divisors that can occur. If the span of Cartier-fixed differentials already has this independence, the bound is \((p^{f_Df_Z}-1)/(p-1)\), where \(f_D,f_Z\) are the \(p\)-ranks. All independence conditions are taken after extending scalars. [Proof](../../Proofs/quotient_geometry/projective_abel_traces_recover_separating_correspondences.md).

@@ -1,0 +1,3 @@
+# Iteration on the connected local-local Dieudonné lattice
+
+Use the contravariant Dieudonné module, with Frobenius \(F\), Verschiebung \(V\) and \(FV=p\). On the local-local summand \(M\), the Hodge subspace of invariant one-forms is \(VM/pM\), and Cartier is induced by \(V\). If its nilpotent blocks have length at most \(L\), then \(V^{L+1}M\subseteq pM\). Iteration gives \(V^{n(L+1)}M\subseteq p^nM\). Every slope of \(V\) on this summand is therefore at least \(1/(L+1)\), by the slope decomposition of the isocrystal. Polarization pairs the \(F\)-slopes \(s,1-s\) and the \(V\)-slopes are their complements. A slope \(1/D\) consequently occurs for \(V\) on this summand, and \(D\le L+1\).

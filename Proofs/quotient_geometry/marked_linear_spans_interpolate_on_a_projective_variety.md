@@ -1,0 +1,7 @@
+# Proof
+
+[Statement](../../Theorems/quotient_geometry/marked_linear_spans_interpolate_on_a_projective_variety.md). In local homogeneous representatives expand \(F(\sum_i T_i f_i)\) and take the coefficient of \(T^\alpha\). Changing trivializations shows it is a section of \(\bigotimes_i L_i^{\alpha_i}\). Pure coefficients vanish because the maps land in \(X\); every mixed coefficient vanishes on \(D\) by hypothesis and hence everywhere by the stated section condition. Comparing coefficients uses no division by factorials. At every geometric point these polynomial identities say exactly that the span lies in \(X\).
+
+On the open set of maximal constant rank the spans give a map into the Grassmannian. It factors through the closed parameter scheme of linear spaces contained in \(X\), and extends over the smooth projective curve by properness. A constant generic span contains every image by closedness. For two maps either their generic points agree or their generic span is a line. The criterion and its rigidity consequence follow.
+
+For sharpness take the Segre quadric \(\mathbf P^1\times\mathbf P^1\) and \(f(t)=(t,t)\), \(g(t)=(A(t),B(t))\), with \(A,B\) projectivities having distinct and disjoint pairs of fixed points. Both hyperplane degrees are two. At the four fixed points the images share a ruling line. Outside them both coordinates differ, so their join is not on the quadric. This realizes equality in the numeric bound for extending the local line condition.

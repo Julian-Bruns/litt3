@@ -1,0 +1,5 @@
+# A uniform triple elliptic fibre on an étale Bolza level
+
+Over \(\overline{\mathbf F}_5\) one connected genus-nineteen curve maps finite étale of degrees \(18,9,2\) to Bolza, Klein and the Hermitian sextic, respectively. Its map through Klein to the supersingular elliptic curve has degree 54, with all indices three above the origin and no other ramification. Thus this one fixed Bolza level is an atlas for the one-marked elliptic curve of order three. Nineteen is the smallest possible genus for a common étale cover of Klein and the sextic.
+
+In the symmetric Ciani family \(x^4+y^4+z^4+\lambda(x^2y^2+y^2z^2+z^2x^2)=0\), the coordinate rotation has two branch values differing by nonzero two-torsion exactly on the two smooth parameters \(\lambda^2+3\lambda+18=0\), both models of Klein. Quotient by the order-two translation gives the degree-six uniformly triple elliptic map used above. [Proof with explicit triangle and elliptic maps](../../../Proofs/quotient_geometry/tame_covers/one_triple_elliptic_fibre_on_an_etale_bolza_level.md).

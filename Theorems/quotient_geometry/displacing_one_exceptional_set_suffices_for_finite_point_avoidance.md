@@ -1,0 +1,5 @@
+# Displacing one exceptional set suffices for finite point avoidance
+
+Let \(C\) be smooth, projective and connected over an algebraically closed field. Suppose it admits finite étale self-correspondences preserving a finite set \(S\) in both directions which can avoid any finite rectangle \(P\times Q\subset C\times C\) whenever one of \(P,Q\) is disjoint from \(S\). Then arbitrary finite rectangles can be avoided on actual spans between any two curves in its étale common-cover class **if and only if** a single finite étale self-correspondence of \(C\) avoids \(S\times S\).
+
+For the discriminant-six quaternionic curve at level seven in characteristic five the exceptional set is the supersingular fibre and one translated Bolza correspondence avoids it. Hence for any two curves in the Bolza class and finite sets on them, there is a connected common étale span with disjoint inverse images of the prescribed sets. [Proof and the Hecke choices](../../Proofs/quotient_geometry/displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md).
