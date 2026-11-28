@@ -56,9 +56,9 @@
       "dependencies": [
         "cored_orbifold_bridge"
       ],
-      "scope": "Bounded-atlas finiteness and explicit count K in every characteristic, including wild and non-Galois atlases. Fixed quotient targets have an explicit factorial cover count; the selected genus-two curve avoids the Hermitian PGU quotient and its subgroup quotients. No coreless exclusion or simplicity assertion.",
-      "statement_version": 5,
-      "statement_sha256": "45ca460da40d51eb35dc76f4bccac80fda77737bb8d73003617b053b8c79fd72",
+      "scope": "Bounded effective atlas degrees give finitely many partners of fixed genus. Includes fixed-quotient counts and a Frobenius-orbit avoidance criterion with bounded parameter fibres.",
+      "statement_version": 6,
+      "statement_sha256": "7aad003a21a9b30332c65c5290d6eeda902ec6f7f2b0f12f9051995916cff824",
       "summary": "Bounded quotient atlases yield finite partner counts.",
       "proof_sha256": "ed51df2aace94724e0fcbebaa7d3be5449e44f1e33ae118aa3288f320485d76b"
     },
@@ -126,10 +126,9 @@
         "projective_connections"
       ],
       "dependencies": [
-        "displacing_one_exceptional_set_suffices_for_finite_point_avoidance",
-        "strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures"
+        "displacing_one_exceptional_set_suffices_for_finite_point_avoidance"
       ],
-      "scope": "Every two curves commensurable with Bolza admit unbounded jointly minimal spans with no clump, no common rational projective connection, and simultaneous marked deformation ring k. This includes Bolza self-spans and prime-to-five witnesses throughout its prime-to-five class.",
+      "scope": "Constructs unbounded jointly minimal spans between curves already commensurable with Bolza. The spans have no clump or compatible rational projective connection. Prime-to-five witnesses are allowed.",
       "statement_sha256": "461ce32f6558c2e92ef555e237fbf48b6c90924b19b4085841ac6ad4e7cd594d",
       "proof_sha256": "66c15a65f4bcc0b051591bcd5edd8395fc7ff85fda3b00f4bd1e4eebe7a78417",
       "summary": "Bolza-class pairs admit jointly minimal common covers without clumps."
@@ -218,7 +217,7 @@
     {
       "statement": "Theorems/quotient_geometry/local_actions/differential_filtration_for_partial_translation_inertia.md",
       "status": "proved",
-      "verification": "computation",
+      "verification": "author_prose",
       "summary": "Partial translation inertia bounds exact forms and same-fibre multiplicity.",
       "dependencies": [
         "minimal_affine_equivariant_roquette_covers",
@@ -230,7 +229,7 @@
       "title": "Differential filtration for varying translation inertia",
       "statement_version": 13,
       "proof": "Proofs/quotient_geometry/local_actions/differential_filtration_for_partial_translation_inertia.md",
-      "scope": "Varying translation inertia gives explicit differential and Cartier pole bounds.",
+      "scope": "Varying translation inertia gives explicit Cartier pole bounds and character presentations. Includes affine local jet and same-fibre bounds.",
       "definitions": [],
       "statement_sha256": "3c346acbc0f3e421acedbc53094d7fd24583593b27c8d195116ccec1df60c267",
       "proof_sha256": "0c192b1f1e6e168ec843fe8c2e23aed41dab5ad8f47f4aa69818501baf46bf87"
@@ -331,7 +330,7 @@
       "scope": "Arbitrary separating maps with genuine embedded fields. Jacobian intersections and field recovery, relative Prym gains for actual spans, and equivariance of rank-zero targets over ordinary involution quotients.",
       "definitions": [],
       "statement_sha256": "ae373cafcf8d4655feebf6e25035b935954e8f19d8a5ab8d141f8973804c085f",
-      "proof_sha256": "5188b4ee82827f48443709ad80515fa9495b37f7c0bd95e3128f4900c5ea8d4c"
+      "proof_sha256": "5ddefb5691b68b160f722e22096371173d9019024ad5ada8582f91886122466d"
     },
     {
       "id": "finite_correspondence_groupoid",
@@ -360,10 +359,10 @@
       "scope": "Four marked points with symmetric exponents plus and minus d and plus and minus one, arbitrary d and characteristic. One tame exponent tests simultaneous ordinarity. The harmonic characteristic-five fourth-power pattern passes.",
       "id": "four_point_kummer_ordinarity_is_decided_at_one_level",
       "title": "One Kummer level tests ordinarity at all exponents",
-      "statement_version": 1,
+      "statement_version": 2,
       "proof": "Proofs/cartier_and_spin/four_point_kummer_ordinarity_is_decided_at_one_level.md",
       "dependencies": [],
-      "statement_sha256": "f2cd56bbe7bf33a352154d6e26deca89aabfb2e6a12a93723b93bde61bce783e",
+      "statement_sha256": "edf2502705c48a0900e8af3c6516a90e07a670077c4a4e9396c9ad8bde225288",
       "proof_sha256": "032136088342066da9b20fe30463743590ccd0af18377884aa5a5fb1a682a779"
     },
     {
@@ -417,7 +416,13 @@
       "scope": "Any genus-two base in characteristic five, all p-ranks and wild inertia included. Sharp atlas degree 42000 and largest possible lower break six. Gives the 24 tame rational and 16 wild numerical signatures. The partner finiteness assertion is for cored spans.",
       "statement_sha256": "79adc11720a54501c1790ce4369bfe09512f164a01712a3021bdac88b16614d7",
       "proof_sha256": "15b96d0fdaa17c44390d21121d7f5e448ae6a9a1ea348fab0dc0c9b5d53e9749",
-      "summary": "Bound effective orbifold degrees and wild breaks for genus two."
+      "summary": "Bound effective orbifold degrees and wild breaks for genus two.",
+      "supporting_proofs": [
+        "Proofs/quotient_geometry/local_actions/support/nonweak_wild_numerical_argument.md",
+        "Proofs/quotient_geometry/local_actions/support/small_ramification_tail.md",
+        "Proofs/quotient_geometry/local_actions/support/two_point_nonweak_orbifold_local_reduction.md",
+        "Proofs/quotient_geometry/local_actions/support/weak_two_point_orbifolds_power_of_two_euler.md"
+      ]
     },
     {
       "id": "hermitian_genus_two_test",
@@ -454,7 +459,7 @@
     {
       "statement": "Theorems/jacobians/hyperplane_quotients_detect_isogeny_factors_in_affine_actions.md",
       "status": "proved",
-      "verification": "author_prose",
+      "verification": "computation",
       "summary": "One hyperplane detects the affine supersingular spectrum.",
       "dependencies": [
         "bounded_isogeny_multiplicities_force_curve_quotients_to_descend",
@@ -470,10 +475,13 @@
       "title": "Hyperplane quotients detect isogeny factors in affine actions",
       "statement_version": 2,
       "proof": "Proofs/jacobians/hyperplane_quotients_detect_isogeny_factors_in_affine_actions.md",
-      "scope": "The certified cyclotomic sieve excludes every extra supersingular factor on degree 621. Weight descent excludes any finite \u00e9tale Bolza leg there.",
+      "scope": "Structural hyperplane isogeny formula and an affine application. The fixed degree-621 exclusion uses a computed normalized Frobenius pencil. The original output and matrix generator are retained.",
       "definitions": [],
       "statement_sha256": "1f60ffca4ecefcf8971543d91fed2c8ff047acc3df514c4617083d7442462485",
-      "proof_sha256": "a130f2ce2ac83018af5d86bfa80f09a27ad3da6154ec93f8cf6259a160369c44"
+      "proof_sha256": "a130f2ce2ac83018af5d86bfa80f09a27ad3da6154ec93f8cf6259a160369c44",
+      "evidence_files": [
+        "Evidence/affine-621/README.md"
+      ]
     },
     {
       "statement": "Theorems/quotient_geometry/local_actions/minimal_affine_equivariant_roquette_covers.md",
@@ -532,6 +540,26 @@
       "proof_sha256": "a861396bc0371a5e673adcc611e1af6b40075a863fa6d50a22c233208d9ac4ad"
     },
     {
+      "id": "one_cyclic_step_retains_both_etale_legs",
+      "title": "A cyclic step above Bolza retains both harmonic endpoints",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 1,
+      "summary": "A degree-61 cyclic step retains both \u00e9tale legs and forces a large Prym.",
+      "scope": "An implication for every common span of Roquette and Bolza, allowing the source to change. On one cyclic step the required Prym contribution comes from a retained actual \u00e9tale map to the maximal harmonic atlas.",
+      "statement": "Theorems/quotient_geometry/one_cyclic_step_retains_both_etale_legs.md",
+      "proof": "Proofs/quotient_geometry/one_cyclic_step_retains_both_etale_legs.md",
+      "definitions": [
+        "correspondences"
+      ],
+      "dependencies": [
+        "field_intersection_and_the_relative_prym",
+        "ordinary_hyperelliptic_companions_and_minimal_four_point_atlases"
+      ],
+      "statement_sha256": "a7072f7b0a3a864b1dfedf5d3d2849b6005e066896732edcf6f2e69142617c23",
+      "proof_sha256": "40788122e7f77777692f8db62fc96429fb6fc97f8b72b33f4ff28672a8f2245b"
+    },
+    {
       "id": "one_marked_elliptic_atlases_and_bolza",
       "title": "One marked elliptic fibre and the Bolza common-cover class",
       "status": "proved",
@@ -586,7 +614,11 @@
         "wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve"
       ],
       "statement_sha256": "f0e2c960ce19b5c01df2af7d2132aa5ff3c591712ce206b4a5bbe3d078ba1c54",
-      "proof_sha256": "c9aeb7d26de6359077985300034dfa44ffc730669b4f8e1a2c602d56194baa40"
+      "proof_sha256": "c9aeb7d26de6359077985300034dfa44ffc730669b4f8e1a2c602d56194baa40",
+      "evidence_files": [
+        "Evidence/bolza_degree_twelve_fibre_word.json",
+        "scripts/arithmetic/bolza_degree_twelve_fibre_word_check.py"
+      ]
     },
     {
       "id": "ordinary_hyperelliptic_companions_and_minimal_four_point_atlases",
@@ -699,7 +731,7 @@
       "scope": "Reduce rank-one Frobenius by poles with logarithmic loss.",
       "definitions": [],
       "statement_sha256": "8250ab7fc575a2efb8888697b3cb214d15d1ed82252924f670576c1d5bc3d1b5",
-      "proof_sha256": "c59316cc2247a83f0b95b02b2e3268e33e1eed58ddb54414d5705b73259c02c8"
+      "proof_sha256": "4dc25627284c365b8c27dca11d83527f4e10d751c38195bca6354650d5d17d4c"
     },
     {
       "statement": "Theorems/quotient_geometry/rational_cover_frames_from_homogeneous_complements.md",

@@ -1,6 +1,6 @@
 # Finite partner counts for bounded and fixed quotient atlases
 
-Let k be algebraically closed, X/k a fixed smooth projective connected
+Version 6. Let k be algebraically closed, X/k a fixed smooth projective connected
 curve with g(X)>=2, and B>=1 an integer. Only finitely many isomorphism
 classes of smooth proper effective DM curves S admit a representable
 finite etale atlas X -> S of degree at most B.

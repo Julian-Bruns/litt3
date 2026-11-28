@@ -9,6 +9,7 @@
 - [Recognize Bolza maps by Wronskians and bound translation descent.](cartier_and_spin/wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve.md)
 - [Two simultaneous elliptic maps with prescribed fibres characterize Roquette–Bolza common covers.](quotient_geometry/two_frobenius_kernels_on_an_elliptic_curve_give_the_unmarked_roquette_test.md)
 - [Ordinary and supersingular curves share an unramified cover through four totally ramified fibres.](quotient_geometry/tame_covers/ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md)
+- [One degree-61 cyclic step retains both étale legs and forces a large Prym.](quotient_geometry/one_cyclic_step_retains_both_etale_legs.md)
 - [Alternating Galois closures force repeated growth of every original simple Jacobian factor.](jacobians/isogeny_sieves/strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures.md)
 - [Finite local actions force map orbits and coreless correspondences.](quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md)
 

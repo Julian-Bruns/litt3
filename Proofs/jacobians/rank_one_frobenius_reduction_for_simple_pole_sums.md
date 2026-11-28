@@ -25,7 +25,7 @@ Expand the last power with binomial index \(k\), the middle power with index \(s
 
 If \(H_0\) bounds the pole orders in the initial factors, the summand has pole order at most \(H_0+m+10j+5k+5s\). Subtract the logarithmic reduction loss from its valuation. This gives an explicit lower bound tending to infinity in the sum of the indices, and thus a finite truncation certificate for any prescribed absolute precision. On the degree-\(621\) model one can take \(H_0=499\).
 
-The [prototype](../../scripts/arithmetic/affine_roquette_rank_one_frobenius.py) reduces over the two pole polynomials. Its [degree-21 control](../../Evidence/affine-621/rank_one_control.txt) agrees with the independently counted traces of Frobenius powers \(2,4,6\) through valuation \(24\) in the \(\pi\)-scale. The large matrix calculation on degree \(621\) is in progress.
+The [prototype](../../scripts/arithmetic/affine_roquette_rank_one_frobenius.py) reduces over the two pole polynomials. Its [degree-21 control](../../Evidence/affine-621/rank_one_control.txt) agrees with the independently counted traces of Frobenius powers \(2,4,6\) through valuation \(24\) in the \(\pi\)-scale. The degree-\(621\) calculation is described in the [affine application](hyperplane_quotients_detect_isogeny_factors_in_affine_actions.md#exclusion-of-the-degree-621-source).
 
 ## Quartic grading and descent to rational \(5\)-adic entries
 
