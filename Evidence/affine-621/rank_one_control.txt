@@ -1,0 +1,3 @@
+trace of power 2: expected -3; error valuation 24
+trace of power 4: expected 65; error valuation 24
+trace of power 6: expected 309; error valuation 24

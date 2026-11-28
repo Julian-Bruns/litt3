@@ -1,0 +1,7 @@
+# Gauss determinants from truncated Frobenius pencils
+
+Let \(A\) be a matrix over \(\mathbf Q_5\) known entrywise modulo \(5^N\), and let \(\widetilde A\) be an exact representative. Put \(R(T)=5^s(TI-\widetilde A)\) with integral coefficients, and let \(v\) be the minimum valuation of its determinant coefficients. This valuation is the Gauss valuation on \(\mathbf Q_5(T)\).
+
+Repeatedly remove a unit block of the residue matrix by a Schur complement, keeping its \(T\)-dependence, and divide the remaining rows by \(5\). Suppose the final residual pencil is over \(\mathbf F_5[T]\). Write \(b\) for the total number of row divisions by \(5\), and \(k\) for a proved lower bound on the generic kernel dimension of the residual pencil. When \(b+k=v\), every Smith exponent remaining after the strips is at most one. If the strips run through \(s\) layers, the largest original exponent is at most \(s+1\).
+
+When \(N\ge2\), in this situation the true determinant and the representative determinant have the same Gauss valuation and the same primitive polynomial modulo \(5^{N-1}\), after division by \(5^v\). One can compute \(k\) from polynomial null vectors, certifying their independence at one residue-field value. Consequently a monic factor of the true primitive polynomial must survive monic division tests modulo \(5^{N-1}\). [Proof](../../Proofs/jacobians/gauss_determinants_from_truncated_frobenius_pencils.md).

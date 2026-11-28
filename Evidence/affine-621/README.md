@@ -1,0 +1,3 @@
+# Degree-621 arithmetic evidence
+
+The [proof](../../Proofs/jacobians/hyperplane_quotients_detect_isogeny_factors_in_affine_actions.md#exclusion-of-the-degree-621-source) interprets these author replay outputs. The large matrix intermediates were discarded. Generate them with [the rank-one script](../../scripts/arithmetic/affine_roquette_rank_one_frobenius.py) in affine quartic mode, using weight cutoff 250 for the precision-20 run. It takes row ranges and appends each row to the path supplied with `--save`. [The pencil script](../../scripts/arithmetic/affine_roquette_residual_pencil.py) takes the full matrix and, with `--orders`, checks selected cyclotomic orders independently.

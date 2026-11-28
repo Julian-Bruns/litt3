@@ -1,0 +1,884 @@
+{
+  "definitions": [
+    {
+      "id": "arithmetic_curve_reductions",
+      "title": "Arithmetic curve classes and geometric potential good reductions",
+      "path": "Definitions/arithmetic_curve_reductions.md"
+    },
+    {
+      "id": "base_conventions",
+      "title": "Base conventions",
+      "path": "Definitions/base_conventions.md"
+    },
+    {
+      "id": "canonical_tensors",
+      "title": "Canonical tensors, Cartier operations, and markings",
+      "path": "Definitions/canonical_tensors.md"
+    },
+    {
+      "id": "correspondences",
+      "title": "Actual bi-etale correspondences and their operations",
+      "path": "Definitions/correspondences.md"
+    },
+    {
+      "id": "finite_algebra_certificates",
+      "title": "Exact finite-algebra computation conventions",
+      "path": "Definitions/finite_algebra_certificates.md"
+    },
+    {
+      "id": "orbifolds",
+      "title": "Effective orbifold curves and atlases",
+      "path": "Definitions/orbifolds.md"
+    },
+    {
+      "id": "projective_connections",
+      "title": "Projective connections and common curvature loci",
+      "path": "Definitions/projective_connections.md"
+    },
+    {
+      "id": "wild_ramification",
+      "title": "Wild local atlas notation",
+      "path": "Definitions/wild_ramification.md"
+    }
+  ],
+  "theorems": [
+    {
+      "id": "bounded_atlas_partner_finiteness",
+      "title": "Finite partner counts for bounded and fixed quotient atlases",
+      "statement": "Theorems/quotient_geometry/bounded_atlas_partner_finiteness.md",
+      "proof": "Proofs/quotient_geometry/bounded_atlas_partner_finiteness.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "definitions": [
+        "orbifolds",
+        "correspondences"
+      ],
+      "dependencies": [
+        "cored_orbifold_bridge"
+      ],
+      "scope": "Bounded-atlas finiteness and explicit count K in every characteristic, including wild and non-Galois atlases. Fixed quotient targets have an explicit factorial cover count; the selected genus-two curve avoids the Hermitian PGU quotient and its subgroup quotients. No coreless exclusion or simplicity assertion.",
+      "statement_version": 5,
+      "statement_sha256": "45ca460da40d51eb35dc76f4bccac80fda77737bb8d73003617b053b8c79fd72",
+      "summary": "Bounded quotient atlases yield finite partner counts.",
+      "proof_sha256": "ed51df2aace94724e0fcbebaa7d3be5449e44f1e33ae118aa3288f320485d76b"
+    },
+    {
+      "id": "bounded_isogeny_multiplicities_force_curve_quotients_to_descend",
+      "statement": "Theorems/jacobians/bounded_isogeny_multiplicities_force_curve_quotients_to_descend.md",
+      "summary": "Bounded nonordinary weight makes every supported target descend together",
+      "scope": "Directed towers of finite separating maps in every characteristic. Any nonnegative integral additive isogeny weight; simultaneous actual embedded-field descent.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [
+        "field_intersection_and_the_relative_prym"
+      ],
+      "title": "Bounded isogeny multiplicities force curve quotients to descend",
+      "statement_version": 1,
+      "proof": "Proofs/jacobians/bounded_isogeny_multiplicities_force_curve_quotients_to_descend.md",
+      "definitions": [],
+      "statement_sha256": "88d4639706e5222a9531ebc4954fa99b91316c6f87af5da903394671f3812f1b",
+      "proof_sha256": "e87df5f61486d87d8f3db88dc149d2465d727bba18bd7907e265ce2dc5a84928"
+    },
+    {
+      "id": "cartier_block_lengths_on_roquette_curves_and_their_separable_quotients",
+      "statement": "Theorems/cartier_and_spin/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md",
+      "summary": "Successive Cartier ranks exclude missing Roquette block lengths on quotients.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [
+        "cartier_zero_orders_recognize_roquette_branch_points"
+      ],
+      "title": "Cartier block lengths on Roquette curves and their separating quotients",
+      "statement_version": 2,
+      "proof": "Proofs/cartier_and_spin/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md",
+      "scope": "All iterated Cartier operators on the hyperelliptic curve y\u00b2=x^q\u2212x, with q an odd prime power. Their ranks give the multiplicities of every nilpotent chain length, constrain direct summands from separable quotients, and exclude proper hyperbolic \u00e9tale quotients in genus 62.",
+      "definitions": [],
+      "statement_sha256": "1f1f66420e0381edc50e340e101fb52358ad134e4437b38116e37d9432f0a370",
+      "proof_sha256": "1f22e90ef928f027eacb21fa4c9131d1afd8485eeac20c7eb50cb0688e6cd7ad"
+    },
+    {
+      "id": "cartier_zero_orders_recognize_roquette_branch_points",
+      "statement": "Theorems/quotient_geometry/cartier_zero_orders_recognize_roquette_branch_points.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Cartier zero orders exclude direct \u00e9tale maps between distinct Roquette curves.",
+      "scope": "In characteristic at least five, local orders distinguish every finite-subline branch mark. Counting their inverse images works for all p-powers in the same characteristic.",
+      "title": "Cartier zero orders recognize the branch points of every Roquette curve",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/cartier_zero_orders_recognize_roquette_branch_points.md",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "05fc03b2f465762ad67d509e703ab7cfedad0ecc6d8f4efda6fed82fe08fe342",
+      "proof_sha256": "c2d5247de4690da9738a2c70bcd95be721850a73867179c35e7c86a44f37d618"
+    },
+    {
+      "id": "clumpless_correspondences_throughout_the_bolza_common_cover_class",
+      "title": "Common covers without clumps throughout the Bolza class",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 4,
+      "statement": "Theorems/examples/clumpless_correspondences_throughout_the_bolza_common_cover_class.md",
+      "proof": "Proofs/examples/clumpless_correspondences_throughout_the_bolza_common_cover_class.md",
+      "definitions": [
+        "base_conventions",
+        "correspondences",
+        "orbifolds",
+        "projective_connections"
+      ],
+      "dependencies": [
+        "displacing_one_exceptional_set_suffices_for_finite_point_avoidance",
+        "strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures"
+      ],
+      "scope": "Every two curves commensurable with Bolza admit unbounded jointly minimal spans with no clump, no common rational projective connection, and simultaneous marked deformation ring k. This includes Bolza self-spans and prime-to-five witnesses throughout its prime-to-five class.",
+      "statement_sha256": "461ce32f6558c2e92ef555e237fbf48b6c90924b19b4085841ac6ad4e7cd594d",
+      "proof_sha256": "66c15a65f4bcc0b051591bcd5edd8395fc7ff85fda3b00f4bd1e4eebe7a78417",
+      "summary": "Bolza-class pairs admit jointly minimal common covers without clumps."
+    },
+    {
+      "id": "completed_local_orbifold_rigidity",
+      "title": "Completed branch extensions determine an effective orbifold",
+      "statement": "Theorems/quotient_geometry/local_actions/completed_local_orbifold_rigidity.md",
+      "proof": "Proofs/quotient_geometry/local_actions/completed_local_orbifold_rigidity.md",
+      "status": "proved",
+      "verification": "audited_prose",
+      "definitions": [
+        "orbifolds",
+        "wild_ramification"
+      ],
+      "dependencies": [
+        "unimodular_atlas_normality",
+        "hermitian_local_normality"
+      ],
+      "scope": "Completed-local classification for developable effective orbifolds; the two large char5 cases are Hermitian quotient stacks in the common-cover class of the superspecial genus-two Q and ordinary Fermat quartic. No fixed-atlas exclusion or converse.",
+      "statement_version": 2,
+      "statement_sha256": "ed82f28b83ad3d631ea250cdc65d9a482994cca01c024bb7c8cb282367d3c17c",
+      "summary": "Completed branch extensions determine the effective quotient orbifold.",
+      "proof_sha256": "e435126c6c32a3c4aaaa1e7ece415e0f92e3d4744996b92704239e2cbb0c1804"
+    },
+    {
+      "id": "cored_orbifold_bridge",
+      "title": "A cored span has a common effective orbifold",
+      "statement": "Theorems/quotient_geometry/cored_orbifold_bridge.md",
+      "proof": "Proofs/quotient_geometry/cored_orbifold_bridge.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "definitions": [
+        "correspondences",
+        "orbifolds"
+      ],
+      "dependencies": [],
+      "scope": "Core hypothesis required. Krishnamoorthy's core theorem is an external proof input.",
+      "statement_version": 1,
+      "statement_sha256": "0c52b9106a013f48a6edf9c1aa0542ecc125b04d2f30f28e6026781c0a715cde",
+      "summary": "An existing common field gives both curves an orbifold quotient.",
+      "proof_sha256": "f5f1f7ebdb50b5a0eb5fba39a440dbc1101e3f3247b5e155c044b5701637d662"
+    },
+    {
+      "id": "cored_ring_and_marking_spectrum",
+      "title": "Canonical rings and divisors on a cored quotient",
+      "statement": "Theorems/quotient_geometry/cored_ring_and_marking_spectrum.md",
+      "proof": "Proofs/quotient_geometry/cored_ring_and_marking_spectrum.md",
+      "status": "proved",
+      "verification": "audited_prose",
+      "definitions": [
+        "canonical_tensors",
+        "orbifolds",
+        "correspondences"
+      ],
+      "dependencies": [
+        "cored_orbifold_bridge"
+      ],
+      "scope": "Cored actual spans in arbitrary characteristic. Full ring and dimensions from invariant divisors; exact reduced marking spectrum. Zero shared one-forms give the branch/degree restrictions in characteristic p>=3. Hypothetical large-signature numerics are local evidence.",
+      "statement_version": 3,
+      "statement_sha256": "02d3d97a530338298d0bebd90fe619a439d33023eddfe3d104a1c0d593ab19ee",
+      "proof_sha256": "eb20842dadcaaf0a4c283cf199ca932dae1281067fab849a5c01b49528e14787"
+    },
+    {
+      "id": "degree_gap_from_shared_cartier_spaces_on_roquette_covers",
+      "title": "The Cartier plane and a degree gap for Bolza maps on Roquette curves",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 5,
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "statement": "Theorems/quotient_geometry/degree_gap_from_shared_cartier_spaces_on_roquette_covers.md",
+      "proof": "Proofs/quotient_geometry/degree_gap_from_shared_cartier_spaces_on_roquette_covers.md",
+      "dependencies": [
+        "cartier_zero_orders_recognize_roquette_branch_points",
+        "wronskian_residues_force_ramification_for_shared_differential_spaces",
+        "cartier_block_lengths_on_roquette_curves_and_their_separable_quotients"
+      ],
+      "scope": "All primes at least five, any two finite sublines: exact Wronskian residues, separating degree gap and forced distinct Cartier spaces on every same-source \u00e9tale span. Full transverse space on a nested double; Weierstrass zero budget for elliptic maps.",
+      "statement_sha256": "5c0398f12ed2bec9ab0a53148696dc8a90a80ebbf4b29bdc256288f015daaece",
+      "proof_sha256": "a64325233c6646acb42fdffde2f45d537ec327ca9135b563b98957b2d10a8963",
+      "summary": "Shared Cartier spaces bound degrees between any two Roquette levels."
+    },
+    {
+      "statement": "Theorems/quotient_geometry/local_actions/differential_filtration_for_partial_translation_inertia.md",
+      "status": "proved",
+      "verification": "computation",
+      "summary": "Partial translation inertia bounds exact forms and same-fibre multiplicity.",
+      "dependencies": [
+        "minimal_affine_equivariant_roquette_covers",
+        "superspecial_factors_from_the_hasse_witt_kernel_pairing",
+        "one_weierstrass_fibre_on_abelian_roquette_covers",
+        "wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve"
+      ],
+      "id": "differential_filtration_for_partial_translation_inertia",
+      "title": "Differential filtration for varying translation inertia",
+      "statement_version": 13,
+      "proof": "Proofs/quotient_geometry/local_actions/differential_filtration_for_partial_translation_inertia.md",
+      "scope": "Varying translation inertia gives explicit differential and Cartier pole bounds.",
+      "definitions": [],
+      "statement_sha256": "3c346acbc0f3e421acedbc53094d7fd24583593b27c8d195116ccec1df60c267",
+      "proof_sha256": "0c192b1f1e6e168ec843fe8c2e23aed41dab5ad8f47f4aa69818501baf46bf87"
+    },
+    {
+      "id": "disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index",
+      "statement": "Theorems/quotient_geometry/disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index.md",
+      "summary": "Independent pencils preserve full \u00e9tale monodromy after bounded index loss.",
+      "verification": "author_prose",
+      "status": "proved",
+      "title": "Disjoint pencils preserve full \u00e9tale monodromy after bounded index loss",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index.md",
+      "scope": "Independent pencils preserve full \u00e9tale monodromy after bounded index loss.",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "a1673f258ccb899f4cf8e36a25052dd2ff05bb81c6ebb830497705ece0779f39",
+      "proof_sha256": "17e81a21b700e24cad8c7ab0eaccb75329eb6028a1b991870fc078c5c80b8957"
+    },
+    {
+      "id": "displacing_one_exceptional_set_suffices_for_finite_point_avoidance",
+      "statement": "Theorems/quotient_geometry/displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md",
+      "summary": "Moving one exceptional orbit lets common covers avoid finite sets.",
+      "verification": "author_prose",
+      "status": "proved",
+      "dependencies": [],
+      "title": "Displacing one exceptional set suffices for finite point avoidance",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md",
+      "scope": "Moving one exceptional orbit lets common covers avoid finite sets.",
+      "definitions": [],
+      "statement_sha256": "ede2a0ea4b1430d37f175472bce50b93412e93a6dce45209d0a42b3649464f58",
+      "proof_sha256": "92ecb00c9647f1e1f2204fac342fa4e9f40815dbe74aa1d1852965167871d200"
+    },
+    {
+      "id": "divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts",
+      "statement": "Theorems/quotient_geometry/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Divisible fibres and orbifold degree equality produce simultaneous \u00e9tale lifts.",
+      "scope": "Any tame source and target weights on smooth curves. Nonnegative defect with a charge for each mismatched point; actual connected \u00e9tale lifts iff equality.",
+      "dependencies": [],
+      "title": "Divisible fibres and the orbifold canonical degree certify \u00e9tale common lifts",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md",
+      "definitions": [],
+      "statement_sha256": "15da0d873fa312f7cecacea8984e9f4d6e8d4f615f5dd0bf22be172339615d13",
+      "proof_sha256": "32d4705520e7d1ff44fd477c29f0f7b0491f4521beda3609b87ccb3029c08de1"
+    },
+    {
+      "id": "etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves",
+      "title": "\u00c9tale Bolza maps on quadratic fibre products of Roquette curves",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 3,
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "statement": "Theorems/quotient_geometry/etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md",
+      "proof": "Proofs/quotient_geometry/etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md",
+      "dependencies": [
+        "degree_gap_from_shared_cartier_spaces_on_roquette_covers",
+        "pointed_finite_actions_on_common_covers",
+        "genus_two_orbifold_bound_characteristic_five",
+        "wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve"
+      ],
+      "scope": "Normalized quadratic fibre products of the hyperelliptic curve branched at a finite additive F5-subspace and infinity with the Bolza curve of any one affine F5-line and infinity. The only positive occurs for a scalar copy of F25. The positive level realizes a pointed order-1,200 group on Bolza. Other unbounded levels remain open.",
+      "statement_sha256": "0443d6a8ca8d181c821a3ec0f8d725b89c9d8f2b0a733c82316d5538df8b3ee7",
+      "proof_sha256": "5a6c14465468bca8708b1070ed8a7cef2a9d60fde005ce93e5294490565a9c4f",
+      "summary": "Test quadratic Roquette fibre products for an actual Bolza map."
+    },
+    {
+      "statement": "Theorems/quotient_geometry/exact_descent_of_signed_hyperelliptic_sheet_packets.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Small unpaired hyperelliptic traces descend exactly across arbitrary lower towers.",
+      "scope": "Abel descent for reduced unpaired hyperelliptic packets in every characteristic with separable double pencil; differential comparison in odd characteristic for at most h remaining distinct abscissas. Both \u00e9tale maps descend.",
+      "dependencies": [],
+      "id": "exact_descent_of_signed_hyperelliptic_sheet_packets",
+      "title": "Exact descent of small hyperelliptic sheet packets",
+      "statement_version": 3,
+      "proof": "Proofs/quotient_geometry/exact_descent_of_signed_hyperelliptic_sheet_packets.md",
+      "definitions": [],
+      "statement_sha256": "918e44197133f7f3f512a6895853d7f1439230c73618d5a658a2528b42293712",
+      "proof_sha256": "81b7ecc017dc666fddf65b0c42cc55e30c10b02b24652551ae76142b86570919"
+    },
+    {
+      "id": "field_intersection_and_the_relative_prym",
+      "statement": "Theorems/jacobians/field_intersection_and_the_relative_prym.md",
+      "summary": "Embedded Jacobians recognize quotient fields, inclusions and Prym losses.",
+      "dependencies": [],
+      "verification": "author_prose",
+      "status": "proved",
+      "title": "Common subfields determine Jacobian intersections and relative Prym gains",
+      "statement_version": 3,
+      "proof": "Proofs/jacobians/field_intersection_and_the_relative_prym.md",
+      "scope": "Arbitrary separating maps with genuine embedded fields. Jacobian intersections and field recovery, relative Prym gains for actual spans, and equivariance of rank-zero targets over ordinary involution quotients.",
+      "definitions": [],
+      "statement_sha256": "ae373cafcf8d4655feebf6e25035b935954e8f19d8a5ab8d141f8973804c085f",
+      "proof_sha256": "5188b4ee82827f48443709ad80515fa9495b37f7c0bd95e3128f4900c5ea8d4c"
+    },
+    {
+      "id": "finite_correspondence_groupoid",
+      "title": "Finite composition-closed images give an effective orbifold",
+      "statement": "Theorems/quotient_geometry/finite_correspondence_groupoid.md",
+      "proof": "Proofs/quotient_geometry/finite_correspondence_groupoid.md",
+      "status": "proved",
+      "verification": "audited_prose",
+      "definitions": [
+        "correspondences",
+        "orbifolds"
+      ],
+      "dependencies": [],
+      "scope": "Finiteness assumed, not inferred from finite seed generation. Primary-source normalization and quotient theorems remain proof-local.",
+      "statement_version": 1,
+      "statement_sha256": "3f799fdcfd53336d668c58dba4c4353cf35a79883223b9c0da207f07e7be1ec7",
+      "summary": "Composition-closed finite correspondences produce an effective orbifold.",
+      "proof_sha256": "6bcf7989920e586bbf5d431dc3608d812ba2fe87e2a1d120148d424ef5e242a1"
+    },
+    {
+      "statement": "Theorems/cartier_and_spin/four_point_kummer_ordinarity_is_decided_at_one_level.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "One finite Cartier table tests ordinarity of every tame Kummer level.",
+      "definitions": [],
+      "scope": "Four marked points with symmetric exponents plus and minus d and plus and minus one, arbitrary d and characteristic. One tame exponent tests simultaneous ordinarity. The harmonic characteristic-five fourth-power pattern passes.",
+      "id": "four_point_kummer_ordinarity_is_decided_at_one_level",
+      "title": "One Kummer level tests ordinarity at all exponents",
+      "statement_version": 1,
+      "proof": "Proofs/cartier_and_spin/four_point_kummer_ordinarity_is_decided_at_one_level.md",
+      "dependencies": [],
+      "statement_sha256": "f2cd56bbe7bf33a352154d6e26deca89aabfb2e6a12a93723b93bde61bce783e",
+      "proof_sha256": "032136088342066da9b20fe30463743590ccd0af18377884aa5a5fb1a682a779"
+    },
+    {
+      "id": "free_tame_abelian_actions_on_smooth_plane_curves",
+      "statement": "Theorems/quotient_geometry/tame_covers/free_tame_abelian_actions_on_smooth_plane_curves.md",
+      "summary": "Classify free abelian plane quotients and recover their fields",
+      "scope": "All tame abelian projective actions on smooth integral plane curves over algebraically closed fields, with explicit Fermat quotients including characteristic two.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [],
+      "title": "Free tame abelian actions on smooth plane curves",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/tame_covers/free_tame_abelian_actions_on_smooth_plane_curves.md",
+      "definitions": [],
+      "statement_sha256": "1057bc1ac72c73236f0e819aa1d2d2a44e27ab7fec48947aef9b408432841952",
+      "proof_sha256": "5fcf57aa5432e01673894d9081e686c17c0265cea47984c62b8d50a4141f3ab7"
+    },
+    {
+      "statement": "Theorems/jacobians/gauss_determinants_from_truncated_frobenius_pencils.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Residual polynomial kernels certify truncated determinant precision.",
+      "id": "gauss_determinants_from_truncated_frobenius_pencils",
+      "title": "Gauss determinants from truncated Frobenius pencils",
+      "statement_version": 1,
+      "proof": "Proofs/jacobians/gauss_determinants_from_truncated_frobenius_pencils.md",
+      "scope": "Residual polynomial kernels certify truncated determinant precision.",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "9d7224e864cb3a3934fa83e2e32e6b5c854c5431e928f88d500bd47526a0870d",
+      "proof_sha256": "801c289849f9f0abaeed0a6d8fd8c165f1de19b9450961d1d0584d4eec442b22"
+    },
+    {
+      "id": "genus_two_orbifold_bound_characteristic_five",
+      "title": "Sharp effective-orbifold degree and wild break bounds for all genus-two curves",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 2,
+      "statement": "Theorems/quotient_geometry/local_actions/genus_two_orbifold_bound_characteristic_five.md",
+      "proof": "Proofs/quotient_geometry/local_actions/genus_two_orbifold_bound_characteristic_five.md",
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "dependencies": [
+        "ramification_constraints",
+        "bounded_atlas_partner_finiteness",
+        "cored_orbifold_bridge",
+        "hermitian_genus_two_test"
+      ],
+      "scope": "Any genus-two base in characteristic five, all p-ranks and wild inertia included. Sharp atlas degree 42000 and largest possible lower break six. Gives the 24 tame rational and 16 wild numerical signatures. The partner finiteness assertion is for cored spans.",
+      "statement_sha256": "79adc11720a54501c1790ce4369bfe09512f164a01712a3021bdac88b16614d7",
+      "proof_sha256": "15b96d0fdaa17c44390d21121d7f5e448ae6a9a1ea348fab0dc0c9b5d53e9749",
+      "summary": "Bound effective orbifold degrees and wild breaks for genus two."
+    },
+    {
+      "id": "hermitian_genus_two_test",
+      "title": "An actual acyclic genus-two Hermitian atlas and its five opers",
+      "statement": "Theorems/examples/hermitian_genus_two_test.md",
+      "proof": "Proofs/examples/hermitian_genus_two_test.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "definitions": [],
+      "dependencies": [],
+      "scope": "Actual finite etale free C3^2 quotient of H, acyclic V, complete reduced five-oper test; all five realized by actual automorphism translates. Positive test only; no fixed-pair replacement or common-cover exclusion.",
+      "statement_version": 2,
+      "statement_sha256": "f18322e6fc832aee1c5ceb84d6ed62bbe506c90c6035840defcb4ddb4b0f73fb",
+      "summary": "A genus-two Hermitian atlas realizes the acyclic oper case.",
+      "proof_sha256": "08c89266f96b7fc92fc1216422d9ebdea37e7a30884fd6a38361110e903cd181"
+    },
+    {
+      "id": "hermitian_local_normality",
+      "title": "Hermitian local rigidity and a scalar fixed-base invariant",
+      "statement": "Theorems/quotient_geometry/local_actions/hermitian_local_normality.md",
+      "proof": "Proofs/quotient_geometry/local_actions/hermitian_local_normality.md",
+      "status": "proved",
+      "verification": "audited_prose",
+      "definitions": [
+        "wild_ramification"
+      ],
+      "dependencies": [],
+      "scope": "Parameterized local p^3 action with order-p second group and large tame complement; no global orbifold or atlas existence.",
+      "statement_version": 2,
+      "statement_sha256": "9b4dbd263b73256f5f5315f3875c81b4e5bfd3722f0f9c7f2ce501e90d58eefa",
+      "summary": "Local extensions and a scalar distinguish Hermitian branch structures.",
+      "proof_sha256": "404a7908a27e5efe1e0897761223e3a29c2c1700733dc192975c211c9d8c0021"
+    },
+    {
+      "statement": "Theorems/jacobians/hyperplane_quotients_detect_isogeny_factors_in_affine_actions.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "One hyperplane detects the affine supersingular spectrum.",
+      "dependencies": [
+        "bounded_isogeny_multiplicities_force_curve_quotients_to_descend",
+        "differential_filtration_for_partial_translation_inertia",
+        "minimal_affine_equivariant_roquette_covers",
+        "cartier_zero_orders_recognize_roquette_branch_points",
+        "rational_cover_frames_from_homogeneous_complements",
+        "simple_pole_quadratic_additive_sums_have_resultant_signs",
+        "rank_one_frobenius_reduction_for_simple_pole_sums",
+        "gauss_determinants_from_truncated_frobenius_pencils"
+      ],
+      "id": "hyperplane_quotients_detect_isogeny_factors_in_affine_actions",
+      "title": "Hyperplane quotients detect isogeny factors in affine actions",
+      "statement_version": 2,
+      "proof": "Proofs/jacobians/hyperplane_quotients_detect_isogeny_factors_in_affine_actions.md",
+      "scope": "The certified cyclotomic sieve excludes every extra supersingular factor on degree 621. Weight descent excludes any finite \u00e9tale Bolza leg there.",
+      "definitions": [],
+      "statement_sha256": "1f60ffca4ecefcf8971543d91fed2c8ff047acc3df514c4617083d7442462485",
+      "proof_sha256": "a130f2ce2ac83018af5d86bfa80f09a27ad3da6154ec93f8cf6259a160369c44"
+    },
+    {
+      "statement": "Theorems/quotient_geometry/local_actions/minimal_affine_equivariant_roquette_covers.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Classify small affine levels and bound Bolza fibre stabilizers.",
+      "dependencies": [
+        "pointed_finite_actions_on_common_covers",
+        "degree_gap_from_shared_cartier_spaces_on_roquette_covers",
+        "field_intersection_and_the_relative_prym",
+        "four_point_kummer_ordinarity_is_decided_at_one_level",
+        "one_weierstrass_fibre_on_abelian_roquette_covers"
+      ],
+      "definitions": [
+        "orbifolds",
+        "wild_ramification"
+      ],
+      "scope": "Affine-equivariant \u00e9tale Roquette covers with a common fixed point. General sharp first level and its Bolza exclusion, a second explicit family with ordinary central quotient, and the exact degree gap through 621 at q=125.",
+      "id": "minimal_affine_equivariant_roquette_covers",
+      "title": "The smallest affine-equivariant \u00e9tale Roquette cover",
+      "statement_version": 6,
+      "proof": "Proofs/quotient_geometry/local_actions/minimal_affine_equivariant_roquette_covers.md",
+      "statement_sha256": "a435d589ca86a8bec7b075a470298c243b2188a1da8f97138a375a82fe1b02ac",
+      "proof_sha256": "845deb0243618d8742f1f7f8d6c1cc9041b062de8620dab541ca2ef98f3495b1"
+    },
+    {
+      "id": "minimum_ramification_on_both_legs_of_a_fixed_correspondence",
+      "statement": "Theorems/quotient_geometry/minimum_ramification_on_both_legs_of_a_fixed_correspondence.md",
+      "summary": "One connected pullback minimizes ramification on every prescribed leg.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [
+        "divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts"
+      ],
+      "title": "Minimum ramification of both legs above a fixed correspondence",
+      "statement_version": 4,
+      "proof": "Proofs/quotient_geometry/minimum_ramification_on_both_legs_of_a_fixed_correspondence.md",
+      "scope": "Arbitrary finite lists of separating maps of curves with fixed common correspondence. Minimum via global sheet orbits and lower inertia; explicit local formula for uniform tame and wild atlases. Divisible fibres and orbifold canonical degree detect actual \u00e9tale lifts.",
+      "definitions": [],
+      "statement_sha256": "14ff200b2c31fa49f1d02ea9f23879b1ac0e7a7fca8c9a583bc14fc10437a46a",
+      "proof_sha256": "d0f537aa7394d7da87a922262c388b43a047f28430324183217e230ddf151a0a"
+    },
+    {
+      "id": "odd_tame_pencils_with_one_pole_and_only_triple_finite_ramification",
+      "statement": "Theorems/quotient_geometry/odd_tame_pencils_with_one_pole_and_only_triple_finite_ramification.md",
+      "summary": "Odd tame pencils avoid prescribed points with only triple finite ramification.",
+      "verification": "author_prose",
+      "status": "proved",
+      "title": "Odd tame pencils with one pole and only triple finite ramification",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/odd_tame_pencils_with_one_pole_and_only_triple_finite_ramification.md",
+      "scope": "Odd tame pencils avoid prescribed points with only triple finite ramification.",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "4d453745d81891b82beb45c93647ea964ccd824979a45deda2f89ae68d6b6da8",
+      "proof_sha256": "a861396bc0371a5e673adcc611e1af6b40075a863fa6d50a22c233208d9ac4ad"
+    },
+    {
+      "id": "one_marked_elliptic_atlases_and_bolza",
+      "title": "One marked elliptic fibre and the Bolza common-cover class",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 2,
+      "statement": "Theorems/quotient_geometry/one_marked_elliptic_atlases_and_bolza.md",
+      "proof": "Proofs/quotient_geometry/one_marked_elliptic_atlases_and_bolza.md",
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "dependencies": [
+        "minimum_ramification_on_both_legs_of_a_fixed_correspondence"
+      ],
+      "scope": "In odd characteristic an even elliptic fibre and the Hurwitz degree detect common covers with a uniform genus-two atlas. All genus-two atlases are quartic; in characteristic five the ordinary and supersingular reference elliptics both yield Bolza.",
+      "statement_sha256": "58dd411a05ffffe3306171597e06e1dfeea22c37551f4fe306335c9e0ba2ca29",
+      "proof_sha256": "43fe982fdb1f22074492b949e0cee7aa73d6adbabefc0415d3d82936f62206e1",
+      "summary": "One even elliptic fibre tests commensurability with its genus-two atlas."
+    },
+    {
+      "id": "one_triple_elliptic_fibre_on_an_etale_bolza_level",
+      "statement": "Theorems/quotient_geometry/tame_covers/one_triple_elliptic_fibre_on_an_etale_bolza_level.md",
+      "summary": "One Bolza level has a uniform triple elliptic fibre.",
+      "verification": "author_prose",
+      "status": "proved",
+      "title": "A uniform triple elliptic fibre on an \u00e9tale Bolza level",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/tame_covers/one_triple_elliptic_fibre_on_an_etale_bolza_level.md",
+      "scope": "One Bolza level has a uniform triple elliptic fibre.",
+      "definitions": [],
+      "dependencies": [
+        "free_tame_abelian_actions_on_smooth_plane_curves"
+      ],
+      "statement_sha256": "72d848a709df4e18ea9dac1b900b2e8d38bd588da654d3c3ea360570575ae6d3",
+      "proof_sha256": "ad2276d967ec6fb42fb796d39f159893cd35cfe30738ce78db66b70b2af571fa"
+    },
+    {
+      "statement": "Theorems/quotient_geometry/one_weierstrass_fibre_on_abelian_roquette_covers.md",
+      "status": "proved",
+      "verification": "computation",
+      "summary": "Bound same-fibre maps and exhibit two in degree twelve.",
+      "scope": "A Laurent code gives exact fixed-Weierstrass-fibre recognition and upper bounds on same-fibre maps. Prime-to-five Bolza maps have a common normalized differential, Hermitian-orthogonal phase differences and no pair using only one nonidentity phase. Differents bound wild fibre stabilizers.",
+      "id": "one_weierstrass_fibre_on_abelian_roquette_covers",
+      "title": "One Weierstrass fibre on abelian Roquette covers",
+      "statement_version": 11,
+      "proof": "Proofs/quotient_geometry/one_weierstrass_fibre_on_abelian_roquette_covers.md",
+      "definitions": [],
+      "dependencies": [
+        "finite_correspondence_groupoid",
+        "field_intersection_and_the_relative_prym",
+        "superspecial_factors_from_the_hasse_witt_kernel_pairing",
+        "wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve"
+      ],
+      "statement_sha256": "f0e2c960ce19b5c01df2af7d2132aa5ff3c591712ce206b4a5bbe3d078ba1c54",
+      "proof_sha256": "c9aeb7d26de6359077985300034dfa44ffc730669b4f8e1a2c602d56194baa40"
+    },
+    {
+      "id": "ordinary_hyperelliptic_companions_and_minimal_four_point_atlases",
+      "title": "Ordinary hyperelliptic companions and minimal four-point atlases",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 2,
+      "definitions": [
+        "base_conventions",
+        "orbifolds",
+        "correspondences"
+      ],
+      "statement": "Theorems/quotient_geometry/tame_covers/ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md",
+      "proof": "Proofs/quotient_geometry/tame_covers/ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md",
+      "dependencies": [
+        "cartier_zero_orders_recognize_roquette_branch_points"
+      ],
+      "scope": "Hyperelliptic minimal atlases of all uniform four-point lines when the exponent has base-p digit sum at least three, including all odd prime-to-p exponents. Explicit same-genus ordinary companions in characteristic five, including the characteristic-five Roquette curves. An equivalent genus-62 candidate with no common Jacobian factor with Bolza, exact external-product incidence and an exact degree-two test.",
+      "statement_sha256": "6f4d2275175a4b5eb18dc5678f13075841cfcb506f39cc0cf2a4c194e4624430",
+      "proof_sha256": "7c301a6cfdb10eb63922113feb689adb481512dea39d5453b541f3668a1648db",
+      "summary": "Ordinary and supersingular curves share an unramified cover through four totally ramified fibres."
+    },
+    {
+      "statement": "Theorems/jacobians/orthogonal_curve_maps_after_etale_base_change.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Intersection fields control which \u00e9tale refinements preserve orthogonality.",
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "id": "orthogonal_curve_maps_after_etale_base_change",
+      "title": "Orthogonal curve maps after \u00e9tale base change",
+      "statement_version": 1,
+      "proof": "Proofs/jacobians/orthogonal_curve_maps_after_etale_base_change.md",
+      "scope": "Intersection fields control which \u00e9tale refinements preserve orthogonality.",
+      "dependencies": [],
+      "statement_sha256": "73bc9c1ec458c60f9538b226c0bbba29b4e344bd60535a8e6a4f03ca894a9f38",
+      "proof_sha256": "4632bcde18c11df4dd7372f4bf0c3e2812afd072ceba5042730a6b8e8eb06e5c"
+    },
+    {
+      "id": "pointed_finite_actions_on_common_covers",
+      "title": "Pointed finite actions transferred through unmarked actual \u00e9tale spans",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 5,
+      "statement": "Theorems/quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md",
+      "proof": "Proofs/quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md",
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "dependencies": [
+        "genus_two_orbifold_bound_characteristic_five",
+        "cored_orbifold_bridge"
+      ],
+      "scope": "Actual unmarked \u00e9tale spans transfer pointed finite actions. Target-field stabilizers give orbit divisibility; for pointed affine actions two Laurent coefficients bound the number of Roquette maps. On an \u00e9tale tower, nonconstant total intersection, a stable Galois level, compact generation and bounded joint degrees are equivalent. Forbidden genus-two inertia forces unbounded coreless self-spans.",
+      "statement_sha256": "4da67f934a42c8950aa5e554e4fc1175d84d7949a95e4f5b736e5e49690fb035",
+      "proof_sha256": "95d0c176c76cfb1c3900c927876449b6b7dfe93ede456a69e7f2e6a94258e58e",
+      "summary": "Finite local actions force map orbits and coreless correspondences."
+    },
+    {
+      "id": "prescribed_frobenius_spectra_on_cyclic_bolza_levels",
+      "statement": "Theorems/jacobians/prescribed_frobenius_spectra_on_cyclic_bolza_levels.md",
+      "summary": "All connected \u00e9tale covers stay connected after one Bolza pullback.",
+      "dependencies": [
+        "disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index",
+        "one_triple_elliptic_fibre_on_an_etale_bolza_level",
+        "odd_tame_pencils_with_one_pole_and_only_triple_finite_ramification"
+      ],
+      "verification": "author_prose",
+      "status": "proved",
+      "title": "Bolza levels preserve every \u00e9tale cover and realize prescribed character spectra",
+      "statement_version": 2,
+      "proof": "Proofs/jacobians/prescribed_frobenius_spectra_on_cyclic_bolza_levels.md",
+      "scope": "A single odd tame map from an \u00e9tale Bolza level onto any target is surjective on the geometric fundamental group. Pulling back along it preserves connectedness simultaneously for all finite \u00e9tale covers of the target and transfers prescribed Frobenius spectra to a regular representation for every finite group.",
+      "definitions": [],
+      "statement_sha256": "58c49844d090cd3f396c8f4d03b74c810c16aab4fb8b49b2135240d8892bba53",
+      "proof_sha256": "2668f5b8ffaf3a446c2cf5e0d6ce751f4dfee6ec7583bb453eb61fa47574470f"
+    },
+    {
+      "id": "ramification_constraints",
+      "title": "First-break Swan divisibility and tame ramification constraints",
+      "statement": "Theorems/quotient_geometry/local_actions/ramification_constraints.md",
+      "proof": "Proofs/quotient_geometry/local_actions/ramification_constraints.md",
+      "status": "proved",
+      "verification": "audited_prose",
+      "definitions": [
+        "wild_ramification"
+      ],
+      "dependencies": [],
+      "scope": "Faithful local p-group actions over every perfect characteristic-p field. First-break Swan divisibility applies also to subgroups; tame graded constraints and common nonzero residues concern positive lower breaks.",
+      "statement_version": 1,
+      "statement_sha256": "c12d8646077f8d29d208d25d70a21815b624a635be489ff4433cfb00a4042965",
+      "summary": "Swan divisibility restricts first wild breaks and tame ramification.",
+      "proof_sha256": "82e8927fafaee7cfa039bd9544d9cabb686a23c4a682df107fd3c4056cb49aa2"
+    },
+    {
+      "statement": "Theorems/jacobians/rank_one_frobenius_reduction_for_simple_pole_sums.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Reduce rank-one Frobenius by poles with logarithmic loss.",
+      "dependencies": [
+        "simple_pole_quadratic_additive_sums_have_resultant_signs"
+      ],
+      "id": "rank_one_frobenius_reduction_for_simple_pole_sums",
+      "title": "Rank-one Frobenius reduction for simple-pole sums",
+      "statement_version": 1,
+      "proof": "Proofs/jacobians/rank_one_frobenius_reduction_for_simple_pole_sums.md",
+      "scope": "Reduce rank-one Frobenius by poles with logarithmic loss.",
+      "definitions": [],
+      "statement_sha256": "8250ab7fc575a2efb8888697b3cb214d15d1ed82252924f670576c1d5bc3d1b5",
+      "proof_sha256": "c59316cc2247a83f0b95b02b2e3268e33e1eed58ddb54414d5705b73259c02c8"
+    },
+    {
+      "statement": "Theorems/quotient_geometry/rational_cover_frames_from_homogeneous_complements.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Homogeneous complements give integral frames for rational projections.",
+      "id": "rational_cover_frames_from_homogeneous_complements",
+      "title": "Rational cover frames from homogeneous complements",
+      "statement_version": 1,
+      "proof": "Proofs/quotient_geometry/rational_cover_frames_from_homogeneous_complements.md",
+      "scope": "Homogeneous complements give integral frames for rational projections.",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "b0fb8b5f6dea703880ceb9ff149a3ed397a5a0c0edee95c7f8405a565596ee0b",
+      "proof_sha256": "87428a2d7a7ef707ae7432c68859ae917055bdd714075731b02a61626d3ef264"
+    },
+    {
+      "statement": "Theorems/jacobians/simple_pole_quadratic_additive_sums_have_resultant_signs.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Resultants give determinant signs of quadratic-additive spectra.",
+      "id": "simple_pole_quadratic_additive_sums_have_resultant_signs",
+      "title": "Simple-pole quadratic-additive sums have resultant signs",
+      "statement_version": 1,
+      "proof": "Proofs/jacobians/simple_pole_quadratic_additive_sums_have_resultant_signs.md",
+      "scope": "Resultants give determinant signs of quadratic-additive spectra.",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "860bb0b56fe72a3715575442566b542a9ae128e237432406dd8d7c67afe4fc19",
+      "proof_sha256": "23fcab75f4c6d780aa94f3505ed8192af8f854ed6e21317db20a77e2a74ffcf0"
+    },
+    {
+      "id": "strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures",
+      "title": "Strict growth of every old simple Jacobian factor in alternating Galois closures",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 4,
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "dependencies": [],
+      "scope": "Coreless alternating \u00e9tale closures in every characteristic. Simultaneous growth of every old Jacobian type; universal adjacent and same-level gonality costs; all nonzero virtual rational character ranks grow, including on normal quotients of the generated group. Infinite virtually solvable finite-rank local groups are excluded.",
+      "statement": "Theorems/jacobians/isogeny_sieves/strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures.md",
+      "proof": "Proofs/jacobians/isogeny_sieves/strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures.md",
+      "statement_sha256": "0eaa5bbe25594caeedbd7381877ac826161f3c76378fd0a08aba8b6a27459b1b",
+      "proof_sha256": "8c784575ebf194fd6e21557ec944a4933927b190f3f5766952cbb81eae518558",
+      "summary": "Alternating Galois closures force repeated growth of every original simple Jacobian factor."
+    },
+    {
+      "statement": "Theorems/jacobians/superspecial_factors_from_the_hasse_witt_kernel_pairing.md",
+      "status": "proved",
+      "verification": "author_prose",
+      "summary": "Kernel pairing computes polarized superspecial factors and all superspecial images.",
+      "id": "superspecial_factors_from_the_hasse_witt_kernel_pairing",
+      "title": "The Hasse\u2013Witt kernel pairing detects polarized superspecial summands",
+      "statement_version": 4,
+      "proof": "Proofs/jacobians/superspecial_factors_from_the_hasse_witt_kernel_pairing.md",
+      "scope": "For polarized level-one Dieudonn\u00e9 modules, the kernel pairing detects polarized superspecial summands and gives an exact linear algorithm for the maximal Hodge image of any superspecial submodule, even with degenerate induced pairing.",
+      "definitions": [],
+      "dependencies": [],
+      "statement_sha256": "f8d5ef873043b05530f6a4040678b54210eac35450edca4e75371e863b18f10d",
+      "proof_sha256": "e020cf8e9bef091512a51df45cf1b1bae8b2671056a79597ffee6b88c95f1f83"
+    },
+    {
+      "id": "two_complete_branch_profiles_on_one_fixed_ordinary_elliptic_curve",
+      "title": "Two branch profiles on one fixed ordinary elliptic curve",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 1,
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "statement": "Theorems/quotient_geometry/two_complete_branch_profiles_on_one_fixed_ordinary_elliptic_curve.md",
+      "proof": "Proofs/quotient_geometry/two_complete_branch_profiles_on_one_fixed_ordinary_elliptic_curve.md",
+      "dependencies": [
+        "displacing_one_exceptional_set_suffices_for_finite_point_avoidance",
+        "one_marked_elliptic_atlases_and_bolza"
+      ],
+      "scope": "Every split parameter, all degrees; exact unmarked equivalence with two elliptic branch profiles, independent elliptic forms and six differents on a jointly minimal witness.",
+      "statement_sha256": "c6606283bec7316936df95af0daad1c6bcb98f203273eb839c722e1c16010dd5",
+      "proof_sha256": "48edb475d255ffe806b98460688b934634456ff832d37cbd27ece79a3e3876c6",
+      "summary": "Two elliptic branch profiles recognize split-pencil partners of Bolza."
+    },
+    {
+      "id": "two_frobenius_kernels_on_an_elliptic_curve_give_the_unmarked_roquette_test",
+      "title": "Two Frobenius kernels on an elliptic curve give the unmarked Roquette test",
+      "status": "proved",
+      "verification": "author_prose",
+      "statement_version": 3,
+      "definitions": [
+        "base_conventions",
+        "correspondences"
+      ],
+      "statement": "Theorems/quotient_geometry/two_frobenius_kernels_on_an_elliptic_curve_give_the_unmarked_roquette_test.md",
+      "proof": "Proofs/quotient_geometry/two_frobenius_kernels_on_an_elliptic_curve_give_the_unmarked_roquette_test.md",
+      "dependencies": [
+        "two_complete_branch_profiles_on_one_fixed_ordinary_elliptic_curve",
+        "minimum_ramification_on_both_legs_of_a_fixed_correspondence",
+        "displacing_one_exceptional_set_suffices_for_finite_point_avoidance"
+      ],
+      "scope": "Hyperelliptic Roquette curves for odd q, via any four rational branch points and two separable Frobenius endomorphisms of an elliptic curve. In characteristic five the unrestricted genus-62/Bolza question is equivalent to two even-divisor tests on one ordinary elliptic curve, with explicit Gaussian integers and degree ratio 61. Necessary independence on every witness. Field-independent Hasse exclusion of every elliptic isogeny interpretation of the rational 34-mark quotient, and reduction of any direct rational chart to a primitive singly branched elliptic map of genus two through sixteen.",
+      "statement_sha256": "1cf2f319c91b0f4fccfb700288bb2b401a98feba9947762756ea647db54396ae",
+      "proof_sha256": "27c4a2145c160d5983d9db29efd5535b9e29ab12966d96aea3741d4eb7fe8144",
+      "summary": "Two simultaneous elliptic maps with prescribed fibres characterize Roquette\u2013Bolza common covers."
+    },
+    {
+      "id": "two_sections_and_one_derivative_recover_a_curve_from_a_birational_linear_system",
+      "statement": "Theorems/cartier_and_spin/two_sections_and_one_derivative_recover_a_curve_from_a_birational_linear_system.md",
+      "summary": "Two pluricanonical sections recover a map and its different",
+      "scope": "Any positive rational canonical power with a birational basepoint-free linear system. Weighted equation, separating map count, and all hyperbolic targets via regular cubic differentials.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [],
+      "title": "Two sections and one derivative recover a curve",
+      "statement_version": 2,
+      "proof": "Proofs/cartier_and_spin/two_sections_and_one_derivative_recover_a_curve_from_a_birational_linear_system.md",
+      "definitions": [],
+      "statement_sha256": "440c7e110781fff634909ddc4a55c47e7e5f21c07e794e3e5c35f5781d3bd029",
+      "proof_sha256": "6e34350837428a3e4494ecd011484c9717a482d58b05f5a6d456aa9e298b7743"
+    },
+    {
+      "id": "unimodular_atlas_normality",
+      "title": "Two-generator differential presentation and exact local-normality gate",
+      "statement": "Theorems/quotient_geometry/local_actions/unimodular_atlas_normality.md",
+      "proof": "Proofs/quotient_geometry/local_actions/unimodular_atlas_normality.md",
+      "status": "proved",
+      "verification": "audited_prose",
+      "definitions": [
+        "canonical_tensors",
+        "orbifolds"
+      ],
+      "dependencies": [
+        "cored_ring_and_marking_spectrum"
+      ],
+      "scope": "p|E,m|(E+1). Reconstructs an etale atlas IFF all wild completed extensions are mutually base-field-isomorphic Galois. Differential identities and matching ramification numbers alone are insufficient.",
+      "statement_version": 1,
+      "statement_sha256": "329d9f7172dd02092dae4c9ce2cfd90bc22039bab7516c7579525f8917e50af2",
+      "summary": "Two differential generators reduce atlas recognition to local normality.",
+      "proof_sha256": "26e770af099c0b75fe20376c1426e24220692310212acccbfe627328334191a8"
+    },
+    {
+      "id": "wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve",
+      "statement": "Theorems/cartier_and_spin/wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve.md",
+      "summary": "Recognize Bolza maps by Wronskians and bound translation descent.",
+      "scope": "Characteristic five on any source, exact necessary and sufficient sextic, Cartier kernel and Raynaud pairing, finite projected cubic equations for actual separating and finite \u00e9tale maps.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [
+        "two_sections_and_one_derivative_recover_a_curve_from_a_birational_linear_system"
+      ],
+      "title": "Recognizing Bolza maps by two differentials",
+      "statement_version": 3,
+      "proof": "Proofs/cartier_and_spin/wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve.md",
+      "definitions": [],
+      "statement_sha256": "7023cbbf2a1979ac150ff78fc4f023d6e95d4c9ed9441e6a4aae048d1a04b21f",
+      "proof_sha256": "d14390af726e2dcecfbc8aaaced049ee582c626f0122868f9e8a570e0130185b"
+    },
+    {
+      "id": "wronskian_residues_force_ramification_for_shared_differential_spaces",
+      "statement": "Theorems/cartier_and_spin/wronskian_residues_force_ramification_for_shared_differential_spaces.md",
+      "summary": "Shared differential spaces force marked fibres or explicit ramification costs.",
+      "scope": "Wronskian modulo characteristic for any dimension up to p and tensor weight. Two separating maps, different on either leg, exact marked-point histograms for \u00e9tale maps, local tame congruences and wild cost.",
+      "status": "proved",
+      "verification": "author_prose",
+      "dependencies": [],
+      "title": "Wronskian residues force ramification at marked fibres",
+      "statement_version": 1,
+      "proof": "Proofs/cartier_and_spin/wronskian_residues_force_ramification_for_shared_differential_spaces.md",
+      "definitions": [],
+      "statement_sha256": "2b017f181c43a0ab6f29b90bf80a6d4c6dd67988b588b9ff5ad695b4d377572e",
+      "proof_sha256": "380632a1298873cb69c02535665340d1b6b7b55f336b2a2f37826b27bb833bf4"
+    }
+  ],
+  "span_criteria": [
+    "divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts",
+    "one_marked_elliptic_atlases_and_bolza",
+    "two_complete_branch_profiles_on_one_fixed_ordinary_elliptic_curve"
+  ],
+  "schema_version": 1
+}

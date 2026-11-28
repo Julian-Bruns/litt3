@@ -1,0 +1,13 @@
+# Exact descent of small hyperelliptic sheet packets
+
+Version 3. Let \(X\leftarrow C\leftarrow V\to Y\) be finite étale maps of smooth projective connected curves over an algebraically closed field, with \(Y\) hyperelliptic of genus \(h\) and with separable hyperelliptic pencil. Normalize the joint image over \(C\), so that its \(d\) generic sheet maps to \(Y\) are distinct. Assume \(2d\le h\). Trace their Abel images, based at a Weierstrass point.
+
+* If the sheets are paired by target inversion, this trace is zero and \(d\) is even. Otherwise the trace is nonconstant. Its homomorphism comes rationally from \(JX\) **if and only if the whole unordered sheet family descends to \(X\)**. In that case a connected degree-\(d\) étale cover of \(X\) already maps finite étale to \(Y\). There is no translation ambiguity, even for wild lower monodromy or inseparable isogeny denominators.
+* In odd characteristic equality of the traced differentials on a splitting closure, for every regular target form and every lower conjugate of the packet, already suffices for exact descent in the unpaired case. It suffices here that at most \(h\) distinct abscissas remain in each comparison after identical sheets cancel, even for larger packets. In characteristic two the Abel criterion still applies.
+* Over any Bolza tower, every jointly minimal odd step through degree 31 carrying a Roquette map has a trace with **nonzero restriction to the lower Prym over Bolza**, and the same conclusion holds on even steps through 30 unless the sheets pair. Applied on any intermediate step of the lower tower, a zero Prym restriction forces full descent across that step. The bottom exclusion uses \(61\mid\deg(V_0/B)\) for every actual common cover \(V_0\).
+
+At the divisor level, two degree-\(d\) unpaired families \(A_P,B_P\) whose Abel maps differ by a constant agree if every sheet moves. For larger \(d\) the same comparison applies when the common degree of \(A_P+B_Q\) and \(B_P+A_Q\) after cancelling their common part is at most \(h\) for general independent \(P,Q\).
+
+The comparison and incidence descent are reusable separately. On any target, constancy of the Abel difference gives \(A_P+B_Q\sim B_P+A_Q\). Equality of these divisors recovers the full moving families, and equality of their signed divisors recovers the unpaired families for the hyperelliptic involution. In any characteristic, invariance of a reduced generic packet under all lower conjugates across a finite étale step descends its normalized incidence, preserving connectedness, degree and both étale maps.
+
+[Signed divisors and reconstruction of both maps](../../Proofs/quotient_geometry/exact_descent_of_signed_hyperelliptic_sheet_packets.md).

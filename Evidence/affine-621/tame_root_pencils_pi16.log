@@ -1,0 +1,6 @@
+{"order": 1, "local_degree": 1, "pivots": [2, 11, 46, 294, 14, 2], "corank_upper": 0}
+{"order": 2, "local_degree": 1, "pivots": [2, 11, 46, 292, 17, 0], "corank_upper": 1}
+{"order": 3, "local_degree": 2, "pivots": [4, 22, 92, 588, 28, 4], "corank_upper": 0}
+{"order": 4, "local_degree": 1, "pivots": [2, 11, 46, 293, 16, 0], "corank_upper": 1}
+{"order": 6, "local_degree": 2, "pivots": [4, 22, 92, 584, 36], "corank_upper": 0}
+{"order": 12, "local_degree": 2, "pivots": [4, 22, 92, 586, 32, 2], "corank_upper": 0}
