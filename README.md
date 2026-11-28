@@ -1,0 +1,3 @@
+mostly eliminating small or easy cases and finding some restrictions, probably not worth reading at the moment.
+but feel free to point your agents at it, maybe you get lucky (probably not worth it to try with something worse than 6.2 Astra)
+more to come with future models, though my budget i want to spend on this is currently pretty limited...
