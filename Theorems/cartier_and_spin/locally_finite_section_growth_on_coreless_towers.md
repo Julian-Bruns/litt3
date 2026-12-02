@@ -1,0 +1,22 @@
+# Finite-dimensional invariant section spaces force cores or clumps over \(\overline{\mathbf F}_p\)
+
+Version 1. Work over \(k=\overline{\mathbf F}_p\) for a prime \(p>0\). Let \(X\xleftarrow{f}U_0\xrightarrow{g}Y\) be an actual finite étale span of smooth projective connected curves of genus at least two. Form its alternating Galois closure tower \(U_0\leftarrow U_1\leftarrow U_2\leftarrow\cdots\) inside a fixed separable closure of \(k(U_0)\), where \(U_1\) is the Galois closure of \(U_0/Y\), \(U_2\) is the Galois closure of \(U_1/X\), and so on alternately. Put \(L=\bigcup_{i\ge0}k(U_i)\), \(K_X=\operatorname{Gal}(L/k(X))\), \(K_Y=\operatorname{Gal}(L/k(Y))\), and \(\Gamma=\langle K_X,K_Y\rangle\subset\operatorname{Aut}_k(L)\).
+
+Let \(\mathcal E\) be a vector bundle of constant rank \(r\ge1\) defined functorially on smooth projective connected hyperbolic curves over \(k\) (or on their \(e\)-th relative Frobenius twists \(V^{(e)}\) for a fixed \(e\ge0\)), equipped with functorial isomorphisms \(h^*\mathcal E(V)\xrightarrow{\sim}\mathcal E(V')\) (respectively \((h^{(e)})^*\mathcal E(V)\xrightarrow{\sim}\mathcal E(V')\)) for every finite étale morphism \(h:V'\to V\). Let \(W\subset\varinjlim_i H^0(U_i^{(e)},\mathcal E(U_i))\) be a nonzero finite-dimensional \(\Gamma\)-stable \(k\)-subspace of dimension \(d=\dim_k W\), realized on a finite stage \(V=U_m\), and let \(r_W\le\min(d,r)\) be the generic rank of the evaluation map \(\mathrm{ev}_W:W\otimes_k\mathcal O_{V^{(e)}}\to\mathcal E(V)\).
+
+1. **Local finiteness.** The induced representation \(\rho:\Gamma\to\operatorname{GL}(W)\) has finite image.
+2. **Core dichotomy.** If \(r_W<d\) (in particular whenever \(d>r\)), the span has a core: \(k(X)\cap k(Y)\ne k\).
+3. **Subbundle and clump descent.** If \(r_W=d\le r\), then the saturation of \(\mathrm{ev}_W(W\otimes_k\mathcal O_{V^{(e)}})\) descends to a rank-\(d\) vector subbundle on both \(X^{(e)}\) and \(Y^{(e)}\) whose pullbacks to \(V^{(e)}\) agree. Its saturation defect divisor \(D_V=\operatorname{div}(\bigwedge^d\mathrm{ev}_W)\) descends to both endpoints; if \(D_V\ne0\), its support gives a nonempty étale clump on \(X\leftarrow U_0\to Y\), and if \(D_V=0\), the descended subbundles are common finite-monodromy subbundles trivialized on finite étale Galois covers \(X'\to X\) and \(Y'\to Y\) inside \(L\).
+
+## Line bundles and strict growth of Cartier invariants
+
+For \(\mathcal E(V)=\omega_V^{\otimes m}\) with \(m\ge1\), every finite-dimensional \(\Gamma\)-stable subspace \(W\subset\varinjlim_i H^0(U_i,\omega_{U_i}^{\otimes m})\) on a coreless span satisfies \(\dim_k W\le1\). If \(\dim_k W=1\) and \(s\ne0\) spans \(W\), then \(\operatorname{div}(s)\) supplies a nonempty étale clump on \(X\leftarrow U_0\to Y\) and \(s^{|\rho(\Gamma)|}\) descends to a nonzero invariant canonical tensor on both endpoints. On a clumpless coreless span over \(\overline{\mathbf F}_p\), no nonzero finite-dimensional \(\Gamma\)-stable subspace exists in any positive weight \(m\).
+
+Consequently, let \(S(V)\subseteq H^0(V,\omega_V^{\otimes m})\) (\(m\ge1\)) be any \(k\)-subspace functorially assigned to smooth projective connected hyperbolic curves over \(k\) such that curve isomorphisms preserve \(S\) and finite étale pullbacks satisfy \(h^*S(V)\subseteq S(V')\). On every coreless span over \(\overline{\mathbf F}_p\) and every \(i\ge1\):
+
+* if \(\dim_k S(U_i)\ge2\), then \(\dim_k S(U_{i+1})\ge\dim_k S(U_i)+1\);
+* if the span is clumpless and \(\dim_k S(U_i)\ge1\), then \(\dim_k S(U_{i+1})\ge\dim_k S(U_i)+1\).
+
+At \(i=0\), the same strict increases hold with \(S(X)\) in place of \(S(U_0)\), or with \(S(U_0)\) when \(U_0/X\) is Galois. In particular, on every coreless alternating Galois tower over \(\overline{\mathbf F}_p\), the \(a\)-number \(a(U_i)\), the \(p\)-rank \(\sigma(U_i)\), and every Cartier kernel and image dimension \(\dim_k\ker(C^n)\) and \(\dim_k\operatorname{im}(C^n)\) on \(H^0(U_i,\omega_{U_i})\) strictly increase at every step once they reach two (or one on a clumpless span).
+
+The proof uses local finiteness of \(\operatorname{GL}_d(\overline{\mathbf F}_p)\) and does not apply over non-algebraic extensions of \(\mathbf F_p\). The one-dimensional clump case is attained in weight two by the quaternionic Hasse form on Hecke correspondences of Bolza. [Proof](../../Proofs/cartier_and_spin/locally_finite_section_growth_on_coreless_towers.md).
