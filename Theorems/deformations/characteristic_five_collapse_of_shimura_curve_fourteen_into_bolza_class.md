@@ -1,6 +1,6 @@
-# Characteristic-five collapse of \(\mathcal S_{14}\) into the Bolza class, simultaneous distinct \(W(\overline{\mathbf F}_5)\)-lifts on \(Z_3\), and a non-\(W_2\)-liftable \(\mathcal O_{14}\)-QM abelian fourfold on Bolza
+# The discriminant-fourteen Shimura curve in the Bolza class and its distinct Witt lift
 
-Version 1.
+Version 2.
 
 Work over \(k=\overline{\mathbf F}_5\), with Bolza curve \(B:v^2=u^6+2\) (isomorphic over \(k\) to \(y^2=x^5-x\)) and its unique (up to \(\operatorname{Aut}(B)\)) connected étale double cover \(Z_3:z^2=u^2+2u+3,\ v^2=u^6+2\) of genus \(3\). Let \(\mathcal S_{14}=X_0^{14}(1)\) be the level-one Shimura curve of discriminant \(D=14=2\cdot7\) over \(\mathbf Q\) (good reduction at \(5\)).
 
@@ -15,9 +15,7 @@ Work over \(k=\overline{\mathbf F}_5\), with Bolza curve \(B:v^2=u^6+2\) (isomor
    \]
    Thus \(\mathcal S_{14}\bmod5\) lies in the **Bolza (\(\mathcal S_6\bmod5\)) common-cover class** over \(k\), giving a **fifth** pairwise-incommensurable characteristic-\(0\) Shimura curve (and a **second** rational Shimura curve over \(\mathbf Q\) with good reduction at \(5\)) collapsing into the Bolza class modulo \(5\).
 
-2. **Simultaneous distinct \(W(k)\)-lifts on \(Z_3\) and a non-\(W_2\)-liftable \(\mathcal O_{14}\)-QM abelian fourfold on Bolza \(B\).**
-   - The single genus-three curve \(Z_3/k\) admits finite étale stack morphisms \(Z_3\xrightarrow{\deg12}\mathcal S_6\bmod5\) and \(Z_3\xrightarrow{\deg4}\mathcal S_{14}\bmod5\), hence carries **both** a \(W(k)\)-liftable Arakelov-tight \(\mathcal O_6\)-QM abelian surface \(A_6\to Z_3\) and a \(W(k)\)-liftable Arakelov-tight \(\mathcal O_{14}\)-QM abelian surface \(A_{14}\to Z_3\). By [mod-\(p\) Shimura disjointness](crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md), Part 3, their canonical \(W_2(k)\)-lifts \(\widetilde Z_{3,6}\) and \(\widetilde Z_{3,14}\) (and Hasse divisors) are distinct.
-   - Pushing \(A_{14}\) down along the étale double cover \(Z_3\to B\) yields an explicit Arakelov-tight \(\mathcal O_{14}\)-QM abelian fourfold \(A_{14,B}=\operatorname{Res}_{Z_3/B}(A_{14})\to B\) directly on Bolza \(B\) (so \(1\in\mathcal H^{\mathcal O_{14}\text{-QM}}(B)\)). Because \(B\) admits **no** finite étale stack morphism \(B\to\mathcal S_{14}\bmod5\) (both by [mod-\(5\) Shimura uniqueness of Bolza](crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md), Part 3, and directly because every bielliptic quotient of \(B\) has branch-difference order \(3\ne2\)), \(A_{14,B}\to B\) **does not lift to \(W_2(k)\)** and has **strictly mixed fibres**.
+2. **Two distinct marked Witt lifts.** The maps from \(Z_3\) to the effective Shimura stacks of discriminants six and fourteen lift over their respective Witt models. Their induced marked lifts on \(Z_3\) already differ over \(W_2(k)\). The discriminant-fourteen square lifts over the Witt lift of \(B\) induced by its map to the free Atkin–Lehner quotient. For an actual lifted quaternionic family on that square, its Weil restriction lifts there as well. The two sheets above each geometric Bolza point have the same supersingularity status.
 
 3. **Exact classification of genus-two finite étale covers of \(\mathcal S_{14}\bmod5\).** Every smooth genus-two finite étale cover \(X\to\mathcal S_{14}\bmod5\) has degree \(2\), corresponding to the \(4\) double covers of \((E_{j=0};O_2,T_2)\), which coincide with the \(4\) dihedral atlases \(X_{\mathrm{dih},0}\) of \((E_{j=0};O_2)\) and form **exactly \(2\) geometric isomorphism classes** (a single \(\operatorname{Gal}(\mathbf F_{25}/\mathbf F_5)\)-orbit of \(5\)-rank-\(1\) curves). Each carries a direct \(W(k)\)-liftable Arakelov-tight \(\mathcal O_{14}\)-QM abelian surface while carrying **zero** Arakelov-tight \(\mathcal O_6\)-QM abelian surfaces.
 

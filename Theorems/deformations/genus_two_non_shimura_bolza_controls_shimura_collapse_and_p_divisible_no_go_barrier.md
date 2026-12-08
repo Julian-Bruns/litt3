@@ -18,7 +18,7 @@ Work over \(k=\overline{\mathbf F}_5\) in Parts 1–3, and over an algebraically
       j(B)\;=\;\frac{(B^2+2)^3}{B^2(B+1)^3(B+4)^3},
      \]
      whose unique bielliptic specialization over \(\overline{\mathbf F}_5\) is \(B^4+2=0\) (\(j=2\), branch-difference orders \(25\) and \(5\), not dihedral). Hence the dihedral and \(A_4\) atlas curves in \(\mathcal M_2(\overline{\mathbf F}_5)\) intersect **only** at the Bolza curve \(B\).
-   - Every bielliptic pair \((E,\pm R)\) (\(R\ne O\)) generates a closed \(K_5\)-component under degree-two étale fibre-product ping-pong, corresponding to the five-point orbicurve \((\mathbf P^1;2,2,2,2,2)\). In particular, both \(O_3\) (Bolza class) and \(\mathcal S_{26}\bmod5:y^2=3x^6+2x^2+1\) are bielliptic double covers of the **same** elliptic curve \(E_{j=2}\) branched at \(\{O,2R\},\{O,4R\}\) (for \(O_3\)) and \(\{O,R\}\) (for \(\mathcal S_{26}\bmod5\)) inside the cyclic order-nine group \(E_{j=2}(\mathbf F_5)\).
+   - Every bielliptic pair \((E,\pm R)\) (\(R\ne O\)) generates a closed \(K_5\)-component under degree-two étale fibre-product ping-pong, corresponding to the five-point orbicurve \((\mathbf P^1;2,2,2,2,2)\). In particular, both \(O_3\) (Bolza class) and \(\mathcal S_{26}\bmod5:y^2=3x^6+4x^4+x^2+1\) are bielliptic double covers of the **same** elliptic curve \(E_{j=2}\) (with branch-difference order \(9\) for \(O_3\) and \(3\) for \(\mathcal S_{26}\bmod5\) inside the cyclic order-nine group \(E_{j=2}(\mathbf F_5)\)).
 
 3. **Explicit genus-two non-\(\mathcal S_6\) controls in the Bolza class and rank-two purely mixed-fibre Weil restrictions on genus two.**
    - The Bolza-class genus-two curves
