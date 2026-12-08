@@ -1,0 +1,38 @@
+# Proof by the old Cartier plane and its symplectic pairing
+
+## The large factor lies in the old plane
+
+Put \(F=x^q-x=w^2\), \(v^2=G\), \(z=w/v\), and \(\eta=dx/w\). The three nontrivial sign characters of the normalized biquadratic product contribute the regular differentials of \(R_q,Y_S\), and the complement \(Y_{S^c}:z^2=F/G\). Their pullbacks split the Cartier kernel. The latter complement has even radicand degree \(q-s\). An exact form \(P(x)\,dx/z\) on it has numerator degree at most \((q-s-4)/2\). Multiplying its pullback by \(v^5\) gives \(P G^3\eta\), pulled back from a rational differential on \(R_q\). The polynomial \(P G^3\) has degree at most \((q+5s-4)/2\le q-2\). Thus the [Cartier digit calculation](../degree_gap_from_shared_cartier_spaces_on_roquette_covers.md) applies, giving
+\[
+P G^3\in k[x^5]+x k[x^5].
+\]
+At a root of \(G\) any nonzero order of a polynomial in these residues is \(0\) or \(1\bmod5\), by translating the coordinate. Since the order here is at least three, it is at least five. Hence \(G^5\mid P G^3\), and \(P/G^2\) is in the same two residue classes. Now \(P\,dx/z=v^5(P/G^2)\eta\), so this entire kernel lies in the old rational plane spanned by \(\eta,x\eta\) over \(k(V)^5\).
+
+If \(Y_S\) is ordinary this accounts for the whole kernel on \(V\). An étale Bolza map would put its canonical plane in the old plane by Cartier functoriality. The two planes would be equal, which the cited Wronskian degree gap excludes. For an elementary abelian two-cover, the pushforward from the line has one summand for each quadratic character. The defining branch classes pair these characters into \(Y_S,Y_{S^c}\), in addition to the original \(R_q\). Apply the same computation to each pair, moving infinity into its small part by \(\operatorname{PGL}_2(\mathbf F_q)\). The old plane is the rational span of the global kernel of \(R_q\), so it is unchanged by that coordinate choice.
+
+For any \(m\), choose \(m\) disjoint pairs of branch points such that every nonempty union gives an ordinary factor. Such choices exist in \(\mathbf F_q\) for all sufficiently large \(q\): ordinarity for each union is a nonempty open condition on its branch coordinates, so the finitely many conditions and distinctness give a nonempty open set defined over \(\mathbf F_5\). Nonemptiness of the ordinary locus in each hyperelliptic genus follows by induction from the degeneration colliding two branch points. The resulting single node adds a bijective Frobenius summand to coherent \(H^1\) of the ordinary normalization, and full rank is open in the smoothing. A nonzero polynomial cutting out a principal open subset cannot vanish on all field tuples when \(q\) is larger than its degree. Taking \(2m\le q/5+1\), these pairs generate the required branch-class subspace, and its elementary abelian cover has rank \(m\).
+
+## A single transverse form
+
+Use the [Cartier pairing on exact differentials](../../../Theorems/cartier_and_spin/pairing_of_regular_exact_differentials.md). Its rational form is perfect and alternating over the field of fifth powers, with inverse Frobenius on coefficients.
+
+Both the old plane and the canonical plane of a separating Bolza map are Lagrangian. Indeed \(dx/w=-2dw\) and \(x=x^q-w^2\), so the old plane has basis \(dw,d(w^3)\); the same description holds for the Bolza ordinate in place of \(w\). If the small factor has \(a=1\), put \(\gamma=r\,dx/v\) for its nonzero exact form. If \(\gamma\) is in the old plane, the old-plane argument already applies. Otherwise the three-dimensional sum of the old plane and \(L^5\gamma\) contains the canonical plane of any proposed Bolza map. Each Lagrangian plane in this sum contains its one-dimensional radical. The two planes must be distinct by the degree gap, so their intersection is that radical. In addition the projection of the Bolza canonical space over \(k\) to \(k\gamma\) has a kernel, giving a nonzero global canonical pullback \(\beta\) in the radical.
+
+To compute the radical, put \(Q=x^q,\ T_0=x^{q/5}\), and \(L_0=-K'(T_0),\ M_0=K(T_0)\), with \(K\) as in the statement. Primitives of \(\eta,x\eta\) are \(-2w,-2(Qw-w^3/3)\). Using \(z=z^5G^2/F^2\) and the Cartier residue-four rule, their pairings with \(\gamma\) are proportional to \(L_0\) and \(T_0 L_0-M_0/3\), with the same proportionality factor. Explicitly the relevant polynomials before Cartier are \(rG^2(Q-x)^3\) and \(rG^2(Q-x)^4\), with common fifth-power factor \((z/F)^5\). The first has residue-four coefficient whose fifth root is \(L_0\), and the second gives \(M_0\). Thus a generator of the radical over \(L^5\) is \(J\eta\), where
+\[
+J=(x-Q)L_0^5+(M_0/3)^5.
+\]
+
+At least one of \(c_2,c_3\) is nonzero. Otherwise \(rG^2\) would lie in residues zero and one and be divisible by \(G^5\), impossible since \(\deg r<s/2\). Expanding \(J\) in powers of \(Q\), its coefficient of \(Q^2\) is \(2x c_3^5-c_2^5\) and the higher terms cancel. The coefficient is nonzero by the distinct residues of its two terms. Each coefficient of a power of \(Q\) has degree less than \(q\) by \(s\le q/5\). Thus \(\deg J\ge2q\).
+
+If \(K\) is squarefree, its discriminant is a nonzero polynomial divisible by \(\gcd(L_0,M_0)\). Indeed after translating \(T\) by \(T_0\) the constant and linear coefficients vanish modulo this gcd, so the quadratic or cubic discriminant vanishes there. Put \(D_0=\gcd(L_0,M_0)\) and \(J_0=J/D_0^5\). Then \(J_0'=(L_0/D_0)^5\) and a zero of this derivative cannot be a zero of \(J_0\), by coprimality with \(M_0/D_0\). Hence \(J_0\) is squarefree and has degree at least \(2q-5d\).
+
+The global form \(\beta\) differs from \(J_0\eta\) by a fifth power. At each finite root of \(J_0\) the orders of this form upstairs are congruent to the ramification index of \(V\to\mathbf P^1_x\) modulo five, since \(\eta\) is nonvanishing there. The index is one or two. Since \(\beta\) is regular, its zeros above each such root contribute at least four in total. This contradicts \(\deg K_V=2q-6\) under the stated inequality.
+
+## The subsets of size at most six
+
+A pair has rational small factor. For a four-set, normalize the branch points of its elliptic double to \(0,1,\lambda,\infty\). The Cartier coefficient is \(\lambda^2-\lambda+1\), which has no roots in \(\mathbf F_q\) for odd \(a\), since \(3\nmid q-1\). Thus these factors are ordinary.
+
+For a six-set, \(G\) is monic of degree five. If \(a(Y_S)=2\), the vanishing Cartier conditions on \(dx/v,x\,dx/v\) force the coefficients of \(x^9,x^8,x^4\) in \(G^2\) to vanish. Successively the coefficients of \(x^4,x^3,x^2\) in \(G\) vanish. Its roots form an affine \(\mathbf F_5\)-line, so this is one of the [additive-subspace doubles already classified](../etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md). These have no Bolza leg when \(a\ge3\).
+
+If \(a(Y_S)=1\), then \(\deg r\le1\) and \(rG^2\) has degree at most eleven. A squarefree \(K\) has discriminant of degree at most seven, by the quadratic or cubic formula with \(\deg c_0,\deg c_1\le2\) and \(\deg c_2,\deg c_3\le1\). This satisfies the inequality. A nonsquarefree \(K\), of degree at most three, has a repeated rational root. By Gauss's lemma it has a square factor \((b(x)T-a(x))^2\) with polynomial quotient of \(T\)-degree at most one. Taking fifth powers after \(T=x^{1/5}\) writes \(rG^2=U^2V_0\) with \(U,V_0\in k[x^5]+xk[x^5]\). At a root of \(G\) the left side has order two or three. The two residue classes force \(U\) to vanish at each such root. Since \(\deg U\le5\), it is a scalar times \(G\), again making \(G\) additive-affine. This is excluded as above. The ordinary case is covered by the old-plane argument.

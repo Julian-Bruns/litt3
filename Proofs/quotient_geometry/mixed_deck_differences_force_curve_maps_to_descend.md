@@ -1,0 +1,7 @@
+# Proof by comparing degree-two divisors
+
+Fix an Abel–Jacobi map \(j:Y\to JY\) and put \(F=j\circ f\). The morphism \(F-F\circ s-F\circ t+F\circ st\) is constant because its induced Jacobian homomorphism is zero. At a fixed point of \(s\) or \(t\) its value is zero, using commutativity. Alternatively, summing over an orbit of \(s\) shows that the constant is killed by \(\operatorname{ord}(s)\), and summing over an orbit of \(t\) shows it is killed by \(\operatorname{ord}(t)\). Coprime orders again give zero.
+
+For each \(P\in C\), the effective divisors \(f(P)+f(stP)\) and \(f(sP)+f(tP)\) are therefore linearly equivalent. Two distinct linearly equivalent effective divisors of degree two on a hyperbolic curve are fibres of its hyperelliptic pencil. If the divisors were generically distinct, their being fibres would give \(f\circ st=\iota_Y\circ f\). Iterating the odd-order \(st\) contradicts surjectivity of \(f\). Thus the divisors agree. Matching their two points at the generic point gives \(f\circ s=f\) or \(f\circ t=f\) as morphisms. If the selected automorphism has a fixed point, it cannot act nontrivially over a connected finite étale map.
+
+The character test follows by decomposing \(\operatorname{Hom}(JC,JY)\) up to isogeny under the commuting deck automorphisms. Isogeny summands of \(JC\) disjoint from \(JY\) contribute zero. On the other character summands the mixed factor acts by \((1-\chi(s))(1-\chi(t))\), or by its dual. Its vanishing implies the required identity since the group of homomorphisms of abelian varieties is torsion-free.

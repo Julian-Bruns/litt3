@@ -1,0 +1,45 @@
+# Explicit Five-Adic Mochizuki Canonical Lifting, Modulo-\(3125\) Bolza–\(\mathcal S_6\) Calibration, and Cubic Lower Bound on Adjoint Trace Fields of Non-Shimura Genus-Two Curves
+
+Let \(X / \mathbf F_5\) be a smooth projective connected genus-\(2\) curve defined on the affine chart \(X \setminus \{\infty\}\) by \(y^2 = f_0(x)\) (\(\deg f_0 = 5\), squarefree) and equipped with an \(\mathbf F_5\)-rational Mochizuki-ordinary simple-zero untwisted Cartier–Hasse solution \(h = H_0(x)(dx/y)^2 \in \mathcal Z_{\mathcal O_X}(X)^{\mathrm{simple}}\) (\(\deg H_0 = 2\), \(\gcd(H_0, f_0) = 1\), \(\det H^0(C_{h^2}) \ne 0\)). By [crystalline uniqueness of Mochizuki-ordinary liftings](crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md) and Mochizuki's canonical lifting theorem, \((X, h)\) determines a unique canonical lifting \((\widetilde X, \widetilde G) / W(\mathbf F_5)\), an associated rank-\(2\) symplectic strongly divisible \(F\)-crystal \(\mathcal E_{\mathrm{Moch}}\) on \(X / \mathbf F_5\) with cyclotomic determinant, and a unique \(\iota_X\)-equivariant canonical Frobenius lift \(\Phi(x, y) = (\Phi_x(x), y R(x))\) on the formal ordinary locus \(\widetilde X^{\mathrm{ord}} / W(\mathbf F_5)\).
+
+## Theorem
+
+1. **Exact \(W_n(\mathbf F_5)\) (\(2 \le n \le 5\)) canonical lifting system and Frobenius squared-trace formula.**
+   Write \(d\tau = dx/y\) and \(V(x) := (\tfrac{1}{5}\Phi'(\tau))^{-1/2} = (\tfrac{1}{5}\Phi_x'(x)/R(x))^{-1/2}\), where \(\widetilde X \setminus \{\infty\} : y^2 = f(x)\) with leading coefficient lifted to the Teichmüller lift \(L \in W(\mathbf F_5)^\times\) of \(f_0[5]\).
+   - On \(\widetilde X^{\mathrm{ord}} \setminus \{\infty\}\), the canonical Frobenius lift and regular char-\(0\) oper potential \(\widetilde C(x) = \tfrac{1}{2} L x^3 + c_2 x^2 + c_1 x + c_0 \in W(\mathbf F_5)[x]\) satisfy the exact coupled system
+     \[
+       f(\Phi_x(x)) = f(x) R(x)^2, \qquad \frac{1}{5}\Phi_x'(x) = R(x) V(x)^{-2}, \qquad f(x) V''(x) + \frac{1}{2} f'(x) V'(x) + \widetilde C(x) V(x) = 25 \frac{\widetilde C(\Phi_x(x))}{V(x)^3},
+     \]
+     together with regularity of \(\Phi(u) \in W(\mathbf F_5)[[u]]\) in the local uniformizer \(u = x^2/y\) at \(\infty\) (equivalently, vanishing of all coefficients of \(t^{-m}\), \(m \ge 3\), in \((t^5 \Phi_x(1/t))^{-1/2}\) where \(t = 1/x\)).
+   - For every level \(k \in \{1, 2, 3, 4\}\) (lifting from \(W_k(\mathbf F_5)\) to \(W_{k+1}(\mathbf F_5)\), up to modulo \(5^5 = 3{,}125\)), this system reduces to finite-dimensional linear algebra over \(\mathbf F_5\) whose uniqueness is governed by the invertible \(3 \times 3\) Cartier–Hasse matrix \(H^0(C_{h^2}) : q \mapsto \mathcal C(f_0^2 H_0^2 q)\) together with Cartier exactness of \(g_{k+1}'\,dx\) and regularity at \(\infty\).
+   - At every ordinary \(\mathbf F_5\)-rational point \(x_0 \in X^{\mathrm{ord}}(\mathbf F_5)\) (both non-Weierstrass with \(f_0(x_0) \in (\mathbf F_5^\times)^2\) and Weierstrass with \(f_0(x_0) = 0\)), let \(\tilde x_0 \in \widetilde X^{\mathrm{ord}}(W(\mathbf F_5))\) be the unique \(\Phi\)-fixed lift of \(x_0\). Then the Kodaira–Spencer isomorphism \(\Omega^1_{\widetilde X, \tilde x_0} \cong \operatorname{Hom}(\mathcal U_{\tilde x_0}, \mathrm{Fil}^1 \mathcal E_{\tilde x_0})\) gives \(\Phi^*|_{\Omega^1_{\widetilde X, \tilde x_0}} = \beta_{x_0}/\alpha_{x_0} = 5/\alpha_{x_0}^2\), where \(\alpha_{x_0} \in \mathbf Z_5^\times\) and \(\beta_{x_0} = 5/\alpha_{x_0}\) are the Frobenius eigenvalues of \(\mathcal E_{\mathrm{Moch}}\) at \(x_0\), whence \(\alpha_{x_0}^2 = V(\tilde x_0)^2\) and
+     \[
+       t_{x_0}^2 \;:=\; \operatorname{Tr}(\operatorname{Frob}_{x_0}, \mathcal E_{\mathrm{Moch}})^2 \;=\; V(\tilde x_0)^2 + 10 + \frac{25}{V(\tilde x_0)^2} \;\in\; \mathbf Z_5,
+     \]
+     which is invariant under both gauge choices in \(W_n(\mathbf F_5)\) and \(\mathrm{PGL}_2(\mathbf F_5)\) coordinate changes.
+
+2. **Exact modulo-\(3125\) calibration on the Bolza–\(\mathcal S_6\) Shimura curve.**
+   On the Bolza curve \(B : y^2 = x^5 - x\) over \(\mathbf F_5\), all \(10\) untwisted simple-zero \(\mathcal S_6\)-opers are defined over \(\mathbf F_5\) with \(\det H^0(C_{h^2}) = 4 \ne 0\).
+   - For \(H_0(x) = 2x^2 + 1\), the canonical \(W_2(\mathbf F_5)\)-lift \(y^2 = x^5 + 15x^3 + 9x \pmod{25}\) and \(W_3(\mathbf F_5)\)-lift \(y^2 = x^5 + 115x^3 + 34x \pmod{125}\) are \(\mathrm{PGL}_2(\mathbf Z/125\mathbf Z)\)-isomorphic to the exact characteristic-\(0\) \(C_6\)-Shimura cover \(y^2 = x(x^2 - 1)(x^2 - 9) = x^5 - 10x^3 + 9x \cong (v^2 = u^6 - 1)\) of \(\mathcal S_6 = X_0^6(1)\) (identified over \(\mathbf Q(\sqrt{-3})\) via \(u = (x + \sqrt{-3})/(x - \sqrt{-3})\)).
+   - Across **all \(10\)** \(\mathcal S_6\)-opers on \(B\), the \(W_5(\mathbf F_5)\) solver produces \(t_{x_0}^2 \equiv 16 \pmod{3125}\) on the \(3\)-point Weierstrass fibre above one order-\(2\) elliptic point of \(\mathcal S_6\) and \(t_{x_0}^2 \equiv 4 \pmod{3125}\) on the \(3\)-point Weierstrass fibre above the other (for \(H_0 = 2x^2 + 1\): \(16\) at \(x_0 \in \{0, 2, 3\}\) and \(4\) at \(x_0 \in \{1, 4, \infty\}\)), matching the exact \(\mathbf Z[i]\)-CM Frobenius eigenvalues \(\pm(2 \pm i)\) and \(\pm(1 \pm 2i)\) to five \(5\)-adic digits.
+
+3. **Explicit genus-\(2\) curves over \(\mathbf F_5\) (including trivial \(\operatorname{Aut}_{\mathrm{red}}\)) with \([K_{\mathrm{ad}}(\mathcal E_{\mathrm{Moch}}) : \mathbf Q] \ge 3\) and unbounded-degree Shimura/quadratic exclusion.**
+   Up to geometric isomorphism over \(\overline{\mathbf F}_5\), there are exactly \(3\) smooth genus-\(2\) curves admitting a model over \(\mathbf F_5\) with at least two \(\mathbf F_5\)-rational Weierstrass points and an \(\mathbf F_5\)-rational Mochizuki-ordinary simple-zero untwisted oper: Bolza \(B\), together with the two explicit curves
+   - \(X_3 : y^2 = x^5 + 4x^4 + 4x^3 + 4x^2 + 2x = x(x+4)(x^3+4x+3)\) (\(|\operatorname{Aut}_{\mathrm{red}}(X_3)| = 1\), \(5\)-rank \(1\), Frobenius polynomial \(T^4 - T^3 - 5T + 25\), unique \(\mathbf F_5\)-oper \(H_0 = 2x^2 + 2x + 2\), \(\det H^0(C_{h^2}) = 2\)), with exact modulo-\(3125\) squared traces
+     \[
+       t_0^2 \equiv 439,\qquad t_1^2 \equiv 1171\ (\equiv 21 \bmod 25),\qquad t_4^2 \equiv 1714\ (\text{non-Weierstrass}),\qquad t_\infty^2 \equiv 639 \pmod{3125};
+     \]
+   - \(X_1 : y^2 = x^5 + 4x^4 + 2x^2 + 3x = x(x+3)(x+4)(x^2+2x+4)\) (\(|\operatorname{Aut}_{\mathrm{red}}(X_1)| = 2\), ordinary of \(5\)-rank \(2\), Frobenius polynomial \(T^4 - 2T^2 + 25\), unique \(\mathbf F_5\)-oper \(H_0 = 2x^2 + 2x + 4\), \(\det H^0(C_{h^2}) = 2\)), with exact modulo-\(3125\) squared traces
+     \[
+       t_0^2 \equiv 2816,\qquad t_1^2 \equiv 329,\qquad t_2^2 \equiv 2701,\qquad t_3^2 \equiv 2999\ (\text{non-Weierstrass},\ \equiv 24 \bmod 25),\qquad t_\infty^2 \equiv 444 \pmod{3125}.
+     \]
+   For both \(X \in \{X_3, X_1\}\), the overconvergent rank-\(2\) \(F\)-isocrystal \(\mathcal E_{\mathrm{Moch}}\) has Zariski-dense geometric projective monodromy in \(\mathrm{PGL}_2\), admits a full \(\ell\)-adic compatible system with totally real algebraic integer squared traces \(t_{x_0}^2 \in \mathbf Z_5\) whose complex conjugates all lie in \([0, 20]\), and satisfies:
+   - **Cubic lower bound:** \([K_{\mathrm{ad}}(\mathcal E_{\mathrm{Moch}}) : \mathbf Q] \ge 3\) (already certified individually by each of \(x \in \{0, 1, 4\}\) on \(X_3\) and each of \(x \in \{0, 1, 2, \infty\}\) on \(X_1\), where \(K_{\mathrm{ad}} \ne \mathbf Q\) is already certified modulo \(25\) at \(x = 1\) on \(X_3\) and at the non-Weierstrass point \(x = 3\) on \(X_1\));
+   - **Split-\(5\) place:** \(K_{\mathrm{ad}}(\mathcal E_{\mathrm{Moch}})\) admits a degree-\(1\) place above \(5\) (\(K_{\mathrm{ad}} \hookrightarrow \mathbf Q_5\));
+   - **Unbounded-degree exclusion:** Over **no** connected finite étale cover \(f : Z \to X_{\overline{\mathbf F}_5}\) of arbitrary unbounded degree (and over any finite extension of \(\mathbf F_5\)) can \(f^* \mathcal E_{\mathrm{Moch}}\) become isomorphic, even up to a rank-\(1\) twist, to any rank-\(2\) compatible system whose adjoint trace field is \(\mathbf Q\), any real quadratic field \(\mathbf Q(\sqrt d)\), or any totally real field with no degree-\(1\) prime above \(5\) — in particular, never to the pullback from any rational Shimura curve \(\mathcal S_D\) (\(5 \nmid D\), including Bolza \(B / \mathcal S_6\)), any real-quadratic Shimura curve (including \((2, 4, 8)\) and \((2, 3, 12)\)), or the Klein quartic \((2, 3, 7)\).
+
+## Scope
+
+Part 1 holds for every smooth genus-\(2\) curve \(X / \mathbf F_5\) with a degree-\(5\) affine model and an \(\mathbf F_5\)-rational Mochizuki-ordinary simple-zero untwisted oper (the \(W_n\) reduction holds without pole-order jumps for all \(2 \le n \le p = 5\)). Parts 2 and 3 hold unconditionally over \(\mathbf F_5\) and \(\overline{\mathbf F}_5\), with exact \(W_5(\mathbf F_5)\) certificates verified in Sage (`exp80a.sage`–`exp83.sage`).
+
+[Proof](../../Proofs/deformations/explicit_five_adic_mochizuki_canonical_lifting_bolza_s6_calibration_and_cubic_adjoint_trace_field_bound.md)
