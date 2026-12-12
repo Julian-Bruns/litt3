@@ -1,6 +1,6 @@
 # The residue of an invariant product
 
-Use the [normalized local parameter and Fourier convention](all_s_five_group_and_abelian_roquette_ordinate_elimination_via_e2_reduction.md). The ordinate differential descends because \(P\) is subcanonical. It is formally exact by étaleness. Put \(u=t^{-1}\), where the descended differential is \(\alpha=d(-t^{123}/2)=t^{122}\,dt\). For a function on \(Y\) regular away from \(P\), the coefficient of \(t^{-123}\) vanishes by the residue theorem applied after multiplication by \(\alpha\). This applies regardless of the order of its pole at \(P\).
+Use the [normalized local parameter and character convention](quadratic_traces_and_character_orders_over_a_marked_roquette_point.md). The ordinate differential descends because \(P\) is subcanonical. It is formally exact by étaleness. Put \(u=t^{-1}\), where the descended differential is \(\alpha=d(-t^{123}/2)=t^{122}\,dt\). For a function on \(Y\) regular away from \(P\), the coefficient of \(t^{-123}\) vanishes by the residue theorem applied after multiplication by \(\alpha\). This applies regardless of the order of its pole at \(P\).
 
 Use additive notation for characters. Put \(a=(1,1)\), \(b=(2,0)\), \(c=5a=(5,2)\) and let \(v_\chi\) be the Fourier coefficients of the block sums. Thus \(v_a,v_b\ne0\), \(v_c=0\) and \(5b=b\). Write \(h^5=\operatorname{Tr}_{Y'/Y_0}(y)\), and let \(H_c,H_b\) be the corresponding projections of \(h\) in these two characters. They have expansions
 \[
@@ -8,7 +8,7 @@ H_c=v_a^{1/5}u^{25}+O(t^{25}),\qquad H_b=v_b^{1/5}u^{25}+O(t^{25}).
 \]
 The Fourier projection \(\Phi=F_a\) of \(F=-\operatorname{Tr}_{Y'/Y_0}(y^2)\) has character \(a\) and leading term \(v_a u^2\). Indeed the coefficient of \(u^{250}\) in \(F_a\) is \(-v_{a/125}^{125}=0\), since \(a/125=c\). Its fifth power has leading exponent 10 in \(u\) and all its exponents are multiples of five.
 
-The degree-five abscissa extension of \(k(Y')\) is Galois by translations by an order-five subgroup \(V\subset\mathbf F_{125}\). Its monic additive polynomial \(P_V(X)=X^5+\epsilon X\), with \(\epsilon\ne0\), makes \(P_V(x)\) a function on \(Y'\). Let \(Z_b\) be the \(b\)-projection of its trace to \(Y_0\). The [sheet expansion](zero_gap_laurent_subleading_s1_elimination_s3_a4_s4_and_thirty_six_of_thirty_seven_abelian_groups.md#11-exact-sheet-expansions) gives
+The degree-five abscissa extension of \(k(Y')\) is Galois by translations by an order-five subgroup \(V\subset\mathbf F_{125}\). Its monic additive polynomial \(P_V(X)=X^5+\epsilon X\), with \(\epsilon\ne0\), makes \(P_V(x)\) a function on \(Y'\). Let \(Z_b\) be the \(b\)-projection of its trace to \(Y_0\). The [sheet expansion](subleading_laurent_terms_with_distinct_roquette_phases.md#11-exact-sheet-expansions) gives
 \[
  Z_b=v_b^5t^{-10}+\epsilon v_bt^{-2}+d_b+O(t^5),
 \]

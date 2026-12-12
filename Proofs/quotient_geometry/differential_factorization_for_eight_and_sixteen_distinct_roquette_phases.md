@@ -1,6 +1,6 @@
-# Proof of exact differential identity \(d\Phi_\chi = -2 H_{\chi^{1/p}}^p \alpha\), Cartier relation, and unconditional all-\(s\) elimination of \(C_8\) and \(C_8 \times C_2\)
+# Proof of differential factorization for eight and sixteen distinct Roquette phase blocks
 
-[Statement](../../Theorems/quotient_geometry/differential_factorization_obstruction_eliminates_c8_and_c8xc2_all_s_roquette.md).
+Use the [hypotheses of the statement](../../Theorems/quotient_geometry/differential_factorization_for_eight_and_sixteen_distinct_roquette_phases.md). Every application of the disjoint-subset or finite support tests here assumes pairwise distinct phases for the ordinate conjugates. The finite computations cited by experiment number describe the original enumerations. Their temporary file paths are not part of this library.
 
 ## 1. Exact differential and Cartier identities
 
@@ -8,7 +8,7 @@ Let \(y_1, \dots, y_{d_0}\) be the conjugates of \(r^* y\) over \(k(Y_0)\). Sinc
 \[
   d\bigl(e_2(Y'/Y_0)\bigr) \;=\; (d_0 - 1) \Bigl(\sum_{i=1}^{d_0} y_i\Bigr) \alpha_0 \;=\; -e_1(Y'/Y_0) \alpha_0 \;=\; -h_1^p \alpha_0,
 \]
-since \(p \mid d_0\) and \(e_1(Y'/Y_0) = h_1^p\) by Part 1 of [all-\(s\) quadratic symmetric reduction](../../Theorems/quotient_geometry/all_s_five_group_and_abelian_roquette_ordinate_elimination_via_e2_reduction.md). In characteristic \(p\), \(d(h_1^{2p}) = 0\), so \(F = 2 e_2(Y'/Y_0) - h_1^{2p}\) satisfies
+since \(p \mid d_0\) and \(e_1(Y'/Y_0) = h_1^p\) by Part 1 of [quadratic trace formula](../../Theorems/quotient_geometry/quadratic_traces_and_character_orders_over_a_marked_roquette_point.md). In characteristic \(p\), \(d(h_1^{2p}) = 0\), so \(F = 2 e_2(Y'/Y_0) - h_1^{2p}\) satisfies
 \[
   d F \;=\; -2 \, h_1^p \, \alpha_0 \qquad \text{on } Y_0.
 \]
@@ -16,7 +16,7 @@ Since \(\alpha_0\) is \(A\)-invariant, taking the \(\chi\)-eigencomponent (\(\ch
 \[
   d(F_\chi) \;=\; -2 \, (h_1^p)_\chi \, \alpha \;=\; -2 \, H_{\chi^{1/p}}^p \, \alpha.
 \]
-For every \(\chi \in \Phi\), \(\Phi_\chi\) differs from \(F_\chi\) by a \(k\)-linear combination of sections of the form \(H_{\psi_1^{1/p}}^p H_{\psi_2^{1/p}}^p\) and \(\Phi_\eta^q\) (Part 1 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_phi_closure_complete_small_abelian_and_nonabelian_all_s_roquette_elimination.md)), every one of which is a \(p\)-th power in \(k(Y_0)\) and therefore has zero exterior derivative in characteristic \(p\). Thus
+For every \(\chi \in \Phi\), \(\Phi_\chi\) differs from \(F_\chi\) by a \(k\)-linear combination of sections of the form \(H_{\psi_1^{1/p}}^p H_{\psi_2^{1/p}}^p\) and \(\Phi_\eta^q\) (Part 1 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_pole_cancellation_and_the_distinct_phase_group_tests.md)), every one of which is a \(p\)-th power in \(k(Y_0)\) and therefore has zero exterior derivative in characteristic \(p\). Thus
 \[
   d(\Phi_\chi) \;=\; d(F_\chi) \;=\; -2 \, H_{\chi^{1/p}}^p \, \alpha \qquad (\forall \chi \in \Phi).
 \]
@@ -39,10 +39,10 @@ On the other hand, \(\alpha \in H^0(Y, \Omega^1_Y)\) is holomorphic everywhere o
 \]
 contradicting \(\operatorname{ord}_Q(d \Phi_\eta) \le 1\). Therefore \(\operatorname{supp}(\operatorname{div}_0(\Phi_\eta)) \cap \operatorname{supp}(\operatorname{div}_0(H_{\eta^{1/p}})) = \emptyset\).
 
-If \(q \eta \notin T \cup \{0\}\) and \((q - 1)\eta \in T\), then \(\chi := q \eta = \eta + (q - 1)\eta \in (T + T) \setminus (T \cup \{0\})\) with \(\chi^{1/q} = \eta \in \Phi\). By Part 1 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_phi_closure_complete_small_abelian_and_nonabelian_all_s_roquette_elimination.md), \(\Phi_\eta^{q/p} = c H_{\eta^{1/p}} H_{((q-1)\eta)^{1/p}}\) (\(c \in k^\times\)). Since \(\deg(\operatorname{div}_0(H_{\eta^{1/p}})) = q/p > 0\), \(H_{\eta^{1/p}}\) has at least one zero \(Q \in Y \setminus \{P\}\), which is necessarily a zero of \(\Phi_\eta\), contradicting disjointness.
+If \(q \eta \notin T \cup \{0\}\) and \((q - 1)\eta \in T\), then \(\chi := q \eta = \eta + (q - 1)\eta \in (T + T) \setminus (T \cup \{0\})\) with \(\chi^{1/q} = \eta \in \Phi\). By Part 1 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_pole_cancellation_and_the_distinct_phase_group_tests.md), \(\Phi_\eta^{q/p} = c H_{\eta^{1/p}} H_{((q-1)\eta)^{1/p}}\) (\(c \in k^\times\)). Since \(\deg(\operatorname{div}_0(H_{\eta^{1/p}})) = q/p > 0\), \(H_{\eta^{1/p}}\) has at least one zero \(Q \in Y \setminus \{P\}\), which is necessarily a zero of \(\Phi_\eta\), contradicting disjointness.
 
 ### 2.2. Coupled-pair tame ramification obstruction `(K_coupled_dPhi)`
-Assume \(\operatorname{div}(\alpha) = (q - 3) P\) and suppose distinct \(\chi_1, \chi_2 \in \Phi\) with \(m := \operatorname{ord}(\chi_1 - \chi_2) \in \{2, \dots, p - 1\}\) and \(\delta \in T\) satisfy \(q \chi_1 = \delta + \chi_2 \notin T \cup \{0\}\) and \(q \chi_2 = \delta + \chi_1 \notin T \cup \{0\}\). By Part 1 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_phi_closure_complete_small_abelian_and_nonabelian_all_s_roquette_elimination.md),
+Assume \(\operatorname{div}(\alpha) = (q - 3) P\) and suppose distinct \(\chi_1, \chi_2 \in \Phi\) with \(m := \operatorname{ord}(\chi_1 - \chi_2) \in \{2, \dots, p - 1\}\) and \(\delta \in T\) satisfy \(q \chi_1 = \delta + \chi_2 \notin T \cup \{0\}\) and \(q \chi_2 = \delta + \chi_1 \notin T \cup \{0\}\). By Part 1 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_pole_cancellation_and_the_distinct_phase_group_tests.md),
 \[
   \Phi_{\chi_1}^{q/p} \;=\; c_1 \, H_{\delta^{1/p}} H_{\chi_2^{1/p}},
   \qquad
@@ -78,12 +78,12 @@ Since \(e_W - 1 \notin \{0, e_W\}\), no such point \(W\) can exist! Hence \(\ope
 
 ## 3. Elimination of \(C_8\) and \(C_8 \times C_2\), and reduction of \(C_{16}\) at \(q = 125\)
 
-- **\(A = C_8\) (\(d' = 40\)):** By Part 3 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_phi_closure_complete_small_abelian_and_nonabelian_all_s_roquette_elimination.md), the only surviving supports are the \(4\) elements of the \(\operatorname{Aut}(C_8)\)-orbit \(T = \{u, 4\}\) (\(u \in (\mathbf Z/8\mathbf Z)^\times\)), each with \(\Phi = \{u\}\). Since \(125 u \equiv 5 u \equiv u + 4 \notin T \cup \{0\}\) and \(124 u \equiv 4 \in T\), `(K_dPhi)` eliminates all \(4\) supports unconditionally.
-- **\(A = C_8 \times C_2\) (\(d' = 80\)):** Exhaustive evaluation of `(K_dPhi)` on all \(48\) recursive-\(\Phi\) survivors (`/tmp/litt3_exp/exp296_dphi_kill_filter.c`, `/tmp/litt3_exp/exp297_inspect_c8xc2_c16_c12.py`) eliminates \(40\), leaving exactly \(8\) supports forming a single \(\operatorname{Aut}(C_8 \times C_2)\)-orbit:
+- **\(A = C_8\) (\(d' = 40\)):** By Part 2 of [recursive \(\Phi\)-closure](../../Theorems/quotient_geometry/recursive_pole_cancellation_and_the_distinct_phase_group_tests.md), the only surviving supports are the \(4\) elements of the \(\operatorname{Aut}(C_8)\)-orbit \(T = \{u, 4\}\) (\(u \in (\mathbf Z/8\mathbf Z)^\times\)), each with \(\Phi = \{u\}\). Since \(125 u \equiv 5 u \equiv u + 4 \notin T \cup \{0\}\) and \(124 u \equiv 4 \in T\), `(K_dPhi)` eliminates all \(4\) supports.
+- **\(A = C_8 \times C_2\) (\(d' = 80\)):** Exhaustive evaluation of `(K_dPhi)` on all \(48\) recursive-\(\Phi\) survivors (`exp296`, `exp297`) eliminates \(40\), leaving exactly \(8\) supports forming a single \(\operatorname{Aut}(C_8 \times C_2)\)-orbit:
   - \(T = \{(u, 0), (u, 1), (4, 1)\}\) (\(u \in \{1, 3, 5, 7\}\)), with \(\Phi = \{(u, 0), (u, 1)\}\), \(\chi_1 - \chi_2 = (0, 1)\) of order \(2\), and \(\delta = (4, 1)\) satisfying \(125(u, 0) = (u+4, 0) = (4, 1) + (u, 1) \notin T \cup \{0\}\) and \(125(u, 1) = (u+4, 1) = (4, 1) + (u, 0) \notin T \cup \{0\}\);
   - \(T = \{(u, 1), (u+4, 0), (0, 1)\}\) (\(u \in \{1, 3, 5, 7\}\)), with \(\Phi = \{(u, 1), (u+4, 0)\}\), \(\chi_1 - \chi_2 = (4, 1)\) of order \(2\), and \(\delta = (0, 1)\) satisfying \(125(u, 1) = (u+4, 1) = (0, 1) + (u+4, 0) \notin T \cup \{0\}\) and \(125(u+4, 0) = (u, 0) = (0, 1) + (u, 1) \notin T \cup \{0\}\).
 
-  All \(8\) supports are therefore unconditionally eliminated by `(K_coupled_dPhi)` with \(m = 2\).
-- **\(A = C_{16}\) (\(d' = 80\)) and \(A = C_{24}\) (\(d' = 120\)):** On \(C_{16}\), `(K_dPhi)` eliminates \(28\) of the \(40\) survivors, leaving \(12\): the \(4\) supports \(T = \{u, u+8, 4u\}\) (\(u \in \{1, 3, 5, 7\}\), with \(\Phi = \{u, u+8\}\), \(\chi_1 - \chi_2 = 8\) of order \(2\), \(\delta = 4u\), all killed by `(K_coupled_dPhi)` since \(125 u \equiv 13 u = 4u + (u + 8) \pmod{16}\)) and the \(8\) supports of the single \(\operatorname{Aut}(C_{16})\)-orbit \(T = \{u, 4u\}\) (\(u \in (\mathbf Z/16\mathbf Z)^\times\)). On \(C_{24}\), `(K_dPhi)` reduces \(245\) survivors to \(133\), and `(K_coupled_dPhi)` reduces \(133\) to \(129\) (`/tmp/litt3_exp/exp298_all_dphi_24.c`).
+  All \(8\) supports are therefore eliminated by `(K_coupled_dPhi)` with \(m = 2\).
+- **\(A = C_{16}\) (\(d' = 80\)) and \(A = C_{24}\) (\(d' = 120\)):** On \(C_{16}\), `(K_dPhi)` eliminates \(28\) of the \(40\) survivors, leaving \(12\): the \(4\) supports \(T = \{u, u+8, 4u\}\) (\(u \in \{1, 3, 5, 7\}\), with \(\Phi = \{u, u+8\}\), \(\chi_1 - \chi_2 = 8\) of order \(2\), \(\delta = 4u\), all killed by `(K_coupled_dPhi)` since \(125 u \equiv 13 u = 4u + (u + 8) \pmod{16}\)) and the \(8\) supports of the single \(\operatorname{Aut}(C_{16})\)-orbit \(T = \{u, 4u\}\) (\(u \in (\mathbf Z/16\mathbf Z)^\times\)). On \(C_{24}\), `(K_dPhi)` reduces \(245\) survivors to \(133\), and `(K_coupled_dPhi)` reduces \(133\) to \(129\) (`exp298`).
 
-Combining with [geometric-progression bounds](../../Theorems/quotient_geometry/mu_123_geometric_progression_bounds_and_unconditional_c11_c22_all_s_roquette_elimination.md), \(26\) of all \(35\) abelian groups of order \(1 \le |A| \le 24\) (all \(20\) orders \(|A| \notin \{12, 13, 16, 24\}\), including all \(14\) groups with \(|A| \le 11\)) are unconditionally eliminated across all \(s \in \{0, 1, 2, 3\}\). \(\square\)
+Combining with [geometric-progression bounds](../../Theorems/quotient_geometry/geometric_progressions_and_the_distinct_roquette_phase_test_for_eleven.md), \(27\) of all \(37\) abelian groups of order \(1 \le |A| \le 24\) (all \(20\) orders \(|A| \notin \{12, 13, 16, 24\}\), including all \(15\) groups with \(|A| \le 11\)) are eliminated across all \(s \in \{0, 1, 2, 3\}\). \(\square\)

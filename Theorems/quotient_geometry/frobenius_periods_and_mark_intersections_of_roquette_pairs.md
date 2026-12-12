@@ -10,6 +10,6 @@ Put \(h_j=(5^j+1)/2\) and \(L_j=5^j-2\). For any \(m<n\) the following propertie
    \]
    Here \(N_r\cap N_s=N_{\gcd(r,s)}\). In either presentation, common scheme atlases and common finite étale covers of the two Roquette curves give one another after connected étale base changes.
 
-3. Full affine independence of the \(L_n\)-phase roots occurs exactly when \(L_n\) is prime and \(5\) generates \((\mathbf Z/L_n)^\times\). This is a one-endpoint condition for one-point matched ordinate descent. It is incompatible with \(n=2^{2a}\), \(a\ge1\), where \(7\mid L_n\).
+3. Full affine independence of the \(L_n\)-phase roots occurs exactly when \(L_n\) is prime and \(5\) generates \((\mathbf Z/L_n)^\times\). For one matched point with descending differential it [controls phase multiplicities](irreducible_phase_cyclotomy_controls_multiplicities_modulo_p.md) modulo five. It is incompatible with \(n=2^{2a}\), \(a\ge1\), where \(7\mid L_n\).
 
 [Proof and arithmetic characterizations](../../Proofs/quotient_geometry/frobenius_periods_and_mark_intersections_of_roquette_pairs.md)
