@@ -112,6 +112,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Six Tango classes on a quadric and a cubic. Genus four and the Fermat class.](cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
 - [Two orthogonal evaluation spaces and the sign test for Tango triples.](cartier_and_spin/two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md)
 - [A ramification fraction above two thirds recognizes the Fermat quartic class. Quadratic tests for ordinary genus two.](cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md)
+- [Primary moves among genus-two curves in characteristic three. The sharp bound is forty and the score target has thirteen partners including itself.](quotient_geometry/genus_two_primary_moves_in_characteristic_three_have_components_of_size_at_most_forty.md)
 - [Branch points and exterior Cartier matrices test for direct maps from hyperelliptic curves.](cartier_and_spin/branch_points_test_cartier_fixed_planes_on_a_hyperelliptic_curve.md)
 - [Projective images of generating Cartier-fixed systems by Frobenius descent.](cartier_and_spin/projective_images_of_generating_cartier_fixed_systems_by_frobenius_descent.md)
 - [A cubic differential and its critical values in characteristic three.](cartier_and_spin/the_critical_values_of_one_cubic_differential_in_characteristic_three.md)
