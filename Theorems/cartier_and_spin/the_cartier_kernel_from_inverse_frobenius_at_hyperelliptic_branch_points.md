@@ -21,6 +21,15 @@ In particular \(a(H)=m(r+1)\), including ordinarity at \(r=-1\). The formula for
 
 For \(q=p^j,\ s=q/p,\ \phi=t^s\), the comparison set is \(\mathbf P^1(\mathbf F_q)\). Removing any nonempty even subset of at most \(s+1\) points gives the indicated range, and every exact differential on the remaining double vanishes to order at least \(m\) over every removed point. This applies independently of whether the removed points define an ordinary double.
 
+## Higher powers for a polynomial
+
+If \(y^2=P(t)^p-t\) with \(p\deg P=p^a\), then for \(1\le h\le a\)
+\[
+                 \dim\ker C^h\ \ge\
+                 \frac{p-1}{4}\sum_{i=1}^{h}(p^{a-i}+1).
+\]
+There is equality for \(h=1\). This counts the exponents \(0\le j<g\) for which the first digit different from \(m\), reading the \(h\) lowest base-\(p\) digits from right to left, is smaller than \(m\). At \(p=5,a=3\) one gets \(a(H)=26\), \(\operatorname{rank} C^2\le30\) and \(p\)-rank at most \(28\).
+
 ## An exact test for any overlap
 
 Put \(V=k[T]_{\le p-2}\), viewed as binary forms, and \(L_z\subset V\) the \(m\)-plane with a zero of order at least \(m\) at \(z\). On the \(t\)-line take

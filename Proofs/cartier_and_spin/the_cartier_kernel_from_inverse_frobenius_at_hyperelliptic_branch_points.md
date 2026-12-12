@@ -23,3 +23,7 @@ For \(r\ge-1\) the quotient has no sections. Write \(\phi=U/W\) in coprime homog
         D(t)(W(t)T-U(t))^m\sum_{i=0}^{m-1} c_i(t)T^i .
 \]
 Taking \(p\)-th powers of the coefficients and substituting \(T=t\) yields the factor \(D^p(tW^p-U^p)^m\). Since \(tW^p-U^p\) cuts out \(S\), division by \(f^m\) gives \(A^m D^{p-m}\) up to scalar, as claimed. Finally for a subset obtained by removing \(h\) points from \(\mathbf P^1(\mathbf F_q)\), one has \(r=(s-1-h)/2\).
+
+## Reading successive digits
+
+For \(y^2=P(t)^p-t\), the regular forms are spanned by \(\omega_j=t^j dt/y\), \(0\le j<g\). Expanding \((P(t)^p-t)^m\) against \(t^j dt/y^p\) shows that \(C\omega_{pi+d}=0\) for \(0\le d<m\), and \(C\omega_{pi+m}=(-1)^m\omega_i\). For \(p\deg P=p^a\), the indices with last digit \(m\) leave exactly \(0\le i<(p^{a-1}-1)/2\). At step \(l\) the new killed indices supplied by this rule number \(m(p^{a-l}+1)/2\), disjoint from all earlier ones. Equality at the first step follows from the full kernel above with \(\phi=P\), since infinity belongs to the branch set and to the comparison set.
