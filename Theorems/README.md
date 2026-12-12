@@ -151,6 +151,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [The Cartier pairing and a maximal exact system on a hyperelliptic level.](cartier_and_spin/pairing_of_regular_exact_differentials.md)
 - [The full Cartier kernel from interpolation of inverse Frobenius on the hyperelliptic branch set.](cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md)
 - [Primitive powers recover the marked parameter up to projectivity over the field of \(p\)-th powers.](cartier_and_spin/primitive_powers_and_projective_changes_of_parameter_for_cartier_spaces.md)
+- [Conjugates of exact forms on Roquette levels generate one of the flags of primitive powers.](cartier_and_spin/the_flag_generated_by_conjugates_of_exact_forms_on_roquette_levels.md)
+- [Two rounds of conjugation from one exact form generate all fibres on any common cover of distinct Roquette curves.](cartier_and_spin/two_rounds_of_conjugation_on_a_common_roquette_cover.md)
 - [The Bolza pencil test on hyperelliptic levels. Canonical inputs and pencils moved by inversion.](cartier_and_spin/hyperelliptic_levels_and_the_two_pencil_test_in_characteristic_five.md)
 - [A square killed by twisted Cartier via isotropic line subbundles.](cartier_and_spin/squares_killed_by_twisted_cartier_via_isotropic_line_subbundles.md)
 - [The residual degrees of exact squares in every characteristic at least five.](cartier_and_spin/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md)
