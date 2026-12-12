@@ -4,13 +4,13 @@
 
 Place the marked point at \(t=\infty\). The wild subgroup is \(C_5\), and tame inertia of order two acts by inversion by the break-three character. Over its quadratic tame subfield, with \(z^2=t^{-1}\), the local Artin–Schreier class of the degree-five extension is represented by \(c z^{-3}+b z^{-1}\), \(c\ne0\). In reduced form the even term vanishes since \(z\mapsto-z\) acts by negation on the class. Scaling \(t\) sets the cubic coefficient and translating \(t\) eliminates the linear term in \(z^{-1}\) because the binomial coefficient \(3/2\) is nonzero. Regular terms do not affect the local class. The [completed-local characterization](../../../Theorems/quotient_geometry/local_actions/completed_local_orbifold_rigidity.md) gives uniqueness of the effective orbicurve.
 
-On \(Y:v^3=u^5-u\), the action is
+Use the [special linear quotient](../../cartier_and_spin/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) with \(q=5,\ d=2\). It gives \(Y:v^3=u^5-u\), \(t=v^2+v^{-10}\), and group \(A_5=\operatorname{PSL}_2(\mathbf F_5)\), acting by
 \[
 (u,v)\longmapsto
 \left(\frac{au+b}{cu+d},\,\frac{v}{(cu+d)^2}\right),
-\qquad ad-bc=1
+\qquad ad-bc=1.
 \]
-over \(\mathbf F_5\), with the central sign acting trivially. This is \(A_5=\operatorname{PSL}_2(\mathbf F_5)\). The ratio \((u^{25}-u)/(u^5-u)=v^{12}+1\) transforms by \((cu+d)^{-20}\), like \(v^{10}\), proving invariance of \(t\). The six points over \(\mathbf P^1(\mathbf F_5)\) on the \(u\)-line are poles of \(t\) of order ten, so the degree is sixty and \(t\) generates the fixed field. At infinity the order-five translations on \(u\) have lower break three from \(u^5-u=v^3\). The stabilizer has order ten by the transitive action on the six points, so the different exponent is \(9+4\cdot3=21\). The genus is four by the Artin–Schreier equation over the \(v\)-line. Hurwitz now accounts for the whole different with these six points. This proves that the stack realizes the normalized local signature.
+There are six poles with inertia of order ten and no other ramification. The translations on \(u\) at infinity have lower break three by \(u^5-u=v^3\), which also gives genus four. This realizes the normalized local signature.
 
 ## A necessary residue and the exclusion at exponent two
 

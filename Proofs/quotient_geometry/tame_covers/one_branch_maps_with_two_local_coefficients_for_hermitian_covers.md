@@ -60,21 +60,4 @@ For the alternative expansion at \(q=4\), take a parameter \(w\) by putting \(w^
 
 ## A common model at infinity
 
-Use the smooth plane model
-\[
-                H:\quad h k^q-k h^q=1
-\]
-of \(H_q\), with affine column \(v=(h,k)^{\mathsf t}\). Indeed by taking ratios one obtains \(y^q-y=x^{q+1}\) with \(y=k/h,\ x=1/h\). The group \(\mathrm{SL}_2(\mathbf F_q)\) acts on \(v\). Put \(J=\det(v,v^{[q^2]})\). The relation
-\[
-                 v^{[q^2]}=Jv^{[q]}-v
-\]
-follows by determinants. At any infinite point take a coordinate \(h\) or \(k\) with simple pole, say \(h\). Then \(J=w^{-q}+w\) with \(w=h^{1-q}\), and \(w=z^{q-1}\) in a parameter. Thus \(U=V=0\). There are \(q+1\) poles and the degree is \(q(q^2-1)\). This invariant is the quotient by the displayed group, free on the affine part since \(v,v^{[q]}\) are independent there.
-
-Pullback from \(H\) proves necessity. Conversely when \(U=V=0\), every connected component of the normalized fibre product with \(H\) over \(J\) gives two finite étale projections, since the identical completed extensions at infinity are Galois. Compose with \(Y\to X\). The degree over \(Y\) divides the group order.
-
-In characteristic two write \(h=v_1+v_2,\ k=\alpha v_1+\alpha^q v_2\) with \(\alpha\in\mathbf F_{q^2},\ \alpha^q+\alpha=1\). This gives \(v_1^{q+1}+v_2^{q+1}=1\). The cyclic group of order \(q+1\) scaling these coordinates inversely is free since its only possible fixed points are the coordinate vertices off the curve. Its quotient is \(S\) via \(x=v_1v_2,\ y=v_1^{q+1}\). Indeed these invariants give the stated equation and have extension degree at most \(q+1\). Here
-\[
- J=x\big(y^{q-1}+(y+1)^{q-1}\big)
-   =x^{-q}(y^q+y)=\sum_{i=0}^{e-1} x^{(q+1)2^i-q}.
-\]
-Thus \(S\) has one pole for \(J\) with the same completion as on \(H\), and the same proof uses a final step of degree at most \(q(q-1)\).
+By the classification above, \(U=V=0\) means exactly the completed extension given by \(J=z^{q-1}+z^{-q(q-1)}\), since that model has \(r=b=c=0\). This is the \(d=1\) case of the [reciprocal primitive criterion](../../../Theorems/cartier_and_spin/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md). Its [model and normalized fibre product](../../cartier_and_spin/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) give both implications, the degree bounds and the stated expression on \(S\).
