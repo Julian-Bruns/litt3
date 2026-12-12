@@ -302,6 +302,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A jet-dense étale span in every odd characteristic from two triangle maps.](quotient_geometry/jet_dense_etale_correspondences_from_three_tame_fibres_in_every_odd_characteristic.md)
 - [Pointed words over one finite field test arbitrarily large spaces on the general fibre.](quotient_geometry/pointed_etale_words_of_unbounded_generic_jet_evaluation_rank.md)
 - [Uniformly small intersections of every pair of fibres from one infinite return.](quotient_geometry/uniformly_small_fibre_intersections_from_one_infinite_return.md)
+- [Uniform avoidance of equations on every jet fibre in every odd characteristic.](quotient_geometry/uniform_avoidance_of_jet_equations_on_every_fibre_in_odd_characteristic.md)
 - [One étale span tests all fibres against a finite space of jet functions.](quotient_geometry/one_etale_span_tests_all_fibres_against_a_finite_space_of_jet_functions.md)
 - [Simple compatible bundles and the rank p−1 threshold on jet-dense spans.](quotient_geometry/simple_compatible_bundles_on_jet_dense_etale_spans.md)
 - [A single slope determines simple compatible bundles up to étale pullback and multiplicity.](quotient_geometry/simple_bundles_on_clumpless_spans_from_the_minimum_frobenius_slope.md)
