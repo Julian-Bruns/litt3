@@ -31,6 +31,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Uniform first nongap and jet generation on prime cyclic covers.](jacobians/a_uniform_first_nongap_bound_on_prime_cyclic_covers.md)
 - [Arbitrary very ampleness on one étale cover for all positive lines.](jacobians/arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md)
 - [A sharp vector bundle bound for étale annihilation, generation and interpolation.](jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md)
+- [The filtration by degrees of lines on the étale tower and an exact count of surviving cohomology.](jacobians/positive_line_filtrations_and_cohomology_on_the_etale_tower.md)
+- [An exact direct image formula for the filtration and a rank-independent error for arbitrary tensor products.](jacobians/etale_line_slopes_under_frobenius_and_tensor_products.md)
 - [Moving a maximal isotropic flag without losing a prescribed degree margin.](jacobians/moving_a_maximal_isotropic_flag_on_an_etale_level.md)
 - [A Tango structure gives affine Frobenius coordinates of every fixed level after étale pullback.](cartier_and_spin/affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md)
 - [Positive filtrations on Frobenius descents of direct images.](cartier_and_spin/positive_filtrations_on_frobenius_descents_of_direct_images_over_tango_towers.md)

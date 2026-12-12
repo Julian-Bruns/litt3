@@ -81,6 +81,6 @@ For every \(q=p^e\) with \(e\ge2\) and \(q\ge8\), take the smooth projective mod
 \[
  X:\ w^p-w=z^{q-1},\qquad Y:\ v^p-v=z^{q-1}+z^{p-1}.
 \]
-On the normalization of the fibre product over \(z\), both maps have degree \(p\). Their Frobenius algebras agree at \(q\), yet both ramify. One has \(R=p(p-1)/2\) and **equality** \(d_Xd_Y+A=qR\). In characteristic two this gives a ramified pair exactly at the cutoff \(q\). The example concerns these maps, without ruling out other common sources.
+On the normalization of the fibre product over \(z\), both maps have degree \(p\). Their Frobenius algebras agree at \(q\), yet both ramify. One has \(R=p(p-1)/2\) and **equality** \(d_Xd_Y+a_X=qR\). In characteristic two this gives a ramified pair exactly at the cutoff \(q\). The example concerns these maps, without ruling out other common sources.
 
 [Proof of sharpness](../../Proofs/quotient_geometry/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md#sharpness)
