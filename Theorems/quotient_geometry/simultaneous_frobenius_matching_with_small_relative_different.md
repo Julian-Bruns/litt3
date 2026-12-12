@@ -15,6 +15,8 @@ Thus the relative ramification goes to zero while the order of Frobenius matchin
 
 In odd characteristic use \(q>2\) a power of \(p\). The same conclusions hold with different exponent at most \(3(e-1)\) and bounds \(3/(q-2)\) and \((q-2)/(q+1)\), whenever each tower admits an exact form with zeros of order \(q-2\). This includes \(q=3\) unconditionally and every \(q\) on towers with a Tango structure.
 
+For \(q=3\) and a pair, the two pulled-back rank-two Raynaud bundles agree on the first twist. At each point either both legs are étale or both are cyclic cubic locally with the same jump, one or two. The preliminary maps to the line have pole orders six and different exponents thirteen.
+
 ## Exact test at the next level
 
 Use [the one-branch maps with coefficients \(U_i,V_i\)](tame_covers/one_branch_maps_with_two_local_coefficients_for_hermitian_covers.md) on connected finite étale levels \(Y_i\to X_i\). Take **any** connected component of the normalized fibre product over \(J\). Above infinity use the same \(T^{q-1}=J\) for all coefficients at a point.

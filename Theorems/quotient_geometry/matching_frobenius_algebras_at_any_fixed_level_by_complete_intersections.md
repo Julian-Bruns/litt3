@@ -13,7 +13,7 @@ In particular the maps have exactly the same different divisor. One may arrange 
 * The map to the product induces a surjection on geometric étale fundamental groups. Each map to a factor has full symmetric monodromy. The degrees can be made arbitrarily large and the maps can be required to ramify.
 * The projections to any two factors are jointly birational onto their image. Each such pair can be taken **coreless and without a clump** in the [fibre sense](../../Definitions/correspondences.md). In fact no nonzero rational differential tensors of the same nonzero integral weight on those factors have equal pullbacks.
 
-Thus **no single finite level can separate two curves** by nonexistence of a match. This does not settle the common étale cover problem. The curve depends on \(q\), and a ramified example must have [degree cost at least \(q\)](frobenius_algebras_and_the_degree_cost_of_matched_ramification.md). For a construction with all ramification arising over one value on the line see [equal differents via exact differentials](common_sources_with_equal_differents_and_first_frobenius_matching_in_characteristic_three.md).
+Thus **no single finite level can separate two curves** by nonexistence of a match. This does not settle the common étale cover problem. The curve depends on \(q\), and a ramified example must have [degree cost at least \(q\)](frobenius_algebras_and_the_degree_cost_of_matched_ramification.md). For a construction with all ramification arising over one value on the line see [equal differents via exact differentials](equal_differents_from_one_branch_value_in_every_characteristic.md).
 
 ## The space of algebra isomorphisms
 

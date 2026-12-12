@@ -11,7 +11,7 @@ Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an alge
 \]
 One can take a cyclic étale cover of sufficiently large prime degree \(\ell\ne p\), followed by an abelian étale \(p\)-cover of exponent at most the least \(p^n>2g-1\).
 
-Over \(\overline{\mathbf F}_p\), for any one positive line \(L\), a single preliminary cyclic étale step of order prime to \(p\) and any given finite list of primes suffices to make \(L\) effective.
+Over \(\overline{\mathbf F}_p\), one cyclic étale cover of order avoiding any prescribed finite list of primes globally generates **any given finite set of positive lines**. The generating twisted sections downstairs can have reduced, pairwise disjoint zero divisors avoiding a given finite set of points.
 
 **Consequences over the original field.** For \(L\) of positive degree,
 \[

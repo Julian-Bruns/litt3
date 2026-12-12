@@ -47,11 +47,7 @@ Follow this fixed cover by the one for all nonzero effective divisors on its sou
 
 ## Making a positive line effective with prime avoidance
 
-Over the algebraic closure of a finite field we give the details allowing prime avoidance. Fix a finite set of primes including \(p\). Any line \(L\) of degree \(d>0\) can be written \(\mathcal O(D)\otimes T\) with \(D\) effective and \(T\) of order prime to this set.
-
-Choose \(x_0\in X\) and set \(a=L(-d x_0)\in J=\operatorname{Pic}^0X\). Take a finite field of definition \(\mathbf F_q\) including the geometric \(s\)-torsion points of \(J\) for all listed primes \(s\). Write \(\Phi\) for its Frobenius. Pull back the étale Lang isogeny \(\Phi-1:J\to J\) by \(x\mapsto[x-x_0]-a\). This cover is geometrically connected. Otherwise the map lifts to a proper intermediate isogeny by quotienting out the stabilizer of a component. Translating the lift to preserve the origin at \(x_0\) would split that nontrivial isogeny by the universal property of the Jacobian.
-
-By the Weil bound take a point \((x,b)\) of this cover over \(\mathbf F_{q^m}\) for large \(m\) avoiding the listed primes. The primary parts at each listed prime of \(J(\mathbf F_{q^m})\) are already rational over \(\mathbf F_q\). Indeed on the geometric \(s\)-power torsion of each finite exponent Frobenius acts by an element of \(s\)-power order since it is trivial modulo \(s\). Thus \((\Phi-1)b=[x-x_0]-a\) has no such primary part. Take \(D=x+(d-1)x_0\). Now kill \(T\) by its cyclic étale cover and apply the effective case there.
+Fix a positive line \(L\) of degree \(d\) over \(\overline{\mathbf F}_p\). The image of \(X^d\to J\) taking a tuple with sum \(D\) to \(\mathcal O(D)L^{-1}\) generates by differences since one entry may vary freely. By [prescribing primary components](../../Theorems/jacobians/torsion/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md), choose \(D\) reduced, avoiding any prescribed finite set of points, with the twist of order prime to any given finite set of primes including \(p\). Indeed the good tuples form a dense open with constructible dense image. Choose two such divisors for each line in the list, avoiding the earlier supports and the primes in all earlier orders at each step. The twists generate a cyclic group. After trivializing it by a connected cyclic étale cover, the two sections for each line have no common zero.
 
 ## Other degrees and jets
 
