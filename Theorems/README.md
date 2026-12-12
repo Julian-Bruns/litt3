@@ -317,6 +317,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A linear degree bound gives uniqueness of the Roquette field and Galois rigidity of small orbifold atlases.](quotient_geometry/low_degree_etale_levels_bound_the_number_of_roquette_fields.md)
 - [Inertia characters and Roquette torsion periods constrain simple projective blocks of geometric monodromy.](cartier_and_spin/projective_monodromy_blocks_obey_roquette_periods.md)
 - [Modular permutation summands of both atlases are tested by the ramification character and Roquette torsion periods, including wild inertia.](cartier_and_spin/permutation_summands_obey_roquette_periods.md)
+- [Local orders for tensor spectral points. A degree bound beyond matrix minors, with an overlap test on arbitrary étale spans.](curve_arithmetic/local_orders_for_tensor_spectral_points_on_curves.md)
 - [A mixed Frobenius determinant gives a direct linear lower bound on both degrees of a Roquette span.](quotient_geometry/mixed_frobenius_bounds_roquette_span_degrees.md)
 - [Pairwise composita force a core and bound the intermediate monodromy of a low-degree Roquette level.](quotient_geometry/local_actions/pairwise_composita_bound_intermediate_monodromy.md)
 - [Short suborbits detect repeated Roquette fields and bound primitive monodromy rank.](quotient_geometry/local_actions/short_suborbits_detect_roquette_fields.md)
