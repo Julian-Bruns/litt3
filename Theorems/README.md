@@ -15,6 +15,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [One branch of index \(q(q-1)\) with two coefficients for Hermitian covers.](quotient_geometry/tame_covers/one_branch_maps_with_two_local_coefficients_for_hermitian_covers.md)
 - [Coprime projections with disjoint ramification. Every Jacobian occurs as a direct factor on one tower.](quotient_geometry/tame_covers/coprime_maps_with_disjoint_ramification_from_one_etale_level.md)
 - [Matching Frobenius algebras in small enough degrees forces both legs to be étale.](quotient_geometry/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md)
+- [Ranks of simultaneous jet agreements recover the intersection of local fields.](quotient_geometry/local_actions/a_rank_bound_for_simultaneous_agreement_in_local_fields.md)
+- [The degree of the core from compatible Taylor coefficients at one arbitrary point.](quotient_geometry/the_core_degree_from_ranks_of_compatible_jets_at_any_point.md)
 - [Intersections of Roquette canonical curves on étale towers. One nonbranch fibre forces a core for prime Roquette curves.](quotient_geometry/intersections_of_roquette_canonical_curves_on_etale_towers.md)
 - [Counting coincidences on sheets gives a sharp branch value gap for Roquette covers.](quotient_geometry/coincidences_on_two_pencils_and_the_branch_value_gap_for_roquette_covers.md)
 - [Classifying the next possibility above six branch values in the Bolza pencil test.](quotient_geometry/eight_branch_values_in_the_bolza_pencil_test.md)
