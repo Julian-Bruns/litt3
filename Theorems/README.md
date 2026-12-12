@@ -364,6 +364,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [One connected pullback minimizes ramification on every prescribed leg.](quotient_geometry/minimum_ramification_on_both_legs_of_a_fixed_correspondence.md)
 - [Odd tame pencils avoid prescribed points with only triple finite ramification.](quotient_geometry/odd_tame_pencils_with_one_pole_and_only_triple_finite_ramification.md)
 - [One even elliptic fibre tests commensurability with its genus-two atlas.](quotient_geometry/one_marked_elliptic_atlases_and_bolza.md)
+- [Cubic maps between lines with double marks and three elliptic classes on one genus-thirteen curve.](quotient_geometry/cubic_maps_between_lines_with_double_marks_and_three_elliptic_classes.md)
 - [One Bolza level has a uniform triple elliptic fibre.](quotient_geometry/tame_covers/one_triple_elliptic_fibre_on_an_etale_bolza_level.md)
 - [Intersection fields control which étale refinements preserve orthogonality.](jacobians/orthogonal_curve_maps_after_etale_base_change.md)
 - [Swan divisibility restricts first wild breaks and tame ramification.](quotient_geometry/local_actions/ramification_constraints.md)
