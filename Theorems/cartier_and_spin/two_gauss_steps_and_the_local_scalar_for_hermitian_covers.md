@@ -29,6 +29,8 @@ There is a reduced divisor \(D\) with \(\operatorname{div}T=(q+1)D\). Both \(S,Z
 * With a Tango structure the construction gives \(B_P=0\) **at every pole**, using the [monomial construction](../quotient_geometry/tame_covers/one_branch_maps_with_monomial_local_equations_on_tango_towers.md).
 * For \(q=3\) without the Tango hypothesis, \(L=K_X\) and all four sections are regular exact differentials. The quadratic term is gone everywhere. A linear term can remain. Each equation individually becomes Hermitian by an affine change of \(f\).
 
+One can moreover make all three planes immersive and birational onto their images, with the last having generic orders \(0,1,2\). Thus the two steps alone allow an example where a third is impossible for these very planes.
+
 ## The remaining condition
 
 In these constructions the leading class is read from the **second** Gauss step,

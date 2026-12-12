@@ -62,6 +62,12 @@ The first two cancel in \(u\). Thus \(U,V\) are regular, both units along \(D\).
 
 Dividing Wronskians by \(T^q\) amounts to taking the Wronskians of the ratios with derivative \(d/df\). Since \(du/df=-f^q\), this proves all three bracket identities. At \(D\), \(Z^q=T^q\,dv/df\) gives order one for \(Z\), and \(W(S,V)\) is a unit. Thus each plane has three independent entries of orders \(q+1,1,0\) there. Away from \(D\) the section \(T\) generates and \(df\) is a unit. This proves generation and the first two immersion assertions, also giving étale maps to the respective normalizations. Their fields coincide since \(v^q=u+f^{q+1}\) and \(k(X)/k(f)\) is separable.
 
+## The freedom in the last plane
+
+Pass to a level where \(E(-D)\) [separates all subschemes of length three](../../Theorems/jacobians/arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md). Vary \(V\) by all its sections. Off \(D\), \(T,S\) form a basis of \(E\) since their determinant is \(T\) under the bracket identification. In the affine chart of the last plane given by this determinant, the other two coordinates are the two components of \(V\) in that basis up to signs. Thus their jets on any length-three subscheme off \(D\) are arbitrary.
+
+Failure of immersion costs two conditions at a point, and equality of images costs two conditions at a pair of distinct points. By dimension of incidence, a general choice has no failure of immersion off \(D\) and only finitely many such pairs. At \(D\) immersion already holds by the orders. Thus the map is birational onto its image. General second jets at a fixed point also give generic orders \(0,1,2\), precluding another Gauss step since orders one and two give a Wronskian of order two. The first two maps are birational as well. The last field lies in the preceding field since the ratios raised to the \(q\)-th power are tangent ratios and \(X\) is separable over that field.
+
 ## Reading the scalar
 
 The leading coefficients of \(dv\) and \(f^q df\) give
