@@ -54,6 +54,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [One quadratic differential recognizes a fixed genus-two target in characteristic two.](cartier_and_spin/one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md)
 - [Eliminating the quadratic term at every critical point in characteristic two.](cartier_and_spin/eliminating_the_quadratic_term_at_all_critical_points_in_characteristic_two.md)
 - [A single residue identity for uniform two-point maps.](cartier_and_spin/a_single_residue_identity_for_uniform_two_point_maps.md)
+- [A secondary class of exact forms determines the cubic coefficient in characteristic two.](cartier_and_spin/a_secondary_class_of_exact_forms_and_the_cubic_coefficient_in_characteristic_two.md)
 - [Exact canonical triples with two shared Gauss coordinates in characteristic three.](cartier_and_spin/exact_canonical_triples_with_two_shared_gauss_coordinates_in_characteristic_three.md)
 - [One differential and an additive test for Hermitian étale covers.](cartier_and_spin/one_differential_and_an_additive_test_for_hermitian_etale_covers.md)
 - [A tame ramification formula for the parity of the a-number in characteristic two.](cartier_and_spin/parity_of_the_a_number_under_tame_maps_in_characteristic_two.md)
