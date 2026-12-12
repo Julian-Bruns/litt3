@@ -33,7 +33,7 @@ Take \(J=f+h^q\). Prescribe for \(h\) the polar part of
 \[
                   \sum_{i=0}^{q-2}r^i z^{1-q+i}-g_P .
 \]
-Choose \(r\) freely except over one mark. At that mark use [exact prescription by one algebraic family](../../../Theorems/cartier_and_spin/exact_prescription_of_cohomology_classes_by_one_algebraic_family_of_principal_parts.md) on a further level to cancel the whole boundary. The coefficient of \(z^{-1}\) varies, as required. Thus \(h\) exists without other poles and \(J\) has the claimed expansion. The different follows by differentiating \(1/J\).
+Choose \(r\) freely except over one mark. At that mark use [exact prescription by a connected family](../../../Theorems/cartier_and_spin/additive_relations_classify_prescription_by_algebraic_families_of_principal_parts.md) on a further level to cancel the whole boundary. The coefficient of \(z^{-1}\) varies, as required. Thus \(h\) exists without other poles and \(J\) has the claimed expansion. The different follows by differentiating \(1/J\).
 
 ## The two coefficients
 

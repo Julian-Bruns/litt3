@@ -45,7 +45,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Finite choices of principal parts can be replaced by their prime-field affine span.](cartier_and_spin/finite_choices_of_principal_parts_and_their_prime_field_affine_span.md)
 - [Sheetwise labels by an Artin–Schreier step.](cartier_and_spin/a_cartier_pairing_for_sheetwise_choices_after_an_artin_schreier_step.md)
 - [Two choices give dense classes in the full space in every characteristic on towers of bounded length.](cartier_and_spin/two_choices_at_one_pole_give_dense_cohomology_classes_in_every_characteristic.md)
-- [Exact prescription of classes with one varying algebraic family.](cartier_and_spin/exact_prescription_of_cohomology_classes_by_one_algebraic_family_of_principal_parts.md)
+- [Additive relations classify prescription by algebraic families of principal parts.](cartier_and_spin/additive_relations_classify_prescription_by_algebraic_families_of_principal_parts.md)
 - [Uniform leading terms for one-branch maps at small p-rank defect.](cartier_and_spin/uniform_leading_terms_for_one_branch_maps_at_small_p_rank_defect.md)
 - [Normal closures and fibre products at pure power poles.](quotient_geometry/tame_covers/normal_closures_and_fibre_products_at_pure_power_poles.md)
 - [Two canonical pencils satisfying the Frobenius coincidence equation on every tower in characteristic five.](cartier_and_spin/etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md)
