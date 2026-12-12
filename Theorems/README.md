@@ -107,6 +107,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Wild primary confluence and the bound of nine for prime moves. A shared marked fibre gives a one-sided test.](cartier_and_spin/ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md)
 - [Tango triples give an Artin–Schreier coordinate and an explicit genus-two test for every étale cubic.](cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md)
 - [Tango pairs and five-term relations in characteristic three.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
+- [A polynomial on the base curve tests Tango classes of every prescribed étale degree.](cartier_and_spin/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)
+- [No new Tango class through degree four on any Artin–Schreier quintic.](cartier_and_spin/no_new_tango_class_through_degree_four_on_artin_schreier_quintics.md)
 - [Six Tango classes on a quadric and a cubic. Genus four and the Fermat class.](cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
 - [Two orthogonal evaluation spaces and the sign test for Tango triples.](cartier_and_spin/two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md)
 - [A quadratic differential of a Cartier-fixed plane recognizes ordinary genus two in characteristic three.](cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md)
