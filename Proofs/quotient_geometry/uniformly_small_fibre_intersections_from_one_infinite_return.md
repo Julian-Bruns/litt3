@@ -42,13 +42,23 @@ There is a connected equal-degree span \(A\) on \(L\) for which \(\sum_{x,y\in C
 
 Average the matrices of this finite family and their transposes. On \(\ell^2(L(k))\) the resulting self-adjoint contraction has no nonzero fixed vector. A fixed vector has equal values across each edge by the sum of squared differences, and orbits are infinite. By mean ergodicity the Cesàro averages of powers send the indicator of \(C\) to zero in norm. Each average is a convex combination of matrices of connected spans by degree-weighting the components. This proves the assertion about \(A\).
 
-Take **any component** of the word \(T^m,A,T^n\). When \(x,y\in C\) its transition probability from \(x\) to \(y\) is at most the displayed sum for \(A\), since the component surjects with constant degree onto \(A\), and both intermediate points must lie in \(C\). When \(x\notin C,\ y\in C\), projecting to the first path of length \(m\) bounds the probability by
-\[
-                (\deg A)\,|C|\,\sup_{u,v\notin C}M^m(u,v)
-\]
-since the first path must end at a point that can reach \(C\) across \(A\). When \(y\notin C\), project to the last path of length \(n\). Its starting point lies in a set of size at most \(s^m\deg A\) for fixed \(x\), giving the bound \(s^m(\deg A)\sup_{u,v\notin C}M^n(u,v)\). Choose \(A\), then \(m\), then \(n\). This proves the claim on \(L\).
+## A fixed field for growing sets
 
-To change endpoints attach fixed connecting spans from \(X\) and \(Y\) to \(L\), taking any component. Each fixed input or output gives a bounded finite set on \(L\). Projection to the middle span has constant degree and the ratios of the outer degrees to the projection degree times the middle degree are fixed by Riemann–Hurwitz. Thus only a fixed factor is lost. Joint normalization divides all fibre counts and both degrees by the same factor.
+Write \(\alpha_j=\sup_{u,v\notin C}M^j(u,v)\), and let \(a=\deg A\). Work with any component of the word
+\[
+                          T^n,\ A,\ T^m
+\]
+in travel order. Fix an output \(y\) and count backwards. Projection to any one of the three spans is surjective of constant degree. If a projection has degree \(e\) and its target span has degree \(d\) over \(L\), the component has degree \(ed\). For any finite list of allowed edges of the target span, the fraction of paths over \(y\) using that list is therefore at most the length of the list divided by \(d\).
+
+* For inputs in \(C\) and \(y\in C\), both endpoints of the middle edge must be in \(C\). The fraction is at most \(\sum_{u,v\in C} M_A(u,v)\) by projection to \(A\).
+* For inputs in \(C\) and \(y\notin C\), the last span must start at one of at most \(a|C|\) points reachable from \(C\) across \(A\). This costs at most \(a|C|\alpha_m\).
+* For inputs in \(E\setminus C\), \(|E|\le N\), the first span must end at one of at most \(as^m\) points that can reach \(y\) across the remaining steps. Projection to the first span bounds the fraction by \(Nas^m\alpha_n\), since a transition from outside \(C\) cannot enter \(C\).
+
+Make the first bound small by fixing \(A\), then the second by fixing \(m\). For any \(N\) choose \(n\) large enough for the third. All the full words are defined over one finite field. Since \(T^n\) is geometrically connected, projection onto it bounds the number of geometric components by \(as^m\). One fixed extension of degree \((as^m)!\) therefore defines them all.
+
+To change endpoints, attach fixed bridges to \(L\) on the left and right and take any component. The possible inputs to the middle span number at most a fixed multiple of \(N\), the possible outputs at most a fixed constant. Projection to the middle span has constant degree and the ratios of the outer degrees to the projection degree times the middle degree are fixed by Riemann–Hurwitz. Thus one need only start with a smaller fixed tolerance. The number of additional components is again bounded by the fixed bridge degrees over \(L\). Joint normalization divides all counts and degrees by the same factor and is defined over the same field.
+
+Finally, every leg used is built by composing, pulling back, taking connected components or passing to an intermediate cover, starting from the indicated legs. In particular \(L\) and the two maps from the longer path space to \(L\) arise by successive choices of edges at an end of a path. Geometric monodromy passes to subgroups under base change, to quotients on the resulting orbits or intermediate sheets, and in a tower is an extension of the outer monodromy by a subgroup of a product of copies of the inner one. This proves the restriction on the groups.
 
 ## The return test
 
