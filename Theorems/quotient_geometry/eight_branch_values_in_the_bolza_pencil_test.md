@@ -1,0 +1,22 @@
+# Eight branch values in the Bolza pencil test
+
+Work over \(\overline{\mathbf F}_5\). For a hyperbolic curve \(X\) minimize the number of branch values of a separating \(x\) on a connected finite étale level, with another pencil \(y\) of the same degree satisfying
+\[
+                        [x=y^5]=2\operatorname{Diff}(x).
+\]
+The [branch value gap](coincidences_on_two_pencils_and_the_branch_value_gap_for_roquette_covers.md) gives minimum six in the Bolza class and at least eight otherwise. Every tower has eligible pencils.
+
+**The minimum is at most eight if and only if \(X\) shares a finite étale cover with one of the following.**
+
+* A [genus-two atlas for an elliptic curve with one double mark](one_marked_elliptic_atlases_and_bolza.md), for **any** elliptic curve. This includes the Bolza class.
+* The genus-four curve obtained by normalizing
+  \[
+                 u^3=\frac{(r-1)^2(r+1)}{r^2},\qquad v^2=r+1 .
+  \]
+  Equivalently use any smooth atlas of the harmonic rational line with orders \(3,3,6,6\) at \(0,1,-1,\infty\), respectively.
+
+The alternatives need not be disjoint. This is a union of classes, with no assertion that a pair from different entries shares a cover.
+
+More precisely, if a particular pair has eight branch values, the normalization \(C\) of the joint image is either elliptic with both pencils of degree two, or the genus-two first equation in the second entry with both pencils of degree three. The latter joint image is unique up to projectivities compatible with the coincidence equation.
+
+[Proof](../../Proofs/quotient_geometry/eight_branch_values_in_the_bolza_pencil_test.md)
