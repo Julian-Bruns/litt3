@@ -221,6 +221,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Prescribing the inverse image of a finite projective line by two reciprocal principal parts.](cartier_and_spin/prescribed_projective_line_fibres_by_two_reciprocal_principal_parts.md)
 - [One cubic differential and two principal parts recognize Bolza covers.](cartier_and_spin/one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md)
 - [Reciprocal local primitives recognize Roquette and Hermitian covers. For Bolza use one exact form with simple zeros.](cartier_and_spin/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md)
+- [Two binary quadratics compare a section with its Frobenius transform.](cartier_and_spin/two_binary_quadratics_compare_a_section_with_its_frobenius_transform.md)
+- [Two additive solutions recognize Roquette and Hermitian covers. A single nonsingular solution with mixed zeros excludes a marked return on every level.](cartier_and_spin/two_additive_solutions_recognize_roquette_and_hermitian_covers.md)
 - [The unique possible Cartier defect at a simple Roquette Wronskian.](cartier_and_spin/the_unique_cartier_defect_for_a_simple_roquette_wronskian.md)
 - [Lagrangians of exact forms, their canonical subline and a strict determinant bound for one-branch maps in characteristic five.](cartier_and_spin/lagrangian_planes_of_exact_forms_and_cartier_killed_squares_in_characteristic_five.md)
 - [Test a Bolza differential in a Lagrangian plane by two restrictions. On Roquette levels one uses the entire Weierstrass set.](cartier_and_spin/testing_a_bolza_differential_in_a_lagrangian_plane.md)
