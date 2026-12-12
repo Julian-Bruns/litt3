@@ -473,6 +473,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Subleading Laurent terms in a degree-five abscissa layer. With distinct phases the group tests and the final residue exclude all abelian bottom steps of order at most 24.](quotient_geometry/subleading_laurent_terms_with_distinct_roquette_phases.md)
 - [A single residue excludes the last cyclic order-24 support for a degree-five abscissa extension.](quotient_geometry/a_single_residue_excludes_cyclic_roquette_phase_support.md)
 - [Irreducible phase cyclotomy restricts multiplicities modulo p at a single Roquette mark.](quotient_geometry/irreducible_phase_cyclotomy_controls_multiplicities_modulo_p.md)
+- [Cartier eigenforms with prescribed zero orders deform smoothly. The trace of exact forms times the eigenform tests tangent directions on an étale level.](deformations/deforming_cartier_eigenforms_with_prescribed_zero_orders.md)
 
 ## Deformations and finite algebras
 

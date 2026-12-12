@@ -256,12 +256,49 @@ def benchmark(cross_check):
         )
 
 
+def survey():
+    """Larger fixed-level survey, including the three possible Tango counts."""
+    from collections import Counter
+    from random import Random
+
+    rng = Random(137100010)
+    genera = (*range(3, 14), 16, 19, 25, 31, 49, 61, 97)
+    print(
+        "field degree, genus, models, reaching bound, one Tango class, two Tango classes"
+    )
+    for r in (1, 2, 5, 10):
+        k = GF(3**r)
+        R = PolynomialRing(k, "x")
+        for g in genera:
+            size = 500 if g <= 13 else 200 if g <= 31 else 50
+            seen = set()
+            classes = Counter()
+            hits = 0
+            while len(seen) < size:
+                d = 2 * g + rng.choice([1, 2])
+                f = R(
+                    [k.from_integer(rng.randrange(int(k.order()))) for _ in range(d)]
+                    + [k.one()]
+                )
+                if f in seen or not f.is_squarefree():
+                    continue
+                seen.add(f)
+                n = maximal_lines(f)
+                hits += bool(n)
+                if g % 3 == 1:
+                    t = tango_count(f)
+                    classes[t] += 1
+                    assert not n or t == 2
+            print(r, g, len(seen), hits, classes[1], classes[2], flush=True)
+
+
 def main():
     from argparse import ArgumentParser
 
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--benchmark", action="store_true")
     parser.add_argument("--cross-check", action="store_true")
+    parser.add_argument("--survey", action="store_true")
     args = parser.parse_args()
     x = PolynomialRing(GF(3), "x").gen()
     for f, n in [
@@ -275,6 +312,8 @@ def main():
     print("Fixed-level controls passed.", flush=True)
     if args.benchmark or args.cross_check:
         benchmark(args.cross_check)
+    if args.survey:
+        survey()
 
 
 if __name__ == "__main__":

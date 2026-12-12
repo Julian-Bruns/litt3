@@ -18,4 +18,4 @@ When \(b=3\ell\), even asking for a single pair of Tango classes has probability
 \]
 Full single-form mass on the model requires such a pair. A low value on the model gives no upper bound on the [escaping mass](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) over its tower.
 
-[Proof](../../Proofs/cartier_and_spin/the_cost_of_multiple_zeros_on_a_hyperelliptic_curve_in_characteristic_three.md)
+[Proof](../../Proofs/cartier_and_spin/the_cost_of_multiple_zeros_on_a_hyperelliptic_curve_in_characteristic_three.md) · [The dimension in full moduli](../deformations/deforming_cartier_eigenforms_with_prescribed_zero_orders.md#characteristic-three)
