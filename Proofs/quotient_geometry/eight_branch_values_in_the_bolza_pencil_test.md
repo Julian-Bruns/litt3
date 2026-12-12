@@ -36,6 +36,27 @@ Conversely put \(z=XY\). The two cubes are \(cz(-1-z\pm w)\) where \(w^2=1+z^2\)
 \]
 This is a connected cubic cover of genus two. The inverse formulas recover \(Y=z/X\) and \(w=X^3/(cz)+1+z\), with \(z=(r-1/r)/2\). The functions have degree three. The nodes account for the full genus drop. On the normalization \(X\) has index two at \(r=0,1\) and index one at \(r=-1,\infty\). The six other roots of \(G\) are simple. Each gives intersection order two with \(X=Y^5\) on the smooth locus, hence index two for \(X\). Hurwitz leaves no other ramification. The residual double is precisely \(v^2=r+1\), as multiplication of the orders at \(-1,\infty\) by three preserves their parity. It has genus four and the stated indices over \(r\).
 
+## When a second step exists
+
+Use [uniqueness and descent](coincidences_on_two_pencils_and_the_branch_value_gap_for_roquette_covers.md#uniqueness-and-descent). A successor of \(y\) descends to \(C\). In degree three the second function \(Y\) has index two at each of the two residual points, by the two branches of the nodes or the formula \(Y=z/X\). Its pullback has index four, precluding a successor.
+
+In degree two write \(y(P)=A x(P+T)\) for a projectivity \(A\). Let \(K+C[2]\) be the coset of unramified coincidences. Summing the divisor of \(x=y^5\) on the elliptic curve in its group law gives
+\[
+                            4K=-10T,
+\]
+since it is linearly equivalent to a fibre of \(x\) plus five fibres of \(y\), and the four ramification points each count twice.
+
+Write \(\lambda\) for the ordered cross-ratio of the four branch values of \(x\). The cross-ratio of the translated orbit \(x(P_i+T)\) is \(u(2T)\) for a coordinate \(u\) on the double line of \(C\). Indeed as a function of \(T\) it has degree eight by the Klein four formula, invariant under translation by \(C[2]\) and under negation. Thus \(u(0)=\lambda\), and \(u\) sends the three nonzero two-torsion points to \(0,1,\infty\) by the three pairwise collisions. We have \(u(2T)=\lambda^{1/5}\), so \(4T\ne0\).
+
+For the next pair use \(P+T\) as elliptic variable. The cross-ratio condition permits only shifts congruent to \(T\) or \(-T\) modulo two-torsion. Changing by two-torsion does not change the normalized function, since the four prescribed values fix its projectivity. The two candidate pairs are therefore obtained from the first by substituting \(P+T\) or \(-P-T\) and adjusting the two projectivities compatibly. For the residual coset to stay fixed the first choice would require \(2T=0\). The second requires \(4K+2T=0\), equivalently \(8T=0\). This is sufficient as well, since then the entire coincidence divisor has exactly the required ramification after pullback. The next function is projectively \(x\).
+
+To identify the parameter when \(8T=0\), permute the cross-ratio ordering so that \(u(4T)=\infty\). Translation by \(4T\) acts by \(z\mapsto\lambda(z-1)/(z-\lambda)\), interchanging \(\lambda,\infty\) and \(0,1\). Its fixed point \(\mu=u(2T)\) satisfies
+\[
+            0=\mu^2-2\lambda\mu+\lambda
+              =-2\mu^2(\mu-1)^2(\mu^2-\mu+2).
+\]
+Since \(\lambda=\mu^5\), this gives \(\lambda^2-\lambda+2=0\) and \(j=256(1-\lambda+\lambda^2)^3/(\lambda^2(1-\lambda)^2)=1\). Conversely any elliptic curve of this \(j\) admits that ordering, by the Legendre formula and classification by \(j\). The fixed point equation gives \(2T+U=-2T\) for the nonzero two-torsion point \(U\) with \(u(U)=\infty\). Thus \(8T=0\), and the construction applies since the two roots are outside \(\mathbf F_5\).
+
 ## Degree four is impossible
 
 Here \(F(T^5,T)=P(T)^3\) as binary forms after rescaling, with \(P\) of degree eight and squarefree. The exponent map \(X^iY^j\mapsto T^{5i+j}\) still has no repetitions. Put one root at infinity. At each finite root \(a\), write \(P(a+z)=p_1z+p_2z^2+p_3z^3+\cdots\). The coefficient of \(z^5\) in \(P(a+z)^3\) is \(F_X(a^5,a)\) since the \(Y\)-degree is at most four. The node condition gives \(p_2^2+p_1p_3=0\). Equivalently \(P\) divides \(P'P'''-(P'')^2\) in characteristic five.

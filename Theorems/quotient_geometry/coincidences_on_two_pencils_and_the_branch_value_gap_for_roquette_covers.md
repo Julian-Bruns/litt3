@@ -34,4 +34,10 @@ For every \(D\), the map \(Z\to C\) is uniformly of index two above the **unrami
 
 Thus minimizing \(t\) on the connected finite étale levels of any hyperbolic curve gives a common-cover invariant, with minimum \(q+1\) **exactly in the Roquette class**. Allow infinity for an empty set. In characteristic five at \(q=5\) it is always finite by [isotropic pencils](../cartier_and_spin/etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md). The [eight-value classification](eight_branch_values_in_the_bolza_pencil_test.md) describes the next possibility.
 
+## Iterating the rule
+
+The rule \(x\mapsto y\) is single-valued even in the full étale tower. A step available after finite étale pullback already exists on the original level. Every later pencil descends to \(C\), and the successive joint fields can only decrease. Over a finite field closure every infinite chain is eventually periodic. These assertions also work up to projectivity, changing the next coordinate by the \(q\)-th root of the preceding projectivity.
+
+In a cycle all adjacent pairs generate the same joint field. Their sets of unramified coincidences on that curve agree. In characteristic different from three, after finite étale pullback all the lines \(L_i=x_i^*\mathcal O(1)\) of the cycle on \(Z\) can be identified with one line \(L\) satisfying \(L^{(q-3)/2}=K_Z\). In particular at \(q=5\) the cycle then consists of canonical pencils of exact differentials with vanishing Cartier pairing.
+
 [Proof](../../Proofs/quotient_geometry/coincidences_on_two_pencils_and_the_branch_value_gap_for_roquette_covers.md)
