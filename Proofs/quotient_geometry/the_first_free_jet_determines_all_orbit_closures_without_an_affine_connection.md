@@ -1,0 +1,37 @@
+# Proof by translating truncated parameters
+
+[Statement](../../Theorems/quotient_geometry/the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md). Use the [scalar normalization, smooth reductions and change of centre](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md). The first two degrees are free since there is no compatible affine connection. The same result gives the sufficient numerical condition. If degree three is free, all higher degrees are free by the [commutator argument](jet_density_for_clumpless_etale_correspondences.md#higher-orders-and-the-converse), valid for every odd prime. For \(p\ge5\) this is exactly the case of no compatible rational projective connection by jet density.
+
+## Below the next free degree
+
+Write \(J_i\) for the fractional linear jets fixing zero in order \(i\). We show that until a new free degree occurs the normalized groups \(H_i\) are the \(J_i\), starting with \(J_2=G_2\).
+
+At a first deviation in degree \(j\ge3\), the lift of \(z+t z^2\) differs from \(z/(1-tz)\) at degree \(j\) by \(c t^{j-1}\), by scalar conjugation (on points). The difference is additive in \(t\) by composition. Thus \(c\ne0\) requires \(j-1\) a power of \(p\). In particular degree three cannot deviate. We next show why even the higher deviations are impossible.
+
+Return to a putative first deviation in degree \(j\) with \(j-1\) a positive power of \(p\). Choose \(f\in Z_j\). Compare \(f\) precomposed with the lift of \(z+t z^2\) and with the corresponding fractional linear map. After shifting by \(\epsilon\) with \(\epsilon^2=0\), both frames lie in \(Z_{j-1}\). For the second one first shift \(f\) by the image of \(\epsilon\), then use the centred fractional linear substitution. The two shifted frames agree below degree \(j-1\), but differ in that degree by the linear coefficient of \(f\) times \(j c t^{j-1}\epsilon\). This contradicts the uniqueness in the reduction for \(ct\ne0\). Thus there was no deviation.
+
+## The first free degree
+
+If \(m>3\) is the first free degree after two, \(Z_m\) is the full inverse image of the reduction at \(m-1\), in the scalar normalization. In particular its group contains scalars. Compare two lifts differing only in degree \(m\) after shifting by \(\epsilon\) to order \(i\), where \(3\le i<m,\ \epsilon^{m-i+1}=0\). They lie in \(Z_i\) and agree below degree \(i\). The difference in degree \(i\) forces
+\[
+ \binom mi=0\pmod p .
+\]
+Thus \(m\) is a power of \(p\). Indeed if \(m<p\) use \(i=m-1\), and for larger \(m\) use any positive higher base-\(p\) digit and its corresponding power of \(p\), by the binomial theorem in characteristic \(p\).
+
+## From a reduction to charts
+
+For \(q=p^e\ge3\) a compatible \(J_{q-1}\)-reduction is equivalent to a compatible level-\(e\) projective structure. Any such reduction is the orbit closure through each of its frames. Indeed the projection to order two is dense and the reduction projects isomorphically to the order-two frames. Moreover two compatible reductions coincide. In a coordinate normalize a member to begin \(z+0z^2\). The first difference would be a nonzero invariant tensor, of weight the degree of the difference minus one. By [moving centres](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#moving-centres) the reduction over the twist is a torsor under the subgroup of \(\operatorname{PGL}_2\) of fractional linear substitutions with nilpotent constant term of \(q\)-th power zero and unit denominator at the origin. The first three coefficients, including the constant, determine the projectivity.
+
+Extending the group to \(\operatorname{PGL}_2\) gives a projective line bundle on the twist with a map of the Frobenius fibres into its lines, locally the truncated coordinate in the projective line. This is a section after pullback by Frobenius, with everywhere nonzero derivative in local projective coordinates since it identifies each Frobenius fibre with a disc of length \(q\). Projective line bundles here split as projectivizations of bundles by Tsen's theorem and extension of a rational section over a smooth curve. Trivializing locally gives the desired charts. Conversely the charts, restricted to the varying truncated discs, specify the reduction since powers of order \(q\) are constant there. For \(p\ge5\) the induced third-order coefficient gives a projective connection zero in these charts, hence dormant by the local equation. Uniqueness follows from clumplessness as above.
+
+## Finiteness over the algebraic closure of a finite field
+
+Choose a finite field of definition of the whole span. By uniqueness the compatible reductions are defined over it, and hence so are the associated endomorphism algebras of rank four on the twists. At level \(e\) write \(\mathcal A_e=\operatorname{End}(E_e)\) geometrically on one endpoint. After degree-\(p^e\) Frobenius pullback the evaluation quotient of the rank-two bundle has kernel the quotient tensored by \(\omega\), by the nonvanishing derivative. Consequently the maximal slope of the pulled-back endomorphisms is exactly \(2g-2\) by the induced filtration with highest line \(\omega\).
+
+The \(\mathcal A_e\) have degree zero and maximal slope at most \(2g-2\) by pulling back subbundles. Thus only finitely many can occur over the fixed finite field, allowing the finitely many twists of the curve. Indeed the duals twisted by one sufficiently positive line have vanishing first cohomology and are generated, by duality and the slope bound. The resulting quotients of a fixed free bundle are parametrized by a finite type Quot scheme. But two levels cannot give the same bundle after identification of the twists by absolute Frobenius conventions. Pulling back to the higher level's exponent would give two different maximal slopes, since the full filtration by line degrees at the lower level pulls back again and scales. Hence the levels are bounded. In particular the first free degree must exist.
+
+## All higher coefficients
+
+Let this degree be \(q>3\). In the compatible projective charts every path has the fractional linear form in the statement with coefficients in \(k[[z^q]]\). This follows by composition since a \(q\)-th power remains a \(q\)-th power. The substitutions of this form constitute a closed irreducible subgroup at each finite order. Normalize \(C=1\). In successive blocks of \(q\) coefficients the first three determine the corresponding new coefficients of \(A,B,D\) triangularly, since the constant term of the substitution is zero and the linear term a unit. The rest are forced by the equation. This gives the claimed upper bound on the orbit closure of a frame given by such a chart.
+
+For the reverse bound take the groups of the successive closures of this frame. They have elements with first nonlinear terms in degrees two and \(q\), lifting to each higher order by surjectivity. The commutator of terms in degrees \(i,j\) gives degree \(i+j-1\) when \(i-j\not\equiv0\bmod p\). Starting with \(kq\), use degree two twice to obtain \(kq+1,kq+2\). Combining \(kq+1\) with \(q\) gives \((k+1)q\). Scaling shows that each of these degrees contributes a full additive kernel. Thus the dimension bound is attained and the closed subgroup is the whole indicated group. All other orbits give translates. No higher compatible level is possible since it would forbid the free coefficient at \(q\). Likewise, in the dense case no level with \(p^e>3\) is possible, and \(J_2=G_2\) gives the automatic level when \(p=3\).

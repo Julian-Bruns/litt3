@@ -1,0 +1,17 @@
+# Proof by raising the middle subline in the exact-forms bundle
+
+[Statement](../../../Theorems/quotient_geometry/tame_covers/exact_fourth_powers_and_uniform_break_four_on_every_tower_in_characteristic_three.md). Work first on the finite étale level \(C_0\) of genus \(4a+1\) with the involution properties from the [Prym character theorem](../../jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md#producing-the-curves). On every level \(B_1\) has determinant \(K\) by the alternating Cartier pairing and commutes with étale pullback.
+
+By [Mukai–Sakai](https://projecteuclid.org/journals/arkiv-for-matematik/volume-43/issue-1/Mukai-Sakai-bound-for-equivariant-principal-bundles/10.1007/BF02383614.pdf#page=1) a maximal subline \(N_0\subset B_1\) on \(C_0\) has degree at least \((8a-(4a+1))/2\), hence at least \(2a\). Strict inequality already suffices. In equality consider
+\[
+             0\to\mathcal O\to B_1 N_0^{-1}\to K N_0^{-2}\to0 .
+\]
+The quotient line has degree \(4a\ge3a+1\). The [Prym character theorem](../../jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md) gives a finite étale cover with an ordinary character supplying a section of that quotient after twisting. By [lifting this section](../../jacobians/lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md), the middle term acquires a strictly positive line on a further connected finite étale level \(C\). Twisting back gives the strict inequality there.
+
+Let \(b=g_C-1\). A fourth root \(M\) exists since \(b\) is even. Any subline of \(B_1\) has degree at most \(2b/3\) by adjunction into \(F_*K\). Consequently \(B_1M^{-1}\) now has a filtration by **two positive lines**, for any choice of \(M\). Apply the [uniform positive line theorem](../../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) twice. This kills pullback on first cohomology and gives global generation by lifting the quotient generators. A general section of the generated plane has no zero on the curve. It gives a saturated \(M\to B_1\), hence an exact fourth power \(s^4\) with \(s\) having simple zeros by the [local criterion](one_branch_maps_of_break_four_or_two_from_exact_powers.md#fourth-powers-in-characteristic-three).
+
+Use the [primitive construction and local calculation](one_branch_maps_of_break_four_or_two_from_exact_powers.md#a-primitive-with-exactly-the-prescribed-poles) to obtain \(f\). They work over the stated field by the positive line theorem. For interpolation choose a parameter \(z\) there as in the calculation, so \(f\) starts with
+\[
+           A z^{-3}+ B+C z^3+z^5+D_2 z^6+\cdots .
+\]
+A prescribed cyclic extension over the completed line has equation \(u^3-u=a_4 f^4+a_2 f^2+a_1 f\) with \(a_4\ne0\), by Artin–Schreier reduction. Choose \(A\ne0\) with \(A^5=-a_4^{-2}\). Take \(C=-a_2/(a_4 A)\), \(B=0\), \(D_2=-a_1/(a_4 A^2)\). The three reduced coefficients then vanish. To impose these four coefficients add the cube of a section of \(\mathcal O(D)\), prescribing length four at each selected pole. When total length is below \(\deg D\), the uniform line theorem lifts these data on every sheet. The remaining freedom is the pullback of \(\mathcal O(D-4\sum P)\) and its sections on higher levels. This positive line becomes generated, so choose a general correction to avoid cancellation at all other poles.

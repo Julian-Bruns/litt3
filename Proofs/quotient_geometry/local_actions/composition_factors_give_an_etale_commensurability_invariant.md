@@ -1,0 +1,13 @@
+# Proof by a common Galois refinement of one tower at a time
+
+[Statement](../../../Theorems/quotient_geometry/local_actions/composition_factors_give_an_etale_commensurability_invariant.md). In computing \(c(f)\) one may replace the monodromy group by the group of any connected finite étale Galois cover of \(X\) dominating \(Z\), and the point stabilizer by the group over \(Z\). The common normal kernel removed in passing to the permutation action cancels by Jordan–Hölder. In a tower of maps choose one Galois closure over the bottom curve. Its maps to every intermediate level are Galois, so the differences telescope.
+
+Refinement of the source adds the same vector to both legs. Every source is such a refinement of its joint normalization, since the maps to the endpoints are étale. For two successive spans take one connected component of their fibre product. Computing \(c\) of its single map to the middle endpoint in the two ways gives precisely additivity of \(\delta\). This does not require the two endpoints to have any simultaneous Galois refinement.
+
+The diagonal and reversal give zero and negatives. Composing with any one connecting span and its reverse transports the self-span subgroup in both directions. The same operations yield the coset assertion.
+
+For the group description, realize \(k(X)\) inside its maximal étale field \(M\), and for \(g\in G=\operatorname{Aut}_k(M)\) use the span associated to \(k(X),g(k(X))\) in that order. For \(g,h\) the finite join of \(k(X),g(k(X)),gh(k(X))\) computes the sum by telescoping. The second difference is unchanged by \(g\). This proves the homomorphism property. Every actual self-span gives such a \(g\), by extending the isomorphism of its two embedded copies of \(k(X)\) to their maximal étale fields, both identified through the common source. The kernel contains the open deck group. A compact subgroup has finite image in the discrete torsion-free target.
+
+For a nonconstant common subfield \(F\) of the two embedded fields, the pointwise stabilizer of \(F\) in \(G\) is compact open. It contains each endpoint deck group with finite index, since there are only finitely many embeddings of an endpoint over \(F\). Taking the core of the common source deck group there gives a finite quotient with endpoint groups \(H_X,H_Y\) and a common subgroup for the source. Hence \(\delta=j(H_Y)-j(H_X)\). If the two maps out of a single endpoint agree on the same nonconstant function then the element \(g\) above fixes its embedded value and belongs to such a compact group. The weaker condition of a nonconstant intersection alone need not put the chosen \(g\) in that group.
+
+Finally \(|H|/|H_z|=\deg f\), and for a hyperbolic self-span the degrees agree by Hurwitz.
