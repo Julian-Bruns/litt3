@@ -22,10 +22,10 @@ for binary quadratics \(P\), raising the coefficients to the fifth power. Thus t
 
 ## Construction on a tower
 
-If the [residual infimum for exact squares](the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) is strictly below one, then for **every** chosen \(\theta\) the equivalent conditions hold on some connected finite étale level, with a new \(\omega\) allowed there. In particular this works on **every \(R_{5^n}\) with \(n\ge2\)**, including \(R_{125}\). Both pencils then have degree \(g-1\) on the resulting level, the first has only triple ramification, and
+If the [residual infimum for exact squares](the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) is strictly below one, then for **every** chosen \(\theta\) the equivalent conditions hold on some connected finite étale level, with a new \(\omega\) allowed there. Both pencils then have degree \(g-1\) on the resulting level, the first has only triple ramification, and
 \[
                     [b/a=(-r/v)^5]=3\operatorname{div}\omega .
 \]
-This construction achieves splitting and generation. It leaves equality of the two systems open.
+When \(\delta_X<1/6\), including on higher Roquette towers, [one can also impose a common pole fibre and get one additive solution](theta_pencils_with_a_common_pole_fibre_and_one_bolza_solution.md). Equality of the systems remains open.
 
 [Proof](../../Proofs/cartier_and_spin/split_symplectic_quotients_and_theta_pencils_in_characteristic_five.md)
