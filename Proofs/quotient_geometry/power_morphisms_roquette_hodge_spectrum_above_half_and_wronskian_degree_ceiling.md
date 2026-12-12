@@ -34,7 +34,7 @@ For \(p=5\), \(R_5=B\) satisfies \(\mathcal H_{T'}^\star(B)=\mathbf Q\cap(0,1]\)
 
 ## 3. Exact Wronskian matrix collapse and unconditional degree ceiling for \(R_{5^n}\to B\)
 
-Let \(p=5\), \(n\ge2\), and set \(q:=5^n\), \(q_1:=5^{n-1}\). On \(R_q:y^2=x^q-x\), \(H^0(R_q,\omega)\) has basis \(\{x^j dx/y:0\le j\le(q-3)/2\}\). Since \((x^q-x)^2=x^{2q}-2x^{q+1}+x^2\) has exponents congruent to \(0,1,2\pmod5\), the Cartier operator \(C(x^j dx/y)=C(x^j(x^q-x)^2 dx/y^5)\) vanishes on \(x^j dx/y\) if and only if \(j\equiv0\text{ or }1\pmod5\). Thus every \(\alpha\in E(R_q)=\ker(C|_{H^0(R_q,\omega)})\) has the unique form
+Let \(p=5\), \(n\ge2\), and set \(q:=5^n\), \(q_1:=5^{n-1}\). The [interpolation formula](../../Theorems/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) with \(\phi=x^{q_1}\) writes each regular exact form on \(R_q\) uniquely as
 \[
  \alpha\;=\;\bigl(a_0(x)^5+x\,a_1(x)^5\bigr)\frac{dx}{y},\qquad\deg a_0,\deg a_1\;\le\;\left\lfloor\frac{q-3}{10}\right\rfloor\;=\;\frac{q_1-1}{2}.
 \]
@@ -61,8 +61,4 @@ Dividing the second identity by the first cancels \(D\), expressing the \(u\)-co
 \[
  u\;=\;\frac{\beta}{\alpha}\;=\;\frac{B(x)}{A(x)}\;=\;\frac{b_0(x)+x^{q_1}b_1(x)}{a_0(x)+x^{q_1}a_1(x)}\in k(x).
 \]
-Since \(u\in k(x)\) and \(f^*(du/v)=\alpha\ne0\) forces \(v=f^*(v)\notin k(x)\), the degree of \(f\) equals \(\deg(u)\). Both numerator and denominator of \(u\) have degree at most \(q_1+\frac{q_1-1}{2}=\frac{3q_1-1}{2}\), so
-\[
- \deg(f)\;=\;\deg(u)\;\le\;\frac{3\cdot5^{n-1}-1}{2}\;<\;\frac{5^n-3}{2}\;=\;g(R_{5^n})-1
-\]
-for every \(n\ge2\) (since \(5^n-3-(3\cdot5^{n-1}-1)=2\cdot5^{n-1}-2>0\)).
+The abscissas on both endpoints have degree two, so the degree of this rational function is \(\deg f\). The numerator and denominator have degree at most \(q_1+(q_1-1)/2\).

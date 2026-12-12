@@ -32,19 +32,14 @@ Let \(p\ge5\) be an odd prime and let \(k=\overline{\mathbf F}_p\). For every in
    \]
    improving the previous trace lower bound \(25/61\) strictly past \(1/2\).
 
-3. **Exact Wronskian matrix collapse and unconditional degree ceiling for all separable maps \(R_{5^n}\to B\).** Over \(\overline{\mathbf F}_5\), let \(n\ge2\) and let \(f:R_{5^n}\to B\) be **any** separable morphism (not assumed hyperelliptic-equivariant). Then:
-   - the exact-differential kernel \(E(R_{5^n})=\ker(C:H^0(R_{5^n},\omega)\to H^0(R_{5^n},\omega))\) consists precisely of all differentials \((a_0(x)^5+x\,a_1(x)^5)\,dx/y\) with \(\deg a_0,\deg a_1\le\frac{5^{n-1}-1}{2}\);
+3. **Polynomial form of the Bolza Wronskian equation.** Let \(f:R_{5^n}\to B\) be separating, with \(n\ge2\). Use the [Cartier kernel formula](../cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) to write the two canonical pullbacks with numerators \(a_0^5+x a_1^5,\ b_0^5+x b_1^5\) over \(dx/y\).
    - the Bolza Wronskian identity \(W(\alpha,\beta)^2=\alpha\beta^5-\alpha^5\beta\) for \(\alpha=f^*(du/v)\), \(\beta=f^*(u\,du/v)\) collapses equivalently to the \(2\times2\) polynomial system
      \[
       a_0^5+x\,a_1^5\;=\;D\cdot\bigl(a_0+x^{5^{n-1}}a_1\bigr),\qquad
       b_0^5+x\,b_1^5\;=\;D\cdot\bigl(b_0+x^{5^{n-1}}b_1\bigr),\qquad
       D:=a_0b_1-a_1b_0\ne0;
      \]
-   - consequently, the \(u\)-coordinate of \(f\) is \(u(x)=\frac{b_0(x)+x^{5^{n-1}}b_1(x)}{a_0(x)+x^{5^{n-1}}a_1(x)}\), which obeys the **unconditional degree ceiling**
-     \[
-      \deg(f)\;\le\;\frac{3\cdot5^{n-1}-1}{2}\;<\;\frac{5^n-3}{2}\;=\;g(R_{5^n})-1.
-     \]
-   In particular, no finite étale morphism \(R_{5^n}\to B\) exists for any \(n\ge2\); every separable morphism \(R_{25}\to B\) has \(\deg(f)\le7\) (ratio \(\le7/11\)); every separable morphism \(R_{125}\to B\) has \(\deg(f)\le37\) (ratio \(\le37/61\)); and asymptotically \(\deg(f)/(g(R_{5^n})-1)\le3/5\).
+   - the abscissa is \(u(x)=(b_0+x^{5^{n-1}}b_1)/(a_0+x^{5^{n-1}}a_1)\). This also gives the [general degree bound for shared Cartier spaces](degree_gap_from_shared_cartier_spaces_on_roquette_covers.md) here by inspection of the degrees.
 
 ## Scope
 

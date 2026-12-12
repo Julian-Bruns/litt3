@@ -17,3 +17,9 @@ For the [positive control](../../Theorems/quotient_geometry/etale_bolza_maps_on_
 C(-2z\,dx)=4Gz\,dx/F=4\,dx/z .
 \]
 On \(z^2=1+G^4\), the residue-four coefficient in \((1+G^4)^2\) is \(2\). Indeed \(G^8=G^5G^3\) has no residue-four term. Thus \(C(dx/z)=2\,dx/z\), verifying the asserted Cartier type.
+
+## A maximal system with short zero orders
+
+Over the Frobenius twist, the bundle of locally exact forms has local basis \(dt,t\,dt,\ldots,t^{p-2}dt\) in a parameter. Its pairing is perfect by the same calculation as over the field. Longer terms of an exact form have order at least \(p\). Thus the order condition says precisely that the \(m\) sections remain independent in each fibre. They generate a trivial Lagrangian subbundle, so a perpendicular regular section belongs to it and has constant coefficients. All the hypotheses persist on an étale level.
+
+On a hyperelliptic source, pull back the full canonical series of the superspecial target. It consists of exact forms by the vanishing of Cartier, is isotropic on the source, generates the canonical line and has zero orders at most \(2m-2\). It must exhaust the kernel. In the [interpolation formula](../../Theorems/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md), dimension \(m\) gives \(r=0\) and generation forces \(A=D=\varnothing\). Then \(g=ms\) and \(2g+2=ps+1\), giving \(s=1,\ g=m\). The branch set consists of the fixed points of a projectivity composed with Frobenius. After moving three of them to \(0,1,\infty\), the map is Frobenius and the double is \(R_p\). Hurwitz forces degree one.

@@ -2,25 +2,9 @@
 
 Let \(S \subset \mathbf P^1(\mathbf F_{125})\) have size \(|S| = 2g + 2\) (\(g \ge 1\)). Moving one point of \(S\) to \(\infty\) by \(\mathrm{PGL}_2(\mathbf F_{125})\), write \(Y : v^2 = G(x)\) with monic squarefree \(G \mid F(x) := x^{125} - x\) of degree \(2g + 1\), \(Y' : z^2 = H(x) := F(x)/G(x)\) of genus \(g(Y') = 61 - g\), and \(V = R_{125} \times_{\mathbf P^1} Y\) with deck involution \(\sigma_Y : (x, v, y, z) \mapsto (x, v, -y, -z)\).
 
-## 1. Exact Cartier kernel of \(Y'\) for all \(1 \le g \le 12\)
+## 1. Input for the complementary factor
 
-Regular differentials on \(Y'\) have the form \(Q(x) \frac{dx}{z}\) with \(\deg Q \le g(Y') - 1 = 60 - g\), and lie in \(\ker(\mathcal C_5(Y'))\) precisely when \(\mathcal C_5(Q H^2 \, dx) = 0\). Using the polynomial identity
-\[
-Q(x) H(x)^2 = \frac{Q(x) G(x)^3 F(x)^2}{G(x)^5} = \frac{U(x) \bigl(x^{250} - 2 x^{126} + x^2\bigr)}{G(x)^5}, \qquad U(x) := Q(x) G(x)^3,
-\]
-and pulling the fifth power \(G(x)^5\) out of \(\mathcal C_5\), we see that \(\mathcal C_5(Q H^2 \, dx) = 0\) if and only if
-\[
-x^{50} \mathcal C_5(U \, dx) - 2 x^{25} \mathcal C_5(x U \, dx) + \mathcal C_5(x^2 U \, dx) = 0.
-\]
-Now \(\deg U = \deg Q + 3(2g + 1) \le (60 - g) + (6g + 3) = 63 + 5g\), so for \(k \in \{0, 1, 2\}\)
-\[
-\deg \mathcal C_5(x^k U \, dx) \le \left\lfloor \frac{k + 63 + 5g - 4}{5} \right\rfloor \le 12 + g.
-\]
-For every \(g \le 12\), we have \(12 + g \le 24 < 25\), so the three summands live in disjoint degree intervals \([50, \infty)\), \([25, 49]\), and \([0, 24]\). Hence all three vanish separately: \(\mathcal C_5(x^k U \, dx) = 0\) for \(k = 0, 1, 2\). Equivalently, \(U(x)\) has no terms of degree \(\equiv 2, 3, 4 \pmod 5\), so
-\[
-Q(x) G(x)^3 = A_0(x^5) + x A_1(x^5).
-\]
-Differentiating with respect to \(x\) gives \((Q' G + 3 Q G') G^2 = A_1(x^5)\), so \(G(x)^2 \mid A_1(x^5)\). Because \(G\) is squarefree and \(A_1(x^5)\) is a fifth power, \(G(x)^5 \mid A_1(x^5)\). Substituting back gives \(G(x)^3 \mid A_0(x^5)\) and hence \(G(x)^5 \mid A_0(x^5)\). Dividing by \(G(x)^3\) yields \(Q(x) = G(x)^2 (B_0(x^5) + x B_1(x^5))\) with \(5 \deg B_0 \le 58 - 5g\) and \(5 \deg B_1 + 1 \le 58 - 5g\), i.e. \(Q(x) \frac{dx}{z} = v^5 (B_0(x^5) + x B_1(x^5)) \frac{dx}{y}\). Conversely, every such differential is exact on \(Y'\). Counting dimensions gives \(a(Y') = 2(12 - g) = 24 - 2g\) for \(1 \le g \le 11\), and \(a(Y') = 0\) for \(g = 12\) (since \(58 - 60 < 0\)), proving that every \(26\)-point complementary curve \(Y'\) is ordinary.
+For \(g\le12\), the [branch interpolation formula](../../../Theorems/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) with \(\phi=x^{25}\) applies to \(Y'\) with \(r=11-g\). On the biquadratic product this writes the complementary terms as \(v^5(B_0(x^5)+xB_1(x^5))\,dx/y\), with both polynomial degrees bounded by \(11-g\).
 
 ## 2. Collapse of both Cartier-pairing systems to \(M_{34}\) and the Hankel-apolarity rank-\(3\) theorem
 

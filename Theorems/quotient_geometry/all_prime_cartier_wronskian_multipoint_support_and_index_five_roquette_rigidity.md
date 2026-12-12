@@ -1,19 +1,8 @@
-# All-prime Cartier–Wronskian obstruction for \(w^2 = P(z)^p - z\), multi-point Roquette phase-sum exclusions, and index-five ordinate rigidity
+# Matched Roquette fibres, phase sums and index-five ordinate towers
 
-Let \(p \ge 5\) be a prime, \(k = \overline{\mathbf F}_p\), \(q = p^a \ge p^2\) (\(a \ge 2\)), and \(R_q : y^2 = x^q - x\).
+Work over an algebraically closed field of characteristic \(p\ge5\), with \(q=p^a\ge p^2\) and \(R_q:y^2=x^q-x\). Take finite étale maps \(Y\xleftarrow{f}W\xrightarrow{r}R_q\) from a smooth projective connected curve. Write \(d'=[k(Y)(r^*y):k(Y)]\) and use the [local phases and translation layer](phase_injectivity_bounds_arbitrary_degree_roquette_refinements_and_symmetric_pde.md).
 
-## Statement
-
-1. **Exact Cartier kernel, linear-jet rigidity, and universal nonexistence of direct étale maps from \(w^2 = P(z)^p - z\) to superspecial hyperelliptic curves of genus \((p - 1)/2\).**
-   - Let \(m \ge 3\) be any odd integer and let \(Y : w^2 = P(z)^p - z\) be any smooth hyperelliptic curve over \(k\) with \(\deg P(z) = m\) (so \(g(Y) = (pm - 1)/2\)). Then the Cartier kernel on \(H^0(Y, \Omega^1_Y)\) is independent of \(P(z)\) and equals
-     \[
-       \ker(\mathcal C_p) \;=\; \left\{ Q(z)\,\frac{dz}{w} \;:\; Q(z) \in \bigoplus_{r=0}^{(p-3)/2} z^r k[z^p], \;\; \deg Q \le \frac{pm - 3}{2} \right\},
-       \qquad
-       a(Y) \;=\; \frac{(p - 1)(m + 1)}{4}.
-     \]
-   - **Linear-jet rigidity lemma:** Let \(V = \bigoplus_{r=0}^{(p-3)/2} z^r k[z^p] \subset k[z]\). If polynomials \(A, C \in k[z]\) with \(A' C - A C' \ne 0\) satisfy \(A(z)^j C(z)^{(p-3)/2 - j} \in V\) for all \(0 \le j \le (p - 3)/2\), then \(A(z), C(z) \in k[z^p] + z k[z^p]\), and hence the Wronskian \(A' C - A C' = H(z)^p\) is a \(p\)-th power in \(k[z]\).
-   - **Universal étale exclusion:** For every prime \(p \ge 5\), every odd integer \(m \ge 3\), and every superspecial hyperelliptic curve \(X\) of genus \((p - 1)/2\) over \(k\) (in particular \(X = R_p : y^2 = x^p - x\)), there is **no** connected finite étale morphism \(\pi : Y \to X\): any such map forces \(\deg(H) = \frac{2(m - 1)}{p - 3} > 0\), producing a root \(z_0\) of order at least \(p\) for the induced map \(\mathbf P^1_z \to \mathbf P^1_x\) and hence ramification index at least \((p + 1)/2 \ge 3\) on \(\pi\).
-   - **All-prime elimination of prime-to-\(p\) Roquette ordinates:** Whenever \((p - 3) \mid (q - 3)\), let \(\pi : Y \to X\) be **any** connected finite étale cover of degree \((q - 3)/(p - 3)\) of a superspecial hyperelliptic curve \(X\) of genus \((p - 1)/2\) (in particular \(X = R_p\)), and let \(P \in Y(k)\) be any subcanonical point (\(\omega_Y \cong \mathcal O_Y((q - 3)P)\)). Then every matched-fibre span \(Y \xleftarrow{f} W \xrightarrow{r} R_q\) (\(f^{-1}(P) = r^{-1}(\infty)\)) of arbitrary degree and monodromy whose ordinate degree \(d' = [k(Y)(r^* y) : k(Y)]\) satisfies \(p \nmid d'\) is unconditionally replaced by an actual smooth projective connected pure \(\mathbf F_q\)-translation cover \(\widetilde W^\circ \to Y\) of degree \(p^{s'} \mid q\) with \(d' = 1\).
+1. **One subcanonical point.** Suppose \(Y\) has a finite étale map to a superspecial curve of genus \((p-1)/2\) and \(f^{-1}(P)=r^{-1}(\infty)\) with \(K_Y\sim(q-3)P\). If \(p\nmid d'\), the span can be replaced by a connected pure translation cover of \(Y\) of degree dividing \(q\), still finite étale over both curves with the same fibre match and with ordinate in \(k(Y)\). For \(q=125\) the alternative requires \(5\mid d'\) with \(10\le d'\le120\).
 
 2. **Four-phase non-cancellation, multi-point phase-sum support bounds for \(p \mid d'\), and multi-point prime-to-\(p\) additive replacement.**
    - **Small-phase non-cancellation:** For every prime \(p \ge 5\) and \(q = p^a \ge p\), no two and no four elements of \(\mu_{q-2}(k)\) sum to zero in \(k\). Three elements of \(\mu_{q-2}(k)\) sum to zero if and only if \(3 \mid (q - 2)\) and they form a scalar multiple \(\lambda\{1, \omega, \omega^2\}\) of the cube roots of unity.
@@ -27,9 +16,5 @@ Let \(p \ge 5\) be a prime, \(k = \overline{\mathbf F}_p\), \(q = p^a \ge p^2\) 
    - If \(s = 0\) (\(r^* x \in k(Y')\)) and \(Y' \to Y\) factors through a degree-\(5\) top step \(Y' \xrightarrow{\deg 5} Y_0 \xrightarrow{\deg k} Y\) with \(k \in \{1, 2\}\) (for any \(q = 5^a \ge 25\)) or \(k = 3\) (for \(q = 125\)), **no such span exists** (in particular ruling out all \(s = 0\) covers with \(d' \in \{10, 15\}\) admitting an index-\(5\) subcover).
    - For arbitrary \(s \in \{0, 1, \dots, a\}\), if \(Y' \xrightarrow{\deg 5} Y_0 \xrightarrow{\deg 2} Y\) (\(d' = 10\)) and \(\mathcal L_\tau \in J_Y[2] \setminus \{0\}\) defines \(Y_0/Y\), then \(h^0(Y, \mathcal L_\tau((q/5)P)) \ge 1\) (yielding \(h_0^2 \in k(Y)\) with exact pole divisor \((2q/5)P\) and even zero divisor, hence \(\operatorname{gon}(Y) \le 2q/5\)); and if \(s = 1\), also \(h^0(Y, \mathcal L_\tau(10P)) \ge 1\) with \(\operatorname{gon}(Y) \le 20\).
    - For arbitrary \(s \in \{0, 1, \dots, a\}\) and odd \(a \ge 3\) (so \(3 \mid (q - 2)\), in particular \(q = 125\)), if \(Y' \xrightarrow{\deg 5} Y_0 \xrightarrow{C_3} Y\) (\(d' = 15\)) with \(Y_0/Y\) cyclic cubic, then both nontrivial \(C_3\)-eigencomponents of \(\operatorname{Tr}_{Y'/Y_0}(r^* y)\) are nonzero (so \(h^0(Y, \mathcal L_\psi((q/5)P)) \ge 1\) for **both** nontrivial characters \(\psi\) of \(C_3\)).
-
-## Scope
-
-Purely conceptual over \(k = \overline{\mathbf F}_p\) for every prime \(p \ge 5\) and every \(q = p^a \ge p^2\) (with Part 3 specialized to \(p = 5\)), with zero assumptions on \(Y\), \(\deg(f)\), or monodromy \(G\) beyond the stated matched-fibre and subcanonical hypotheses. Exact Cartier kernel and small-phase identities were additionally spot-checked in Sage across \(p \in \{5, 7, 11\}\) and odd \(m \in \{3, 5, 7\}\).
 
 [Proof](../../Proofs/quotient_geometry/all_prime_cartier_wronskian_multipoint_support_and_index_five_roquette_rigidity.md)

@@ -19,6 +19,8 @@ The alternatives need not be disjoint. This is a union of classes, with no asser
 
 More precisely, if a particular pair has eight branch values, the normalization \(C\) of the joint image is either elliptic with both pencils of degree two, or the genus-two first equation in the second entry with both pencils of degree three. The latter joint image is unique up to projectivities compatible with the coincidence equation.
 
+On a given level of genus \(g\) the elliptic case requires \(2\mid g-1\), and the genus-two case requires \(3\mid g-1\). In particular on an étale level of degree \(n\) over \(R_{125}\), eight values require \(2\mid n\) or \(3\mid n\). On \(R_{125}\) itself there must be **at least nine** values if there is any pair.
+
 ## A second step
 
 For such an eight-value pair, \(y\) has a successor \(z\) satisfying the same rule **if and only if** \(C\) is elliptic with \(j(C)=1\). In that case \(z\) is projectively equivalent to \(x\), giving a cycle of period two on pencils. This occurs on an actual atlas of the once-double-marked \(j=1\) curve. It is not a period-one test for Bolza.

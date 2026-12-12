@@ -33,7 +33,7 @@ Regularity is precisely the second row. Conversely these two conditions give \(J
 
 ## The plane on a Roquette level
 
-Write \(\xi=dx/y\), so \(K=\mathcal O(5r+1)\) with affine frame \(\xi\). The two given generators are exact and isotropic, either by [hyperelliptic pairing](../../Theorems/cartier_and_spin/pairing_of_regular_exact_differentials.md) or by writing \(dx=-2y\,dy\) and \(x=x^q-y^2\). They give a saturated plane since their adapted orders are \(0,1\) at nonbranch points and \(0,2\) at finite branch points. At infinity divide both by \(x^{5r}\) and the orders are \(2,0\). This gives the stated splitting. On the base, the [description of all regular exact forms](../../Theorems/quotient_geometry/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md) puts every input in this plane.
+Write \(\xi=dx/y\), so \(K=\mathcal O(5r+1)\) with affine frame \(\xi\). The two given generators are exact and isotropic, either by [hyperelliptic pairing](../../Theorems/cartier_and_spin/pairing_of_regular_exact_differentials.md) or by writing \(dx=-2y\,dy\) and \(x=x^q-y^2\). They give a saturated plane since their adapted orders are \(0,1\) at nonbranch points and \(0,2\) at finite branch points. At infinity divide both by \(x^{5r}\) and the orders are \(2,0\). This gives the stated splitting. On the base, the [branch interpolation formula](../../Theorems/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) puts every input in this plane.
 
 In affine frames \(w=y\xi^3\), and \(M=(A+x^s B)\xi\) with the determinant frame suppressed. Indeed \(w=(dx)^3/y^2\), and the coefficient of \(M^5\) in this parameter is
 \[

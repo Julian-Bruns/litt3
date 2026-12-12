@@ -12,6 +12,8 @@ Use the [sheet estimate and passage to the joint curve](../../Theorems/quotient_
 
 A three consists of a ramified branch and an unramified one. These pairs give exactly the full genus drop \((D-1)^2-g_C\) from a bidegree \((D,D)\) curve. They are ordinary nodes, with no other singularities.
 
+In the surviving degrees two and three there are respectively four and two unramified coincidences. The map from the level to \(C\) has degree \((2g-2)/D\) and a full fibre of index two, giving both divisibilities. For \(R_{125}\) one has \(g-1=61\). Six values on this curve would give a pencil with six full double fibres over \(\mathbf P^1(\mathbf F_5)\) up to projectivity. By [split branch descent](../../Theorems/quotient_geometry/split_branch_contacts_descend_hyperelliptic_pencils_and_force_rational_eighth_division.md) it would lift to a direct étale map to Bolza, excluded by [Cartier zero orders](../../Theorems/quotient_geometry/cartier_zero_orders_recognize_roquette_branch_points.md).
+
 ## Degree two
 
 Choose a ramification point of \(x\) as elliptic origin, so the four ramification points are \(C[2]\). Both degree-two involutions have the form \(P\mapsto A-P\). Thus translation by \(T\in C[2]\) induces projectivities \(g_T,h_T\) on the \(x,y\) lines. The identity \(g_T=h_T^{(5)}\) follows on the four \(x\)-branch values, since the four ramification points satisfy \(x=y^5\). The unramified coincidences are therefore one coset of \(C[2]\). Following the map from the given level to \(C\) by doubling and translation gives a map to \(C\) with index two over the origin and no other ramification. The [one-marked elliptic criterion](../../Theorems/quotient_geometry/one_marked_elliptic_atlases_and_bolza.md) applies.

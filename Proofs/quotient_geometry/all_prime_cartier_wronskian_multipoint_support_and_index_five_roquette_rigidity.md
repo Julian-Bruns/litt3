@@ -1,75 +1,12 @@
-# Proof of the all-prime Cartier–Wronskian obstruction, multi-point phase-sum exclusions, and index-five ordinate rigidity
+# Phase sums and index-five ordinate towers
 
-[Statement](../../Theorems/quotient_geometry/all_prime_cartier_wronskian_multipoint_support_and_index_five_roquette_rigidity.md).
+[Statement](../../Theorems/quotient_geometry/all_prime_cartier_wronskian_multipoint_support_and_index_five_roquette_rigidity.md)
 
-## 1. Exact Cartier kernel, linear-jet rigidity, and universal étale exclusion
+## 1. One subcanonical point
 
-Let \(p \ge 5\) be prime, \(M = (p - 3)/2 \ge 1\), \(m \ge 3\) odd, \(f(z) = P(z)^p - z\) with \(\deg P = m\), and \(Y : w^2 = f(z)\) smooth of genus \(g(Y) = (pm - 1)/2\).
+For \(p\nmid d'\), [prime-to-\(p\) ordinate rigidity](../../Theorems/quotient_geometry/subcanonical_line_bundle_obstruction_hyperelliptic_cartier_ceiling_and_prime_to_p_ordinate_rigidity.md) gives either the exceptional double \(w^2=P(z)^p-z\) with \(\deg P=q/p\), or [additive replacement](../../Theorems/quotient_geometry/additive_replacement_of_prime_to_p_roquette_ordinates_and_unbounded_bolza_weierstrass_exclusion.md). The exceptional double has full comparison set for \(\phi=P\) in the [branch interpolation formula](../../Theorems/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md). Since \(q/p>1\), it cannot map étale to the stated superspecial target by the [maximal system argument](../../Theorems/cartier_and_spin/pairing_of_regular_exact_differentials.md#a-maximal-system-with-short-zero-orders).
 
-**Step 1 (Exact Cartier kernel and \(a\)-number).**
-Every holomorphic differential on \(Y\) has the form \(\omega = Q(z)\,\frac{dz}{w}\) with \(\deg Q \le g(Y) - 1 = (pm - 3)/2\). Decompose \(Q(z) = \sum_{r=0}^{p-1} z^r Q_r(z^p)\). Using the hyperelliptic Cartier formula and the binomial expansion of \(f(z)^{(p-1)/2} = (P(z)^p - z)^{(p-1)/2}\),
-\[
-  \mathcal C_p\!\left(Q(z)\,\frac{dz}{w}\right)
-  \;=\; \frac{1}{w}\,\mathcal C_p\!\left(Q(z)(P(z)^p - z)^{(p-1)/2}\,dz\right)
-  \;=\; \frac{1}{w}\sum_{j=0}^{(p-1)/2} \binom{(p-1)/2}{j}(-1)^j P(z)^{(p-1)/2 - j}\,\mathcal C_p\!\left(z^j Q(z)\,dz\right).
-\]
-Since \(\mathcal C_p(z^{j + r} Q_r(z^p)\,dz)\) vanishes unless \(j + r \equiv p - 1 \pmod p\), setting \(k = (p - 1)/2 - j \in \{0, 1, \dots, (p - 1)/2\}\) picks out the unique residue \(r = (p - 1)/2 + k \in \{(p - 1)/2, \dots, p - 1\}\) and gives
-\[
-  w\,\mathcal C_p\!\left(Q(z)\,\frac{dz}{w}\right)
-  \;=\; \sum_{k=0}^{(p-1)/2} \binom{(p-1)/2}{k}(-1)^{(p-1)/2 - k}\, P(z)^k\, Q_{(p-1)/2 + k}(z).
-\]
-For each \(r = (p - 1)/2 + k\), the degree bound \(r + p\deg Q_r \le (pm - 3)/2\) yields
-\[
-  \deg Q_r \;\le\; \left\lfloor \frac{pm - 3 - 2r}{2p} \right\rfloor \;=\; \left\lfloor \frac{p(m - 1) - 2(k + 1)}{2p} \right\rfloor \;=\; \frac{m - 3}{2},
-\]
-because \(m\) is odd and \(2 \le 2(k + 1) \le p + 1 < 2p\). Hence the \(k\)-th nonzero summand \(P(z)^k Q_{(p-1)/2 + k}(z)\) has degree in the interval
-\[
-  I_k \;=\; \left[k m,\; k m + \frac{m - 3}{2}\right], \qquad 0 \le k \le \frac{p - 1}{2}.
-\]
-Because \(k m + (m - 3)/2 < (k + 1)m\), the intervals \(I_0, \dots, I_{(p-1)/2}\) are pairwise disjoint. Thus \(\mathcal C_p(Q(z)\frac{dz}{w}) = 0\) if and only if \(Q_{(p-1)/2} = \dots = Q_{p-1} = 0\), i.e. \(Q(z) \in V = \bigoplus_{r=0}^{(p-3)/2} z^r k[z^p]\). For each \(0 \le r \le (p - 3)/2\),
-\[
-  \left\lfloor \frac{pm - 3 - 2r}{2p} \right\rfloor \;=\; \frac{m - 1}{2}
-\]
-(since \(0 \le 2r + 3 \le p\)), contributing \((m + 1)/2\) linearly independent differentials per residue \(r\), so \(a(Y) = \frac{p - 1}{2}\cdot\frac{m + 1}{2} = \frac{(p - 1)(m + 1)}{4}\).
-
-**Step 2 (Linear-jet rigidity lemma).**
-Suppose \(A, C \in k[z]\) have \(W = A' C - A C' \ne 0\) and \(A^j C^{M - j} \in V\) for all \(0 \le j \le M = (p - 3)/2\). Note that \(V = \ker\bigl((d/dz)^{(p-1)/2}\bigr)\) is invariant under every affine translation \(z \mapsto z - z_0\). Choose any \(z_0 \in k\) where \(C(z_0) \ne 0\) and \(W(z_0) \ne 0\), and put \(u = z - z_0\),
-\[
-  \tilde A \;=\; A - \frac{A(z_0)}{C(z_0)}\,C, \qquad \tilde C \;=\; \frac{1}{C(z_0)}\,C.
-\]
-Then \(\tilde A^j \tilde C^{M - j} \in V\) for all \(0 \le j \le M\), and in the Taylor expansion at \(u = 0\),
-\[
-  \tilde A \;\equiv\; a_1 u + a_2 u^2 + \dots + a_{p-1} u^{p-1} \pmod{u^p},
-  \qquad
-  \tilde C \;\equiv\; 1 + c_1 u + c_2 u^2 + \dots + c_{p-1} u^{p-1} \pmod{u^p},
-\]
-with \(a_1 = W(z_0)/C(z_0)^2 \ne 0\). Because \(\tilde A^j \tilde C^{M - j} \in V\), the coefficients of \(u^{M + 1}, u^{M + 2}, \dots, u^{p - 1}\) in \(\tilde A^j \tilde C^{M - j}\) all vanish for every \(0 \le j \le M\).
-
-Suppose for contradiction that not all \(a_2, \dots, a_{p-1}, c_2, \dots, c_{p-1}\) vanish, and let \(r \in \{2, \dots, p - 1\}\) be the least index with \((a_r, c_r) \ne (0, 0)\).
-- If \(r \ge M + 1\): since \((1 + c_1 u)^M\) has degree \(M < r\), the coefficient of \(u^r\) in \(\tilde C^M = (1 + c_1 u + c_r u^r + O(u^{r+1}))^M\) is \(M c_r = 0\), giving \(c_r = 0\) (as \(1 \le M < p\)). Then \(\tilde C = 1 + c_1 u + O(u^{r+1})\), and the coefficient of \(u^r\) in \(\tilde A \tilde C^{M - 1}\) is \(a_r = 0\), contradicting \((a_r, c_r) \ne (0, 0)\).
-- If \(2 \le r \le M\) (which occurs only for \(p \ge 7\)): then \(M + 1 \le M + r - 1 \le 2M = p - 3 < p\), and the coefficient of \(u^{M + r - 1}\) in \(\tilde A^M = (a_1 u + a_r u^r + O(u^{r+1}))^M\) is \(M a_1^{M - 1} a_r = 0\), giving \(a_r = 0\). Now take \(j = M + 1 - r \in \{1, \dots, M - 1\}\). Since \(\tilde A = a_1 u + O(u^{r+1})\) and \(a_1^j u^j (1 + c_1 u)^{M - j}\) has degree \(M < M + 1\), the coefficient of \(u^{M + 1}\) in \(\tilde A^j \tilde C^{M - j}\) is \((M - j) a_1^j c_r = (r - 1) a_1^j c_r = 0\). Because \(1 \le r - 1 < p\) and \(a_1 \ne 0\), this forces \(c_r = 0\), contradiction.
-
-Hence \(a_2 = \dots = a_{p-1} = c_2 = \dots = c_{p-1} = 0\), so \(A''(z_0) = C''(z_0) = 0\) at every generic \(z_0 \in k\). Consequently \(A'', C'' \equiv 0\), i.e. \(A, C \in k[z^p] + z k[z^p]\). Writing \(A = A_0(z^p) + z A_1(z^p)\) and \(C = C_0(z^p) + z C_1(z^p)\) gives \(A' C - A C' = A_1(z^p) C_0(z^p) - A_0(z^p) C_1(z^p) = H(z)^p\).
-
-**Step 3 (Nonexistence of direct étale maps \(\pi : Y \to X\)).**
-Let \(X\) be any superspecial hyperelliptic curve of genus \((p - 1)/2\) over \(k\). Moving two distinct Weierstrass points of \(X\) to \(\infty\) and \(0\) via \(\mathrm{PGL}_2(k)\), write \(X : y^2 = h(x)\) with \(\deg h = p\) and \(h(0) = 0\). Suppose \(\pi : Y \to X\) is a connected finite étale morphism. By Riemann–Hurwitz, \(d_\pi = \deg(\pi) = (pm - 3)/(p - 3)\).
-
-Write \(\pi^*(x^j \frac{dx}{y}) = Q_j(z) \frac{dz}{w}\) for \(0 \le j \le M = (p - 3)/2\). Since \(g(X) \ge 2\), both \(dx/y\) and \(x\,dx/y\) are holomorphic, so \(\pi^*(x) = Q_1(z)/Q_0(z) = A(z)/C(z) \in k(z)\) with \(\gcd(A, C) = 1\). Thus \(Q_j(z) = U(z) A(z)^j C(z)^{M - j}\) for a polynomial \(U \in k[z]\). Because \(\pi\) is finite étale, \(\operatorname{div}_Y(\pi^*(dx/y)) = \pi^*(2M\cdot\infty_X)\) is supported only above \(x = \infty\), so \(Q_0 = U C^M\) has no affine roots outside those of \(C\); similarly \(\operatorname{div}_Y(\pi^*(x^M dx/y)) = \pi^*(2M\cdot(0,0))\) shows \(Q_M = U A^M\) has no affine roots outside those of \(A\). Since \(\gcd(A, C) = 1\), \(U(z) = \lambda \in k^\times\) is constant.
-
-Because \(X\) is superspecial, \(\mathcal C_p(x^j dx/y) = 0\), so \(\pi^*(x^j dx/y) \in \ker(\mathcal C_p)\) on \(Y\). By Steps 1 and 2, \(A, C \in k[z^p] + z k[z^p]\) and \(A' C - A C' = H(z)^p\). Comparing \(\pi^*(dx) = \frac{H(z)^p}{C(z)^2} dz\) with \(\pi^*(dx/y) = \lambda C(z)^M \frac{dz}{w}\) gives \(\pi^*(y) = \frac{H(z)^p}{\lambda C(z)^{(p+1)/2}} w\). Substituting into \(\pi^*(y)^2 = h(A/C)\) yields
-\[
-  C(z)\,\tilde h\bigl(A(z), C(z)\bigr) \;=\; \lambda^{-2} H(z)^{2p}\bigl(P(z)^p - z\bigr),
-\]
-where \(\tilde h(X, Z) = Z^p h(X/Z)\). The induced morphism \(\bar\pi : \mathbf P^1_z \to \mathbf P^1_x\), \(z \mapsto A(z)/C(z)\), has degree \(d_\pi\) because \(\pi\) commutes with the hyperelliptic involutions. Since \(\infty_Y\) is a Weierstrass point of \(Y\) and \(\pi\) is étale, \(\pi(\infty_Y)\) is a Weierstrass point of \(X\) and \(2 e_{\bar\pi}(\infty_Y) = e_\pi(\infty_Y)\cdot 2 = 2\), so \(e_{\bar\pi}(\infty_Y) = 1\). Hence among the \(p + 1\) distinct linear factors of \(Z \tilde h(X, Z)\), the factor vanishing at \(\bar\pi(\infty_Y)\) has degree \(d_\pi - 1\) in \(z\) and the other \(p\) have degree \(d_\pi\), giving \(\deg(C\tilde h(A, C)) = (p + 1)d_\pi - 1\). Comparing degrees gives
-\[
-  2p\deg(H) \;=\; (p + 1)\frac{pm - 3}{p - 3} - 1 - pm \;=\; \frac{4p(m - 1)}{p - 3}
-  \quad\Longrightarrow\quad
-  \deg(H) \;=\; \frac{2(m - 1)}{p - 3} \;>\; 0.
-\]
-Choose any root \(z_0 \in k\) of \(H(z)\). If \(C(z_0) \ne 0\), set \(F(z) = A(z) C(z_0) - A(z_0) C(z)\); if \(C(z_0) = 0\), set \(F(z) = C(z)\) (noting \(A(z_0) \ne 0\) forces \(C'(z_0) = 0\)). In either case \(F \in k[z^p] + z k[z^p]\) satisfies \(F(z_0) = F'(z_0) = 0\), so \(F(z) = O((z - z_0)^p)\). Hence \(e_{\bar\pi}(z_0) \ge p\), forcing \(e_\pi(Q) \ge \lceil e_{\bar\pi}(z_0)/2 \rceil \ge (p + 1)/2 \ge 3\) at any \(Q \in Y\) above \(z_0\), contradicting étaleness of \(\pi\).
-
-**Step 4 (All-prime prime-to-\(p\) ordinate elimination).**
-For any degree-\((q - 3)/(p - 3)\) finite étale cover \(\pi : Y \to X\) and any subcanonical point \(P \in Y(k)\), any matched-fibre span \(Y \xleftarrow{f} W \xrightarrow{r} R_q\) with \(p \nmid d'\) satisfies either Case A or Case B of [prime-to-\(p\) ordinate rigidity](subcanonical_line_bundle_obstruction_hyperelliptic_cartier_ceiling_and_prime_to_p_ordinate_rigidity.md). Case A forces \(Y : w^2 = P(z)^p - z\) with \(\deg P = q/p \ge p \ge 3\) odd, which is excluded by Step 3. Case B replaces \((W, r)\) by an actual pure \(\mathbf F_q\)-translation cover \(\widetilde W^\circ \to Y\) of degree dividing \(q\) with \(d' = 1\) by [additive replacement](additive_replacement_of_prime_to_p_roquette_ordinates_and_unbounded_bolza_weierstrass_exclusion.md).
+For \(5\mid d'\) at \(q=125\), [phase injectivity and the one-point trace](../../Theorems/quotient_geometry/phase_injectivity_bounds_arbitrary_degree_roquette_refinements_and_symmetric_pde.md) give \(d'\le123\) and zero sum of its distinct phases in \(\mu_{123}\). The five-phase exclusion there rules out \(d'=5\), independently of the translation layer.
 
 ## 2. Four-phase non-cancellation, multi-point support bounds, and multi-point replacement
 

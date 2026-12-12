@@ -1,0 +1,38 @@
+# The Cartier kernel from inverse Frobenius at hyperelliptic branch points
+
+Let \(p=2m+1\) be an odd prime. Over an algebraically closed field of characteristic \(p\) let \(H:y^2=f(t)\) be the double of the line branched at a set \(B\) of \(2g+2\) points. Write \(a(H)\) for the dimension of its regular Cartier kernel.
+
+Choose **any** rational function \(\phi\) of degree \(s\) on the line. Compare \(B\) with the \(ps+1\) distinct points of
+\[
+ S=\{t=\phi(t)^p\},\qquad A=S\setminus B,\quad D=B\setminus S,\qquad
+ r=g-ms-|D| .
+\]
+Use the same letters for squarefree binary forms cutting out finite sets. Choose coordinates avoiding infinity in \(B\cup S\), changing the \(\phi\)-coordinate by the \(p\)-th root of the same projectivity.
+
+## The full kernel when \(r\ge-1\)
+
+Equivalently, \(\phi(t)=t^{1/p}\) at **more than \(g+ms\)** branch points. The exact forms are precisely
+\[
+ A(t)^m D(t)^{m+1}
+       \left(\sum_{i=0}^{m-1} c_i(t)^p t^i\right)\frac{dt}{y},
+ \qquad \deg c_i\le r .
+\]
+In particular \(a(H)=m(r+1)\), including ordinarity at \(r=-1\). The formula for the numerator is homogeneous of degree \(g-1\) using binary forms of degree \(r\) for the \(c_i\) and the monomial basis of degree \(m-1\) for the last factor. It therefore applies with branch points at infinity as well.
+
+For \(q=p^j,\ s=q/p,\ \phi=t^s\), the comparison set is \(\mathbf P^1(\mathbf F_q)\). Removing any nonempty even subset of at most \(s+1\) points gives the indicated range, and every exact differential on the remaining double vanishes to order at least \(m\) over every removed point. This applies independently of whether the removed points define an ordinary double.
+
+## An exact test for any overlap
+
+Put \(V=k[T]_{\le p-2}\), viewed as binary forms, and \(L_z\subset V\) the \(m\)-plane with a zero of order at least \(m\) at \(z\). On the \(t\)-line take
+\[
+ \mathcal E_B=\ker\left(V\otimes\mathcal O(g)\longrightarrow
+        \bigoplus_{b\in B}(V/L_{b^{1/p}})\otimes\mathcal O(g)|_b\right).
+\]
+Its sections identify semilinearly with the regular Cartier kernel. The planes \(L_{\phi(t)}\) give an extension
+\[
+ 0\longrightarrow\mathcal O(r)^m\longrightarrow\mathcal E_B
+       \longrightarrow\mathcal O(-r-2)^m\longrightarrow0.
+\]
+Thus for \(r\le-2\) use the kernel of a **symmetric** connecting matrix of size \(m(-r-1)\) on polynomials of degree at most \(-r-2\). This describes the kernel even when no good rational approximation is available. The [pencil test on hyperelliptic levels](hyperelliptic_levels_and_the_two_pencil_test_in_characteristic_five.md) uses both the dimension and the forced zeros.
+
+[Proof](../../Proofs/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md)
