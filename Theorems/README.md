@@ -61,7 +61,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A secondary class of exact forms determines the cubic coefficient in characteristic two.](cartier_and_spin/a_secondary_class_of_exact_forms_and_the_cubic_coefficient_in_characteristic_two.md)
 - [A secondary class at zeros of order four vanishes under a local Galois hypothesis.](cartier_and_spin/a_secondary_class_at_zeros_of_order_four_and_a_local_vanishing_test.md)
 - [Three distinct points on \(y^2+y=x^5\) give a nonzero secondary class on a Kummer cover.](cartier_and_spin/three_distinct_points_on_the_curve_y_squared_plus_y_equals_x_to_the_fifth.md)
-- [Exact canonical triples with two shared Gauss coordinates in characteristic three.](cartier_and_spin/exact_canonical_triples_with_two_shared_gauss_coordinates_in_characteristic_three.md)
+- [Two Gauss steps and the local scalar for Hermitian covers.](cartier_and_spin/two_gauss_steps_and_the_local_scalar_for_hermitian_covers.md)
 - [One differential and an additive test for Hermitian étale covers.](cartier_and_spin/one_differential_and_an_additive_test_for_hermitian_etale_covers.md)
 - [A tame ramification formula for the parity of the a-number in characteristic two.](cartier_and_spin/parity_of_the_a_number_under_tame_maps_in_characteristic_two.md)
 - [Projective Frobenius descent, a criterion for index seven, and all levels on ordinary curves in characteristic two.](cartier_and_spin/projective_frobenius_descent_of_every_even_degree_rank_two_bundle_in_characteristic_two.md)
