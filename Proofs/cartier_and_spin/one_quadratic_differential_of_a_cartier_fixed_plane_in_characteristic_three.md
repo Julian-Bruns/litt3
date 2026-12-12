@@ -2,12 +2,6 @@
 
 [Statement](../../Theorems/cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md). In a local frame the twisted Cartier operator satisfies \(\mathcal C_2(a^3 b)=a\,\mathcal C(b)\) for rational forms. Thus changing \(w\) to \(w+h\) leaves \(J\) unchanged. The same holds for exchange and signs, which completes basis independence.
 
-Set \(t=w/h\). It is separating, since a cube \(t\) would give \(w=t^{1/3}h\) by Cartier fixedness, forcing \(\mathbf F_3\)-dependence. Write \(z=dt/h=W/h^3\). In the basis \(1,t,t^2\) over the cubes write \(z^2=a_0^3+t a_1^3+t^2a_2^3\). Then \(h=z^{-3}z^2 dt\) gives
-\[
-       a_{2-i}=\mathcal C(t^i h)/h\quad (0\le i\le2).
-\]
-Consequently \(a_2=1,\ a_1=t,\ a_0=J/h^2+1+t^2\). Cubing and substituting proves the Wronskian identity.
-
 ## Zeros and residues
 
 For any basis \(a,b\) one has
@@ -16,16 +10,19 @@ For any basis \(a,b\) one has
 \]
 At a zero of \(a\) of order \(m\), the form \(b^2/a\) has a pole of order \(m\). Cartier strictly reduces this order when \(m>1\), and takes the cube root of the residue for a simple pole. Hence the condition at that line means precisely that \(J\) vanishes on the entire divisor of \(a\). The four divisors are pairwise disjoint. Two already account for the degree of \(K^2\), proving both local assertions.
 
-## Counting ramification
+## Arbitrary genus-two targets and the gap
 
-Put \(b=g_X-1\). The ratio \(t\) has degree \(2b\), and the divisor of \(W\) is its different of degree \(6b\). Subtracting \(Q\) from \(J\) replaces the sextic in the identity by the sextic with roots \(\Sigma_Q\). For \(Q=0\) these roots form the invariant set \(\mathbf F_9\setminus\mathbf F_3\) under \(\operatorname{PGL}_2(\mathbf F_3)\).
+Apply the [Cartier moment theorem](cartier_moments_and_a_ramification_gap_for_tame_cyclic_targets.md) to a sextic with \(e_a=2,\ q=3,\ s=1\). If infinity is a branch point, make a projectivity to put it off the branch set. The matched columns simply prescribe the Cartier operator on the chosen pair in the basis coming from the target. Semilinearity preserves this prescription under any common change of basis. The corresponding change of projective coordinate carries both the ratio and the branch set, preserving the count. Thus the theorem gives the full gap, including the assertion that **every** ramification point over a branch value is simple.
 
-At a counted point the order of the sextic is the index \(e\ge2\) and \(W\) has order at least \(e-1\). Hence \(J-Q\) vanishes there. For \(e>2\) the order of \(W^2\) is strictly greater than \(e\), so \(3\operatorname{ord}(J-Q)=e\). If \(J-Q\ne0\), its degree gives \(s+m/3\le4b\). Wild indices cost at least their value in the different, so \(s+m\le6b\). Adding half the latter inequality to three halves of the former gives \(2s+m\le9b\).
+To identify the missing condition in any coordinates, use \(t=w/h,\ z=dt/h\). The three-term expansion in the moment theorem gives
+\[
+ W^2=\mathcal C_2(h^2w^2)^3+h^2w(\mathcal C w)^3+hw^2(\mathcal C h)^3
+      =F(h,w)+D_F^3
+\]
+since \(h\mathcal C(t^2 h)=\mathcal C_2(h^2w^2)\). The column equations follow on the target by applying Cartier to \(F(t)dt/z^3\) and \(tF(t)dt/z^3\). A zero \(D_F\) gives the map \(t=w/h,\ z=W/h^3\) with the exact ordered pullback. Conversely such a map with at most a prime-field scalar on the two forms can absorb the sign by the hyperelliptic involution. This proves the equivalences.
 
-If \(J=Q\), the map to the specified target proved below is étale. Its hyperelliptic projection has simple ramification at six points, giving \(6b\) distinct points upstairs. This proves the gap. The count and \(b\) both scale by the degree on étale pullback. The supremum is preserved by any finite étale map by composition in one direction and by taking a connected component of a fibre product in the other. Any supremum greater than \(2/3\) requires a plane above that threshold. Conversely, an actual common source with the specified target supplies such a plane by pullback.
+## Cartier-fixed coordinates
 
-## The target
+For a fixed pair the column equations require \(f_2=f_4=1,\ f_1=f_5=0\). Thus the displayed form of the target equation is forced and \(D_F=J-Q\). In particular putting \(F=(t^2+1)(t^4+1)\) proves the stated Wronskian identity for a generating pair. The identity also holds without generation, since the expansion uses only the function field. In the fixed case a nonconstant ratio must separate, for a cube ratio \(t\) would give \(w=t^{1/3}h\) by Cartier and hence prime-field dependence.
 
-If \(J=Ah^2+Bhw+Cw^2\), the identity gives the claimed equation. The derivative of its right side is \(t^3-t\). For \(A=C=0\) the leading coefficient is one and the three finite critical values are \(1,1+B^3,1-B^3\), proving the squarefreeness test. At \(J=0\) the substitution \(x=z-(t^3-t)\) gives the stated Artin–Schreier equation with \(z=-(x+1/x)\).
-
-When the sextic is squarefree its smooth completion has genus two. Its regular basis \(dt/z,t\,dt/z\) is Cartier fixed by the same calculation, hence it is ordinary. The map is separable by the choice of \(t\). The pullback basis generates \(K_X\), so the different vanishes. Conversely choose a Cartier-fixed basis on any ordinary genus-two target. It generates the canonical line and the three quadratic monomials form a basis of its square by Riemann–Roch. The calculation then exhibits the hyperelliptic equation, necessarily squarefree since \(t\) has degree two and the genus is two. All these identities pull back along étale maps.
+The derivative of the right side is \(t^3-t\). For \(A=C=0\) the leading coefficient is one and the three finite critical values are \(1,1+B^3,1-B^3\), proving the squarefreeness test. At \(J=0\) the substitution \(x=z-(t^3-t)\) gives the stated Artin–Schreier equation with \(z=-(x+1/x)\). The six roots are \(\mathbf F_9\setminus\mathbf F_3\), invariant under \(\operatorname{PGL}_2(\mathbf F_3)\). Every ordinary genus-two curve admits a Cartier-fixed basis. The ratio has degree two and the three quadratic monomials form a basis of \(H^0(K^2)\) by Riemann–Roch. Thus the Wronskian identity exhibits its equation, necessarily squarefree by the genus.

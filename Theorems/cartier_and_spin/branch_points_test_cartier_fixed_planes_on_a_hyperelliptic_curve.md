@@ -2,11 +2,11 @@
 
 Let \(Y:y^2=f(x)\) be a smooth hyperelliptic curve of genus \(g=b+1\ge2\) in characteristic three over an algebraically closed field, with \(f\) squarefree of degree \(2g+1\) or \(2g+2\). Use all \(2g+2\) branch points, including infinity in odd degree.
 
-For any [ordinary genus-two target in Cartier-fixed coordinates](one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md#other-ordinary-targets) with six branch values \(\Sigma_Q\), take a generating ordered pair \(h,w\) of regular Cartier-fixed forms on \(Y\). It comes from an étale map to this target exactly when \(w/h\) sends **at least \(2g-1\)** of the branch points into \(\Sigma_Q\). In that event it sends them all there.
+For any [genus-two target](one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md#arbitrary-genus-two-targets) with six branch values \(\Sigma_F\), take a generating ordered pair \(h,w\) of regular differentials on \(Y\) matching the two Cartier columns of the target. It comes from an étale map to this target exactly when \(w/h\) sends **at least \(2g-1\)** of the branch points into \(\Sigma_F\). In that event it sends them all there.
 
 ## A linear test for the six points outside the prime field
 
-For \(Q=0\) the following algorithm finds all the qualifying planes, using matrices over the field of definition of \(f\) up to the final enumeration. Write
+For the ordinary target \(Q=0\) the following algorithm finds all the qualifying planes, using matrices over the field of definition of \(f\) up to the final enumeration. Write
 \[
   \ell=(1,x,\ldots,x^b),\qquad M_{ij}=f_{3i+2-j}\quad(0\le i,j\le b),
        \qquad M_1=M,\quad M_2=M^{[3]}M ,

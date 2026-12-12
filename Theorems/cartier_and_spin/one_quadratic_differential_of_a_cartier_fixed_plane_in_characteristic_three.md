@@ -1,4 +1,4 @@
-# One quadratic differential of a Cartier-fixed plane in characteristic three
+# One quadratic differential tests every genus-two target in characteristic three
 
 Work over an algebraically closed field of characteristic three. On a smooth connected projective hyperbolic curve \(X\) let \(V=\langle h,w\rangle_{\mathbf F_3}\) be a plane of regular Cartier-fixed forms. For the canonical line \(K\) use Cartier twisted by \(K\), denoted \(\mathcal C_2: H^0(K^4)\to H^0(K^2)\). Define
 \[
@@ -23,26 +23,37 @@ pulling \(dt/z,t\,dt/z\) back to \(h,w\). In particular the fourth line passes t
 
 Thus \(Y\) shares a finite étale cover with \(H\) precisely when some connected finite étale level over \(Y\) admits a generating plane with \(J=0\). [Generating planes exist on every tower](a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md). Vanishing remains a condition.
 
-## Other ordinary targets
+## Arbitrary genus-two targets
 
-More generally, for such a pencil, \(J\in\langle h^2,hw,w^2\rangle_k\) with \(J=Ah^2+Bhw+Cw^2\) gives the equation
+Take **any** smooth genus-two model \(Z:z^2=F(t)\) with squarefree binary sextic \(F=\sum_{i=0}^6 f_i t^i\), allowing a simple branch at infinity. Now use any ordered pair \(h,w\) generating \(K\) and matching the two Cartier columns of \(dt/z,t\,dt/z\):
+\[
+ (\mathcal C h)^3=f_2 h^3+f_5 w^3,\qquad
+ (\mathcal C w)^3=f_1 h^3+f_4 w^3.
+\]
+Write \(F(h,w)=\sum f_i h^{6-i}w^i\) and define
+\[
+  D_F=\mathcal C_2(h^2w^2)-f_0^{1/3}h^2-f_3^{1/3}hw-f_6^{1/3}w^2 .
+\]
+Then \(W^2=F(h,w)+D_F^3\). Vanishing of \(D_F\) is equivalent to an étale map to \(Z\) pulling back its ordered basis to \(h,w\).
+
+With an ordinary target choose a Cartier-fixed basis. The equation then takes the form
 \[
  z^2=(t^2+1)(t^4+1)+(A+Bt+Ct^2)^3 .
 \]
-Whenever the binary sextic is squarefree the map is étale. Every étale map to an ordinary genus-two curve arises this way for a suitable basis. Testing the local condition just at the two lines \(h,w\) is equivalent to \(J=Bhw\), in which case squarefreeness amounts to \(B\ne\pm1\).
+Here \(D_F=J(V)-Q(h,w)\) with \(Q=Ah^2+Bhw+Cw^2\). Testing the local residue condition just at the two lines \(h,w\) is equivalent to \(J=Bhw\) for some \(B\). For that form of \(Q\), squarefreeness amounts to \(B\ne\pm1\).
 
 ## A score with a gap
 
-For any quadratic \(Q(h,w)=Ah^2+Bhw+Cw^2\) giving a squarefree sextic above, let \(\Sigma_Q\) be its six projective roots. In particular \(\Sigma_0=\mathbf F_9\setminus\mathbf F_3\). For a generating ordered pair put
+For **any** \(Z\) above let \(\Sigma_F\) be the six projective roots of \(F\). For a generating ordered pair matching its Cartier columns put
 \[
- R_Q(h,w)=\frac{\#\{P:t=w/h\text{ ramifies at }P,\quad t(P)\in\Sigma_Q\}}
+ R_F(h,w)=\frac{\#\{P:t=w/h\text{ ramifies at }P,\quad t(P)\in\Sigma_F\}}
                 {6(g_X-1)} .
 \]
-This counts distinct multiple zeros on six lines in the pencil, divided by the total different degree. For \(Q=0\) the fraction is basis independent.
+This is the [Cartier moment score](cartier_moments_and_a_ramification_gap_for_tame_cyclic_targets.md) counting distinct multiple zeros on six lines in the pencil, divided by the total different degree. In Cartier-fixed coordinates use \(R_Q\) for the corresponding \(R_F\). For \(Q=0\) the fraction is basis independent.
 
-* Either \(R_Q\le2/3\), or \(J(V)=Q(h,w)\) and \(R_Q=1\).
-* In the first case every counted point has index two or a multiple of three. If \(s\) have index two and \(m\) is the sum of the other counted indices, then \(s+m/3\le4(g_X-1)\) and \(2s+m\le9(g_X-1)\).
-* The supremum \(\rho_Q(X)\) of \(R_Q\) on all connected finite étale levels is a common-cover invariant. It exceeds \(2/3\) precisely in the class of the indicated genus-two target, where a single plane attains one.
+* Either \(R_F\le2/3\), or \(D_F=0\) and \(R_F=1\).
+* Every counted point has index two. This includes the case of only partial agreement.
+* The supremum \(\rho_F(X)\) of \(R_F\) on all connected finite étale levels is a common-cover invariant, with empty supremum zero. It exceeds \(2/3\) precisely in the class of \(Z\), where a single pair attains one. The score is unchanged by a change of hyperelliptic coordinates on \(Z\).
 
 Thus the common-cover problem in characteristic three is equivalent to \(\rho_0(X)>2/3\) for every \(X\). The target for zero is also in the [Fermat quartic class](../quotient_geometry/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md). The [single-form invariant](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) instead has maximum \(2/3\).
 
