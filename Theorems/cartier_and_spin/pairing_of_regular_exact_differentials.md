@@ -6,11 +6,11 @@ Let \(X/k\) be a smooth projective connected curve over an algebraically closed 
 \]
 semilinear in both arguments with the inverse Frobenius on scalars. Rational primitives may be used. The result is independent of them, is regular, and commutes with separable pullback. On rational exact differentials it is nondegenerate over \(k(X)^p\), using the inverse Frobenius to identify the scalar field of the target.
 
-On a hyperelliptic curve the regular pairing is zero, so the rational span of the global Cartier kernel has dimension at most \((p-1)/2\). For any actual finite étale span of distinct-degree Roquette curves, the global pairing on the common source is nonzero. Its cross matrix on the two pulled-back rational canonical Cartier planes has rank
+On a hyperelliptic curve the regular pairing is zero, so the rational span of the global Cartier kernel has dimension at most \((p-1)/2\). On any finite étale span with two pulled-back rational Lagrangians \(L_1,L_2\), the cross matrix has rank
 \[
 (p-1)/2-\dim_{k(Z)^p}\bigl(L_1\cap L_2\bigr).
 \]
-If the two Jacobians have zero mutual Hom, the cross entries have zero trace to both endpoints. More generally, under an abelian automorphism group of order prime to \(p\), the entry from weights \(\chi,\psi\) has weight \((\chi\psi)^{1/p}\).
+See the [local lower bound by orders](local_orders_bound_cartier_pairings_and_exclude_additive_solutions_on_hyperelliptic_levels.md) for primitive powers, including Roquette endpoints. If the two Jacobians have zero mutual Hom, the cross entries have zero trace to both endpoints. More generally, under an abelian automorphism group of order prime to \(p\), the entry from weights \(\chi,\psi\) has weight \((\chi\psi)^{1/p}\).
 
 On the explicit positive \(R_{25}\)–Bolza span, a cross entry is a nonzero multiple of \(dx/z\) on the quotient \(z^2=1+(x^5-x)^4\). It is Cartier-bijective.
 
