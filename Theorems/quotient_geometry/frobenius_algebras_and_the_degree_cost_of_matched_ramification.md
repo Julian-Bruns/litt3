@@ -6,26 +6,51 @@ Work over an algebraically closed field of characteristic \(p>0\) with smooth pr
 \]
 This is the image of the pullback of the algebra of the \(e\)-fold relative Frobenius of \(X\) to \(C^{(e)}\), identifying the topological spaces under Frobenius. Locally after completion it is \(k[[t^q]][x(t)]\), where \(x\) is a target parameter and \(t\) a source parameter. The inclusion keeps track of regular coefficients in expansions in \(1,x,\ldots,x^{q-1}\).
 
-For \(X\xleftarrow{f} C\xrightarrow{h}Y\) with both legs finite separable, require
+## Measuring partial agreement
+
+For \(X\xleftarrow{f}C\xrightarrow{h}Y\) with both legs finite separable, put \(A=\mathcal A_q(f)\), \(B=\mathcal A_q(h)\), and let \(AB\) denote the span of their products. Use total lengths over the twist. Measure the extra functions needed to adjoin \(B\) to \(A\) by
 \[
- \mathcal A_q(f)=\mathcal A_q(h).
+           \lambda_f(q)=\ell(AB/A),\qquad
+           \Delta_f(q)=\ell((A+B)/A).
 \]
-Equivalently the two algebras pulled back from the targets are isomorphic over \(C^{(e)}\). This condition has the following properties.
-
-* It is invariant under finite separable source refinement in **both directions** and passes to every component of composition. Existence defines an equivalence relation on curves, unchanged by replacing an endpoint by an étale cover. Increasing \(e\) strengthens the condition.
-* It forces equality of the two different divisors, including wild exponents. For \(q=2\) this equality suffices. A single span satisfies the condition at all \(e\) exactly when both maps on the normalization of its joint image are étale.
-* At finite \(q\), pass to that joint normalization and write \(d_X,d_Y\) for its two degrees. Put \(A=d_X(g_X-1)=d_Y(g_Y-1)\). The common different on the normalization has degree \(2R\) with
+These lengths multiply by the degree of any finite separable source refinement. For the next formulas take the **joint normalization** as source, and use degrees \(d_X,d_Y\), \(a_X=d_X(g_X-1),\ a_Y=d_Y(g_Y-1)\) and \(R_f=g_C-1-a_X=\deg\operatorname{Diff}(f)/2\). Then
 \[
- qR\le d_Xd_Y+A.
+\begin{gathered}
+ \Delta_f(q)\ \le\ \lambda_f(q)\ \le\ (\max_P e_h(P))\,\Delta_f(q),\\
+ (q-1)R_f-\lambda_f(q)=(q-1)R_h-\lambda_h(q)=c_q,\qquad
+             0\le c_q\le d_Xd_Y+a_Y-R_f .
+\end{gathered}
 \]
-In particular \(d_Xd_Y+A<q\) guarantees a common finite étale source.
+Here \(c_q\) increases weakly, eventually equalling the sum over individual branches of the colengths of \(k[[x(t),y(t)]]\) in \(k[[t]]\), for endpoint parameters \(x,y\). Consequently \(\lambda_f(q)/(q-1)\to R_f\), computing the [directed ramification mass](the_ramification_measure_and_a_hilbert_space_of_etale_fields.md) after division by the field scale. The analogous assertions hold on interchanging the legs.
 
-For hyperbolic \(X,Y\), let \(b_q(X,Y)\) be the minimum of \(d_Xd_Y+A\) over spans satisfying the algebra condition, or infinity for the empty set. There is a dichotomy.
+Thus for a **fixed** pair, even \(\Delta_f(q)=o(q)\) along an unbounded sequence forces the first map on the joint normalization to be étale. At a single level \(q\), \(q>d_Xd_Y+a_Y+\lambda_f(q)\) suffices for this conclusion.
 
-1. If \(X,Y\) have a common étale source, \(b_q\) eventually equals the minimum for genuine étale spans.
-2. Otherwise \(b_q\ge q\) at every level.
+## Exact agreement
 
-Thus it suffices to construct spans with matching Frobenius algebras and degrees \(o(\sqrt q)\) along any unbounded sequence. [Every finite level is attainable](matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md). The [polynomial upper bounds](cubic_degree_bound_for_frobenius_matching_via_projective_structures.md) fall short of this growth. In particular the quantifier over a single span at all \(e\) cannot simply be exchanged with the quantifier over levels.
+Equality \(A=B\) is equivalent to isomorphism of the two algebras pulled back from the targets over \(C^{(e)}\).
+
+* It is invariant under finite separable source refinement in both directions and passes to every component of composition. Existence defines an equivalence relation on curves, unchanged by replacing an endpoint by an étale cover. Increasing \(e\) strengthens the condition.
+* It forces equality of the different divisors, including wild exponents. For \(q=2\) this equality suffices. For a match, \(a_X=a_Y\), \(R=R_f=R_h\), and the bound reads \(qR_f\le d_Xd_Y+a_X\).
+
+## Minimizing over all separable pairs
+
+For hyperbolic \(X,Y\), minimize the following cost over **all** joint normalizations of separable pairs, with no matching requirement:
+\[
+  b_q(X,Y)=\min\left(d_Xd_Y+
+        \max\{a_Y+\lambda_f(q),\,a_X+\lambda_h(q)\}\right).
+\]
+Each minimum is attained and is a problem of bounded degrees. For all sufficiently large \(q\) one fixed pair attains it and
+\[
+ b_q(X,Y)=qR_*+S_*,\qquad
+ R_*=\min \max(R_f,R_h).
+\]
+Among pairs attaining \(R_*\), \(S_*\) is the smallest eventual value of
+\[
+     d_Xd_Y+a_X+a_Y-(g_C-1)-c_q .
+\]
+This nonnegative integer includes the intersections between distinct branches of the joint image. The primary cost \(R_*\) counts **absolute** different degrees divided by two.
+
+Consequently a common étale cover exists exactly when \(b_q<q\) for some \(q\), equivalently when the costs stay bounded. Then they eventually equal the least \(d_Xd_Y+a_X\) for genuine étale spans. Otherwise \(b_q\ge q\) at every level. The same dichotomy holds if one restricts the minimization to exact matches. Thus degrees \(o(\sqrt q)\) for matches along an unbounded sequence would suffice. [Every finite level is attainable](matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md), but [known polynomial degree bounds](cubic_degree_bound_for_frobenius_matching_via_projective_structures.md) fall short. There is no uniform stabilization threshold in the argument.
 
 [Proof](../../Proofs/quotient_geometry/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md)
 
