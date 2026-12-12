@@ -25,6 +25,17 @@ Require \(dw_i=\omega\ne0\). Then \(\operatorname{div}\omega=(m-1)D\). Let \(R(\
 
 Thus existence on **some** connected finite étale level over a given curve is equivalent to sharing a finite étale cover with the target. No common quotient of the original curves is assumed.
 
+## Return of a rank-two bundle with a section
+
+Take the extension
+\[
+        0\longrightarrow\mathcal O\xrightarrow{s} E_\alpha
+                    \longrightarrow\mathcal O(\tau D)\longrightarrow0
+\]
+of class \(\alpha\). For \(\alpha\in V_D\) with nonzero differential, \(F^{e*}E_\alpha(-mD)\) has a unique section lifting \(1\) in \(\mathcal O((q\tau-m)D)\). It is nowhere zero. The test says exactly that this new bundle with its section line is isomorphic to \((E_\alpha,ks)\).
+
+Consequently a solution makes \(E_\alpha\) strongly semistable. After twisting down by any square root of \(\mathcal O(\tau D)\) it is fixed by \(F^{e*}\) and trivialized by a finite étale cover. One may first pass to an étale double to make the degree even when necessary.
+
 ## A single differential for prime Roquette curves
 
 For \(d=2,\ q=p\ge5\), differentiation identifies \(V_D\) semilinearly with the regular exact forms vanishing on \((m-1)D\), a space of dimension at most one. For any such nonzero form use local primitives vanishing at the marks. The test reduces to

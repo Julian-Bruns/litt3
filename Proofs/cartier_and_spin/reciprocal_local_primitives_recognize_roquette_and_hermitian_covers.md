@@ -26,6 +26,20 @@ Conversely use \(w=J,\ \ell=0\) off \(D\). At each mark with \(J=W+W^{-q}\) take
 
 When \(d=2,\ q=p\), a local representative with zero derivative is a \(p\)-th power from \(\mathcal O(-D)\). Conversely take local regular primitives of a regular exact form, subtracting constants to make them vanish at the marks, one per open. Regular primitives exist by subtracting polar \(p\)-th powers from a rational primitive. The order at each mark is at least \(m\) since \(m<p\). Differences are \(p\)-th powers as required. The dimension bound follows from the degree of \((m-1)D\).
 
+## The marked extension
+
+Take local lifts \(t_i\) of \(1\) in the original extension, using local splittings, so \(t_j-t_i=b_{ij}s\). Use primes for their Frobenius pullbacks and for \(s'\), with the resulting sections viewed as rational sections after twisting. The lift in the statement is
+\[
+                              S=t_i'-w_i s'.
+\]
+Before twisting, \(t_i'\) vanishes to order \(q\tau\) at each mark and \(w_i\) to order \(m\). Thus \(S\) has no zero after twisting, and uniqueness follows from \(H^0(\mathcal O(-mD))=0\). The new determinant is \(\mathcal O((q\tau-2m)D)=\mathcal O(\tau D)\). Use \(s'\) as complementary lift away from \(D\). Near the marks use
+\[
+                 s'+S/w_i=t_i'/w_i,
+\]
+which vanishes to order \(q\tau-2m=\tau\) after twisting and hence comes from a local splitting. These lifts use the same identification of the quotient, since their difference lies in the section line. The class of this extension is \(R(\alpha)\), up to a common sign. Isomorphism of the marked bundles is precisely proportionality by a nonzero constant.
+
+If \(P^2=\mathcal O(\tau D)\), then \(P^{q-1}=\mathcal O(mD)\). Thus a solution fixes \(E_\alpha P^{-1}\) under Frobenius to power \(e\). Local frames fixed by the resulting semilinear isomorphism form a finite étale torsor under \(\operatorname{GL}_2(\mathbf F_q)\) by Lang's theorem. This gives strong semistability, also before any étale pullback. Square roots exist in even degree by divisibility of the Jacobian. Odd degree here requires odd characteristic, when a nontrivial double cover is available.
+
 ## The common model at infinity
 
 Use the smooth plane curve \(H:h k^q-k h^q=1\) with affine column \(v=(h,k)^{\mathsf t}\). Set
