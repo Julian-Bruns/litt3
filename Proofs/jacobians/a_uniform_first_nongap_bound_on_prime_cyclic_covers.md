@@ -18,7 +18,7 @@ As \(P\) is the sole pole, \(Y\to Z\) is totally ramified at \(P\). Hence \(X\to
 
 The images in \(J_X\) of the dual maps from all elliptic quotients of degree at most \(2b+1\) form a finite set of elliptic subvarieties. Indeed for a map \(u\) of degree \(m\), the symmetric endomorphism \(u^*u_*\) of \(J_X\) squares to \(m\) times itself and has rank two on rational Tate modules. Its Rosati norm squared is \(2m^2\). Bounded subsets of the endomorphism lattice are finite and the image recovers the subvariety.
 
-Thus the exceptional covers use at most \(O_X(\ell^2)\) character points in \(J_X[\ell]\). By the [torsion count](an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md) at most \(O_X(\ell^{2g_X-1})\) points have some nonzero multiple on the Raynaud divisor. Avoid both sets among the \(\ell^{2g_X}\) points. The nontrivial character summands of first cohomology then have bijective Frobenius collectively, by the exact sequence defining the [Raynaud bundle](../../Definitions/theta_cartier.md). This gives ordinary Prym.
+Thus the exceptional covers use at most \(O_X(\ell^2)\) character points in \(J_X[\ell]\). By the [torsion count](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md) at most \(O_X(\ell^{2g_X-1})\) points have some nonzero multiple on the Raynaud divisor. Avoid both sets among the \(\ell^{2g_X}\) points. The nontrivial character summands of first cohomology then have bijective Frobenius collectively, by the exact sequence defining the [Raynaud bundle](../../Definitions/theta_cartier.md). This gives ordinary Prym.
 
 ## Jet evaluation
 

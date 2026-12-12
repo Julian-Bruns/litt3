@@ -34,7 +34,7 @@ is a bundle of rank \(2s=h\), with determinant \(H^4\) up to a degree-zero twist
 
 As in that computation, vanishing of \(H^0(C,B\otimes f^*R\otimes f^*\xi)\) for general \(\xi\) follows by duality from acyclicity of \(\bigwedge^{h-1}\mathcal F\) under general degree-zero twist. The [support bound](polynomial_functors_preserve_the_sum_bound_on_fourier_mukai_support.md) applies since the transform of \(\mathcal F\) is supported on \(-f(C)\). Absorbing \(f^*\xi\) into \(\alpha\) proves generic vanishing.
 
-In characteristic three for \(G=B_1\) this vanishing holds also for \(T^{-1}\) by Serre duality, \(B_1^\vee K_C=B_1\) and Euler characteristic zero. Choose \(\alpha\) of large prime order such that all powers \(\alpha^{3^i}\) avoid both exceptional loci by [torsion counting](an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md). Since \(T^3=T^{-1}\), this proves ordinariness exactly as there. The line assertion absorbs every degree-zero twist from \(C\).
+In characteristic three for \(G=B_1\) this vanishing holds also for \(T^{-1}\) by Serre duality, \(B_1^\vee K_C=B_1\) and Euler characteristic zero. Choose \(\alpha\) of large prime order such that all powers \(\alpha^{3^i}\) avoid both exceptional loci by [torsion counting](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md). Since \(T^3=T^{-1}\), this proves ordinariness by the [Frobenius orbit argument](an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md). The line assertion absorbs every degree-zero twist from \(C\).
 
 ## Producing the curves
 

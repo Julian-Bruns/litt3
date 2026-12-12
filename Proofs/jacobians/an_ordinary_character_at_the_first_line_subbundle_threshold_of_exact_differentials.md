@@ -2,7 +2,7 @@
 
 [Statement](../../Theorems/jacobians/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md). The slope of \(B_1\) is \(g-1\) by the sequence for \(F_*\mathcal O\) and Euler characteristics. Apply the [multiplication-cover test](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md) to \(G=B_1\). Keep \(Y,T\) from there. There is a proper divisor \(D\) of \(\operatorname{Pic}^0 X\) outside which \(u^*(B_1\otimes\alpha)\otimes T\) has no sections.
 
-For a sufficiently large prime \(\ell\ne p\) choose a nonzero \(\ell\)-torsion point \(\alpha\) whose multiples by \(p^j\) all miss \(D\). Indeed the divisor contains at most \(O_D(\ell^{2g-2})\) such torsion points. Intersect with the pullbacks under \([\ell]\) of \(g-1\) general very ample hyperplanes through zero, cutting properly because the common base locus is finite. The intersection number scales by \(\ell^{2g-2}\). There are at most \(\ell-1\) units to avoid among \(\ell^{2g}\) points.
+For any sufficiently large prime \(\ell\ne p\) choose a nonzero \(\ell\)-torsion point \(\alpha\) whose nontrivial multiples all miss \(D\), by [cyclic avoidance](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md).
 
 Take \(T'=T\otimes u^*\alpha\). Since \(p\equiv1\bmod m\), each \(p^j\)-power of \(T'\) still uses \(T\). The exact-forms bundle commutes with étale pullback. The sequence
 \[

@@ -8,6 +8,8 @@ For every length \(d\) there is a dense set in \((\operatorname{Pic}^0 X)^d\) of
 \]
 for some \(L\) with both \(L\) and \(L^\vee\) ordinary. Its associated bundle has a filtration by the \(T_i\) and their \(p\)-power conjugates, allowing repetitions. All these conjugates avoid the Raynaud theta divisor.
 
+One may take **all tuples of distinct members of one dense sequence** of [ordinary characters of distinct prime orders](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md). Over the cyclic cover trivializing these characters, the local system has a filtration of length \(d\) with constant successive quotients.
+
 It suffices that the \(p\)-orbits are disjoint, avoid the identity and that all their members, their inverses and all ratios between distinct orbits avoid Raynaud theta.
 
 [Proof](../../Proofs/jacobians/ordinary_local_systems_dominate_all_extensions_of_suitable_torsion_lines.md)

@@ -35,6 +35,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [An ordinary character at the subline threshold of exact differentials.](jacobians/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md)
 - [A bound for special series away from low-genus double quotients.](jacobians/a_dimension_bound_for_special_series_away_from_low_genus_double_quotients.md)
 - [A Prym character for the middle subline bound in rank two.](jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md)
+- [Small a-number and large genus of all small-degree quotients on one sequence of covers.](jacobians/multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md)
 - [Detecting equal-slope subbundles by successive extensions.](jacobians/detecting_equal_slope_subbundles_by_successive_extensions_of_general_lines.md)
 - [A polar divisor bound separates lifts through Frobenius direct images from lifts of smaller rank.](jacobians/a_polar_divisor_bound_for_families_of_lifts_through_frobenius_direct_images.md)
 - [Ordinary local systems dominate extensions of general torsion lines.](jacobians/ordinary_local_systems_dominate_all_extensions_of_suitable_torsion_lines.md)
@@ -376,6 +377,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [An étale map from an ordinary hyperelliptic double to a supersingular genus-two curve constrains both branch parts.](jacobians/supersingular_factors_on_the_two_parts_of_a_hyperelliptic_double.md)
 - [Bounded-degree subvarieties meet finite-prime torsion in uniformly many cosets.](jacobians/torsion/uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 - [Prescribing primary components on subvarieties of abelian varieties over a finite field closure.](jacobians/torsion/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md)
+- [A dense locally cyclic subgroup avoiding a proper closed set.](jacobians/torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md)
 - [Compute fixed two-torsion pairing ranks from arbitrary branch orbits.](jacobians/torsion/weil_pairing_on_fixed_two_torsion_from_branch_orbits.md)
 - [Cartier kernel bounds wild deck orders on actual maps.](jacobians/ordinary_covers/wild_deck_conductors_from_the_cartier_kernel.md)
 

@@ -39,7 +39,7 @@ The action on this field is faithful for \(r>4\). In genus at least two the tame
 
 Write \(K=\omega_B\). In \(J=\operatorname{Pic}^0(B)\) take the exceptional set of the [mixed product theorem](#mixed-products). Add all differences of degree-\(p\) effective divisors, a proper closed set because \(2p<g\). Outside this enlarged set \(K L\) separates length-\(p\) jets by Riemann–Roch. Also add the support of [Raynaud's theta divisor](../../Definitions/theta_cartier.md) for locally exact differentials, transported on geometric points from the Frobenius twist by the scalar twist. This is proper by Raynaud's theorem, recalled in [Tong, introduction](https://www.math.u-bordeaux.fr/~jtong/Recherche/Theta.pdf).
 
-For any fixed proper closed subset of \(J\), at most \(O(\ell^{2g-2})\) points of \(J[\ell]\) lie in it. On a component of dimension \(b\), intersect with the pullbacks by \([\ell]\) of \(b\) general very ample hyperplanes through zero. Their common base on the component is finite and the intersection number is \(O(\ell^{2b})\) by the numerical action of \([\ell]\). As multiplication by any nonzero residue permutes \(J[\ell]\), the union of the bad choices over all nonzero multiples has size \(O(\ell^{2g-1})\). Choose a prime \(\ell\ge7\), different from \(p\), large enough to give an order-\(\ell\) class \(A\) with every nontrivial power good.
+Apply [cyclic avoidance](../jacobians/torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md). Choose a prime \(\ell\ge7\), different from \(p\), large enough to give an order-\(\ell\) class \(A\) with every nontrivial power good.
 
 Form the étale cyclic cover \(\pi:D\to B\) using \(A^\ell\simeq\mathcal O_B\). In the character splitting put
 \[
