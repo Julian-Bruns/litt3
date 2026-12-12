@@ -24,6 +24,22 @@ For general site bundles, embedding each in a sum of copies of a sufficiently po
 
 For matrices, Smith form gives the diagonal \(z^{b_i}\), \(1\le i\le r\), padded by zeros. In every tensor power the rank of each coefficient counts the diagonal positions of that weight, so \(g_P(h)=\sum_i e^{-b_i h}\). Differentiating gives the asserted minor formula. For an étale span sum the maximum of the two lower bounds and apply Hurwitz on both legs.
 
+## Putting all marked series in the same disc
+
+First, \(F(T(P))\) is within any given positive tolerance of \(M\) outside finitely many points. Indeed if it falls short by \(\epsilon>0\), the estimate separating the constant coefficient and the tail gives \(g_P(h)\le M-\epsilon+C e^{-h}\) with \(C\) depending only on the format. Fixing a sufficiently large \(h\) gives a positive uniform lower bound for \(\nu_P\). The single-section bound just proved gives finiteness. Consequently generic suprema multiply and add for grouped products and direct sums of rational tensors, also after pulling to a common curve. For rational tensors clear poles by a line and disregard its finitely many exceptional frames.
+
+The first joint inequality follows directly from submultiplicativity of \(g\) and the right derivatives at zero. For the other, fix \(h>0\). A change in the series in orders at least \(N\) changes \(g_A(h)\) by at most \(C e^{-Nh}\), by the sum and polynomial family estimates. Thus we need only approximate the prescribed parameters to arbitrary finite order.
+
+On each \(X_j\) take a separating function \(z_j\) with simple zeros at the marked points, equal there to the required parameters through order \(N\), and with all other zeros simple. Use a sufficiently large pole away from the markings, Riemann–Roch for the prescribed jets, and the two independent conditions for an extra multiple zero at a varying point. Omit empty sets, since \(D(T_j)\ge0\). Identify the function lines via \(z_j=z\), and take the smooth curve \(C\) of a common finite Galois closure over \(k(z)\). Its map to the line of degree \(n\) is unramified over zero, since the original completions there are all trivial.
+
+Form on \(C\) the tensor product of all conjugate copies of all \(T_j\). For \(X_j\) of degree \(d_j\) over the line these are the pullbacks by all \(d_j\) maps of degree \(n/d_j\). Its degree bound is at most \(n\sum_j D(T_j)\). For arbitrary site bundles, pull the Frobenius embeddings used above to the same inverse twist of \(C\), tensor within sites, divide by the Frobenius degree and pass to the limit. The generic supremum is \(\prod_j M_j^{d_j}\).
+
+At each of the \(n\) points above zero, the series from any one curve occur once each, up to permutations within sites, by complete splitting. Denote the product of the marked ones by \(A_N\). Every other factor has \(g(h)\le M_j\). Thus at every such point the order of the full tensor is at least
+\[
+             \frac{\sum_j |S_j|\log M_j-\log g_{A_N}(h)}h .
+\]
+Apply the single-section bound, divide by \(n\), and take \(N\to\infty\), then the supremum over \(h\).
+
 ## Beyond cuts
 
 For this illustration use the Euclidean prices asserted in [Euclidean geometry in the asymptotic spectrum of tensors, Theorem 1.1](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf). At the vertices of a unit equilateral triangle the normalized spectral point values a diagonal of size \(d\) at \(d\) and a two-site identity of size \(d\) at \(d^{2/3}\). Use the example from [Arithmetic tensor geometry, §1.2](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf). In dimension \(d\ge27\) take the diagonal \(B\) and
