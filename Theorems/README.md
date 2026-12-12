@@ -26,6 +26,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A Prym character for the middle subline bound in rank two.](jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md)
 - [Cartier and Frobenius become surjective. Exact differentials interpolate local jets.](cartier_and_spin/cartier_and_frobenius_are_surjective_on_the_etale_tower.md)
 - [Pure power poles for primitives on an étale tower. A criterion for prescribing all polar parts.](cartier_and_spin/pure_power_poles_for_primitives_on_an_etale_tower.md)
+- [Finite choices of principal parts can be replaced by their prime-field affine span.](cartier_and_spin/finite_choices_of_principal_parts_and_their_prime_field_affine_span.md)
+- [Uniform leading terms for one-branch maps at small p-rank defect.](cartier_and_spin/uniform_leading_terms_for_one_branch_maps_at_small_p_rank_defect.md)
 - [Normal closures and fibre products at pure power poles.](quotient_geometry/tame_covers/normal_closures_and_fibre_products_at_pure_power_poles.md)
 - [Two canonical pencils satisfying the Frobenius coincidence equation on every tower in characteristic five.](cartier_and_spin/etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md)
 - [Every differential is a sum of six cubic pencil outputs on an étale level.](cartier_and_spin/every_differential_is_a_sum_of_six_cubic_pencil_outputs_on_an_etale_level.md)
