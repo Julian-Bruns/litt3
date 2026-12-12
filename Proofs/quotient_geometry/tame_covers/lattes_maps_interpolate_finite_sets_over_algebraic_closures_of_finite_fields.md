@@ -2,29 +2,15 @@
 
 [Statement](../../../Theorems/quotient_geometry/tame_covers/lattes_maps_interpolate_finite_sets_over_algebraic_closures_of_finite_fields.md). For multiplication prime to \(p\), the identity \(L_M\pi=\pi[M]\) shows that the local index at \(\pi(P)\) is the ratio of the stabilizer orders at \([M]P\) and \(P\). The remaining issue is to achieve the prescribed values.
 
-Choose \(T_i\) above \(y_i\). Let \(\mathcal P\) consist of the prescribed primes, \(p\), and all primes dividing orders of the \(T_i\). We will arrange
+**A parameter criterion.** Let \(z_i(t)\) be projectivities and take the smooth projective curve \(C\) of a compositum of the function fields \(\pi_i(P_i)=z_i(t)\) over \(k(t)\), with projections \(h_i:C\to E_i\). Suppose
 \[
- Ax_i=\pi(T_i+R_i)
+              (h_{i*})_i:J(C)\longrightarrow\prod_i E_i
 \]
-with each \(R_i\) of order prime to every prime in \(\mathcal P\). An integer \(M\) can then be taken zero modulo all orders of the \(R_i\) and one modulo all orders of the \(T_i\) and all primes of \(\mathcal P\).
+is surjective. Thus the image of \(C\) in the product generates by differences. Choose lifts \(T_i\) of \(y_i\). By [prescribing primary components](../../../Theorems/jacobians/torsion/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md), a dense set of points of that image satisfy \([M]P_i=T_i\) simultaneously for an arithmetic progression of \(M\) as required. Avoid the finitely many points above branch values or excluded parameters. Then \(L_{i,M}(z_i(t))=y_i\) with the claimed indices.
 
-First choose coordinates by projectivities. In the coordinate on the output of \(\pi\), arrange \(\infty\notin B\). Precompose on the input line by a projectivity \(A_0\) such that \(z_i=A_0x_i\) are finite and the translates \(B-z_i\) are pairwise disjoint. This only excludes finitely many conditions on a rescaling after making the \(z_i\) finite.
+Surjectivity holds if for each \(i\ne j\) a deck transformation fixes \(h_j\) and induces a nonidentity origin-preserving automorphism \(\tau\) on \(E_i\). In fact \(h_{i*}h_j^*\) takes values in the finite kernel of \(\tau-1\), hence vanishes. The diagonal compositions are multiplication by the degrees. This criterion applies in particular to pairwise distinct cyclic extensions of the same prime degree, even when the full family is dependent.
 
-Choose a finite field \(\mathbf F_q\) defining the data, including every geometric point of \(E[l]\) for \(l\in\mathcal P\). For each \(l\) the \(l\)-primary parts of
-\[
- E(\mathbf F_{q^n}),\qquad n\text{ prime to every member of }\mathcal P ,
-\]
-are the same as for \(n=1\). Indeed Frobenius acts trivially modulo \(l\) on the geometric \(l\)-adic Tate module, also for the étale part at \(l=p\). Its action on points killed by any power of \(l\) thus has \(l\)-power order. An orbit of size dividing \(n\) is a singleton.
-
-Take an étale endomorphism \(b\) of \(E\) killing all these primary parts. Use multiplication for the factors away from \(p\). For ordinary \(E\) the Verschiebung dual to \(q\)-Frobenius is étale and acts by \(q\) on \(E(\mathbf F_q)\), so a power kills its \(p\)-part. A supersingular \(E\) has no nonzero geometric \(p\)-torsion.
-
-Over the parameter line of \(t\), take the product of the covers
-\[
- t=\pi(T_i+b(P_i))-z_i,\qquad P_i\in E .
-\]
-It is smooth and geometrically connected. The branch sets are disjoint, so at most one cover ramifies at each value. Geometrically the Galois closure of each cover meets the compositum of the other closures only in the base field, as the intersection is unramified everywhere on the projective line. This proves the claim by induction.
-
-For all sufficiently large \(n\) the Weil bound gives a point of the product over \(\mathbf F_{q^n}\) with \(t\) finite and away from the branch sets. Choose such an \(n\) prime to \(\mathcal P\). Then \(R_i=b(P_i)\) have the required orders and \(A\) is \(A_0\) followed by translation by \(t\) in the chosen coordinates. The congruences above finish the proof.
+**General interpolation.** Choose a projectivity \(B\) making all branch sets finite and \(A_0\) making the inputs finite. Rescale \(A_0\) so the sets \(B(B_i)-A_0x_i\) are pairwise disjoint, excluding only finitely many scalars. Take \(z_i(t)=B^{-1}(t+A_0x_i)\). The extensions are linearly disjoint as a family, since each meets the compositum of the others in an everywhere unramified extension of the parameter line. The criterion applies, giving \(A(x)=B^{-1}(t+A_0x)\) with \(t\) finite.
 
 ## First jets in characteristic two
 
@@ -36,26 +22,14 @@ For all sufficiently large \(n\) the Weil bound gives a point of the product ove
 \]
 Over \(0,\infty\) each ramified sheet has precisely the completed extension of \(E\). Indeed \([M]\) is étale and at a ramified sheet the projection from \(E\) on the input side is unramified by the stabilizer formula. Input \(0,\infty\) map into \(\{0,\infty\}\).
 
-**Interpolation using only rescaling.** For \(z_i\ne0,\infty\), suppose both lists \((z_i)\) and \((1/z_i)\) are separately linearly independent over \(\mathbf F_2\). We can send these points to arbitrary nonzero finite targets by \(L_M(\alpha x)\) for a common scalar \(\alpha\ne0\), with the same prime avoidance.
-
-Repeat the primary-component proof above with the covers of the parameter line
-\[
- t=\pi(T_i+b(P_i))/z_i .
-\]
-These covers are geometrically Galois with group generated by translations by \(\ker b\) and a reflection lifting negation. Indeed one may translate the source to absorb \(T_i\). Their groups are solvable, generated by involutions. Each quadratic subfield has Artin–Schreier class among
-\[
- u/(z_i t),\qquad v z_i t,\qquad u/(z_i t)+v z_i t .
-\]
-To see this, the cover is étale over the intermediate elliptic curve, so its only possible nontrivial local extensions are the given quadratics at zero and infinity. Local classes determine the global one since the projective line has no nontrivial étale cover.
-
-The lists of classes span independent subspaces for different \(i\) by the assumptions and uniqueness of simple polar parts. Inductively the covers are linearly disjoint. A nontrivial common quotient of one group and the product of its predecessors would be solvable and generated by involutions, hence have a quotient of order two. Every quadratic character of the product is a sum of characters of its factors, giving a contradiction. Apply the Weil bound to the smooth normalization of the product and take \(\alpha=t\). The parameter avoids zero and infinity.
+**Interpolation using only rescaling.** For distinct finite nonzero \(z_i\), use the parameter criterion with \(z_i(t)=t z_i\). The quadratic fields given by \(s_i^2+s_i=u/(t z_i)+v t z_i\) are pairwise distinct since their simple-pole coefficients differ. Take \(t\ne0,\infty\).
 
 **Two successive elliptic maps.** Use coordinates making the \(x_i\) finite. Specify the desired first derivatives by nonzero \(d_i\), the coefficient of the pullback of \(d\log x\) in the input coordinate at \(x_i\). Denote the prescribed coefficient at one by \(\lambda\). Put
 \[
  A(x)=(x-a)/(x-b),\qquad R(t)=(t+k_0)/(t+1),\qquad
  h_i=\frac1{x_i-a}+\frac1{x_i-b}.
 \]
-Choose \(a,b\) general. The lists of \(A(x_i)\) and their inverses are each independent over \(\mathbf F_2\), by their distinct poles as functions of \(b\) or \(a\). We seek intermediate values \(t_i\) with
+Choose \(a,b\) general so the \(d_i/h_i\) are distinct. Indeed \(1/h_i=(x_i+a)(x_i+b)/(a+b)\), and these functions have different zeros. We seek intermediate values \(t_i\) with
 \[
  \frac{d\log R}{d\log t}(t_i)=d_i/h_i .
 \]
@@ -64,16 +38,7 @@ In \(w_i=R(t_i)\) the equation becomes
  w_i+k_0/w_i=(1+k_0)D_i,\qquad D_i=1+d_i/h_i .
 \]
 
-We can take \(k_0\ne0,1\) and solutions so that both \(1,k_0,w_1,\ldots,w_n\) and their inverses are independent over \(\mathbf F_2\). Indeed take \(D_i\ne0\) with the elements \(D_i^{-2}+D_i^{-1}\) independent over \(\mathbf F_2\). These are open conditions on \(a,b\). Each rational function has a pole on \(h_i=d_i\) distinct from the others. That divisor is the graph
-\[
- b=x_i+\frac{a+x_i}{1+d_i(a+x_i)}
-\]
-of a projectivity with unique fixed point \(x_i\). Now let \(k_0\) vary. Dividing the quadratic equation by \(((1+k_0)D_i)^2\) gives Artin–Schreier class
-\[
- \frac{k_0}{(1+k_0)^2D_i^2}
- \equiv\frac{D_i^{-2}+D_i^{-1}}{1+k_0}.
-\]
-Thus the involutions \(w_i\leftrightarrow k_0/w_i\) act independently over the rational function field in \(k_0\). A linear relation among the indicated functions or their inverses is impossible by applying one involution at a time. Specialize on the resulting nonempty open of this finite cover to obtain constants in the algebraically closed field. In particular \(t_i\ne0,1,k_0,\infty\).
+Take any \(k_0\ne0,1\) and any solutions. They are distinct, finite and nonzero. None equals \(1,k_0\) since \(D_i\ne1\). Hence the \(t_i\) are also distinct, finite and nonzero.
 
 Use the first elliptic double with coefficients
 \[
@@ -87,17 +52,7 @@ Both scaled Lattès maps preserve the logarithmic differential. Thus the composi
 
 For \(a\ne0\) use the elliptic quotient \(\pi:E\to\mathbf P^1\) given by \(s^3-s=a x^2+b x\), with origin over infinity. The only branch point is infinity, with different exponent six. The form \(dx\) therefore pulls back to an invariant differential without zeros. For \(M\equiv1\bmod3\), the induced Lattès map has derivative identically one. Its ramified sheets have exactly the given cubic extension at infinity by étaleness of multiplication and the stabilizer formula.
 
-**Translations alone suffice.** For distinct finite \(z_i\) and arbitrary finite \(y_i\) we can achieve \(L_M(t+z_i)=y_i\) for one constant \(t\), with the same prime avoidance and \(M\equiv1\bmod3\). The proof of interpolation of values needs a modification since all branch sets now coincide.
-
-Over the rational field of \(t\), first take the compositum of the covers
-\[
- s_i^3-s_i=a(t+z_i)^2+b(t+z_i).
-\]
-Let \(D\) be its smooth projective curve over the algebraic closure. The Galois group is elementary abelian of exponent three. The cubic subfields for different \(i\) are distinct. Indeed any nonzero \(\mathbf F_3\)-linear combination of two of the right sides has a pole of order one or two, since the \(z_i\) are distinct. Write \(h_i:D\to E\) for the projections. Their joint map on Jacobians to \(E^n\) has a right inverse up to a power of three. To see this compose with the sum of the pullbacks. The diagonal terms are multiplication by the degrees, powers of three. In an off-diagonal term \(h_{i*}h_j^*\) choose a deck transformation fixing \(h_i\) and inducing a generator \(\tau\) of the cubic action on \(h_j\). The term kills the image of \(\tau^*-1\), which is surjective on the elliptic curve since \(\tau\) is a nontrivial origin-preserving automorphism.
-
-Consequently for any integer \(m\) prime to three, pulling back \([m]\) on \(E^n\) by \((h_i-T_i)_i\) gives a geometrically connected étale cover of \(D\). Indeed a failure of connectedness would give a nonzero character of the translation group of some prime order \(\ell\mid m\) whose torsor becomes trivial. By Kummer theory this is a nonzero element of \(\operatorname{Pic}^0(E^n)[\ell]\) killed by pullback to \(D\), excluded by the preceding composition. Translating by the \(T_i\) acts trivially on \(\operatorname{Pic}^0\).
-
-Choose a finite field defining \(D\), the projections and all the primary-component data of the first proof. This elliptic curve has no geometric three-torsion, since it admits an order-three automorphism with quotient the line and exactly one fixed point, by Deuring–Shafarevich. Thus the endomorphism killing the requisite primary groups can be taken to be \([m]\) prime to three. Apply the same Weil bound and congruences to the connected cover just constructed. This proves the translation assertion.
+**Translations alone suffice.** For distinct finite \(z_i\) use \(z_i(t)=t+z_i\). The cubic fields given by \(s_i^3-s_i=a(t+z_i)^2+b(t+z_i)\) are pairwise distinct. Every nontrivial \(\mathbf F_3\)-linear combination of two of the right sides has a pole of order one or two. The parameter criterion applies with \(M\equiv1\bmod3\).
 
 **Two steps.** Use a projectivity \(A\) making all inputs finite, with the prescribed derivatives \(d_i\) in these new input coordinates pairwise distinct. Moving the pole of \(A\) achieves this, since in a coordinate with finite inputs the derivatives change by a common scalar times \((x_i-\operatorname{pole}(A))^2\). Take the first elliptic quotient with coefficients \(a_0,b_0\). By translation interpolation send the new inputs to \(w_i\) with \(-1/w_i^2=d_i\). Invert the coordinate. For the second quotient use \(a_\infty,b_\infty\) and send \(1/w_i\) to the desired outputs and zero to zero, again by translation interpolation.
 

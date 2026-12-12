@@ -1,14 +1,14 @@
 # Lattès maps interpolate finite sets over algebraic closures of finite fields
 
-Let \(k=\overline{\mathbf F}_p\). Let \(\pi:E\to\mathbf P^1\) be the quotient of an elliptic curve by a finite group of origin-preserving automorphisms. Write \(B\) for its branch set. Denote the map induced by multiplication by \(M\) on the line by \(L_M\).
+Let \(k=\overline{\mathbf F}_p\). For each \(i\) let \(\pi_i:E_i\to\mathbf P^1\) be an elliptic quotient by a finite group of origin-preserving automorphisms. Write \(B_i\) for its branch set and \(L_{i,M}\) for the map induced on the line by multiplication by \(M\).
 
-Given distinct \(x_1,\ldots,x_n\) on the line and arbitrary \(y_1,\ldots,y_n\) outside \(B\), there are a single projectivity \(A\) and arbitrarily large positive integers \(M\), prime to \(p\) and any prescribed finite list of primes, with
+Given distinct \(x_1,\ldots,x_n\) and arbitrary \(y_1,\ldots,y_n\) on the line, there is a **single projectivity** \(A\) and an arithmetic progression of positive integers \(M\) with
 \[
- L_M(Ax_i)=y_i,\qquad e_{x_i}(L_M\circ A)=1\quad\text{for all } i.
+ Ax_i\notin B_i,\qquad L_{i,M}(Ax_i)=y_i\quad\text{for all }i.
 \]
-In particular the targets may coincide. All branching of \(L_M\circ A\) is over \(B\). For a cyclic group of prime order \(\ell\) all indices are \(1,\ell\).
+We may require \(M\equiv1\) modulo any prescribed positive integer and \(M\) prime to \(p\). The quotients may repeat and the targets may coincide. The index at \(x_i\) is the stabilizer order above \(y_i\), hence one off \(B_i\). All branching of \(L_{i,M}\circ A\) is over \(B_i\). For a cyclic group of prime order \(\ell\) all indices are \(1,\ell\).
 
-The same \(A\) can be used for all sufficiently large positive integers in one arithmetic progression. Both ordinary and supersingular \(E\) are allowed.
+For a single elliptic quotient \(s^2+s=u/x+v x\) in characteristic two with \(uv\ne0\), **rescaling alone** works for all distinct nonzero finite inputs. For \(s^3-s=a x^2+b x\) in characteristic three with \(a\ne0\), **translation alone** works for all distinct finite inputs.
 
 ## First jets in characteristic two
 
