@@ -15,6 +15,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [One branch of index \(q(q-1)\) with two coefficients for Hermitian covers.](quotient_geometry/tame_covers/one_branch_maps_with_two_local_coefficients_for_hermitian_covers.md)
 - [Coprime projections with disjoint ramification. Every Jacobian occurs as a direct factor on one tower.](quotient_geometry/tame_covers/coprime_maps_with_disjoint_ramification_from_one_etale_level.md)
 - [Matching Frobenius algebras in small enough degrees forces both legs to be étale.](quotient_geometry/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md)
+- [Intersections of Roquette canonical curves on étale towers. One nonbranch fibre forces a core for prime Roquette curves.](quotient_geometry/intersections_of_roquette_canonical_curves_on_etale_towers.md)
 - [Simultaneous Frobenius matching with small relative different and an exact test at the next level.](quotient_geometry/simultaneous_frobenius_matching_with_small_relative_different.md)
 - [All curves admit simultaneous matches at every fixed Frobenius level, with only shared simple ramification.](quotient_geometry/matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md)
 - [Slopes and equal-slope subbundles of Frobenius algebra representations are independent of the curve.](quotient_geometry/slopes_and_subbundles_of_frobenius_algebra_representations_are_universal.md)
