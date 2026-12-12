@@ -1,6 +1,6 @@
 # Lifting a square by correcting in a positive line
 
-Write \(G=\bigwedge^2_0 B\otimes H^{-1}\). We freely pass to connected finite étale covers, pulling up all existing data. For any bundle filtered by positive lines we can achieve global generation and kill pullback on first cohomology. Induct on the filtration using the [positive line theorem](finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md), first generating the quotient and then killing the obstructions to lifting its generators. We use both conclusions also for interpolation with a specified kernel.
+Write \(G=\bigwedge^2_0 B\otimes H^{-1}\). We freely pass to connected finite étale covers, pulling up all existing data. For bundles filtered by positive lines we use [global generation and annihilation of first cohomology](lifting_bundle_polynomials_by_varying_the_linear_term.md), also for interpolation with a specified kernel.
 
 ## The two flags
 
@@ -39,6 +39,6 @@ whose restriction to \(J\) generates the line of \(a\) there. This is possible o
 
 Inside \(a^\perp\) let \(C\) be the inverse image of the line \(S\cdot v\), using the inclusion \(S\subset P\). More precisely take the pullback extension along \(S\xrightarrow{\cdot v}\operatorname{Sym}^2 E_a\), so \(C\) is an extension of \(S\) by \(\mathcal Oa\). It contains \(R\) via \(\eta\) since \(J\ge D\). This line is saturated since \(\eta\) is nonzero in every fibre of \(U^\perp\). Both \(R\) and \(C/R\) have positive degree by the strict inequalities.
 
-Local lifts of \(v^2+2\xi v\), allowing \(\xi\) to vary locally in \(S\), form a torsor under \(C\). Kill its class in \(H^1(C)\) and generate \(C\) on a further level. Thus such a lift exists globally and the section \(\xi\) can be varied freely in any single fibre of \(S\). Add the previous lift of \(\xi^2\) to obtain a global section \(b\) projecting to \((v+\xi)^2\).
+Apply [polynomial lifting](lifting_bundle_polynomials_by_varying_the_linear_term.md) to \((v+\xi)^2\) with \(\xi\) in \(S\). We already lifted the square term. The mixed extension is \(C\), since the factor two is invertible. This gives on a further level an affine family of corrections taking every value in each fibre of \(S\), with sections \(b\) projecting to \((v+\xi)^2\).
 
 Take \(\omega=v+\xi\). It is nonzero along \(D\), and elsewhere can vanish only at the finitely many points where \(v\) belongs to \(P\). Avoid cancellation there. Also avoid zero images at the exceptional fibres of \(E_a\), since \(P\) has nonzero image and these fibres are outside \(D\). These are finitely many proper conditions on the space of corrections. Now \(a,b\) span \(U_{\mathcal O\omega}\) in every fibre by the flag identities. This plane is \((\omega^\perp/\mathcal O\omega)H^{-1}\), giving the assertion.

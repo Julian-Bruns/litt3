@@ -23,6 +23,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Slopes and equal-slope subbundles of Frobenius algebra representations are independent of the curve.](quotient_geometry/slopes_and_subbundles_of_frobenius_algebra_representations_are_universal.md)
 - [One ramified span detects all common semistable bundles.](quotient_geometry/one_ramified_span_detects_all_common_semistable_bundles.md)
 - [Finite étale pullback kills first cohomology of positive lines. Jets on the étale tower.](jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md)
+- [Lift a bundle polynomial through a surjection by varying its linear term on an étale level.](jacobians/lifting_bundle_polynomials_by_varying_the_linear_term.md)
 - [A section with split symplectic quotient on an étale level, by lifting a square through two positive lines.](jacobians/a_section_with_split_symplectic_quotient_on_an_etale_level.md)
 - [Uniform first nongap and jet generation on prime cyclic covers.](jacobians/a_uniform_first_nongap_bound_on_prime_cyclic_covers.md)
 - [Arbitrary very ampleness on one étale cover for all positive lines.](jacobians/arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md)
