@@ -8,6 +8,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Arbitrary finite jets of separable maps from one étale tower.](quotient_geometry/tame_covers/arbitrary_finite_jets_of_separable_maps_from_one_etale_tower.md)
 - [Two-point maps with uniform indices three and four in characteristic two.](quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_three_and_four_on_every_tower_in_characteristic_two.md)
 - [Two-point maps with uniform indices on every tower in odd characteristic.](quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_tower_in_odd_characteristic.md)
+- [Realizing logarithmic canonical lines by finite separable pullback.](quotient_geometry/tame_covers/realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md)
 - [One-branch maps of break four or two from exact powers.](quotient_geometry/tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md)
 - [Monomial quintic completions at every pole on higher Roquette towers. One scalar class remains for Bolza.](quotient_geometry/tame_covers/monomial_quintic_poles_and_the_remaining_scalar_for_bolza.md)
 - [Uniform completed fields off a small exceptional divisor for all large powers on one level.](quotient_geometry/tame_covers/one_branch_maps_with_prescribed_wild_completions_off_a_small_divisor.md)
@@ -83,6 +84,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Residues give a perfect pairing on lifts of fixed forms. In characteristic two it has a value and derivative formula.](cartier_and_spin/residues_pair_cartier_fixed_forms_modulo_a_line_with_their_etale_lifts.md)
 - [Orthogonal subspaces for the coefficients at one marked fibre.](cartier_and_spin/orthogonal_subspaces_over_four_elements_for_a_marked_cartier_fixed_form.md)
 - [Completing a Cartier-fixed form to a basepoint-free pencil.](cartier_and_spin/a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md)
+- [Escaping mass of divisors on étale towers and its lower bound from correspondences.](quotient_geometry/escaping_mass_of_divisors_on_etale_towers.md)
+- [Multiple zeros escape with full mass in the Fermat quartic class. A Frobenius rank test.](cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md)
 
 ## Small characteristics
 
@@ -103,8 +106,11 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Frobenius descent with a nowhere zero section in characteristic two.](cartier_and_spin/descending_a_nowhere_zero_section_with_a_rank_two_bundle_in_characteristic_two.md)
 - [Wild primary confluence and the bound of nine for prime moves. A shared marked fibre gives a one-sided test.](cartier_and_spin/ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md)
 - [Tango triples give an Artin–Schreier coordinate and an explicit genus-two test for every étale cubic.](cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md)
+- [Tango pairs and five-term relations in characteristic three.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
+- [Six Tango classes on a quadric and a cubic. Genus four and the Fermat class.](cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
 - [Two orthogonal evaluation spaces and the sign test for Tango triples.](cartier_and_spin/two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md)
 - [A quadratic differential of a Cartier-fixed plane recognizes ordinary genus two in characteristic three.](cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md)
+- [Projective images of generating Cartier-fixed systems by Frobenius descent.](cartier_and_spin/projective_images_of_generating_cartier_fixed_systems_by_frobenius_descent.md)
 - [A cubic differential and its critical values in characteristic three.](cartier_and_spin/the_critical_values_of_one_cubic_differential_in_characteristic_three.md)
 
 ## Composition factors and growth on the Roquette towers
@@ -370,6 +376,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [The first free jet determines the maximal common projective level and all orbit closures.](quotient_geometry/the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md)
 - [Two tame rotations suffice for clumplessness and jet density.](quotient_geometry/two_tame_rotations_force_dense_orbits_of_all_jets.md)
 - [A jet-dense étale span in every odd characteristic from two triangle maps.](quotient_geometry/jet_dense_etale_correspondences_from_three_tame_fibres_in_every_odd_characteristic.md)
+- [Fermat quartic and quintic share a cover with dense jet orbits in characteristic three.](quotient_geometry/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md)
 - [Pointed words over one finite field test arbitrarily large spaces on the general fibre.](quotient_geometry/pointed_etale_words_of_unbounded_generic_jet_evaluation_rank.md)
 - [Uniformly small fibre intersections for arbitrarily large sets over one finite field.](quotient_geometry/uniformly_small_fibre_intersections_from_one_infinite_return.md)
 - [Uniform avoidance of equations on every jet fibre in every odd characteristic.](quotient_geometry/uniform_avoidance_of_jet_equations_on_every_fibre_in_odd_characteristic.md)
