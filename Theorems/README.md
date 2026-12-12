@@ -85,7 +85,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Orthogonal subspaces for the coefficients at one marked fibre.](cartier_and_spin/orthogonal_subspaces_over_four_elements_for_a_marked_cartier_fixed_form.md)
 - [Completing a Cartier-fixed form to a basepoint-free pencil.](cartier_and_spin/a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md)
 - [Escaping mass of divisors on étale towers and its lower bound from correspondences.](quotient_geometry/escaping_mass_of_divisors_on_etale_towers.md)
-- [Multiple zeros escape with full mass in the Fermat quartic class. A Frobenius rank test.](cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md)
+- [Escaping multiple zeros have full mass in the Fermat quartic class. Weighted mass equals the defect formula for pairs of exact classes.](cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md)
 
 ## Small characteristics
 
@@ -106,14 +106,17 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Frobenius descent with a nowhere zero section in characteristic two.](cartier_and_spin/descending_a_nowhere_zero_section_with_a_rank_two_bundle_in_characteristic_two.md)
 - [Wild primary confluence and the bound of nine for prime moves. A shared marked fibre gives a one-sided test.](cartier_and_spin/ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md)
 - [Tango triples give an Artin–Schreier coordinate and an explicit genus-two test for every étale cubic.](cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md)
-- [Tango pairs and five-term relations in characteristic three.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
+- [Pairs of exact forms with the same residual divisor, the count by Cartier-fixed forms, and five-term relations.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
 - [A polynomial on the base curve tests Tango classes of every prescribed étale degree.](cartier_and_spin/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)
 - [No new Tango class through degree four on any Artin–Schreier quintic.](cartier_and_spin/no_new_tango_class_through_degree_four_on_artin_schreier_quintics.md)
 - [Six Tango classes on a quadric and a cubic. Genus four and the Fermat class.](cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
+- [Critical-value interpolation and the degree spectrum of exact forms in characteristic three.](cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md)
 - [Two orthogonal evaluation spaces and the sign test for Tango triples.](cartier_and_spin/two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md)
 - [A ramification fraction above two thirds recognizes the Fermat quartic class. Quadratic tests for ordinary genus two.](cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md)
 - [Primary moves among genus-two curves in characteristic three. The sharp bound is forty and the score target has thirteen partners including itself.](quotient_geometry/genus_two_primary_moves_in_characteristic_three_have_components_of_size_at_most_forty.md)
 - [Branch points and exterior Cartier matrices test for direct maps from hyperelliptic curves.](cartier_and_spin/branch_points_test_cartier_fixed_planes_on_a_hyperelliptic_curve.md)
+- [Cartier-fixed forms on hyperelliptic curves by residual divisor. A linear list tests the largest possible number of multiple zeros.](cartier_and_spin/hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)
+- [On the hyperelliptic locus at least \(s\) multiple zeros cost exactly \(\lceil s/2\rceil\) conditions in characteristic three.](cartier_and_spin/the_cost_of_multiple_zeros_on_a_hyperelliptic_curve_in_characteristic_three.md)
 - [Projective images of generating Cartier-fixed systems by Frobenius descent.](cartier_and_spin/projective_images_of_generating_cartier_fixed_systems_by_frobenius_descent.md)
 - [A cubic differential and its critical values in characteristic three.](cartier_and_spin/the_critical_values_of_one_cubic_differential_in_characteristic_three.md)
 

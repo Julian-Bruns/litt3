@@ -5,6 +5,7 @@ They do not give upper bounds over its unbounded tower.
 """
 
 from itertools import combinations, product
+
 from sage.all import GF, PolynomialRing, matrix, vector
 
 
@@ -16,8 +17,8 @@ def frobenius(M, n=1):
     return M.apply_map(lambda x: x.frobenius(n % r))
 
 
-def cartier_matrix(f):
-    """Cartier on column vectors for x^j dx/y is v -> (Mv)^(1/3)."""
+def genus(f):
+    """Validate a hyperelliptic model and return its genus."""
     k = f.base_ring()
     g = (f.degree() - 1) // 2
     if (
@@ -30,6 +31,24 @@ def cartier_matrix(f):
         raise ValueError(
             "use a squarefree polynomial of degree at least five over a finite field of characteristic three"
         )
+    return g
+
+
+def standard_model(f):
+    """Place coefficients in the compatible tower used for geometric bases."""
+    k = f.base_ring()
+    genus(f)
+    K = GF(k.cardinality())
+    if k is K:
+        return f
+    embedding = K.coerce_map_from(k) or k.an_embedding(K)
+    return f.map_coefficients(embedding)
+
+
+def cartier_matrix(f):
+    """Cartier on column vectors for x^j dx/y is v -> (Mv)^(1/3)."""
+    k = f.base_ring()
+    g = genus(f)
     return matrix(k, g, g, lambda i, j: f[3 * i + 2 - j] if 3 * i + 2 >= j else 0)
 
 
@@ -40,7 +59,8 @@ def pairs(g):
 def exterior_square(M):
     P = pairs(M.nrows())
     return matrix(
-        M.base_ring(), [[M[i, s] * M[j, t] - M[i, t] * M[j, s] for s, t in P] for i, j in P]
+        M.base_ring(),
+        [[M[i, s] * M[j, t] - M[i, t] * M[j, s] for s, t in P] for i, j in P],
     )
 
 
@@ -125,7 +145,9 @@ def geometric_basis(M, B, limit):
     m = int(G.multiplicative_order())
     r = int(k.degree() * m)
     if r > limit:
-        raise OverflowError(f"fixed basis needs degree {r} over the prime field (limit {limit})")
+        raise OverflowError(
+            f"fixed basis needs degree {r} over the prime field (limit {limit})"
+        )
     L = k if m == 1 else GF(3**r)
     C = N.change_ring(L)
     V, embed, coord = L.vector_space(map=True)
@@ -159,6 +181,7 @@ def projective(basis):
 
 def count_planes(f, *, limit=96, max_dim=10):
     """Count eligible planes, returning None when an enumeration cap intervenes."""
+    f = standard_model(f)
     M = cartier_matrix(f)
     A, W = candidates(f)
     d = W.nrows()
@@ -196,12 +219,29 @@ def radical_degree(f):
     return sum(a.degree() for a, _ in f.factor())
 
 
+def multiple_count(F, h):
+    """Number of geometric multiple zeros of h(x) dx/y with y^2 = F."""
+    b = (F.degree() - 3) // 2
+    s = 0
+    for v, e in h.factor():
+        if F % v == 0:
+            s += v.degree()
+        elif e >= 2:
+            s += 2 * v.degree()
+    if F.degree() % 2:
+        s += int(h.degree() < b)
+    elif h.degree() <= b - 2:
+        s += 2
+    return s
+
+
 def full_scan(f, *, limit=96, max_rank=5):
     """Return (max multiple zeros, max counted ramification, generating planes, hits).
 
     This is exhaustive on one curve, not over its covers. The second count is
     the numerator of the two-form fraction. Use zero for an empty maximum.
     """
+    f = standard_model(f)
     g = (f.degree() - 1) // 2
     b = g - 1
     M = cartier_matrix(f)
@@ -214,20 +254,7 @@ def full_scan(f, *, limit=96, max_rank=5):
     L = basis[0].base_ring()
     R = PolynomialRing(L, "x")
     F = R(f)
-    best = 0
-    for a in projective(basis):
-        h = R(list(a))
-        s = 0
-        for v, e in h.factor():
-            if F % v == 0:
-                s += v.degree() if e >= 1 else 0
-            elif e >= 2:
-                s += 2 * v.degree()
-        if f.degree() % 2:
-            s += int(h.degree() < b)
-        elif h.degree() <= b - 2:
-            s += 2
-        best = max(best, s)
+    best = max(multiple_count(F, R(list(a))) for a in projective(basis))
     maximum = n_gen = hits = 0
     for a, c in all_planes(basis):
         h, w = R(list(a)), R(list(c))
@@ -255,38 +282,45 @@ def full_scan(f, *, limit=96, max_rank=5):
     return (best, maximum, n_gen, hits)
 
 
-def benchmark(cross_check=False):
-    """Deterministic sample of models, without identifying isomorphic curves."""
-    from collections import Counter
+def sample_models(
+    *, per_group=100, genera=(2, 3, 4, 5, 6, 8, 10, 12), degrees=(1, 2, 5), seed=3112703
+):
+    """Deterministic models, without identifying isomorphic curves."""
     from random import Random
-    from time import perf_counter
 
-    rng = Random(3112703)
-    counts = Counter()
-    genera = (2, 3, 4, 5, 6, 8, 10, 12)
-    start = perf_counter()
-    for r in (1, 2, 5):
+    rng = Random(seed)
+    for r in degrees:
         k = GF(3**r)
         R = PolynomialRing(k, "x")
         field = list(k)
         for g in genera:
             seen = set()
-            while len(seen) < 100:
+            while len(seen) < per_group:
                 d = 2 * g + rng.choice([1, 2])
                 f = R([rng.choice(field) for _ in range(d)] + [k.one()])
                 if f in seen or not f.is_squarefree():
                     continue
                 seen.add(f)
-                n = count_planes(f, max_dim=7)
-                counts["unresolved" if n is None else "hit" if n else "excluded"] += 1
-                if cross_check and g <= 4 and len(seen) <= 8:
-                    try:
-                        direct = full_scan(f, limit=60)
-                    except OverflowError:
-                        counts["cross_check_skipped"] += 1
-                    else:
-                        assert n is None or n == direct[-1], (f, n, direct)
-                        counts["cross_checked"] += 1
+                yield r, g, len(seen), f
+
+
+def benchmark(cross_check=False):
+    from collections import Counter
+    from time import perf_counter
+
+    counts = Counter()
+    start = perf_counter()
+    for _, g, index, f in sample_models():
+        n = count_planes(f, max_dim=7)
+        counts["unresolved" if n is None else "hit" if n else "excluded"] += 1
+        if cross_check and g <= 4 and index <= 8:
+            try:
+                direct = full_scan(f, limit=60)
+            except OverflowError:
+                counts["cross_check_skipped"] += 1
+            else:
+                assert n is None or n == direct[-1], (f, n, direct)
+                counts["cross_checked"] += 1
     print(dict(counts), "seconds", round(perf_counter() - start, 3))
 
 

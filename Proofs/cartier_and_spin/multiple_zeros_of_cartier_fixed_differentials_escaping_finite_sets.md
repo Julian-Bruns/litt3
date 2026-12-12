@@ -18,6 +18,12 @@ It is Cartier fixed by partial fractions. The simple poles of \(t\) above infini
 
 The lower bound of the invariance theorem now gives \(2/3\) at \(H_1\), hence on the entire [Fermat quartic class](../../Theorems/quotient_geometry/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md). The argument used only zeros of order three.
 
+## Counting by residual divisors
+
+On a further étale level different exact classes stay different. Their logarithmic differences are nonzero rational forms and separable pullback is injective. The residual divisor pulls back and both its degree and \(g_Y-1\) scale by the same factor. Composition and a connected component of a fibre product thus prove invariance for each \(j\).
+
+A [generating fixed pair exists on some level](a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md), so there are forms to count. The [pair bijection](tango_pairs_and_five_term_relations_in_characteristic_three.md) identifies the possible residual divisors for \(j=2\) with the reduced remainders of \(\operatorname{div}h\) modulo three. Their degrees are \(2(g_Y-1)-3\sum_P\lfloor\operatorname{ord}_P(h)/3\rfloor\). This proves the formula and attainment assertions.
+
 ## The rank formula
 
 Serre duality pairs \(H\) perfectly with the stable image of Cartier, since Frobenius and Cartier are semilinear adjoints. On these spaces both are invertible. Vanishing on \(2D\) is orthogonality to the indicated principal parts. A \(\mathcal C^a\)-fixed form lies in the stable image and is orthogonal to \(P_D\) exactly when it is orthogonal to all \(F^{aj}P_D\). Once the growing sum stabilizes it is invariant under \(F^a\) and its inverse. The orthogonal space has dimension \(r_a(D)\) and is stable under \(\mathcal C^a\). By finite-field semilinear descent its fixed vectors form an \(\mathbf F_{3^a}\)-space of the same dimension. This gives the count after removing zero.
