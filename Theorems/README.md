@@ -126,6 +126,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [All pairs of exact classes, the counts with prescribed poles and the unique completion of any triple.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
 - [One moving point of remainder. The last nonzero Cartier power gives a tensor equation on a product.](cartier_and_spin/a_moving_single_remainder_and_the_last_nonzero_cartier_power.md)
 - [A ternary digit test and a coefficient matrix for Artin–Schreier cubics and their involution quotients with one moving remainder.](cartier_and_spin/a_digit_test_for_one_moving_remainder_on_artin_schreier_cubics_and_their_involution_quotients.md)
+- [Rank four forces a trigonal map. All genus-nine curves with one moving remainder.](cartier_and_spin/the_rank_four_curves_with_one_moving_remainder.md)
 - [The Cartier quadratic map recovers exact classes on all doubles with prescribed branch and invariant remainder.](cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md)
 - [Tango classes on doubles of cyclic cubics over genus two. A conic in three-rank one and three quartics in the ordinary case.](cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md)
 - [Three exceptional parameters on tetrahedral covers. All fifteen differences have repeated zeros and every next double of the sextic misses the maximum.](cartier_and_spin/three_exceptional_parameters_for_tango_differences_on_tetrahedral_covers.md)

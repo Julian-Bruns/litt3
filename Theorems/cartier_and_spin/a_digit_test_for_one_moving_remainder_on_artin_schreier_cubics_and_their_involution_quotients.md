@@ -28,7 +28,7 @@ Suppose the test passes. Write \(e=\lfloor\log_3 d\rfloor\). Then \(e\) is the n
                \substack{a>k\\ (v,r):\ 1\le v<e,\ 0<r<3^v}}
            \ \ge\ e+2 .
 \]
-Use zero for missing coefficients and omit zero rows. Equality holds for monomials. In particular for \(e=2\) the rank is always four.
+Use zero for missing coefficients and omit zero rows. Equality holds for monomials. In particular for \(e=2\) the rank is always four. Conversely [rank four forces one of these models](the_rank_four_curves_with_one_moving_remainder.md) even without a trigonal assumption.
 
 These curves supply [complete families of cost one](../jacobians/a_gap_for_complete_families_of_saturated_sublines_of_frobenius_pencils.md). The degree-three projection to the line and the projection \(Y\to X\) for \(k=2\) are ramified.
 
