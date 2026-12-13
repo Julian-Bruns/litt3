@@ -5,13 +5,13 @@ Let \(X/k\) be a smooth projective connected hyperbolic curve over an algebraica
  \left[0,\frac{e}{\varphi(p^n)}\right]\ \cup\
  \left[1-\frac{e}{\varphi(p^n)},1\right].
 \]
-Here the new Prym denotes the connected kernel of the Jacobian norm, up to isogeny. In particular the multiplicity of every fixed geometric simple isogeny class with a slope in \((0,1)\) stabilizes. If \(JX\) is simple, the slope bound is uniform over the tower directions with the same \(E_X\) as in the Cartier kernel formula.
+Here the new Prym denotes the connected kernel of the Jacobian norm, up to isogeny. In particular the multiplicity of every fixed geometric simple isogeny class with a slope in \((0,1)\) stabilizes. Whenever the untwisted contact orders have a common bound, the slope bound is uniform over the tower directions with the same \(E_X\) as in the Cartier kernel formula.
 
 For a fixed smooth projective connected curve \(Y/k\) of genus at least two with nonordinary Jacobian, the existence of an étale map \(X_n\to Y\) at any stage implies one on a bounded stage of that tower. The bound is uniform over directions when \(E_X\) exists. It suffices that \(JY\) have a single nonordinary simple factor, even if its other factors are ordinary. The descended map remains étale and the descended source still maps étale to \(X\).
 
 ## Arbitrary finite abelian first legs
 
-Suppose \(JX\) is simple, or assume the [uniform bound \(E\) for all translates](../../cartier_and_spin/raynaud_theta_controls_unramified_cyclic_p_towers.md) of its formal character directions. For any connected finite abelian étale cover \(Z\to X\) with group \(G=G_p\times G_{p'}\), and any actual étale map \(Z\to Y\) to a fixed nonordinary hyperbolic curve \(Y\), there is an integer \(N=N(X,Y)\) such that the map descends to
+Assume the [uniform bound \(E\) for all translates](../../cartier_and_spin/raynaud_theta_controls_unramified_cyclic_p_towers.md) of its formal character directions. This holds for simple Jacobians and in genus two. For any connected finite abelian étale cover \(Z\to X\) with group \(G=G_p\times G_{p'}\), and any actual étale map \(Z\to Y\) to a fixed nonordinary hyperbolic curve \(Y\), there is an integer \(N=N(X,Y)\) such that the map descends to
 \[
  Z/\{g^{p^N}:g\in G_p\}.
 \]

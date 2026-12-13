@@ -1,12 +1,12 @@
 # Frobenius orbits exclude tame torsion from Raynaud theta
 
-Let \(X/\mathbf F_q\) be an ordinary genus-two curve, with Frobenius polynomial \(P_X(T)\), where \(q\) has characteristic \(p\). Suppose a prime \(\ell>2(p-1)^2\) has the following properties.
+Let \(X/\mathbf F_q\) be a genus-two curve, with Frobenius polynomial \(P_X(T)\), where \(q\) has characteristic \(p\). Suppose a prime \(\ell>2(p-1)^2\) has the following properties.
 
 - \(P_X\bmod\ell\) is irreducible, with a root of multiplicative order \(L\) in \(\mathbf F_{\ell^4}\).
 - \(T^L-1\) is nonzero modulo \((\ell^2,P_X)\).
 - \(L>(p-1)+\sqrt{2}(p-1)\ell^2\).
 
-Then Raynaud theta contains no geometric point of \(\ell\)-power order. All connected abelian étale covers of \(X\) of \(\ell\)-power degree are ordinary. The proof uses the Frobenius polynomial and the numerical theta class. It extends to certain collections of large primes by applying the orbit-length inequality to their products.
+Then Raynaud theta contains no **nonzero** geometric point of \(\ell\)-power order. On every connected abelian étale cover of \(X\) of \(\ell\)-power degree the new Jacobian summand is ordinary. The proof uses the Frobenius polynomial and the numerical theta class. It extends to certain collections of large primes by applying the orbit-length inequality to their products.
 
 In characteristic five, let \(X:y^2=x^5+x^3+2x+2\) and
 \[

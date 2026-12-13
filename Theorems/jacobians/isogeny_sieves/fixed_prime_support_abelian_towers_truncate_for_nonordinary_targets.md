@@ -1,6 +1,6 @@
 # Finite truncation of abelian étale towers with fixed prime support
 
-Let \(X/\overline{\mathbf F}_p\) be smooth projective connected of genus \(g\ge2\). Assume \(JX\) is geometrically simple or \(X\) is ordinary of genus two. Fix a finite set \(S\) of primes, which may contain \(p\). For \(0<\delta\le1/2\), there is a single connected finite abelian étale cover \(T\to X\) with prime support in \(S\) with the following property.
+Let \(X/\overline{\mathbf F}_p\) be smooth projective connected of genus \(g\ge2\). Assume \(JX\) is geometrically simple or \(X\) has genus two. Fix a finite set \(S\) of primes, which may contain \(p\). For \(0<\delta\le1/2\), there is a single connected finite abelian étale cover \(T\to X\) with prime support in \(S\) with the following property.
 
 Let \(Z\to X\) be any connected finite abelian étale cover with prime support in \(S\). Every separating map \(Z\to Y\) to a smooth projective connected \(Y\) of genus at least two descends to an intermediate curve \(Z_0\) dominated by \(T\) over \(X\) if every simple factor of \(JY\) has a Newton slope in \([\delta,1-\delta]\). If the second leg is étale, so is the descended leg. In particular a span with abelian first-leg monodromy supported in \(S\) exists for such a target if and only if \(T\) admits an étale map to \(Y\).
 

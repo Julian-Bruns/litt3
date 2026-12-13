@@ -1,6 +1,6 @@
 # Proof by truncating the tame and wild characters
 
-Let \(D=X^{(1)}\), \(J=\operatorname{Pic}^0(D)\), and let \(\mathcal B=\operatorname{coker}(\mathcal O_D\to F_{X/k,*}\mathcal O_X)\). The Raynaud theta divisor \(\Theta\) is the locus where \(H^0(D,\mathcal B\otimes L)\ne0\). If \(J\) is simple, \(\Theta\) contains no translate of a positive-dimensional abelian subvariety. The same holds for all ordinary genus-two curves by [Tong, Corollary 4.2.3.3](https://arxiv.org/abs/0712.2046).
+Let \(D=X^{(1)}\), \(J=\operatorname{Pic}^0(D)\), and let \(\mathcal B=\operatorname{coker}(\mathcal O_D\to F_{X/k,*}\mathcal O_X)\). The Raynaud theta divisor \(\Theta\) is the locus where \(H^0(D,\mathcal B\otimes L)\ne0\). If \(J\) is simple, \(\Theta\) contains no translate of a positive-dimensional abelian subvariety. In genus two, any positive-dimensional abelian translate in \(\Theta\) would be a whole component, excluded by the [Frobenius rank bound](../../../Theorems/jacobians/frobenius_rank_on_abelian_translates_and_the_components_of_raynaud_theta.md).
 
 Put \(S'=S\setminus\{p\}\). In either case the [finite-support torsion-coset theorem](../torsion/uniform_torsion_cosets_on_bounded_degree_subvarieties.md) implies that \(\Theta\cap J[S'^\infty]\) is finite. Let \(M\) be the least common multiple of the orders of its elements, with \(M=1\) if the set is empty.
 
