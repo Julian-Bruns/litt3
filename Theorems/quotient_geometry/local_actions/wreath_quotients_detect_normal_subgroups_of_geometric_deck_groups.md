@@ -11,6 +11,4 @@ For \(p\ge5\) there is also a prime-to-\(p\) choice of base. For every prime \(n
 
 In either construction \(S^D\) is contained in every nontrivial normal subgroup of \(J\). Each nontrivial closed normal subgroup of \(\Pi\) therefore has finite quotients containing arbitrarily large powers of the indicated simple groups as normal subgroups, with arbitrarily large ranks available in the first construction.
 
-On a clumpless universal étale tower the same normal-subgroup conclusion holds for nontrivial compact normal subgroups of open commensurator subgroups. In particular no such subgroup is virtually prosolvable.
-
 [Proof](../../../Proofs/quotient_geometry/local_actions/wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md)

@@ -232,7 +232,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 
 ## The genus-62 test pair
 
-- [Ordinary curves are detected by their characteristic-primary étale towers.](quotient_geometry/ordinary_curves_are_detected_by_their_primary_etale_towers.md)
+- [A primary tower detects factorization through a single curve in a finite family.](quotient_geometry/ordinary_curves_are_detected_by_their_primary_etale_towers.md)
 - [Canonical norms bound the classes of common-cover images.](quotient_geometry/canonical_norms_bound_product_divisor_classes.md)
 - [Trace quotients determine the intersections of the Roquette étale fields.](quotient_geometry/trace_quotients_determine_intersections_of_roquette_etale_fields.md)
 - [Degree scaling of separable embeddings of maximal étale fields.](quotient_geometry/degree_scaling_of_separable_embeddings_of_etale_fields.md)
@@ -285,7 +285,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Roquette Jacobians give irreducible unitary representations on the common étale tower.](jacobians/roquette_jacobians_define_irreducible_unitary_representations.md)
 - [Bolza inertia and the transferred affine group constrain split local linear models of the commensurator.](quotient_geometry/local_actions/bolza_commensurator_obstructs_split_local_linear_groups.md)
 - [Clumpless étale towers have no nondiscrete arithmetic-stable adic Lie quotients.](quotient_geometry/local_actions/clumpless_etale_towers_have_no_nondiscrete_adic_lie_quotients.md)
-- [Finite prime-power groups fix exactly one tower point and survive compact normal quotients on clumpless towers.](quotient_geometry/local_actions/prime_power_groups_fix_one_point_on_etale_towers.md)
+- [Every finite nontrivial prime-power group fixes one point on the full étale tower.](quotient_geometry/local_actions/prime_power_groups_fix_one_point_on_etale_towers.md)
 - [A pointed Hecke element excludes every split local type A model of the enlarged clumpless Bolza system.](quotient_geometry/local_actions/hecke_prime_excludes_split_local_models_of_clumpless_bolza_towers.md)
 - [Ordinary Hecke loops give infinite abelian rank at every Bolza tower point.](quotient_geometry/local_actions/ordinary_hecke_loops_give_infinite_pointed_abelian_rank.md)
 - [Geometric deck groups bound local Lie rank, and pointed Hecke contractions are nonclosed.](quotient_geometry/local_actions/etale_commensurators_bound_local_lie_rank_and_hecke_contractions.md)
