@@ -57,6 +57,11 @@ For \(d=2\) the component on the first elliptic curve is split precisely for \(s
 
 The divisor condition in the cubic criterion follows from \(df=f h\) and the simple zeros of \(h\), exactly as in the [sign test](two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md#signs). The differential \(Th\) is regular and fixed since \(T^3 h-Th=df\). It is a unit at the poles of \(T\). Above any zero of \(f\) exactly one point has \(T=0\), with the same order. For \(d>0\) neither zero nor infinity can be a zero of the norm numerator \(N\), including in its full degree twelve, by the noncancellation of the leading terms. At a root of \(N\) outside \(F\), two of the four points have \(f=0\) unless both coefficients vanish, when all four do. At a root in \(F\), both points vanish. This proves the count.
 
+## Two classes on the cubic
+
+For \(d=1\), the component \(u z/t^3\) equals \(g^3-g\) with \(g=(s+r t)z/t\). Indeed this matches the polar parts and the remaining constant is odd under negation of \(z\). Thus \(S=T-g\) satisfies \(S^3-S=v w/t^3\). Negating \(z\) while fixing \(w,S\) sends \(T\) to \(S-g\) and negates \(h\). This gives a second triple with opposite trace, disjoint from the first since both are translation orbits. Both central classes, represented by \(T\,dT\) and \((S-g)d(S-g)\), descend through simultaneous negation. Their [cross difference](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#the-six-classes) is
+\((1-(S+g)^2-(S-g)^2)h=(1+S^2+g^2)h\).
+
 ## A pair interchanged by the involution
 
 For the elliptic trace, the above coordinate \(t\) makes the involution on the line negation, since its fixed points are exactly the two fibres of zeros. Thus \(F\) is even. Rescale \(t\) so \(A=t^2+1\), rescaling \(y\) to retain \(h=t\,dt/y\). Now \(B\) is even. The two-and-six test is just
@@ -66,8 +71,10 @@ For the elliptic trace, the above coordinate \(t\) makes the involution on the l
 \]
 Here \(a+b=1\) by \(F_4=1\), and \(B=P(t^2)\). The original genus-two quotient has coordinates \(x=t^2,\ ty\), as claimed. The polynomial \(P\) is separable since its sole finite critical argument \(a/b\) gives value \(a^2/b\). Also \(P(0)\ne0\) and \(P(-1)=a-b\). Thus the hypotheses are precisely smoothness in this presentation. The derivative of the genus-two branch polynomial is \((b x^3-a)(b x+a)\), which gives the [rank assertion](../../Theorems/quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md).
 
-Here \(v=s-r t^3,\ u=(a-bt^2)v\) and
+Here \(v=s-r t^3,\ u=(a-bt^2)v\). Write \(\alpha^3=s,\ \beta^3=r\), so \(\alpha^2+\beta^2=1\). The norm of the coefficient of the cross difference satisfies
 \[
-                 N=-v^2(a^2+b^2 t^6).
+ \prod_{j\in\mathbf F_3}(1+g^2+(S+j)^2)
+      =(S^3-S)^2+(1+g^2)(g^2-1)^2
+      =\left(\alpha\beta\,\frac{(\alpha-\beta t)^2}{t}\right)^3 .
 \]
-The root of \(v\) has \(x^3=a/b\) and misses both factors of \(F\), since there \(P(x)=b x^2(x+1)^2\). It differs from both roots of \(a^2+b^2 t^6\), since \(a/b\ne-1\). This gives \(2\cdot3+2=8\) distinct zeros.
+For the last equality use \(g^3-g=u z/t^3\) and \(v^2 B-u^2 A=v^2(a^2+b^2 t^6)\). Over \(t=\alpha/\beta\) one has \(x^3=a/b\) and \(P(x)=b x^2(x+1)^2\ne0\). There are four points of \(V\), each with \(g^2=1\) and \(S^3-S=0\). The cross difference vanishes at the two points with \(S=\pm1\) over each. Its orders are divisible by three, so these exhaust the canonical degree 24 on \(Z\). This gives four distinct triple zeros on \(Y\).

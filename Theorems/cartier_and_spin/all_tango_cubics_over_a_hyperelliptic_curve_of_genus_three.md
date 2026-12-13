@@ -45,13 +45,21 @@ This gives a connected étale cubic \(Z\to V\). For \(d>0\) the required cubic o
 
 For \(d>0\), put \(N=u^2 A-v^2 B\). The distinct zero count of \(Th\) is twice the number of distinct roots of \(N\), plus twice the number of common roots of \(u,v\) away from \(F=0\). All polynomials here are on the indicated line. The test does not require constructing the function field of \(Z\).
 
+## Descent for the two-and-six split
+
+When \(d=1\) the cubic source \(Y=Z/\langle(z,w,T)\mapsto(-z,-w,-T)\rangle\) itself has a **pair** of classes. Put
+\[
+               g=(s+r t)z/t,\qquad S=T-g .
+\]
+Their difference, up to sign, pulls back to \((1+g^2+S^2)h\).
+
 ## A family over genus two
 
 For \(a+b=1,\ ab(a-b)\ne0\) put \(P(x)=-b^2 x^3+b x^2+a x-a^2\). Every
 \[
                  X:\quad y^2=x(x+1)P(x)
 \]
-has a nonhyperelliptic finite étale level of degree six carrying a Tango class. Its refinement of degree twelve has eight distinct triple zeros of one regular Cartier-fixed form, so \(\tau(X)=2/3\).
+has a nonhyperelliptic finite étale level of degree six carrying a regular Cartier-fixed form with four distinct triple zeros, so \(\tau(X)=2/3\).
 
 This is exactly the two-and-six case when \(D\) is an étale double of a genus-two curve, \(h\) comes from its elliptic quotient, and the two selected marks are interchanged by the involution on the line. The three-rank of \(X\) is one except when \(a^2+b^2=0\), when it is zero.
 
