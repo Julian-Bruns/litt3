@@ -1,6 +1,6 @@
 # Proof by choosing a second Frobenius antecedent
 
-[Statement](../../../Theorems/quotient_geometry/local_actions/full_frobenius_kernels_on_the_etale_tower_via_nonperiodic_antecedents.md). For the description of \(\Lambda_X\) and its invariance see the [connected-kernel argument](lifting_finite_torsors_with_solvable_connected_kernel_on_the_etale_tower.md).
+[Statement](../../../Theorems/quotient_geometry/local_actions/full_frobenius_kernels_on_the_etale_tower_via_nonperiodic_antecedents.md). For the description of \(\Lambda_X\) and its invariance see the [connected-kernel argument](lifting_finite_torsors_on_the_etale_tower.md).
 
 ## The last step before finite étale monodromy
 
