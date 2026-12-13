@@ -10,8 +10,8 @@ There is a smaller necessary test involving only holomorphic sections. Some line
  C(s^2)=0,\qquad s^2\in H^0(Y,\omega_Y\otimes V^5),\qquad
  V=\omega_Y^{q/5}\otimes A^{-(q-5)/5}.
 \]
-Here \(C\) is the absolute Cartier operator with the fifth-power twist stripped off. For each fixed root \(A\) this amounts to homogeneous quadratic equations after Frobenius on the output. At \(q=125\) the input space \(H^0(A)\) and the Cartier target \(H^0(\omega_Y V)\) have dimensions \(65h\) and \(87h\). The dimension counts give no independence assertion for the equations.
+Here \(C\) is the absolute Cartier operator with the fifth-power twist stripped off. For each fixed root \(A\) this amounts to homogeneous quadratic equations after Frobenius on the output. For each root \(A\), the input and target dimensions are \((q+5)h/2\) and \((7q-5)h/10\).
 
-Thus for the unrestricted Bolza–125 question one can take \(Y\to B\) finite étale of degree \(61h\) and apply the full two-divisor and pole test. Failure of the single Cartier condition on every such level would suffice for exclusion. The full test reconstructs both actual étale legs by a connected fibre product. The Cartier condition alone is only necessary.
+**The Cartier condition alone is automatic somewhere on every hyperbolic tower.** In fact every specified root \(A\) works after finite étale pullback. To get an actual common cover with \(R_q\) one can apply the full pole test on a level of the other endpoint and take a connected component of the normalized fibre product. Any common cover is itself such a level.
 
 [Proof](../../Proofs/quotient_geometry/dickson_invariant_and_cartier_test_for_roquette_atlases.md)

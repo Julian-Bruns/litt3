@@ -7,14 +7,20 @@ Let \(X\) be smooth projective connected and hyperbolic over an algebraically cl
 \]
 Let \(\delta_X\) be the infimum of \(\deg R_\alpha/b_Y\) on the tower.
 
-* This spectrum is a common-cover invariant. It contains every rational number strictly above \(\delta_X\), where \(0\le\delta_X\le1\). Attainment of zero is equivalent to a [Tango structure](affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md) on the tower.
-* Fix any theta characteristic \(\theta\) and any line \(P\) on \(X\) satisfying
-  \[
-                      p\deg P < (1-\delta_X)(g_X-1).
-  \]
-  On a connected finite étale level one can take \(s\in H^0(\theta P^{-p})\) with **only simple zeros**, avoiding any prescribed finite set pulled back from \(X\), with \(C(s^2)=0\) in the pulled-back frames. In fact there is a basepoint-free pencil of such sections with Cartier-killed pairwise products, and a general member has the indicated zeros. These members realize the normalized residual degree \(1-p\deg P/(g_X-1)\).
-* In particular for **any nonempty effective divisor** \(H\) there is, on a level, an exact meromorphic differential with polar divisor \(2pH\) and only double zeros. If \(\delta_X<1\) one may take \(H=0\), obtaining regular exact squares in any given theta characteristic.
+The set of these ratios is unchanged by finite étale covers. It contains every rational number strictly above \(\delta_X\), with \(0\le\delta_X\le1\). Zero is attained precisely when some cover has a Tango structure, meaning a nonzero exact differential whose divisor is divisible by \(p\).
 
-Here lines and divisors are pulled back to the current level. The construction works in characteristic five as well, where [Lagrangians in the exact forms](lagrangian_planes_of_exact_forms_and_cartier_killed_squares_in_characteristic_five.md) identify the determinant ratio with \((6-\deg R_\alpha/b_Y)/5\).
+## Prescribing a line bundle
+
+Suppose \(A^2=\omega_X V^p\) for line bundles \(A,V\), with \(\deg A>\delta_X b_X\). On some connected finite étale cover, \(A\) has a basepoint-free pencil whose pairwise products are killed by Cartier in the \(p\)-power frames of \(V^p\). A general member has only simple zeros and avoids any prescribed finite set pulled back from \(X\).
+
+Writing \(A=\theta P^{-p}\) for a theta characteristic gives the condition \(p\deg P<(1-\delta_X)b_X\). In particular any nonzero effective \(H\) can be used as \(P=\mathcal O(-H)\), giving an exact differential with poles \(2pH\) and only double zeros.
+
+## Uniform zero orders
+
+For \(m>0\) congruent to \(2\bmod p\), let \(E_m\) mean that some connected finite étale cover has a nonzero exact regular differential with divisor \(mD\), \(D\) reduced. Then
+\[
+             \delta_X<2/m\ \Longrightarrow\ E_m\ \Longrightarrow\ \delta_X\le 2/m .
+\]
+Thus \(\delta_X=0\) is equivalent both to unbounded such orders and to realizing every such order. It holds if a level maps separably to an elliptic curve with different divisible by \(p\), and for the Bolza and Fermat quartic class in characteristic five.
 
 [Proof](../../Proofs/cartier_and_spin/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md)

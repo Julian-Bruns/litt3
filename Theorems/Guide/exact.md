@@ -6,19 +6,17 @@ The divisor of a rational differential $df$ records local ramification modulo th
 
 ## Main results
 
-- [Residual degrees of exact squares in characteristic at least five](../cartier_and_spin/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md)
+- [Residual degrees, uniform zero orders and the Bolza example](../cartier_and_spin/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md)
 - [Squares killed by twisted Cartier from isotropic sublines](../cartier_and_spin/squares_killed_by_twisted_cartier_via_isotropic_line_subbundles.md)
 - [Tango triples give Artin–Schreier coordinates in characteristic three](../cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md)
 - [Relations among pairs and triples of exact classes in characteristic three](../cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
 
 ## Powers, pairings and primitives
 
-- [A trigonal pencil realizes the Roquette Cartier squares on Bolza covers](../quotient_geometry/virtual_cartier_squares_from_a_trigonal_pencil.md)
 - [The Cartier pairing and a maximal exact system on a hyperelliptic level](../cartier_and_spin/pairing_of_regular_exact_differentials.md)
 - [Computing the Cartier kernel from the hyperelliptic branch set](../cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md)
 - [Cartier and trace on étale elliptic isogenies](../cartier_and_spin/cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md)
 - [Primitive powers recover the parameter up to projectivity over $p$th powers](../cartier_and_spin/primitive_powers_and_projective_changes_of_parameter_for_cartier_spaces.md)
-- [Bolza covers realize unbounded uniform zero orders of exact forms](../cartier_and_spin/bolza_covers_realize_unbounded_uniform_zero_orders_of_exact_forms.md)
 - [A single doubled zero and a torsion condition in ordinary genus two](../jacobians/ordinary_covers/etale_exact_differential_single_point_torsion_obstruction.md)
 - [A Hasse derivative test for torsion supported at one point](../jacobians/torsion/superelliptic_single_point_torsion_test.md)
 - [Critical values and the degree spectrum of exact forms in characteristic three](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md)
