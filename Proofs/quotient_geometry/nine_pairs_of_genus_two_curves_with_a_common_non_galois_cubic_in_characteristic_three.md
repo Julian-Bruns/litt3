@@ -12,9 +12,9 @@ So the closure is \(R E'\) for an étale cubic isogeny \(E'\to E\). Choose a bra
 
 ## Branch data
 
-Any second cubic to genus two also descends to the hyperelliptic lines. Indeed the ratio of two pulled-back regular differentials is invariant under the involution of \(Y\), hence so is the pulled-back hyperelliptic coordinate. The induced rational map \(\phi\) has degree three. Its ramification is simple over four of the six target marks, since the maps to the lines have degrees two and the cubic on curves is étale. More explicitly, above a target mark the product of the index of \(\phi\) and the upper double index equals two. Away from the marks both indices are one. Riemann–Hurwitz gives four ramified points, with distinct images. Each of these four fibres contains one residual single point, and each other marked fibre has three points. These four singles and two triples form exactly the ten branch marks of \(Y\).
+By the [classification on hyperelliptic lines](solvable_etale_maps_between_hyperelliptic_curves_by_prime_quartic_nine_and_sixteen_steps.md), any cubic presentation of this hyperelliptic source descends to a rational cubic with four simple branch values among the six marks. The ten branch marks upstairs consist of the four residual singles over them and the two triples over the unused values. Conversely each such presentation gives an étale cubic.
 
-Conversely these data give a connected normalized double of the upper line branched at the ten marks, étale over the genus-two double by the local index calculation. Two such presentations on identical upper marks give maps on one and the same curve since the double is unique. Identical pencils up to changing target coordinate give isomorphic endpoints, since all target marks are images of upper marks.
+Two such presentations on identical upper marks give maps on one and the same curve since the double is unique. Identical pencils up to changing target coordinate give isomorphic endpoints, since all target marks are images of upper marks.
 
 ## A shared single point
 
