@@ -84,3 +84,13 @@ It is smooth. On it the cubic becomes \((\epsilon r(1-B)-A)x^3-E=0\), homogenize
                  c_\epsilon^2-\epsilon r^3 E c_\epsilon+E^2=0 ,
 \]
 which also excludes a line at infinity. Adding and subtracting gives the two stated conditions. Each tangent gives one point of order six, proving the maximum.
+
+## The four cross differences
+
+The midpoints have logarithmic derivatives \(\Lambda\omega,(\sigma\Lambda)\omega\) in the same frame and \(g=0\). Their difference up to sign is \(d\omega\ne0\). The two pairs cannot intersect. A shared class would be defined over both connected quadratic extensions, hence on \(C\) if they are different, contradicting movement by the involution. If they agree it would give the same orbit and midpoint. The [two-pair count](counting_differences_between_families_of_tango_classes_by_resultants.md#two-pairs-on-doubles) now gives the assertion since \(g_C-1=3\).
+
+For the computation, substitute \(u=S^2-x^2\) and eliminate \(S\) between \(D\) and
+\[
+             (S^3-S)^2=x^6+x^4+A x^3+B x^2+E .
+\]
+For each root \(x\) of the resultant, take the geometric support of the gcd in \(S\), imposing the extra vanishing tests by further gcds. At infinity use the homogeneous canonical equations with \(x=1,\ S=\pm1,\ u^3-u=A\). The substitution for \(\sigma\) in the homogeneous frame \([w:x:S:u]\) is \(S\mapsto S+w,\ u\mapsto u-S+w\).

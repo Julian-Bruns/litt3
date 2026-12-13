@@ -18,6 +18,16 @@ No zero of \(L\) is a zero of \(A\), nor of \(B\) since there a common zero woul
 \]
 It follows that \(P'=a b\ne0\). The two expressions give opposite \(P\), hence one input line. Uniqueness for a chosen split follows because \(A\) times a nonzero binary quadratic cannot be a cube: four distinct roots would require at least eight more zeros. Thus only these two anti-invariant lines occur on this double. They give four new classes by the quadratic map. An unmixed new pair on the same double is impossible because the invariant binary test in this genus gives only a \(2+8\) split.
 
+## Comparing the two conjugate pairs
+
+By the quadratic map the four classes, relative to the invariant origin, are
+\[
+         (P\pm(aw+bz))\omega,\qquad (-P\pm(aw-bz))\omega .
+\]
+Their four other differences follow by subtraction. Multiplying opposite signs gives \(U\omega^2,V\omega^2\). The orders are triple, so \(U,V\) are cubes since all indices to the line are prime to three. They are nonzero because the classes are distinct.
+
+At a root of \(V\), the sign of \(w\) giving a zero of \(P+aw\) is unique, including at a branch root. There are two choices of \(z\) except at \(A=0\). For \(P+bz\) the same reasoning works if \(b\ne0\). At the single zero of \(b\), the formula for \(P\) gives \(P=0\) only when \(A=0\), so there is still just one choice of \(z\). This proves the counts. Squaring the expression for \(aP\) gives the last identity.
+
 ## Computing fixed lines together
 
 More generally, over a finite field let \(p^{(3)}=M p\) be any fixed-column system (the superscript cubes entries). Restrict to the stable subspace for inverse Frobenius after \(M\), of dimension \(f\), and use the resulting invertible matrix. There are \(3^f\) geometric solutions forming a prime-field vector space with a basis independent over the algebraic closure, by semilinear descent. A row \(v\) nonzero on each nonzero solution gives a separating scalar \(t=vp\). To find one, successive rows \(v\mapsto v^{(3)}M\) must give an invertible matrix in the first \(f\) rows. Indeed evaluation on a fixed basis gives the Moore matrix of its scalar values. The trial rows \((1,u,\ldots,u^{f-1})\) exclude at most \((f-1)(3^f-1)/2\) values of \(u\). A field larger than this bound suffices.

@@ -58,6 +58,20 @@ For \(s=t=0,\ r^2=B\ne0\) the test passes exactly when \(B\ne1\) and
 \]
 Every such pass attains the distinct maximum.
 
+## Comparing a successful pair with its translate
+
+A pair whose own difference loses distinct zeros has a further test. Write \(\Phi=Q\omega^2\). Use
+\[
+     \sigma:(S,u)\mapsto(S+1,u-S+1),\qquad
+     d=x+t(1-S),\qquad
+     D=(d^2-Q-\sigma Q)^2-Q\,\sigma Q.
+\]
+Count the distinct zeros on \(C\) of the quartic differential \(D\omega^4\), giving a point weight two if any of \(d\omega,\Phi,\sigma\Phi\) vanish there, four if all three vanish, one otherwise. If the total is \(n\), then
+\[
+                              \tau(X)\ge n/12 .
+\]
+When \(n=8\) every difference between the two pairs has only triple zeros. Use a connected component of the fibre product of the two doubles over \(C\), of degree at most twelve over \(X\).
+
 These are results on the indicated levels. A failure says nothing about unrelated sextics or unbounded towers.
 
 [Proof](../../Proofs/cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md) · [SageMath test](../../Proofs/cartier_and_spin/cyclic_cubic_doubles.py)

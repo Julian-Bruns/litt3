@@ -211,6 +211,95 @@ def cyclic_doubles(key, check=False):
     return best
 
 
+def shifted_pair_count(A, B, E, r, s, t):
+    """Count zeros for the four cross differences with the deck translate.
+
+    The return value divided by twelve is a lower bound for tau. All four
+    attain the maximum iff it is eight. Count the roots of a quartic on
+    the canonical genus-four curve, with the three collision corrections.
+    """
+    K = A.parent()
+    R = ring(K.degree())
+    x = R.gen()
+    V = PolynomialRing(R, "T")
+    T = V.gen()
+    F = (T**3 - T) ** 2 - (x**6 + x**4 + A * x**3 + B * x**2 + E)
+
+    def products(x, w, S, u, params):
+        B, r, s, t = params
+
+        def Q(S, u):
+            return (
+                B * w * w
+                + (1 + B) * x * x
+                + u * w
+                - u * u
+                - (r * w + s * x + t * u) ** 2
+                + S * (s * w + (r + (1 - B) * t) * x - s * u)
+            )
+
+        q = Q(S, u)
+        q1 = Q(S + w, u - S + w)
+        delta = x + t * (w - S)
+        return (delta * delta - q - q1) ** 2 - q * q1, q, q1, delta
+
+    def fiber(F, W, q, q1, delta):
+        def support(f):
+            return sum(int(p.degree()) for p, _ in f.factor())
+
+        D = F.gcd(W)
+        return (
+            support(D)
+            + support(D.gcd(q * q1 * delta))
+            + 2 * support(D.gcd(q).gcd(q1).gcd(delta))
+        )
+
+    W, *_ = products(V(x), V.one(), T, T * T - x * x, (B, r, s, t))
+    p = F.resultant(W)
+    assert p and p.degree() <= 24 and not p.derivative()
+    total = 0
+    for H, _ in p.factor():
+        d = int(H.degree())
+        D = ring(int(K.degree()) * d)
+        L = D.base_ring()
+        z = D(H).any_root()
+        LS = PolynomialRing(L, "S")
+        S = LS.gen()
+        coeffs = products(
+            LS(z), LS.one(), S, S * S - z * z, tuple(L(a) for a in (B, r, s, t))
+        )
+        f = (S**3 - S) ** 2 - (z**6 + z**4 + L(A) * z**3 + L(B) * z**2 + L(E))
+        total += d * fiber(f, *coeffs)
+    # Canonical coordinates [w:x:S:u] with w=0 and x=1.
+    for sign in (-1, 1):
+        total += fiber(
+            x**3 - x - A, *products(R.one(), R.zero(), R(sign), x, (B, r, s, t))
+        )
+    assert 1 <= total <= 8
+    return total
+
+
+def shifted_pairs(key):
+    """Second pass for an ordinary base where the first certificate was 2/6."""
+    marked = set()
+    best = 0
+    for B, E, ell in triples(key):
+        if conic(B, E, B * ell * ell) == 2:
+            A, b, e, _, _, _ = lift(B, E, ell, 0, 0)
+            z = A.parent().zero()
+            best = max(best, shifted_pair_count(A, b, e, z, z, z))
+        if B not in marked:
+            marked.add(B)
+            for args in as_pairs(B, E, ell):
+                data = lift(*args)
+                if via_projections(*data) == 2:
+                    best = max(best, shifted_pair_count(*data))
+        if best == 8:
+            break
+    assert best
+    return best
+
+
 def direct_projection(A, B, E, r, s, t, projection):
     """Independent check using the canonical equations in affine coordinates."""
     R = ring(B.parent().degree())

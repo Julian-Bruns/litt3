@@ -1,12 +1,16 @@
 """Distinct-zero certificates in characteristic three, starting at genus two.
 
 Use certificates(f) for one squarefree branch polynomial over a finite
-field. The lower bound is sixths/6. Only sixths=4 proves a numeric score.
+field. The lower bound is thirty_sixths/36. For comparison with older
+batches, sixths is rounded down. Only sixths=4 proves a numeric score.
 'bridge' also certifies the escaping maximum by an actual common cover.
 'paired' detects the two-and-six family with a nonhyperelliptic sextic.
 'CD' counts mixed doubles over hyperelliptic cubics and records new maxima.
 'cyclic_step' gives the best conjugate pair score over cyclic cubics or
 the full score on the cubic itself.
+'cubic_step' tests the classes from opposite triples after a double. Scores
+there and in '23T' examples are in thirty-sixths. 'imprimitive'
+decides the existence of a Tango class at imprimitive degree six.
 
 One worker, one JSON record per completed key. To run or resume:
   sage -python genus_two_score_search.py --out /tmp/zeros.jsonl --degrees 1 2
@@ -19,15 +23,15 @@ import argparse
 import json
 import sys
 from collections import Counter
-from functools import lru_cache
 from itertools import combinations
-from math import lcm
+from math import gcd, lcm
 from pathlib import Path
 from random import Random
 from time import perf_counter
 
-from cyclic_cubic_doubles import check_projections, cyclic_doubles
+from cyclic_cubic_doubles import check_projections, cyclic_doubles, shifted_pairs
 from genus_four_mixed_doubles import mixed_doubles
+from genus_three_tango_cubics import cubic_witnesses, ring
 from hyperelliptic_zero_test import fixed_descendant, maximal_lines, tango_count
 from sage.all import GF, PolynomialRing, matrix, vector
 
@@ -49,11 +53,6 @@ def field_digits(t):
     if t.parent().degree() == 1:
         return (int(t),)
     return tuple(map(int, t.polynomial().list()))
-
-
-@lru_cache(None)
-def ring(n):
-    return PolynomialRing(GF(3 ** int(n)), "x")
 
 
 def split(f):
@@ -238,6 +237,137 @@ def double_orbits(vals, swapped, power):
     return pts, orbits(8, 4, [p, [i ^ 1 for i in range(8)]])
 
 
+def fixed_zeros(f):
+    """Projective fixed lines on the genus-two base, encoded by their zero."""
+    t = f.parent().gen()
+    n = int(f.base_ring().degree())
+    if not f[5] and f[2]:
+        yield (None,)
+    # If h=(b*x+c) dx/y has zero z, b^2=f_4-z f_5.
+    for p, _ in ((f[4] - t * f[5]) * t**3 - f[2] * t + f[1]).factor():
+        d = int(p.degree())
+        R = ring(n * d)
+        z = R(p).any_root()
+        K = R.base_ring()
+        if K(f[4]) != z * K(f[5]):
+            yield tuple(z ** (3 ** (i * n)) for i in range(d))
+
+
+def descendant_zeros(orbits, n, a, b):
+    """Pull the zeros to t^2=(x-a)/(x-b), one per orbit over F_(3^n)."""
+    for orbit in orbits:
+        if orbit[0] is None:
+            yield -ring(n).base_ring()(ratio(None, a, b))
+            continue
+        r = int(orbit[0].parent().degree())
+        K = ring(lcm(n, r)).base_ring()
+        x, y = (None if i is None else K(i) for i in [a, b])
+        for z in orbit[: gcd(len(orbit), n // (r // len(orbit)))]:
+            yield -ratio(K(z), x, y)
+
+
+def double_steps(pts, perm, q):
+    """First double, then a cubic. Preserve the mark order for saved witnesses."""
+    for I, m in orbits(6, 2, [perm]):
+        F, vals = double(pts, I)
+        a = I[0]
+        for _ in range(m):
+            a = perm[a]
+        assert a in I
+        top, subsets = double_orbits(vals, a != I[0], q**m)
+        yield I, m, F, top, subsets
+
+
+def compare_last_doubles(record, f, pts):
+    """Only revisit double steps when the exchanged differences lost zeros."""
+    if record["sixths"] == 4:
+        return 0
+    best = 0
+    if record["cyclic_step"]["sixths"] == 2:
+        n = shifted_pairs(genus_two_key(f))
+        record["examples"].append(["translate", n])
+        best = 3 * n
+    for ex in tuple(record["examples"]):
+        if ex[0] != "32" or ex[3] <= ex[4]:
+            continue
+        F = cubic(pts, ex[1])
+        num, good, cross = direct_mixed(F, compare=True)
+        assert (num, good) == tuple(ex[3:5])
+        record["examples"].append(["32T", ex[1], cross])
+        best = max(best, 6 * cross)
+    return best
+
+
+def add_cubics(record, f, pts=None, marks=None, check=False):
+    """Complete the imprimitive degree-six existence test, in either order."""
+    if "cubic_step" in record:
+        return record
+    if "CD" not in record or "cyclic_step" not in record:
+        raise ValueError("use --add-mixed before --add-cubics on an older batch")
+    if marks is None:
+        pts, _ = split(f)
+        q = int(f.base_ring().order())
+        marks = (
+            (I, m, top) for I, m, _, top, _ in double_steps(pts, frobenius(pts, q), q)
+        )
+    # C = cubic first. Codes 4..7 after DC use a further double, degree 12.
+    earlier = bool(
+        record["paired"]
+        or record["cyclic_step"]["sixths"]
+        or record["CD"]["mixed"]
+        or any(int(v) >= 1 for v in record["C"])
+        or any(1 <= int(v) <= 3 for v in record["DC"])
+    )
+    nonhyp = lifted = 0
+    lines = tuple(fixed_zeros(f))
+    # The direct branch test finds every hyperelliptic source with a class.
+    # Compare scores on those sources to the aligned pairs in their triples.
+    known = {}
+    for ex in record["examples"]:
+        if ex[0] == "23" and ex[-1] in (2, 3):
+            known.setdefault(tuple(ex[1]), set()).add(ex[-1])
+    for I, m, top in marks:
+        base = descendant_zeros(
+            lines, int(top[0].parent().degree()), pts[I[0]], pts[I[1]]
+        )
+        found = set(cubic_witnesses(top, base=base, hyper=check or I in known))
+        if check:
+            # Construct the trace lines anew on this double. Use all splits
+            # and the polar equations, including for every discarded split.
+            brute = set(cubic_witnesses(top, check=True))
+
+            def profile_set(witnesses):
+                return {
+                    (kind, len(J), hyp, a, b, c) for kind, J, hyp, a, b, c in witnesses
+                }
+
+            assert profile_set(found) == profile_set(brute), (I, found, brute)
+        codes = set()
+        for kind, J, hyp, a, b, c in sorted(found):
+            record["examples"].append(["23T", I, m, kind, J, hyp, a, b, c])
+            if hyp:
+                lifted = max(lifted, a, b, c)
+                codes.add(2 + int(b == 24))
+            else:
+                nonhyp = max(nonhyp, a, b, c)
+        assert codes == known.get(I, set()), (I, codes, known)
+        record["steps"] += 1
+    assert not record["paired"] or nonhyp == 24
+    other = compare_last_doubles(record, f, pts)
+    best = max(nonhyp, lifted, other)
+    record["cubic_step"] = {
+        "nonhyperelliptic": nonhyp,
+        "hyperelliptic": lifted,
+        "other_pairs": other,
+        "gain": bool(best == 24 and record["sixths"] < 4),
+        "first": bool(nonhyp and not earlier),
+    }
+    record["imprimitive"] = bool(earlier or nonhyp)
+    record["thirty_sixths"] = max(best, 6 * record["sixths"])
+    record["sixths"] = record["thirty_sixths"] // 6
+    return record
+
+
 def add_mixed(record, f, pts=None, perm=None, check=False):
     """Add the 4+6 doubles over every hyperelliptic cubic to a basic record."""
     if "CD" in record:
@@ -282,7 +412,7 @@ def add_cyclic(record, key, check=False):
     return record
 
 
-def extend_mixed(source, path):
+def extend_batch(source, path, cubics=False):
     """Resume a second pass over earlier records without repeating the first pass."""
     if source.resolve() == path.resolve():
         raise ValueError("use a separate output for the extended records")
@@ -290,6 +420,8 @@ def extend_mixed(source, path):
     for rec in records(path):
         if "CD" not in rec or "cyclic_step" not in rec:
             raise ValueError("use a fresh output or resume a mixed pass")
+        if cubics != ("cubic_step" in rec):
+            raise ValueError("resume only the same stage in this output")
         done.add((rec["r"], tuple(rec["key"])))
     fields = {}
     tic = perf_counter()
@@ -304,10 +436,13 @@ def extend_mixed(source, path):
                 fields[r] = ordered_field(GF(3**r))
             f = ring(r)([fields[r][i] for i in record["poly"]])
             previous = record["sixths"]
-            add_mixed(record, f)
-            rank, *indices = record["key"]
-            geom = (rank, *(fields[r][i] for i in indices))
-            add_cyclic(record, geom)
+            if cubics:
+                add_cubics(record, f)
+            else:
+                add_mixed(record, f)
+                rank, *indices = record["key"]
+                geom = (rank, *(fields[r][i] for i in indices))
+                add_cyclic(record, geom)
             gains += int(previous < 4 and record["sixths"] == 4)
             print(json.dumps(record, separators=(",", ":")), file=out, flush=True)
             count += 1
@@ -348,18 +483,14 @@ def certificates(f, check=False):
         if v > 0:
             examples.append(["3", I, m, v])
         steps += 1
-    for I, m in orbits(6, 2, [p]):
-        F, vals = double(pts, I)
+    marks = []
+    for I, m, F, top, subsets in double_steps(pts, p, q):
+        marks.append((I, m, top))
         lines = int(maximal_lines(F))
         D[lines] += m
         if lines:
             best = max(best, 3)
             examples.append(["2", I, m, lines])
-        a = I[0]
-        for j in range(m):
-            a = p[a]
-        assert a in I
-        top, subsets = double_orbits(vals, a != I[0], q**m)
         for J, h in subsets:
             v, score = cubic_profile(top, J, check)
             best = max(best, score)
@@ -381,7 +512,8 @@ def certificates(f, check=False):
         "steps": steps,
     }
     add_mixed(record, f, pts, p, check)
-    return add_cyclic(record, key, check)
+    add_cyclic(record, key, check)
+    return add_cubics(record, f, pts, marks, check)
 
 
 def records(path):
@@ -408,6 +540,8 @@ def run(path, degrees, ranks):
     for d in records(path):
         if "CD" not in d or "cyclic_step" not in d:
             raise ValueError("extend the older file with --add-mixed before resuming")
+        if "cubic_step" not in d:
+            raise ValueError("extend with --add-cubics before resuming")
         done.add((d["r"], tuple(d["key"])))
     tic = perf_counter()
     print(path, "resuming", len(done), flush=True)
@@ -459,15 +593,21 @@ def report(path):
         cyc = d.get("cyclic_step", {})
         c["cyclic_checked"] += int(bool(cyc))
         c["cyclic_gain"] += int(cyc.get("gain", False))
+        nh = d.get("cubic_step", {})
+        c["cubics_checked"] += int(bool(nh))
+        c["cubics_gain"] += int(nh.get("gain", False))
+        c["first"] += int(nh.get("first", False))
+        c["imprimitive"] += int(d.get("imprimitive", False))
         c["weighted"] += int(
-            bool(d["bridge"] or d["cyclic"] or d["paired"] or cd.get("mixed"))
+            bool(nh.get("nonhyperelliptic"))
+            or bool(d["bridge"] or d["cyclic"] or d["paired"] or cd.get("mixed"))
             or bool(cyc.get("sixths"))
             or any(int(v) >= 1 for typ in ("C", "DC") for v in d[typ])
         )
         c["full"] += int(d["sixths"] == 4)
         c["half_or_more"] += int(d["sixths"] >= 3)
     print(
-        "degree rank curves bridge cyclic paired mixed_checked mixed mixed_gain cyclic_checked cyclic_gain weighted full half_or_more"
+        "degree rank curves bridge cyclic paired mixed_checked mixed mixed_gain cyclic_checked cyclic_gain cubics_checked cubics_gain first imprimitive weighted full half_or_more"
     )
     for group, c in sorted(totals.items()):
         print(
@@ -484,6 +624,10 @@ def report(path):
                     "mixed_gain",
                     "cyclic_checked",
                     "cyclic_gain",
+                    "cubics_checked",
+                    "cubics_gain",
+                    "first",
+                    "imprimitive",
                     "weighted",
                     "full",
                     "half_or_more",
@@ -492,14 +636,28 @@ def report(path):
         )
 
 
-def direct_mixed(f, details=False):
+def mixed_pair_counts(A, B, U):
+    """Counts for the two other orbits of differences on a mixed 4+6 split."""
+    P2 = (
+        U[2] * A * A - U.derivative() * A * A.derivative() + U * A.derivative() ** 2
+    ) / A[2]
+
+    def count(Q, marks, degree):
+        assert Q and Q.degree() <= 6 and not Q.derivative()
+        n = sum(int(p.degree()) * (1 + int(bool(marks % p))) for p, _ in Q.factor())
+        return n + ((1 + int(marks.degree() == degree)) if Q.degree() < 6 else 0)
+
+    return count(P2 - U * A, B, 6), count(P2 - A[2] * B, A, 4)
+
+
+def direct_mixed(f, details=False, compare=False):
     """Independently test all 210 four-and-six partitions as binary forms."""
     pts, n = split(f)
     line = ring(n)
     k = line.base_ring()
     x = line.gen()
     F = line(f)
-    num = good = 0
+    num = good = cross = 0
     indices = (1, 2, 4, 5)
     for I in combinations(range(10), 4):
         A = line.one()
@@ -523,9 +681,11 @@ def direct_mixed(f, details=False):
         assert C and not C.derivative()
         num += 1
         good += int(C[3] ** 2 != C[6] * C[0])
+        if compare:
+            cross = max(cross, *mixed_pair_counts(A, B, U))
         if details:
             print("partition", I, "square", U, "cube", C, flush=True)
-    return num, good
+    return (num, good, cross) if compare else (num, good)
 
 
 def check_doubles(f, cap):
@@ -595,7 +755,7 @@ def check():
         )
         naive.update(C)
     assert naive == Counter({0: 27826, -1: 294, 3: 146, 7: 49, 5: 31, 2: 4})
-    assert full == 19
+    assert full == 20
     print("exhaustive F3", naive, full, "maxima")
     for r in range(1, 6):
         k = GF(3**r)
@@ -617,10 +777,16 @@ if __name__ == "__main__":
     )
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--report", action="store_true")
-    parser.add_argument(
+    stages = parser.add_mutually_exclusive_group()
+    stages.add_argument(
         "--add-mixed",
         type=Path,
         help="extend earlier batch by mixed and cyclic-cubic doubles into --out",
+    )
+    stages.add_argument(
+        "--add-cubics",
+        type=Path,
+        help="complete the imprimitive sextic test after the mixed pass into --out",
     )
     args = parser.parse_args()
     if args.check:
@@ -630,6 +796,8 @@ if __name__ == "__main__":
     elif args.report:
         report(args.out)
     elif args.add_mixed:
-        extend_mixed(args.add_mixed, args.out)
+        extend_batch(args.add_mixed, args.out)
+    elif args.add_cubics:
+        extend_batch(args.add_cubics, args.out, cubics=True)
     else:
         run(args.out, args.degrees, args.ranks)

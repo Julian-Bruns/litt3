@@ -39,15 +39,6 @@ of degree \((p-1)b/p\). Include infinity throughout.
 
 Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources. On a prime-degree elliptic step in the same characteristic the calculation can be [inverted by trace](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md).
 
-## Genus-two search
-
-The [SageMath search](../../Proofs/cartier_and_spin/genus_two_score_search.py) combines this test with [cyclic cubics and their doubles](tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md), the [mixed doubles over hyperelliptic cubics](a_binary_quartic_detects_all_mixed_tango_doubles_of_a_hyperelliptic_genus_four_curve.md), the [two-and-six family](all_tango_cubics_over_a_hyperelliptic_curve_of_genus_three.md#a-family-over-genus-two) and the [thirteen recognized bridges](../quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md). It covers all hyperelliptic sources above a cubic or a double followed by a cubic, and tests the first occurrence of a Tango class on any double of any étale cubic. The mixed count `CD` and the test `cyclic_step` track differences in pairs exchanged by the last involution. They do not optimize over all possible differences between unrelated pairs. The report counts a single Tango class toward the weighted maximum, using a Galois closure if necessary. For any one squarefree branch polynomial use `certificates(f)`. Its `sixths` divided by six is a lower bound for \(\tau\). Four proves the maximum. Only `bridge` here certifies an actual common cover with the reference curve.
-
-Run from the root with `sage -python Proofs/cartier_and_spin/genus_two_score_search.py` and one of the following options.
-
-* `--check` compares to direct enumeration.
-* `--out /tmp/zeros.jsonl --degrees 1 2 3` runs or resumes by exact field of moduli, up to absolute Frobenius. Append 4 to include 132,678 more classes. `--ranks` restricts the three-ranks.
-* `--add-mixed /tmp/earlier.jsonl --out /tmp/extended.jsonl` adds the mixed and cyclic-cubic double tests to an earlier batch without repeating the other steps. Resume with the same command.
-* `--out /tmp/zeros.jsonl --report` summarizes the completed records.
+[Genus-two search with certificates](testing_imprimitive_tango_sextics_in_genus_two_in_characteristic_three.md#genus-two-search)
 
 [Proof](../../Proofs/cartier_and_spin/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Other remainders on a given hyperelliptic curve](hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)

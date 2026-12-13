@@ -29,6 +29,52 @@ There are eight choices. The following conditions are necessary and sufficient.
   \]
   Then also \((s-r)(1-A_2(s-r)^2)=0\). The cubic is hyperelliptic exactly for \(s=\pm r\).
 
+## Tests before moving the zeros
+
+Use the original coordinates \(h=P\,dt/y\), \(P=u_2 t^2+u_1t+u_0\), \(y^2=F=AB\), treating forms as binary. Put
+\[
+ \Delta=u_1^2-u_2u_0,\quad N_P=\operatorname{Res}(F,P),\qquad
+ c=\det(F_{3i+2-j})_{0\le i,j\le2}.
+\]
+Both \(\Delta,N_P\) are nonzero. Rescale the factors inversely at will.
+
+* **Cyclic.** A necessary condition is
+  \[
+                 \Delta^6(c^2+N_P)^2=N_P(c\Delta^3-N_P)^2.
+  \]
+* **Two and six.** Put \(D=B_1B_5-B_2B_4\),
+  \[
+           Z=\operatorname{Res}(B,P)/\operatorname{Res}(A,P),\qquad
+           p=(A_2u_0+A_1u_1+A_0u_2)^2/\Delta^3.
+  \]
+  A necessary condition is \((Z+D^2)^2=Z(Zp+D)^2\).
+
+  An **exact test** uses the critical quartic
+  \[
+   Q=-B_5X^4+B_4X^3Y-B_2XY^3+B_1Y^4 .
+  \]
+  Try every simple root \(\theta=(X,Y)\) with \(P(\theta)\ne0\). Write \(\theta=v_++v_-\) along the two zero directions of \(P\), and \(\nabla Q(\theta)=d_\theta(Y,-X)\). Require
+  \[
+                  d_\theta^2 A(v_\pm)+\Delta B(v_\pm)=0
+  \]
+  for both signs at one root.
+* **Four and four.** A hyperelliptic source exists for this trace and split iff
+  \[
+             P\mid B_2^2 A+\Delta B\qquad\text{or}\qquad
+             P\mid A_2^2 B+\Delta A .
+  \]
+  A **nonhyperelliptic** source requires \(A_2B_2\ne0\). In this case put
+  \[
+    r_A=\frac{A_4u_0^2+A_3u_1u_0+A_2u_2u_0+A_1u_2u_1+A_0u_2^2}{A_2}
+                +\frac{(A_1A_3-A_0A_4)\Delta}{A_2^2}
+  \]
+  and likewise \(r_B\). The exact test is
+  \[
+       r_A+r_B+\Delta=A_2B_2,\qquad r_A r_B=\Delta^2 .
+  \]
+
+The [SageMath implementation](../../Proofs/cartier_and_spin/genus_three_tango_cubics.py) for doubles of genus two rechecks every candidate with the polar equations and the differential identity.
+
 ## Constructing the forms
 
 Use \(V:z^2=A,\ w^2=B,\ y=zw\), taking \(z=1\) if \(d=0\). Choose \(v\) of degree \(d+2\) by
@@ -43,15 +89,37 @@ For \(d=2\) add \(v_2=(s^2-B_2)/s^3\). Set
 \]
 This gives a connected étale cubic \(Z\to V\). For \(d>0\) the required cubic over \(D\) is the quotient by simultaneous negation of \(z,w,T\). For \(d=0\) it is \(Z\) itself. The differential \(T h\) **on \(Z\)** is regular Cartier-fixed with zero orders divisible by three. Its zeros are all triple iff every zero of \(f\) has order three. This suffices for \(\tau(D)=2/3\).
 
-For \(d>0\), put \(N=u^2 A-v^2 B\). The distinct zero count of \(Th\) is twice the number of distinct roots of \(N\), plus twice the number of common roots of \(u,v\) away from \(F=0\). All polynomials here are on the indicated line. The test does not require constructing the function field of \(Z\).
+## Counting all differences
 
-## Descent for the two-and-six split
+Put \(n^3=u^2 A-v^2 B\). The distinct zero count of \(Th\) is the number of distinct roots of \(n\), plus the number of common roots of \(u,v\) away from \(F=0\), times **one** for \(d=0\) or **two** otherwise. This also handles the other two differences within the triple by translation.
 
-When \(d=1\) the cubic source \(Y=Z/\langle(z,w,T)\mapsto(-z,-w,-T)\rangle\) itself has a **pair** of classes. Put
+Use the simultaneous Artin–Schreier equations
 \[
-               g=(s+r t)z/t,\qquad S=T-g .
+       g^3-g=u z/t^3,\qquad S^3-S=v w/t^3,\qquad T=S+g
 \]
-Their difference, up to sign, pulls back to \((1+g^2+S^2)h\).
+on a connected component over \(V\). Then \(S-g\) gives a second triple of opposite trace. For the [nine cross differences](counting_differences_between_families_of_tango_classes_by_resultants.md), use the following counts on this component. Count distinct geometric points, including infinity.
+
+* **Neither equation splits.** This is exactly \(d=2,\ s\ne\pm r\). The component has degree nine over \(V\). Form the binary sextic
+  \[
+                  W_0=(t^2 n^2+u^2 A+v^2 B)/t^3.
+  \]
+  For each root count the points of \(V\) over it, with weight four if \(n=0\) there and one otherwise. The total is the zero count of each cross difference.
+* **One equation splits.** Use the split root \(g\) on \(V\) from the table. In the last row first exchange \((u,z,A)\) with \((v,w,B)\) and negate \(n\).
+
+  | Case | \(g\) |
+  |---|---|
+  | \(d=0\) | \(s/t+c+rt,\ c^3-c=u_3\) |
+  | \(d=1\) | \((s+rt)z/t\) |
+  | \(d=2,\ s=r\) | \(rz/t\) |
+  | \(d=2,\ s=-r\) | \(r^{-1}z/t\) after exchange |
+
+  For each \(a\in\mathbf F_3\) count the zeros on \(V\) of the section of the pulled-back \(\mathcal O(2)\)
+  \[
+                     E_a=(t^2-n-t^2(g+a)^2)/t .
+  \]
+  Give a zero weight two if \(n=0\), one otherwise. The total is the zero count of each of the three differences \((1+(g+a)^2+(S+c)^2)h\) as \(c\) varies. Only a quadratic or its norm of degree four is needed.
+
+  For \(d>0\) the two central classes \(T\,dT\) and \((S-g)d(S-g)\) descend to the cubic \(Y\) over \(D\). Their difference pulls back to \((1+g^2+S^2)h\), so use half the \(a=0\) count on \(Y\).
 
 ## A family over genus two
 

@@ -17,22 +17,3 @@ In the nontrivial case the realizing double is the compositum of the two double 
 ## Binary test
 
 For \(R=0\) take \(\alpha=dx/y\). Then \(\mathcal C\alpha=P\,dx/y\) by using \(y^{p-1}=f^m\). Since \(\operatorname{div}\alpha\) is \(b\) times the fibre at infinity, \(B_\alpha\) is the pullback of the binary zero divisor of \(P\). Integrality of \(D_\alpha=B_\alpha/(p-1)\) requires multiplicity divisible by \(m\) at the branch roots and by \(2m\) elsewhere. This gives exactly the factorization. Reducedness of \(D_\alpha\) requires multiplicity \(m\) at any branch root used and \(2m\) at each other root. The complementary part has degree at least \(2b+4-2b/p>2\).
-
-## Search over genus two
-
-Every intervening curve below a hyperelliptic source is hyperelliptic, and the [line classification](../quotient_geometry/solvable_etale_maps_between_hyperelliptic_curves_by_prime_quartic_nine_and_sixteen_steps.md) applies to each double and cubic. Start with one of the [critical-value representatives](../quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md). A double puts a pair of marks at zero and infinity and takes the square roots of the other marks. To make a cubic put four marks at infinity and the roots of \(t^3+t^2+c\). This normalization is possible precisely when the elliptic double is ordinary. Use
-\[
-  U=s^3-cs+c^3,\quad V=(s+c)^2,\quad t=U/V,\qquad
-  F(s)=(s^3+s^2+c^3)\prod_{a}(U-aV),
-\]
-where \(a\) ranges over the unused marks. Indeed \(t^3+t^2+c=(s^3+s^2+c^3)(dt/ds)^2\) by substitution. The map has a double pole at \(-c\), three other simple ramification points at the roots of \(U-c(s+c)\), and one unramified point above each of the four marks. Thus \(F\), including infinity, is the upper branch set.
-
-The program uses \(P\) with coefficients cubed, and cubes the coefficients of \(F\) when testing common factors. A preliminary affine gcd with \(F''\) detects whether that is needed. Strip the common radical with the branch polynomial repeatedly. Alternating the degrees of the removed layers counts the branch roots of odd multiplicity. The remaining polynomial must be a geometric square. Each branch root contributes one distinct point, every other root two, before multiplying by the degree of the realizing cover. Infinity is handled separately.
-
-Before constructing the upper polynomial in genus seven, use the [test at a lower branch root](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md#testing-a-branch-root-without-lifting-it) when the extracted quartic has four simple finite roots. The coefficients are given by [linear extraction](a_conic_explains_the_extra_triple_zeros_after_a_genus_two_double.md#no-second-divisor). For \(F=HG\) with \(G=t^4+g_3t^3+g_2t^2+g_1t+g_0\), at a root of \(G\) put \(D=G',\ Z=tD-g_2H\). Then \(R=Z/(HD)\) and the required test is \(Z^3+(HD-Z)HD^2=0\). Failure at all four roots excludes any descendant. All other cases still use the full binary calculation.
-
-Enumerate the fifteen four-subsets of the six marks and the seventy four-subsets above each of fifteen doubles. Supersingular elliptic choices are skipped. The counts in the output are for labelled choices. One representative per Frobenius orbit suffices by invariance of all the tests under field automorphisms. On return to a distinguished pair the square-root coordinates transform by Frobenius, followed by inversion if the endpoints were exchanged, up to simultaneous sign. The sign itself is an automorphism above the base. This explains the second orbit reduction.
-
-For each hyperelliptic cubic, use the [quartic norm](a_binary_quartic_detects_all_mixed_tango_doubles_of_a_hyperelliptic_genus_four_curve.md) for its mixed doubles. Each positive partition contributes at least two distinct triple-or-higher zeros on a genus-seven double. The middle coefficient certifies four distinct triple zeros. The standard check compares the line algebra to the direct test on all 210 four-and-six partitions for every cubic representative over the smallest field.
-
-The check option enumerates all these choices without orbit reduction over the field of three elements, and compares the possible last doubles with direct construction on test models of genera four and seven. No failed finite list rules out the unrestricted maximum.
