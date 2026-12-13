@@ -5,7 +5,7 @@ Let \(q\) be a power of the characteristic \(p\) of an algebraically closed fiel
            \operatorname{div}(d\alpha)=(m-1)D,\qquad D\text{ reduced},
            \qquad s=\deg D .
 \]
-Require a representative vanishing to order \(m\) at each point of \(D\). For \(q=p\) the data amount to one regular exact differential with these zero orders.
+Require a representative vanishing to order \(m\) at each point of \(D\). For \(q=p\) the data amount to one regular exact differential with these zero orders. In that case the result holds more generally for **any regular differential** \(\omega\) of this divisor, using equality of the differential pullbacks.
 
 Sum the degrees over the first factor of **all distinct joint images** of finite étale self-spans of \(X\) with equal pullbacks of \(\alpha\). Denote the sum by \(n(\alpha)\). Then
 \[
@@ -14,7 +14,7 @@ Sum the degrees over the first factor of **all distinct joint images** of finite
 \]
 The ratio \(n(\alpha)/s\) is unchanged by finite étale pullback. All the images together form the normalized self-product over a separable quotient of degree \(n(\alpha)\), unique up to isomorphism. The completed fields above any given point of the quotient coincide and are Galois over the completed base.
 
-In the large case the quotient is rational with one branch value. In a suitable coordinate \(J\), the map has local form \(J=z^m+z^{-qm}\) at every pole and no other ramification. The class \(\alpha\) is represented by a polynomial \(\sum_{p^j<q} c_j J^{p^j}\), with \(c_0\ne0\). Conversely every such function and polynomial give the large case.
+In the large case the quotient is rational with one branch value. In a suitable coordinate \(J\), the map has local form \(J=z^m+z^{-qm}\) at every pole and no other ramification. The class \(\alpha\) is represented by a polynomial \(\sum_{p^j<q} c_j J^{p^j}\), with \(c_0\ne0\). For the version with a differential, \(\omega\) is a nonzero multiple of \(dJ\). Conversely every such function and choice of data give the large case.
 
 ## An étale invariant with two outcomes at the top
 

@@ -10,7 +10,9 @@ Take a finite reduced union \(R\subset X^2\) of the stated images, with total de
 \]
 by adjunction and the Hodge index theorem applied to the sum of the two fibres.
 
-At each mark use a parameter in which the class has representative \(t^m\). At a pair of marks the local branches are graphs of invertible power series and there are at most \(m\) possible slopes. Two branches with the same slope have contact at least \(q-m+1\), since the difference of the \(m\)-th powers of their series has order at least \(q\). For each source mark there are \(n\) branches in all, distributed over \(s\) target marks and at most \(ms\) choices of mark and slope. Count all pairs at one mark once and all pairs of equal slope another \(q-m\) times. Cauchy–Schwarz gives
+At each mark use a parameter in which the class has representative \(t^m\). At a pair of marks the local branches are graphs of invertible power series and there are at most \(m\) possible slopes. Two branches with the same slope have contact at least \(q-m+1\), since the difference of the \(m\)-th powers of their series has order at least \(q\). For the differential version at \(q=p\), the leading term \(c t^{m-1}dt\) again permits at most \(m\) slopes. For an automorphism \(t\mapsto t+a t^{i+1}+\cdots\) with \(a\ne0,\ i>0\), the difference in the differential at order \(m+i-1\) has coefficient \(ca(m+i)\). Apply this to the ratio under composition of two branches with the same slope. This gives the same contact bound and the same congruence on wild elements used below.
+
+For each source mark there are \(n\) branches in all, distributed over \(s\) target marks and at most \(ms\) choices of mark and slope. Count all pairs at one mark once and all pairs of equal slope another \(q-m\) times. Cauchy–Schwarz gives
 \[
  \delta\ \ge\ \frac{s}{2}\left(\frac{n^2}s-n+(q-m)
                      \left(\frac{n^2}{ms}-n\right)\right).
@@ -19,7 +21,7 @@ Thus \(n\le qms/(q-2m)\). In particular we may take the union of **all** the ima
 
 This relation contains the diagonal and is closed under transpose and composition, by taking connected components of étale fibre products and normalizing the joint images. Its generic equivalence classes of size \(n\) give a separable quotient \(X\to S\) of degree \(n\). Explicitly take the subfield of functions constant on these classes. For any rational function the monic polynomial on its distinct generic values in a class has invariant coefficients. This gives a finite separable extension, and a primitive element has exactly \(n\) conjugates since the \(n\) projections at a geometric generic point are distinct embeddings over the subfield.
 
-Hence the normalized self-product is the full relation. The compositum of any two completed extensions above one point, in any embeddings, is unramified over each. The residue field is algebraically closed, so they coincide, including all conjugates. The class descends as a rational class on \(S\). Indeed in the basis \(1,t,\ldots,t^{q-1}\) over \(q\)-th powers for a separating \(t\) on \(S\), each coefficient except the constant one is invariant. Thus the differential also descends.
+Hence the normalized self-product is the full relation. The compositum of any two completed extensions above one point, in any embeddings, is unramified over each. The residue field is algebraically closed, so they coincide, including all conjugates. The class descends as a rational class on \(S\). Indeed in the basis \(1,t,\ldots,t^{q-1}\) over \(q\)-th powers for a separating \(t\) on \(S\), each coefficient except the constant one is invariant. Thus the differential also descends. For a differential alone use its ratio with \(dt\).
 
 After finite étale pullback the full relation is exactly the inverse image of the old one. In one direction use étale base change, and in the other project any preserving span down and normalize its joint image. Both \(n\) and \(s\) multiply by the covering degree. This also proves invariance of the stated supremum by taking common refinements.
 
@@ -59,6 +61,8 @@ Consequently the leading coefficients form a scalar multiple of \(\mathbf F_P\).
 Indeed translation adds an arbitrary multiple of \(\lambda u^{h-m}\), by expanding \((J+c)^{h/m}\) at infinity. In characteristic two \(\lambda b^2u^2\) is equivalent to \(\lambda^{P/2}b u\) modulo Artin–Schreier differences.
 
 This is the completed field of the [special linear quotient](../cartier_and_spin/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) for \(q=P\), with \(d=2\) in odd characteristic and \(d=1\) in characteristic two. That quotient has inertia order \(Pm\) and local form \(J=z^m+z^{-Pm}\), hence the same single break by the translations in its Artin–Schreier model. The same normalization applies to it. In particular we may choose \(J\) to have exactly this form in all the completions.
+
+For a differential alone \(q=p\) already forces \(P=q\), so the assertion follows at this point. The normalized self-product over \(J\) preserves \(dJ\) and attains the contact bound.
 
 ## Excluding smaller wild groups
 
