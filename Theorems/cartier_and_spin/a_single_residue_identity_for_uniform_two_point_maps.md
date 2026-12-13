@@ -1,6 +1,6 @@
 # A single residue identity for uniform two-point maps
 
-Let \(X\) be a smooth projective connected hyperbolic curve over an algebraically closed field of characteristic \(p\). Use \(K=\omega_X\), the canonical theta characteristic \(\theta\) for \(p=2\), and the fixed targets \(H\) from the [even](../quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_three_and_four_on_every_tower_in_characteristic_two.md) and [odd](../quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_tower_in_odd_characteristic.md) two-point constructions.
+Let \(X\) be a smooth projective connected hyperbolic curve over an algebraically closed field of characteristic \(p\). Use \(K=\omega_X\), the canonical theta characteristic \(\theta\) for \(p=2\), and the fixed targets \(H\) from the [two-point construction](../quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_etale_tower.md).
 
 | \(p\) | \((S,M)\) | \((q,e)\) |
 |---|---|---|

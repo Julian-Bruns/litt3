@@ -24,7 +24,7 @@ The left class cannot vanish since \((M/S)^q(D)=K^{-1}S^{-1}\) is negative. Pull
 
 In characteristic two the jets are precisely those of the [quadratic differential test](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md) since \(c_P=\lambda_P^5\) and the parameter in that test is \(\lambda_P^2\). The associated two-point map is \(U^3/(dU)^2\).
 
-In the odd rows put \(\alpha,\beta\) as in the [two-point construction](../quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_tower_in_odd_characteristic.md). Thus
+In the odd rows put \(\alpha,\beta\) as in the [two-point construction](../quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_etale_tower.md). Thus
 \[
         S=K^\alpha,\quad M=K^\beta,\quad
         \alpha(p-2)-p\beta=1,\quad e=(\alpha+1)/\beta .
