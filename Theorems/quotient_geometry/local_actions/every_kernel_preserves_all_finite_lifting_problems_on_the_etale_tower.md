@@ -12,4 +12,18 @@ Let \(X\) be a smooth projective connected curve of genus at least two over an a
 
 All assertions start equally well on **any** connected finite étale cover of \(X\). They apply to the joint image of any family of homomorphisms through whose individual images some one fixed finite quotient of \(\Pi\) never factors. In particular on any fixed source one may **preserve the joint image of all its ramified separable maps to smooth projective curves at once**. Refining this source keeps the given maps and does not remove their ramification.
 
+## Simultaneous lifts on intermediate curves
+
+Let \(Z\to X\) be finite étale Galois of group \(D\) and take finitely many \(T_i=Z/D_i\). There is a connected finite étale base change \(X'\to X\) keeping \(Z'\) connected with the following property.
+Given finite group surjections \(B_i\twoheadrightarrow D_i\), one can simultaneously lift the natural maps \(\pi_1(T_i')\to D_i\) surjectively to \(B_i\). Moreover the representations on different sheets can have the full possible joint image. Label the sheets \(D/D_i\) using coset representatives. Inducing the given maps to \(D_i\) gives a homomorphism
+\[
+             D\longrightarrow\prod_i D_i\wr_{D/D_i}D .
+\]
+Then \(\pi_1(X')\) can be required to surject over \(D\) onto
+\[
+               D\times_{\prod_i D_i\wr_{D/D_i}D}
+                          \prod_i B_i\wr_{D/D_i}D .
+\]
+Here \(T_i'=T_i\times_X X'\). Each kernel coordinate, for every sheet and every \(i\), can vary independently.
+
 [Proof](../../../Proofs/quotient_geometry/local_actions/every_kernel_preserves_all_finite_lifting_problems_on_the_etale_tower.md)

@@ -9,7 +9,7 @@ Suppose some power \(r=p^j\), \(1\le j\le a\), satisfies
       \frac12<\frac{qt}{r},\qquad
       \frac{qt}{r}<\frac{\lambda_Y}{2b_Y}\quad\text{if }r<q,
 \]
-where the [threshold for Frobenius descent](../../jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md) satisfies \(\lambda_Y/b_Y\ge p/(p-1)\).
+where \(\lambda_Y\) is \(p\) times the supremum of the smallest normalized line degree in a full flag of \(B_1=F_*\mathcal O/\mathcal O\) on an étale level. One always has \(\lambda_Y/b_Y\ge p/(p-1)\). This elementary bound suffices for every row below. See also the [exact descent threshold](../../jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md).
 
 On a connected finite étale level \(X\to Y\) there is a separable map \(J:X\to\mathbf P^1\) branched only over zero and infinity. With \(b=g_X-1\),
 

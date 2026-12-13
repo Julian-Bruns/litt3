@@ -1,15 +1,21 @@
 # Proof by evaluating a projective structure on a subline
 
-[Statement](../../../Theorems/quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_etale_tower.md). Use absolute Frobenius \(F\) and a theta characteristic \(\theta\). Use a level-\(j\) projective structure on an étale level, as in the [projective incidence construction](../cubic_degree_bound_for_frobenius_matching_via_projective_structures.md), with defining bundle normalized to trivial determinant. This gives a stable rank-two bundle \(V_j\) with a quotient \(F^{j*}V_j\to\theta^{-1}\) whose projective derivative is everywhere nonzero. For \(p=2\) one can use the [projective descent theorem](../../cartier_and_spin/projective_frobenius_descent_of_every_even_degree_rank_two_bundle_in_characteristic_two.md), including the extra doubling for the determinant. For \(j=1,\ p=2\) take \(V_1=F_*\theta^{-1}\) with \(\theta\) the canonical theta characteristic. Its determinant is trivial by [the direct image formula](../../cartier_and_spin/parity_of_the_a_number_under_tame_maps_in_characteristic_two.md), and evaluation in a local basis \(1,z\) times a frame gives the quotient. For the row \(p=2,\ q=4\), the construction also follows directly with this canonical \(\theta\) by [eliminating the quadratic term](../../cartier_and_spin/eliminating_the_quadratic_term_at_all_critical_points_in_characteristic_two.md), taking \(J=U^3/(dU)^2\).
+[Statement](../../../Theorems/quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_etale_tower.md). Write \(F\) for Frobenius. We need only the following rank-two argument.
 
 ## Descending with a chosen subline
 
-On an étale level take \(A^N=\theta\). Degrees can first be made divisible by \(N\) as in [filtered Frobenius descent](../../jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md). Put \(L=A^h\), of degree \(tb\). The hypothesis says that \(L^{q/r}\) has degree strictly above \(b/2\), and for \(q>r\) strictly below half the threshold for descent. Apply the rank-two assertion there with Frobenius power \(q/r\). After further étale pullback we obtain
+For a semistable plane \(E\) of trivial determinant and a line \(P\) of degree \(>b/2\), the [strict quotient bound](../../jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) generates \(EP\) on an étale level. A general section is nowhere zero, exhibiting \(E\) as an extension of \(P\) by \(P^{-1}\).
+
+If \(2\deg P<\lambda_X\), this extension descends through any prescribed Frobenius root of \(P\) after further étale pullback. Indeed for \(Q^p=P\) the obstruction lies in \(H^1(B_1 Q^{-2})\) by the projection formula. It dies by the same bound for positive filtrations, since \(2\deg Q<\lambda_X/p\). Iterate with \(Q\). Finally \(B_1\) is [semistable of slope \(b\)](../../cartier_and_spin/cartier_and_frobenius_are_surjective_on_the_etale_tower.md#semistability-with-coefficients) and rank \(p-1\). After twisting down by any normalized degree \(<b/(p-1)\), the strict quotient proof gives a positive filtration. This proves the claimed lower bound.
+
+Start with a stable plane \(V_1\) of trivial determinant and a quotient \(F^*V_1\to\theta^{-1}\) with nowhere vanishing projective derivative, \(\theta^2=K_X\). In odd characteristic use the [dormant oper](triple_ramification_by_elementary_modifications_in_characteristic_two.md#starting-orbit). In characteristic two take \(\theta=B_1,\ V_1=F_*\theta^{-1}\). Evaluation in the basis \(1,z\) times a local frame gives the quotient. The determinant is \(\det(F_*\mathcal O)\theta^{-1}=\mathcal O\) by the norm formula. Stability follows in both cases since a subline of nonnegative degree would pull back to the kernel, contradicting the derivative.
+
+Choose \(b/2<\deg P<\lambda_X/2\) divisible by \(p^{j-1}\) on a large étale level. Descending \(V_1\) as above gives \(V_j\) with \(F^{(j-1)*}V_j=V_1\), hence stable, and the same quotient at height \(j\). Choose \(A^N=\theta\) by divisibility of the Jacobian after clearing degrees by [cyclic steps](../../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes). For \(L=A^h\), use \(P=L^{q/r}\) in the argument on \(V_j\). The hypotheses give precisely the needed inequalities, with no descent needed if \(r=q\). We obtain
 \[
  F^{(a-j)*}V=V_j,\qquad 0\longrightarrow L^{-1}\longrightarrow V
           \longrightarrow L\longrightarrow0.
 \]
-For \(q=r\) only the generation argument of that assertion is needed. Write
+Write
 \[
   S=L^q\theta^{-1}=A^{2\alpha},\quad M=S L^{-2}=A^{2\beta},\quad
   E=V L^{-1}.
@@ -47,7 +53,11 @@ For the smaller model in characteristic two use
 \[
              J_H=\frac{(x^2+x+1)^3}{x^2(x+1)^2}.
 \]
-It is invariant under \(\mathrm{PGL}_2(\mathbf F_2)\). The generators \(x\mapsto x+1,1/x\) change the Artin–Schreier right hand side by constants and lift to the curve. Thus the degree-twelve map is Galois. Its local data have \(c_P^3=1\) by the [quadratic differential on this curve](../../cartier_and_spin/one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md). Indeed \(U=(A+Cz^3+\cdots)(dz)^2\) gives \(J=U^3/(dU)^2=(A^3/C^2)z^{-4}+(A^2/C)z^{-1}+O(1)\), hence \(c_P^3=C^2/A^5\). The Galois degree gives the bound on the final step.
+It is invariant under \(\mathrm{PGL}_2(\mathbf F_2)\). The generators \(x\mapsto x+1,1/x\) change the Artin–Schreier right hand side by constants and lift to the curve. Thus the degree-twelve map is Galois. Writing \(w=x^2+x\), we have \(y^2+y=x+1/w\), hence
+\[
+ y^4+y=w+1/w+1/w^2=J_H+1.
+\]
+Thus every pole carries the same degree-four completion. The zeros have index three since the quadratic maps to \(w\) are étale there.
 
 For \(\beta=1\) map the Kummer model to the line by \(J=u^q-u\). The Kummer group over \(u\) is \((\mathbf Z/\alpha)^{q-1}\) by the independent valuations at \(i\ne0\). Its inertia has order \(\alpha\) at every element of \(\mathbf F_q\) and it is unramified elsewhere. Translations preserve the field since ratios of any two factors are allowed, so the composite is Galois. This has precisely the required local extensions. For \(q=3,\alpha=4\) the two fourth powers satisfy a linear relation with nonzero constant and coefficients, giving the Fermat quartic.
 

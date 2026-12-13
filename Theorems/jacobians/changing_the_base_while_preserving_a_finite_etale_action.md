@@ -15,19 +15,6 @@ Fix bundles \(E_i\) on the \(T_i\). The [filtration by lines on the étale tower
 
 The generation, annihilation and interpolation conclusions above also hold with the sharp quotient hypothesis replaced by the exact condition of a positive last jump, imposed on \(E(-L)\) for interpolation. This is uniform for bounded ranks whenever the positive flags can be obtained on fixed auxiliary covers of the \(T_i\). These auxiliary covers may be arbitrary and need not themselves be allowed changes of base.
 
-## Prescribed finite actions upstairs
-
-Given finite group surjections \(B_i\twoheadrightarrow D_i\), one can simultaneously lift the natural maps \(\pi_1(T_i')\to D_i\) surjectively to \(B_i\). Moreover the representations on different sheets can have the full possible joint image. Label the sheets \(D/D_i\) using coset representatives. Inducing the given maps to \(D_i\) gives a homomorphism
-\[
-             D\longrightarrow\prod_i D_i\wr_{D/D_i}D .
-\]
-Then \(\pi_1(X')\) can be required to surject over \(D\) onto
-\[
-               D\times_{\prod_i D_i\wr_{D/D_i}D}
-                          \prod_i B_i\wr_{D/D_i}D .
-\]
-One can therefore prescribe further finite data on the \(T_i\) by first enlarging \(Z\). This group assertion also holds in characteristic zero.
-
-The two requirements may be combined, and the construction can be repeated after any base change of the indicated kind.
+These changes can be combined with [prescribed finite actions on each sheet](../quotient_geometry/local_actions/every_kernel_preserves_all_finite_lifting_problems_on_the_etale_tower.md#simultaneous-lifts-on-intermediate-curves). First realize the extra actions, then include their Galois closures in the diagram being preserved.
 
 [Proof](../../Proofs/jacobians/changing_the_base_while_preserving_a_finite_etale_action.md) · [Line construction](finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md)

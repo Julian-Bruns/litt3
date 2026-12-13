@@ -19,6 +19,10 @@ maps onto the quotient by \(S^D\), with \(\Delta B\) diagonal in \(S^D\). In par
 
 For a general finite embedding problem and a further finite quotient, take \(H\) to be the joint finite image, which has nontrivial kernel since \(\Pi\) is infinite. This even preserves the joint image with the new solution exactly up to the prescribed relation.
 
+## Simultaneous lifts on intermediate curves
+
+For the sheets \(j\in D/D_i\) choose representatives \(u_j\in D\), with \(u_{D_i}=1\). An element \(d\) induces the permutation \(j\mapsto dj\) with labels \(u_{dj}^{-1}d u_j\in D_i\). This defines the map into the wreath products. The displayed fibre product surjects to \(D\) since all labels lift. Apply the finite assertion above with \(H=D\) to realize it on an open subgroup still mapping onto \(D\). The stabilizer of the identity sheet has an onto homomorphism to \(B_i\) by reading its label there. Independent kernel coordinates follow from the full fibre product.
+
 ## Countable products and projective groups
 
 The [normal subgroup theorem](wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md) implies that \(N\) is infinite. Starting on \(V\), apply the first part repeatedly with the accumulated image \(H\times B_1\times\cdots\times B_j\). Its kernel has finite index in \(N\) and remains nontrivial. Intersect the nested open subgroups. The resulting closed group maps onto \(H\times\prod_i B_i\) by compactness, since every finite initial tuple has compatible preimages at all further stages. Any countably based \(B\) embeds as a closed subgroup of a countable product of finite groups. Take the preimage of \(H\times B\) or of the graph of any surjection \(B\to H\).
