@@ -16,7 +16,7 @@ In the nontrivial case the realizing double is the compositum of the two double 
 
 ## Binary test
 
-For \(R=0\) and \(p=3\) take \(\alpha=dx/y\). Then \(\mathcal C\alpha=P\,dx/y\) and \(B_\alpha\) is the pullback of the binary zero divisor of \(P\). Indeed \(\operatorname{div}\alpha\) is \(b\) times the fibre at infinity. Integrality of \(D_\alpha=B_\alpha/2\) gives the squarefree-part test, and reducedness gives the distinct-zero test. The complementary part has degree at least \(2b+4-2b/3>2\).
+For \(R=0\) take \(\alpha=dx/y\). Then \(\mathcal C\alpha=P\,dx/y\) by using \(y^{p-1}=f^m\). Since \(\operatorname{div}\alpha\) is \(b\) times the fibre at infinity, \(B_\alpha\) is the pullback of the binary zero divisor of \(P\). Integrality of \(D_\alpha=B_\alpha/(p-1)\) requires multiplicity divisible by \(m\) at the branch roots and by \(2m\) elsewhere. This gives exactly the factorization. Reducedness of \(D_\alpha\) requires multiplicity \(m\) at any branch root used and \(2m\) at each other root. The complementary part has degree at least \(2b+4-2b/p>2\).
 
 ## Search over genus two
 

@@ -25,19 +25,19 @@ Assume \(p\) odd, \(X\) hyperelliptic of genus at least two, and
 
 Unless \(R\) is invariant under the involution there is no such form. Otherwise take the unique invariant class \([\alpha]\) with this remainder. Apply the test above. If it passes, the smallest realizing level has degree one or two. In degree two it comes from a partition of the branch set into two nonempty even parts. There is a hyperelliptic realizing level exactly in degree one or when one part has size two. In particular every positive answer with hyperelliptic source already occurs in degree at most two. The whole zero profile on all such sources is forced.
 
-## Characteristic three, zero remainder
+## Binary test for zero remainder
 
-Let \(X:y^2=f(x)\), with \(f\) a squarefree binary form of degree \(2b+4\), \(b=g_X-1\) divisible by three. Put
+Let \(p\) be odd, \(X:y^2=f(x)\) with \(f\) a squarefree binary form of degree \(2b+4\), \(b=g_X-1\) divisible by \(p\). Put \(m=(p-1)/2\) and form the binary polynomial
 \[
- P=\sum_{j=0}^{2b/3} f_{3j+2}^{1/3} x^j
+ P=\sum_{j=0}^{(p-1)b/p}\bigl([x^{pj+p-1}]f^m\bigr)^{1/p} x^j
 \]
-as a binary form of degree \(2b/3\), and include infinity throughout.
+of degree \((p-1)b/p\). Include infinity throughout.
 
-* For a nonzero fixed form with all zero orders divisible by three, require \(P\ne0\). Write \(P=cU^2\) with \(c\) squarefree. The invariant class works on some étale level iff \(c\mid f\). The least degree is one for constant \(c\) and two otherwise, with partition \(c,f/c\).
-* All zeros have order **exactly three** iff also \(P\) has simple roots at its branch roots and double roots elsewhere in its support. The smallest source is hyperelliptic iff \(\deg c=0\) or \(2\).
-* Thus for genus four a single quadratic tests every higher hyperelliptic level. It must either have a double root away from the branch set or two distinct roots in it to attain the [distinct maximum](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md).
+* A nonzero fixed form in the invariant class exists on some étale level exactly when \(P\ne0\) and \(P=c^m U^{p-1}\) with \(c\) squarefree dividing \(f\). The least degree is one for constant \(c\) and two otherwise, with partition \(c,f/c\).
+* All zeros have order **exactly \(p\)** iff also \(U\) is reduced and coprime to \(f\). The smallest source is hyperelliptic iff \(\deg c=0\) or \(2\).
+* In characteristic three and genus four a single quadratic therefore tests every higher hyperelliptic level. It must either have a double root away from the branch set or two distinct roots in it to attain the [distinct maximum](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md).
 
-Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources.
+Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources. On a prime-degree elliptic step in the same characteristic the calculation can be [inverted by trace](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md).
 
 ## Genus-two search
 
