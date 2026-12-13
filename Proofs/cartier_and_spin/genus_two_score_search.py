@@ -5,6 +5,8 @@ field. The lower bound is sixths/6. Only sixths=4 proves a numeric score.
 'bridge' also certifies the escaping maximum by an actual common cover.
 'paired' detects the two-and-six family with a nonhyperelliptic sextic.
 'CD' counts mixed doubles over hyperelliptic cubics and records new maxima.
+'cyclic_step' gives the best conjugate pair score over cyclic cubics or
+the full score on the cubic itself.
 
 One worker, one JSON record per completed key. To run or resume:
   sage -python genus_two_score_search.py --out /tmp/zeros.jsonl --degrees 1 2
@@ -24,6 +26,7 @@ from pathlib import Path
 from random import Random
 from time import perf_counter
 
+from cyclic_cubic_doubles import check_projections, cyclic_doubles
 from genus_four_mixed_doubles import mixed_doubles
 from hyperelliptic_zero_test import fixed_descendant, maximal_lines, tango_count
 from sage.all import GF, PolynomialRing, matrix, vector
@@ -265,13 +268,27 @@ def add_mixed(record, f, pts=None, perm=None, check=False):
     return record
 
 
+def add_cyclic(record, key, check=False):
+    """Test new pairs on doubles of the cyclic cubics, after the mixed step."""
+    if "cyclic_step" not in record:
+        score, method = cyclic_doubles(key, check)
+        assert bool(method == "cyclic") == bool(record["cyclic"])
+        record["cyclic_step"] = {
+            "sixths": score,
+            "method": method,
+            "gain": bool(score == 4 and record["sixths"] < 4),
+        }
+        record["sixths"] = max(score, record["sixths"])
+    return record
+
+
 def extend_mixed(source, path):
     """Resume a second pass over earlier records without repeating the first pass."""
     if source.resolve() == path.resolve():
         raise ValueError("use a separate output for the extended records")
     done = set()
     for rec in records(path):
-        if "CD" not in rec:
+        if "CD" not in rec or "cyclic_step" not in rec:
             raise ValueError("use a fresh output or resume a mixed pass")
         done.add((rec["r"], tuple(rec["key"])))
     fields = {}
@@ -286,8 +303,12 @@ def extend_mixed(source, path):
             if r not in fields:
                 fields[r] = ordered_field(GF(3**r))
             f = ring(r)([fields[r][i] for i in record["poly"]])
+            previous = record["sixths"]
             add_mixed(record, f)
-            gains += int(record["CD"]["gain"])
+            rank, *indices = record["key"]
+            geom = (rank, *(fields[r][i] for i in indices))
+            add_cyclic(record, geom)
+            gains += int(previous < 4 and record["sixths"] == 4)
             print(json.dumps(record, separators=(",", ":")), file=out, flush=True)
             count += 1
             done.add(key)
@@ -359,7 +380,8 @@ def certificates(f, check=False):
         "examples": examples,
         "steps": steps,
     }
-    return add_mixed(record, f, pts, p, check)
+    add_mixed(record, f, pts, p, check)
+    return add_cyclic(record, key, check)
 
 
 def records(path):
@@ -384,7 +406,7 @@ def records(path):
 def run(path, degrees, ranks):
     done = set()
     for d in records(path):
-        if "CD" not in d:
+        if "CD" not in d or "cyclic_step" not in d:
             raise ValueError("extend the older file with --add-mixed before resuming")
         done.add((d["r"], tuple(d["key"])))
     tic = perf_counter()
@@ -433,15 +455,19 @@ def report(path):
         cd = d.get("CD", {})
         c["mixed_checked"] += int(bool(cd))
         c["mixed"] += int(bool(cd.get("mixed")))
-        c["gain"] += int(cd.get("gain", False))
+        c["mixed_gain"] += int(cd.get("gain", False))
+        cyc = d.get("cyclic_step", {})
+        c["cyclic_checked"] += int(bool(cyc))
+        c["cyclic_gain"] += int(cyc.get("gain", False))
         c["weighted"] += int(
             bool(d["bridge"] or d["cyclic"] or d["paired"] or cd.get("mixed"))
-            or any(int(v) >= 2 for typ in ("C", "DC") for v in d[typ])
+            or bool(cyc.get("sixths"))
+            or any(int(v) >= 1 for typ in ("C", "DC") for v in d[typ])
         )
         c["full"] += int(d["sixths"] == 4)
         c["half_or_more"] += int(d["sixths"] >= 3)
     print(
-        "degree rank curves bridge cyclic paired mixed_checked mixed gain weighted full half_or_more"
+        "degree rank curves bridge cyclic paired mixed_checked mixed mixed_gain cyclic_checked cyclic_gain weighted full half_or_more"
     )
     for group, c in sorted(totals.items()):
         print(
@@ -455,7 +481,9 @@ def report(path):
                     "paired",
                     "mixed_checked",
                     "mixed",
-                    "gain",
+                    "mixed_gain",
+                    "cyclic_checked",
+                    "cyclic_gain",
                     "weighted",
                     "full",
                     "half_or_more",
@@ -522,6 +550,8 @@ def check_doubles(f, cap):
 
 
 def check():
+    assert check_projections(1) == 10 and check_projections(2) == 980
+    print("checked cyclic cubic conics and planes")
     scores = Counter()
     for g0 in (4, 7):
         R = PolynomialRing(GF(3), "x")
@@ -538,10 +568,13 @@ def check():
                 scores[g0, code] += 1
     print("checked every double on", scores)
     naive = Counter()
+    full = 0
     for digits, key in moduli_representatives(1):
         f = model_from_key(key)
         pts, _n = split(f)
         small = certificates(f, check=True)
+        assert small["cyclic_step"]["sixths"] == cyclic_doubles(key)[0]
+        full += int(small["sixths"] == 4)
         A, B, C = Counter(), Counter(), Counter()
         for I in combinations(range(6), 4):
             F = cubic(pts, I)
@@ -562,7 +595,8 @@ def check():
         )
         naive.update(C)
     assert naive == Counter({0: 27826, -1: 294, 3: 146, 7: 49, 5: 31, 2: 4})
-    print("exhaustive F3", naive)
+    assert full == 19
+    print("exhaustive F3", naive, full, "maxima")
     for r in range(1, 6):
         k = GF(3**r)
         x = PolynomialRing(k, "x").gen()
@@ -584,7 +618,9 @@ if __name__ == "__main__":
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--report", action="store_true")
     parser.add_argument(
-        "--add-mixed", type=Path, help="earlier batch to extend into --out"
+        "--add-mixed",
+        type=Path,
+        help="extend earlier batch by mixed and cyclic-cubic doubles into --out",
     )
     args = parser.parse_args()
     if args.check:

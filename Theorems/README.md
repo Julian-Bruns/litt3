@@ -111,6 +111,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Tango triples give an Artin–Schreier coordinate and an explicit genus-two test for every étale cubic.](cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md)
 - [Pairs of exact forms with the same residual divisor, the count by Cartier-fixed forms, and five-term relations.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
 - [The Cartier quadratic map detects all new exact classes on étale doubles.](cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md)
+- [Tango classes on doubles of cyclic cubics over genus two. A conic in three-rank one and three quartics in the ordinary case.](cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md)
 - [A polynomial on the base curve tests Tango classes of every prescribed étale degree.](cartier_and_spin/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)
 - [A quartic differential, a discriminant and linear signed residues for trace-zero Tango sextics.](cartier_and_spin/a_quartic_differential_and_a_signed_residue_test_for_tango_sextics.md)
 - [Every Tango sextic over genus two of three-rank zero has eight simple quartic zeros. The test on three parameters.](cartier_and_spin/the_eight_simple_zeros_of_a_tango_sextic_in_three_rank_zero_genus_two.md)
