@@ -19,7 +19,7 @@ In particular even with [non-Galois cubics](nine_pairs_of_genus_two_curves_with_
 | root of \(L^3+L^2+L-1\) | 25 |
 | all others | 20 |
 
-The proof gives a finite procedure using only marked lines and the nine cubic pairs. This does not exclude other common covers with arbitrary monodromy or through higher-genus endpoints.
+The proof gives a finite procedure using only marked lines and the nine cubic pairs. For all nontriangular tame quotients and the fivefold triangle as well, use the [larger component theorem](quartic_maps_join_genus_two_classes_in_characteristic_three.md).
 
 ## The component of the score target
 

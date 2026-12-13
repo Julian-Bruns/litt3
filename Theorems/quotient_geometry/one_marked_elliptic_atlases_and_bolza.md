@@ -1,6 +1,6 @@
 # One marked elliptic fibre and the Bolza common-cover class
 
-Version 2. Over an algebraically closed field of odd characteristic, for an elliptic curve \(E\) with origin \(O\), give \(O\) tame orbifold order two. Write \(X_E\) for any smooth genus-two finite étale atlas of this orbicurve. Such an atlas always exists.
+Version 3. Over an algebraically closed field of odd characteristic, for an elliptic curve \(E\) with origin \(O\), give \(O\) tame orbifold order two. Write \(X_E\) for any smooth genus-two finite étale atlas of this orbicurve. Such an atlas always exists.
 
 For every hyperbolic curve \(Y\), there is an actual common finite étale cover of \(Y\) and \(X_E\) if and only if on some finite étale cover \(C\to Y\) there is a separating map \(h:C\to E\) of degree \(2(2g(C)-2)\) such that \(h^*[O]\) is even. The condition forces index exactly two throughout this fibre and no ramification anywhere else. Any one \(E\) suffices as reference for the universal question.
 
@@ -11,5 +11,11 @@ Every genus-two atlas above is obtained from a quartic polynomial on the hyperel
  \{\pm l,\pm r,\pm s\},\qquad l^2=r^2+s^2 .
 \]
 The corresponding elliptic curve has Legendre parameter \(4r^2s^2/l^4\). All branch points are distinct in these descriptions.
+
+## Atlases of the marked line
+
+On the quotient line of \(E\) give the image of \(O\) weight four and the other three branch values weight two. **Every** genus-two atlas of this line descends along the hyperelliptic quotient to a degree-four rational function. Either it factors through the marked elliptic curve above, or this function has two double poles and the atlas has monodromy a 2-group.
+
+Thus the only possible non-2-group case is the quartic polynomial with three distinct critical values. For any one of these and any genus-two atlas with 2-group monodromy over the same line there is a connected common étale cover of degree eight on each side.
 
 [Proof and quartic classification](../../Proofs/quotient_geometry/one_marked_elliptic_atlases_and_bolza.md).

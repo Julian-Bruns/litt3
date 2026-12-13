@@ -38,13 +38,13 @@ from sage.all import GF, PolynomialRing, matrix, vector
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "quotient_geometry"))
 try:
     from genus_two_branch_sets import (
-        bridge_from_key,
         genus_two_key,
         model_from_key,
         moduli_representatives,
         ordered_field,
         ratio,
     )
+    from genus_two_elliptic_moves import certified_degree, labels_over
 finally:
     sys.path.pop(0)
 
@@ -159,11 +159,16 @@ def cubic_profile(pts, I, check=False):
     return profile(cubic(pts, I), check)
 
 
-def score_bridge(key):
-    """Include the degree-five triangle move beyond the primary and cubic class."""
-    # C5 has key (0, 0). Its degree-five bridge to H_1 composes with the
-    # cyclic cubic bridge to H_{-1}. Their degrees are coprime over H_1.
-    return 15 if tuple(key) == (0, 0) else bridge_from_key(key)
+def encoded_bridges(r):
+    """Common degrees indexed by the coordinate encoding of a saved batch."""
+    if r not in (1, 2, 3, 4, 6):
+        return {}
+    k = GF(3**r)
+    pos = {x: j for j, x in enumerate(ordered_field(k))}
+    return {
+        (key[0], *(pos[t] for t in key[1:])): degree
+        for key, degree in labels_over(k).items()
+    }
 
 
 def paired_sextic(key):
@@ -470,7 +475,7 @@ def extend_batch(source, path, cubics=False):
 def certificates(f, check=False):
     """Return the lower bound, census and branch choices for one input."""
     key = genus_two_key(f)
-    bridge = score_bridge(key)
+    bridge = certified_degree(key)
     cyclic = bool(key[0] == 2 and key[1] - key[2] + key[3] == 1)
     paired = paired_sextic(key)
     best = 4 if bridge or cyclic or paired else 0
@@ -524,7 +529,7 @@ def certificates(f, check=False):
 
 
 def records(path):
-    fields = {}
+    fields, bridges = {}, {}
     if path.exists():
         with path.open() as old:
             for line in old:
@@ -539,12 +544,17 @@ def records(path):
                     d["paired"] = paired_sextic(key)
                     if d["paired"]:
                         d["sixths"] = 4
-                if d["key"] == [0, 0] and not d["bridge"]:
-                    # Historical batches omitted the triangle move.
-                    d["bridge"] = score_bridge(d["key"])
-                    d["sixths"] = 4
-                    if "thirty_sixths" in d:
-                        d["thirty_sixths"] = 24
+                if not d["bridge"]:
+                    # Historical batches used a smaller set of common covers.
+                    r = d["r"]
+                    if r not in bridges:
+                        bridges[r] = encoded_bridges(r)
+                    degree = bridges[r].get(tuple(d["key"]))
+                    if degree:
+                        d["bridge"] = degree
+                        d["sixths"] = 4
+                        if "thirty_sixths" in d:
+                            d["thirty_sixths"] = 24
                 yield d
 
 
@@ -775,6 +785,8 @@ def check():
     cert = certificates(c5)
     assert cert["bridge"] == 15 and not cert["imprimitive"]
     assert cert["thirty_sixths"] == 24
+    assert encoded_bridges(1)[(2, 2, 1, 1)] == 16
+    assert len(encoded_bridges(1)) == 6
     print("exhaustive F3", naive, full, "maxima")
     for r in range(1, 6):
         k = GF(3**r)
