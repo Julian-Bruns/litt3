@@ -52,6 +52,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A theta test for rank m bundles on the multiplication cover.](jacobians/a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md)
 - [Stable rank-two bundles of slope \(g-1\) are generated after at most two cyclic étale steps with prescribed prime avoidance.](jacobians/generation_of_stable_rank_two_bundles_by_cyclic_etale_covers.md)
 - [An ordinary character at the subline threshold of exact differentials.](jacobians/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md)
+- [Complete families of divisors with every multiplicity zero or one modulo any integer at least three.](jacobians/complete_families_of_divisors_with_multiplicities_zero_or_one_modulo_q.md)
+- [The exact dimension of the subline locus of locally exact forms up to one third of the genus minus one. General Frobenius pencils.](jacobians/sublines_of_the_plane_of_exact_forms_and_frobenius_pencils.md)
 - [A bound for special series away from low-genus double quotients.](jacobians/a_dimension_bound_for_special_series_away_from_low_genus_double_quotients.md)
 - [A Prym character for the middle subline bound in rank two.](jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md)
 - [Small a-number and large genus of all small-degree quotients on one sequence of covers.](jacobians/multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md)
