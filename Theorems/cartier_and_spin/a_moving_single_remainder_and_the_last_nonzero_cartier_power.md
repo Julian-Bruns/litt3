@@ -20,7 +20,7 @@ In fact the following are equivalent under (1).
 * \(g<9\).
 * \(X\) is the Fermat quartic.
 
-Higher genus does occur. Every plane Hermitian curve of degree \(3^a+1\), \(a\ge1\), satisfies (1).
+Every plane Hermitian curve of degree \(3^a+1\), \(a\ge1\), satisfies (1). For Artin–Schreier cubics and their involution quotients a [digit test](a_digit_test_for_one_moving_remainder_on_artin_schreier_cubics_and_their_involution_quotients.md) classifies (1) and computes \(e,m\).
 
 ## A finite test on a product
 
