@@ -6,38 +6,35 @@ A single Jacobian can change dramatically on passing to a cover. Instead conside
 
 ## Main results
 
-- [Tower invariants from normalized Hodge degrees, Higgs fields and Hasse data](../curve_arithmetic/normalized_hodge_higgs_spectra_of_abelian_schemes.md)
-- [From equality in the Arakelov bound to Shimura curves](../deformations/subquotient_closure_and_shimura_reduction_of_arakelov_tight_families.md)
-- [Lifting to $W_2$ and pure superspecial jumps](../deformations/exact_equivalence_of_w2_liftability_and_pure_superspecial_jumps.md)
-- [Factorization of liftable families and orthogonal Frobenius periodicity](../deformations/all_rank_w2_factorization_superspecial_collapse_and_odd_rank_char_three_exclusion.md)
+- [Hodge degrees and Hasse multiplicities on an étale tower](../curve_arithmetic/normalized_hodge_higgs_spectra_of_abelian_schemes.md)
+- [Recognizing a quaternionic Shimura curve by an abelian scheme](../deformations/subquotient_closure_and_shimura_reduction_of_arakelov_tight_families.md)
+- [Lifting modulo p² is detected by the nonordinary fibres](../deformations/exact_equivalence_of_w2_liftability_and_pure_superspecial_jumps.md)
+- [A rank-two factor controls every liftable family](../deformations/all_rank_w2_factorization_superspecial_collapse_and_odd_rank_char_three_exclusion.md)
 
 ## Hodge bundles, Higgs fields and Cartier
 
-- [Rigidity, bounded-rank finiteness and Cartier duality](../deformations/rigidity_and_cartier_duality_of_arakelov_tight_abelian_schemes.md)
-- [Hodge bundle slopes and crystalline degeneration](../deformations/hodge_bundle_semistability_and_crystalline_degeneration_for_arakelov_tight_families.md)
-- [The matrix Cartier–Hasse identity](../deformations/matrix_cartier_hasse_identity_for_polarized_abelian_schemes.md)
-- [An intrinsic obstruction to lifting and its semistability consequences](../deformations/w2_obstruction_automatic_semistability_and_liftable_finiteness_for_arakelov_tight_families.md)
-- [Finiteness with pure superspecial jumps via rank one](../deformations/pure_superspecial_jump_arakelov_tight_collapse_and_finiteness.md)
+- [Rigidity and finiteness in bounded dimension](../deformations/rigidity_and_cartier_duality_of_arakelov_tight_abelian_schemes.md)
+- [Slope bounds for a maximal Kodaira–Spencer map](../deformations/hodge_bundle_semistability_and_crystalline_degeneration_for_arakelov_tight_families.md)
+- [Cartier applied to the inverse Hasse map](../deformations/matrix_cartier_hasse_identity_for_polarized_abelian_schemes.md)
+- [A finite set containing the nonordinary points in every dimension](../deformations/pure_superspecial_jump_arakelov_tight_collapse_and_finiteness.md)
 - [Spectral Cartier–Hasse equations recover étale covers of degree below $p$](../deformations/spectral_cartier_hasse_curves_for_small_degree_etale_covers.md)
 - [Ordinary Serre–Tate coordinates detect quaternionic Hecke blocks](../deformations/ordinary_tori_on_etale_towers_detect_quaternionic_hecke_blocks.md)
-- [Semistability of Raynaud–Cartier bundles and restrictions on simple zeros](../deformations/raynaud_cartier_semistability_simple_hasse_nondegeneracy_and_shimura_lift_growth.md)
-- [Strong semistability and rigidity of liftable families](../deformations/automatic_strong_semistability_and_rigidity_for_w2_liftable_arakelov_tight_families.md)
+- [Cartier duality for a maximal Kodaira–Spencer map](../deformations/raynaud_cartier_semistability_simple_hasse_nondegeneracy_and_shimura_lift_growth.md)
 
 ## Lifts and rigidity
 
-- [Hasse–Witt rigidity and non-liftable Weil restrictions](../deformations/w2_rigidity_of_hasse_divisors_and_non_liftability_of_clumpless_spans.md)
-- [Detecting liftability from the conjugate filtration in characteristic $p$](../deformations/conjugate_extension_class_detects_w2_liftability_of_arakelov_tight_families.md)
-- [Lifting subquotients and endomorphisms](../deformations/w2_subquotient_lifting_and_all_rank_collapse_of_w2_liftable_a1_families.md)
-- [Endomorphisms, trace and a residue pairing for the lifting obstruction](../deformations/endomorphism_bounds_trace_w2_lifts_and_weight_three_higgs_cohomology_for_arakelov_tight_families.md)
+- [When a family transported along a correspondence lifts](../deformations/w2_rigidity_of_hasse_divisors_and_non_liftability_of_clumpless_spans.md)
+- [The obstruction to lifting a family together with its base](../deformations/conjugate_extension_class_detects_w2_liftability_of_arakelov_tight_families.md)
+- [Lifting homomorphisms and exact sequences over a fixed Witt lift](../deformations/w2_subquotient_lifting_and_all_rank_collapse_of_w2_liftable_a1_families.md)
+- [Endomorphisms and multiplicities for standard SL₂ monodromy](../deformations/endomorphism_bounds_trace_w2_lifts_and_weight_three_higgs_cohomology_for_arakelov_tight_families.md)
 - [Rank-one Cartier–Hasse solutions and nilpotent projective opers](../deformations/explicit_bijection_between_simple_zero_cartier_hasse_solutions_and_nilpotent_pgl2_opers.md)
-- [Unique Witt lifts for the rank-one $p$-divisible groups](../deformations/nonexistence_of_etale_p_subgroups_unique_wk_lifting_at_rank_one_and_mixed_fiber_bounds.md)
+- [Isogenies and Witt lifts for a maximal Kodaira–Spencer map](../deformations/nonexistence_of_etale_p_subgroups_unique_wk_lifting_at_rank_one_and_mixed_fiber_bounds.md)
 - [Self-duality and slope bounds for Raynaud–Cartier bundles](../deformations/weight_three_raynaud_cartier_duality_char_three_shimura_positivity_and_mochizuki_oper_bound.md)
 - [Crystalline uniqueness and the ordinarity test in characteristic three](../deformations/crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md)
 
 ## Shimura curves in characteristic five
 
-- [Genus-two covers of the Shimura curve of discriminant six](../deformations/genus_two_non_shimura_bolza_controls_shimura_collapse_and_p_divisible_no_go_barrier.md)
-- [The discriminant-fourteen Shimura curve in the Bolza class and its distinct Witt lift](../deformations/characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
+- [Distinct Witt lifts from discriminants six and fourteen](../deformations/characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
 
 ## Projective systems and Hecke actions
 

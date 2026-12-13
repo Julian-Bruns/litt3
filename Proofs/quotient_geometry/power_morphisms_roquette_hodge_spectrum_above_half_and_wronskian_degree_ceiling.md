@@ -1,64 +1,21 @@
-# Proof of power morphisms on Roquette curves, Hodge–Higgs spectra strictly above one-half, and the Wronskian degree ceiling for Bolza maps
+# Proof
 
-[Statement](../../Theorems/quotient_geometry/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md).
+[Statement](../../Theorems/quotient_geometry/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md)
 
-## 1. Separable power morphisms \(R_{p^n}\to R_p\) and \(Z_{p^n}\to R_p\)
-
-Fix an odd prime \(p\ge5\) and \(n\ge2\), and put \(d_n=\frac{p^n-1}{p-1}=1+p+\cdots+p^{n-1}\). Then \(d_n\equiv1\pmod p\) and \(d_n\equiv n\pmod2\).
-
-- **Odd \(n\ge3\).** Since \(d_n\) is odd, \((d_n-1)/2\) is a nonnegative integer. Setting \(U=x^{d_n}\) and \(V=x^{(d_n-1)/2}y\) on \(R_{p^n}:y^2=x^{p^n}-x\) gives
-  \[
-   V^2\;=\;x^{d_n-1}(x^{p^n}-x)\;=\;x^{d_n+p^n-1}-x^{d_n}\;=\;x^{d_n+d_n(p-1)}-x^{d_n}\;=\;x^{pd_n}-x^{d_n}\;=\;U^p-U.
-  \]
-  Because \(dU/dx=d_n x^{d_n-1}=x^{d_n-1}\ne0\) in characteristic \(p\), \(f_n=(U,V):R_{p^n}\to R_p\) is separable; since \(V\in k(x,y)\setminus k(x)\), \(\deg(f_n)=[k(x):k(U)]=d_n\). The derivative \(dU/dx=x^{d_n-1}\) vanishes only at \(x=0\), so \(f_n\) is tamely ramified only at \(x=0\) and \(x=\infty\), each of index \(d_n\).
-
-- **Even \(n\ge2\).** On \(R_{p^n}:y^2=x(x^{p^n-1}-1)\), \(\operatorname{div}_{R_{p^n}}(x)=2(0,0)-2\infty\) is even, and \(x\) is not a square in \(k(R_{p^n})\) because \(R_{p^n}\to\mathbf P^1_x\) is branched at the \(p^n-1\) nonzero roots of \(x^{p^n-1}-1\). Hence adjoining \(t=\sqrt x\) yields a connected finite étale double cover \(Z_{p^n}\to R_{p^n}\) with smooth model \(w^2=t^{2(p^n-1)}-1\) (\(w=y/t\)) of genus \(g(Z_{p^n})=p^n-2\). Setting \(U=t^{2d_n}\) and \(V=t^{d_n}w\) gives
-  \[
-   V^2\;=\;t^{2d_n}\bigl(t^{2(p^n-1)}-1\bigr)\;=\;t^{2d_n+2d_n(p-1)}-t^{2d_n}\;=\;U^p-U.
-  \]
-  Since \(dU/dt=2d_n t^{2d_n-1}=2t^{2d_n-1}\ne0\) (as \(p>2\)), \(\tilde f_n:Z_{p^n}\to R_p\) is separable of degree \([k(t):k(U)]=2d_n\).
-
-In both cases,
+Since \(d(p-1)=q-1\), we have \(x^{d-1}y^2=x^{pd}-x^d\). For odd \(d\) the map is the quotient by \((x,y)\mapsto(\zeta^2x,\zeta y)\) for \(\zeta\in\mu_d\), as is seen by recovering \(x\) from \(x^d\) and then \(y\). For even \(d\), \(x\) has even divisor but cannot be a square, since its square root would have a single simple pole. On the double, \(w=y/t\) satisfies \(w^2=t^{2(q-1)}-1\). The quotient by
 \[
- \frac{\deg(f_n)\cdot(g(R_p)-1)}{g(R_{p^n})-1}
- \;=\;\frac{d_n\cdot\frac{p-3}{2}}{\frac{p^n-3}{2}}
- \;=\;\frac{(p-3)(p^n-1)}{(p-1)(p^n-3)}
- \;=\;\frac{2d_n\cdot\frac{p-3}{2}}{p^n-3}
- \;=\;\frac{\deg(\tilde f_n)\cdot(g(R_p)-1)}{g(Z_{p^n})-1}.
+             (t,w)\longmapsto(\zeta t,\zeta^{-d}w),\qquad \zeta\in\mu_{2d}
 \]
-Because \(\frac{p^n-1}{p-1}=p^{n-1}+p^{n-2}+\cdots+1>p^{n-1}\) for all \(n\ge2\), this strictly beats the wild trace morphism ratio \(\frac{(p-3)p^{n-1}}{p^n-3}\).
+has coordinates \((t^{2d},t^d w)\). In both models the stabilizers have the stated orders. The ratio follows from \(g(R_q)=(q-1)/2\) and étaleness of the double.
 
-## 2. Improvement of \(\mathcal H_T^\star(R_{5^n})\) above one-half
+For \(p=5\), write a regular form as \(A\,dx/y\) with \(\deg A\le(q-3)/2\). Cartier kills it just when \(A(x)(x^q-x)^2\) has no powers congruent to \(4\bmod 5\). The three shifted copies of \(A\) have disjoint supports, excluding precisely residues \(2,3,4\) from \(A\). In particular both indicated forms on \(R_5\) are exact.
 
-For \(p=5\), \(R_5=B\) satisfies \(\mathcal H_{T'}^\star(B)=\mathbf Q\cap(0,1]\) for every finite set \(T'\subset B(\overline{\mathbf F}_5)\) and every Weil-restriction-stable refinement \(\star\) (by [normalized Hodge–Higgs spectra](../curve_arithmetic/normalized_hodge_higgs_spectra_of_abelian_schemes.md) and [Shimura reduction](../deformations/subquotient_closure_and_shimura_reduction_of_arakelov_tight_families.md)). Given any finite set \(T\subset R_{5^n}(\overline{\mathbf F}_5)\) and any \(s\in\mathbf Q\cap(0,\frac{5^n-1}{2(5^n-3)}]\), put \(s':=s\cdot\frac{2(5^n-3)}{5^n-1}\in\mathbf Q\cap(0,1]\). For odd \(n\), set \(T'=f_n(T)\subset B(\overline{\mathbf F}_5)\) and choose a witness \(A'\to B\) of type \(\star\), ordinary along \(T'\), with normalized Hodge degree \(s'\); pulling back along the separable morphism \(f_n:R_{5^n}\to B\) produces a witness \(f_n^*A'\to R_{5^n}\) of type \(\star\), ordinary along \(T\), with normalized Hodge degree \(s(f_n)\cdot s'=s\). For even \(n\), choose \(A'\to B\) ordinary along \(\tilde f_n(\pi^{-1}(T))\) with normalized Hodge degree \(s'\) and take the Weil restriction \(\operatorname{Res}_{Z_{5^n}/R_{5^n}}(\tilde f_n^*A')\) along the finite étale double cover \(\pi:Z_{5^n}\to R_{5^n}\), which preserves type \(\star\), ordinarity along \(T\), and normalized Hodge degree \(s(\tilde f_n)\cdot s'=s\). Finally, \(\mathcal H_T^\star(R_{5^n})=\mathcal H_T^\star(O_{(5^n+1)/2})\) by finite-étale commensurability ([ordinary companions](tame_covers/ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md)).
-
-## 3. Exact Wronskian matrix collapse and unconditional degree ceiling for \(R_{5^n}\to B\)
-
-Let \(p=5\), \(n\ge2\), and set \(q:=5^n\), \(q_1:=5^{n-1}\). The [interpolation formula](../../Theorems/cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) with \(\phi=x^{q_1}\) writes each regular exact form on \(R_q\) uniquely as
+Set \(u=B/A\). Then \(AB'-A'B=D^5\), so separability requires \(D\ne0\). The forced value \(v=yu'/A\) satisfies \(v^2=u^5-u\) if and only if
 \[
- \alpha\;=\;\bigl(a_0(x)^5+x\,a_1(x)^5\bigr)\frac{dx}{y},\qquad\deg a_0,\deg a_1\;\le\;\left\lfloor\frac{q-3}{10}\right\rfloor\;=\;\frac{q_1-1}{2}.
+                (x^q-x)D^{10}=AB^5-A^5B.
 \]
-
-Let \(f:R_q\to B\) be any separable morphism, and set \(\alpha=f^*(du/v)=A(x)dx/y\), \(\beta=f^*(u\,du/v)=B(x)dx/y\). By [Wronskian recognition](../cartier_and_spin/wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve.md), \(\alpha,\beta\in E(R_q)\) are linearly independent and satisfy \(W(\alpha,\beta)^2=\alpha\beta^5-\alpha^5\beta\), which after multiplying by \(y^6/(dx)^6\) becomes the polynomial identity
+Compare residues zero and one modulo five and take fifth roots. The resulting equations
 \[
- (x^q-x)(AB'-A'B)^2\;=\;AB^5-A^5B.
+ a_0B-b_0A=x^{q/5}D^2,\qquad a_1B-b_1A=-D^2
 \]
-Writing \(A=a_0^5+x a_1^5\) and \(B=b_0^5+x b_1^5\) gives \(A'=a_1^5\), \(B'=b_1^5\), and therefore \(AB'-A'B=(a_0b_1-a_1b_0)^5=D^5\) where \(D:=a_0b_1-a_1b_0\ne0\) (since \(\alpha,\beta\) are linearly independent). Substituting into \((x^q-x)D^{10}=AB^5-A^5B\) and separating exponents congruent to \(0\) and \(1\pmod5\) yields
-\[
- x^q D^{10}=(a_0^5 b_0^{25}-a_0^{25}b_0^5)+x^5(a_0^5 b_1^{25}-a_1^{25}b_0^5),\qquad
- -D^{10}=(a_1^5 b_0^{25}-a_0^{25}b_1^5)+x^5(a_1^5 b_1^{25}-a_1^{25}b_1^5).
-\]
-Extracting \(5\)-th roots gives the matrix identity
-\[
- \begin{pmatrix}a_0&b_0\\a_1&b_1\end{pmatrix}\begin{pmatrix}0&1\\-1&0\end{pmatrix}\begin{pmatrix}a_0^5&a_1^5\\b_0^5&b_1^5\end{pmatrix}\begin{pmatrix}1\\x\end{pmatrix}\;=\;D^2\begin{pmatrix}x^{q_1}\\-1\end{pmatrix}.
-\]
-Multiplying on the left by the adjugate \(\bigl(\begin{smallmatrix}b_1&-b_0\\-a_1&a_0\end{smallmatrix}\bigr)\) and dividing by \(D\ne0\) yields precisely
-\[
- a_0^5+x\,a_1^5\;=\;D\cdot\bigl(a_0+x^{q_1}a_1\bigr),\qquad
- b_0^5+x\,b_1^5\;=\;D\cdot\bigl(b_0+x^{q_1}b_1\bigr).
-\]
-Dividing the second identity by the first cancels \(D\), expressing the \(u\)-coordinate of \(f\) as
-\[
- u\;=\;\frac{\beta}{\alpha}\;=\;\frac{B(x)}{A(x)}\;=\;\frac{b_0(x)+x^{q_1}b_1(x)}{a_0(x)+x^{q_1}a_1(x)}\in k(x).
-\]
-The abscissas on both endpoints have degree two, so the degree of this rational function is \(\deg f\). The numerator and denominator have degree at most \(q_1+(q_1-1)/2\).
+give the claimed system by inversion. All steps reverse, and the map extends by properness.

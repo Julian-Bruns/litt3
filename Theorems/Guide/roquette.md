@@ -22,7 +22,7 @@ Varying the exponent in $y^2=x^q-x$ separates restrictions that depend on the ta
 - [Torsion periods restrict projective monodromy blocks](../cartier_and_spin/projective_monodromy_blocks_obey_roquette_periods.md)
 - [Testing permutation summands by ramification and torsion periods](../cartier_and_spin/permutation_summands_obey_roquette_periods.md)
 - [Lower bounds for both degrees from a mixed Frobenius determinant](../quotient_geometry/mixed_frobenius_bounds_roquette_span_degrees.md)
-- [Power maps, Hodge degrees and Wronskian bounds for Bolza](../quotient_geometry/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md)
+- [Power maps between Roquette curves and the equation for maps to Bolza](../quotient_geometry/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md)
 
 ## Wild quotients with one marked point
 

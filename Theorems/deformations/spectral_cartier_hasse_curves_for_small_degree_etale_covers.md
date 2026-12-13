@@ -29,13 +29,8 @@ Because \((pj-2)(p-1)/2=1+p\bigl(j(p-1)/2-1\bigr)\), evaluating \(Q_j\) on \((e_
 3. **Spectral reconstruction and non-ordinary locus trapping for \(1\le d\le p-1\).** For every \(1\le d\le p-1\):
    - Across **all** connected finite étale covers \(f:Z\to X\) of degree \(d\) simultaneously, there are at most \(p^{\sum_{j=1}^d N_j}-1\) possible nonzero norm sections \(e_d=\operatorname{Nm}_{Z/X}(h)\in H^0(X,M^{\otimes d})\) arising from \(h\in\mathcal Z_{\mathcal O_Z}(Z)\setminus\{0\}\), and all pushed-forward non-ordinary loci \(f(\operatorname{Supp}(\operatorname{div}(h)))=\operatorname{Supp}(\operatorname{div}(e_d))\) lie inside a fixed finite subset \(\Sigma_X^{(d)}\subset X(k)\).
    - Whenever \(h\) separates the generic fiber of \(f:Z\to X\), the morphism \(z\mapsto(f(z),h(z))\) identifies \(Z\) canonically with the normalization of the spectral curve \(\Sigma_{f,h}=\{P_{f,h}(T)=0\}\subset\operatorname{Tot}(M)\). In particular, if \(f:Z\to X\) is **primitive** (for example, any prime degree \(d<p\)), then either \(h=f^*h_X\) descends to \(h_X\in\mathcal Z_{\mathcal O_X}(X)\setminus\{0\}\) (forcing a nonempty finite matched set \(\operatorname{div}(h_X)\) on \(X\)) or \(P_{f,h}(T)\) is irreducible over \(k(X)\) and \(Z\cong\widetilde{\Sigma}_{f,h}\).
-4. **Sharpness of \(d<p\) and wild non-liftable control.**
+4. **Sharpness of \(d<p\).**
    - For every \(d\ge p\), \(\mathcal Z^{(d)}(X)\) contains the positive-dimensional inseparable ghost family \(\widetilde P(T)=(1-s^p T^p)\widetilde Q(T)\) with \(s\in H^0(X,M)\) arbitrary and \(\widetilde Q\in\mathcal Z^{(d-p)}(X)\), showing that the hypothesis \(d<p\) for unconditional zero-dimensionality of \(\mathcal Z^{(d)}(X)\) is sharp.
-   - At \(d=2<p=5\), the explicit equations of \(\mathcal Z^{(2)}(X)\) are
-     \[
-      C_{X/k}\bigl(e_1^3+2e_1e_2\bigr)=e_1^{(1)},\qquad C_{X/k}\bigl(e_2^3(e_1^2-2e_2)\bigr)=2e_2^{(1)}.
-     \]
-     On the wild non-liftable span \(R_{25}\xleftarrow{\deg2}V_{25}\xrightarrow{\deg22}B\), \(h=g^*h_B\) yields an explicit irreducible non-split solution \((e_1,e_2)\in\mathcal Z^{(2)}(R_{25})\) whose spectral discriminant \(e_1^2-4e_2=4Q(x)^2(1+(x^5-x)^4)(dx/w)^4\) reconstructs the étale double cover \(V_{25}:z^2=1+(x^5-x)^4\) directly from \(R_{25}\).
 
 ## Scope
 

@@ -49,7 +49,7 @@ Consider the spectral curve \(\Sigma_{f,h}=\{P_{f,h}(T)=0\}\subset\operatorname{
 
 Now assume \(f:Z\to X\) is primitive (no nontrivial intermediate cover between \(Z\) and \(X\)). Factor \(\phi\) through the normalization \(Z_0\) of \(\phi(Z)\subset\Sigma_{f,h}\): we obtain \(Z\xrightarrow{\pi}Z_0\xrightarrow{f_0}X\) with \(f=f_0\circ\pi\). Primitivity forces either \(\deg(\pi)=1\) (in which case \(\deg(f_0)=d\), \(\phi\) is birational, \(P_{f,h}(T)\) is irreducible over \(k(X)\), and \(Z\cong\widetilde{\Sigma}_{f,h}\)) or \(\deg(f_0)=1\) (in which case \(Z_0=X\), so \(h=f^*h_X\) for a section \(h_X\in H^0(X,M)\setminus\{0\}\), which satisfies \(C_{X/k}(h_X^{p-2})=h_X^{(1)}\) by injectivity of \(f^{(1)*}\), giving a nonempty finite matched set \(\operatorname{div}(h_X)\) on \(X\)).
 
-## 4. Sharpness at \(d\ge p\) and verification on \(R_{25}\leftarrow V_{25}\to B\)
+## 4. Sharpness at \(d\ge p\)
 
 For \(d\ge p\), let \(s\in H^0(X,M)\) be arbitrary and let \(\widetilde Q(T)=\prod_{i=1}^{d-p}(1-h_i T)\in\mathcal Z^{(d-p)}(X)\). Putting \(\widetilde P(T)=(1-s^p T^p)\widetilde Q(T)\) corresponds to adjoining \(p\) identical roots \(h_{d-p+1}=\dots=h_d=s\). In the generating polynomial \(Q(T)\), the \(p\) identical summands \(s^{p-2}(1-s^p T)^{p-1}\prod_{m\le d-p}(1-h_m^p T)\) sum to \(0\) in characteristic \(p\), leaving
 \[
@@ -57,9 +57,3 @@ For \(d\ge p\), let \(s\in H^0(X,M)\) be arbitrary and let \(\widetilde Q(T)=\pr
  \;=\;F^*\bigl(1-(s^{(1)})^p T^p\bigr)\,Q_{\widetilde Q}(T).
 \]
 Applying \(C_{X/k}\) gives \(\bigl(1-(s^{(1)})^p T^p\bigr)\bigl(-\frac{d}{dT}\widetilde Q^{(1)}(T)\bigr)=-\frac{d}{dT}\bigl((1-(s^{(1)})^p T^p)\widetilde Q^{(1)}(T)\bigr)=-\frac{d}{dT}\widetilde P^{(1)}(T)\), identically for every \(s\in H^0(X,M)\). Thus \(\mathcal Z^{(d)}(X)\) contains a positive-dimensional inseparable ghost component of dimension at least \(N_1=\dim H^0(X,M)\) whenever \(d\ge p\).
-
-At \(d=2<p=5\), expanding \(h_1^3(1-h_2^5T)+h_2^3(1-h_1^5T)=(h_1^3+h_2^3)-(h_1^3h_2^5+h_2^3h_1^5)T\) gives \(Q_1=e_1^3-3e_1e_2=e_1^3+2e_1e_2\) and \(Q_2=e_2^3(h_1^2+h_2^2)=e_2^3(e_1^2-2e_2)\), yielding the stated equations of \(\mathcal Z^{(2)}(X)\). On \(R_{25}:w^2=x^{25}-x\) with \(G=x^5-x\) and \(V_{25}:z^2=1+G^4\) ([quadratic fibre product](../quotient_geometry/etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md)), the étale map \(g:V_{25}\to B\) has canonical pullbacks \(\alpha=(z-bG)\,dx/w\) and \(\beta=(xz-bx^5G)\,dx/w\) (\(b^4=-1\)). On \(B:V^2=U^5-U\), the normalized Hasse quadratic \(h_B=2(U^2-2)(dU/V)^2\) satisfies \(C_{B/k}(h_B^3)=h_B^{(1)}\) (since \([x^{5i+4}]((x^5-x)^2(x^2-2)^3)=-(x^2-2)_i^5\) and \(2^3(-1)=2=2^5\) in \(\mathbf F_5\)). Pulling back to \(V_{25}\) yields \(h=g^*h_B=2(\beta^2-2\alpha^2)=(P(x)+Q(x)z)(dx/w)^2\) with
-\[
- P(x)=2\bigl((x^2-2)(1+G^4)+b^2G^2(x^{10}-2)\bigr),\qquad Q(x)=bG(x^6-2).
-\]
-Since the deck involution \(\tau\) of \(V_{25}/R_{25}\) negates \(z\), the elementary symmetric sections on \(R_{25}\) are \(e_1=2P(x)(dx/w)^2\) and \(e_2=(P(x)^2-Q(x)^2(1+G^4))(dx/w)^4\), which satisfy \(\mathcal Z^{(2)}(R_{25})\) by part 1 and have discriminant \(e_1^2-4e_2=4Q(x)^2(1+G^4)(dx/w)^4\), whose squarefree factor \(1+G^4\) recovers \(V_{25}\to R_{25}\).
