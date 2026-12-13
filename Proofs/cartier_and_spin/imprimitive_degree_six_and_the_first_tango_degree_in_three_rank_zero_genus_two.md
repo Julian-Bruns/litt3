@@ -20,7 +20,7 @@ Its discriminant is \(-(a+1)^8/a^3\). With \(U=x^3-c^3 x+c^6,\ V=x^2\), the two 
 \]
 by substitution. The [invariant root test](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md#binary-test-for-zero-remainder) therefore fails on every étale level.
 
-If a class on a double of \(C\) is fixed it descends. Otherwise its difference from its conjugate is an anti-invariant fixed form with triple divisor. Its class modulo cubes descends to \(C\) by dividing by any anti-invariant rational function cubed. There is only one cube root of \(K_C\) since \(C\) has three-rank zero. This contradicts the preceding test.
+By the [quadratic map on the root classes](the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md), every new exact class on a double would make one of the classes on \(C\) realizable by a regular Cartier-fixed form. There is only the invariant root since \(C\) has three-rank zero, and this one was excluded.
 
 ## Double first
 

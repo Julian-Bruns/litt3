@@ -4,6 +4,7 @@ Use certificates(f) for one squarefree branch polynomial over a finite
 field. The lower bound is sixths/6. Only sixths=4 proves a numeric score.
 'bridge' also certifies the escaping maximum by an actual common cover.
 'paired' detects the two-and-six family with a nonhyperelliptic sextic.
+'CD' counts mixed doubles over hyperelliptic cubics and records new maxima.
 
 One worker, one JSON record per completed key. To run or resume:
   sage -python genus_two_score_search.py --out /tmp/zeros.jsonl --degrees 1 2
@@ -23,8 +24,9 @@ from pathlib import Path
 from random import Random
 from time import perf_counter
 
+from genus_four_mixed_doubles import mixed_doubles
 from hyperelliptic_zero_test import fixed_descendant, maximal_lines, tango_count
-from sage.all import GF, PolynomialRing
+from sage.all import GF, PolynomialRing, matrix, vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "quotient_geometry"))
 try:
@@ -233,6 +235,75 @@ def double_orbits(vals, swapped, power):
     return pts, orbits(8, 4, [p, [i ^ 1 for i in range(8)]])
 
 
+def add_mixed(record, f, pts=None, perm=None, check=False):
+    """Add the 4+6 doubles over every hyperelliptic cubic to a basic record."""
+    if "CD" in record:
+        return record
+    if pts is None:
+        pts, _ = split(f)
+        perm = frobenius(pts, int(f.base_ring().order()))
+    mixed = good = 0
+    for I, m in orbits(6, 4, [perm]):
+        F = cubic(pts, I)
+        if F is None:
+            continue
+        count, full = mixed_doubles(F)
+        if check:
+            assert direct_mixed(F) == (count, full)
+        if count:
+            record["examples"].append(["32", I, m, count, full])
+            mixed += m * count
+            good += m * full
+        record["steps"] += 1
+    record["CD"] = {
+        "mixed": mixed,
+        "good": good,
+        "gain": bool(good and record["sixths"] < 4),
+    }
+    if mixed:
+        record["sixths"] = max(record["sixths"], 4 if good else 2)
+    return record
+
+
+def extend_mixed(source, path):
+    """Resume a second pass over earlier records without repeating the first pass."""
+    if source.resolve() == path.resolve():
+        raise ValueError("use a separate output for the extended records")
+    done = set()
+    for rec in records(path):
+        if "CD" not in rec:
+            raise ValueError("use a fresh output or resume a mixed pass")
+        done.add((rec["r"], tuple(rec["key"])))
+    fields = {}
+    tic = perf_counter()
+    count = gains = 0
+    with path.open("a") as out:
+        for record in records(source):
+            r = record["r"]
+            key = r, tuple(record["key"])
+            if key in done:
+                continue
+            if r not in fields:
+                fields[r] = ordered_field(GF(3**r))
+            f = ring(r)([fields[r][i] for i in record["poly"]])
+            add_mixed(record, f)
+            gains += int(record["CD"]["gain"])
+            print(json.dumps(record, separators=(",", ":")), file=out, flush=True)
+            count += 1
+            done.add(key)
+            if count % 250 == 0:
+                print(
+                    len(done),
+                    "records",
+                    gains,
+                    "new maxima",
+                    round(perf_counter() - tic, 2),
+                    "seconds",
+                    flush=True,
+                )
+    print("complete", len(done), gains, "new maxima", round(perf_counter() - tic, 2))
+
+
 def certificates(f, check=False):
     """Return the lower bound, census and branch choices for one input."""
     key = genus_two_key(f)
@@ -276,7 +347,7 @@ def certificates(f, check=False):
                 examples.append(["23", I, J, m * h, v])
             steps += 1
     assert sum(C.values()) == sum(D.values()) == 15 and sum(DC.values()) == 1050
-    return {
+    record = {
         "sixths": best,
         "bridge": bridge,
         "cyclic": cyclic,
@@ -288,6 +359,7 @@ def certificates(f, check=False):
         "examples": examples,
         "steps": steps,
     }
+    return add_mixed(record, f, pts, p, check)
 
 
 def records(path):
@@ -310,7 +382,11 @@ def records(path):
 
 
 def run(path, degrees, ranks):
-    done = {(d["r"], tuple(d["key"])) for d in records(path)}
+    done = set()
+    for d in records(path):
+        if "CD" not in d:
+            raise ValueError("extend the older file with --add-mixed before resuming")
+        done.add((d["r"], tuple(d["key"])))
     tic = perf_counter()
     print(path, "resuming", len(done), flush=True)
     with path.open("a") as out:
@@ -354,13 +430,19 @@ def report(path):
         c["bridge"] += int(bool(d["bridge"]))
         c["cyclic"] += int(d["cyclic"])
         c["paired"] += int(d["paired"])
+        cd = d.get("CD", {})
+        c["mixed_checked"] += int(bool(cd))
+        c["mixed"] += int(bool(cd.get("mixed")))
+        c["gain"] += int(cd.get("gain", False))
         c["weighted"] += int(
-            bool(d["bridge"] or d["cyclic"] or d["paired"])
+            bool(d["bridge"] or d["cyclic"] or d["paired"] or cd.get("mixed"))
             or any(int(v) >= 2 for typ in ("C", "DC") for v in d[typ])
         )
         c["full"] += int(d["sixths"] == 4)
         c["half_or_more"] += int(d["sixths"] >= 3)
-    print("degree rank curves bridge cyclic paired weighted full half_or_more")
+    print(
+        "degree rank curves bridge cyclic paired mixed_checked mixed gain weighted full half_or_more"
+    )
     for group, c in sorted(totals.items()):
         print(
             *group,
@@ -371,12 +453,51 @@ def report(path):
                     "bridge",
                     "cyclic",
                     "paired",
+                    "mixed_checked",
+                    "mixed",
+                    "gain",
                     "weighted",
                     "full",
                     "half_or_more",
                 )
             ),
         )
+
+
+def direct_mixed(f, details=False):
+    """Independently test all 210 four-and-six partitions as binary forms."""
+    pts, n = split(f)
+    line = ring(n)
+    k = line.base_ring()
+    x = line.gen()
+    F = line(f)
+    num = good = 0
+    indices = (1, 2, 4, 5)
+    for I in combinations(range(10), 4):
+        A = line.one()
+        for i in I:
+            if pts[i] is not None:
+                A *= x - pts[i]
+        if not A[2]:
+            continue
+        B = F // A
+        M = matrix(
+            k, [[A[i], A[i - 1], A[i - 2] if i > 1 else k.zero()] for i in indices]
+        )
+        try:
+            q = M.solve_right(vector(k, [A[2] * B[i] for i in indices]))
+        except ValueError:
+            continue
+        if q.is_zero() or q[1] ** 2 != q[0] * q[2]:
+            continue
+        U = line(list(q))
+        C = A[2] * B - A * U
+        assert C and not C.derivative()
+        num += 1
+        good += int(C[3] ** 2 != C[6] * C[0])
+        if details:
+            print("partition", I, "square", U, "cube", C, flush=True)
+    return num, good
 
 
 def check_doubles(f, cap):
@@ -462,6 +583,9 @@ if __name__ == "__main__":
     )
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--report", action="store_true")
+    parser.add_argument(
+        "--add-mixed", type=Path, help="earlier batch to extend into --out"
+    )
     args = parser.parse_args()
     if args.check:
         check()
@@ -469,5 +593,7 @@ if __name__ == "__main__":
         parser.error("supply --out outside the library")
     elif args.report:
         report(args.out)
+    elif args.add_mixed:
+        extend_mixed(args.add_mixed, args.out)
     else:
         run(args.out, args.degrees, args.ranks)
