@@ -73,3 +73,19 @@ Then \(u=h\) and the two values of \(A\) are \(c_i r_i P_i\) plus or minus a squ
 by substitution in \(\mathbf F_5[z]\).
 
 Thus \(\delta=12\cdot6+24\cdot2=120\) and \(l\ge60\), so \(\delta=2l\) by the trace theorem. A fixed pencil would have \(20(g_X-1)-\delta=0\). Four nodes would force all fibres to be pulled back along one elliptic double of \(B\). Each of the six different quadruple images would then have to be a ramification point of that double, which has only two. This leaves exactly three nodes.
+
+## Why this is the only three-node construction
+
+In our example \(v_0=w/(r_0r_1r_{-1})\) descends to \(W_0\), which over \(Z\) adjoins the products \(r_i r_j\). Hence \(W_0\to Z\) is Klein four with the stated ramification. The original source is the normalized pullback to \(X\), which over \(Z\) adjoins \(\sqrt D\).
+
+Take any three-node span. By the [three-node calculation](../jacobians/a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md#three-nodes) its pencil parameter factors through a separable map \(\rho:X\to Z'\) of degree \(d\) followed by a single Frobenius. The curve \(Z'\) is the inverse twist of the genus-two normalization of the theta divisor. Moreover the family of pencils is unique up to isomorphism of the target. Indeed the [three pairs on the target](../jacobians/complete_curves_of_quartic_pencils_on_a_genus_two_curve.md#three-nodes) are projectively unique. Twist one node to the origin. Its two other pair quadratics span the pencil there and thus determine the extension of \(K_B\) by \(\mathcal O_B\), hence the whole family.
+
+Trivialize the projective pencil using the three node sections. Above each node the two points of \(Z'\) form a pair of Weierstrass points, since inversion fixes exactly the six points above the nodes. Write \(E_i\) for the corresponding degree-two divisors. The three extra directions have distinct constant values \(a_i\), the same on both branches of a node. The selected section is a function \(\tau\) of degree \(8d\). The equality case in the trace theorem gives
+\[
+                        \tau^*[a_i]=4\rho^* E_i.
+\]
+Indeed all six fibres of \(\rho\) are unramified and every point there uses its extra direction with order four. Send two values to zero and infinity. Since \(2E_i\sim2K_{Z'}\), the resulting function is pulled back from \(Z'\), and its scalar is fixed by the third value. Thus the whole degree-four divisor on \(B\) is determined by the point of \(Z'\), independently of \(X\).
+
+In the explicit example \(Z'\) identifies with \(Z\) over \(X\). Both maps from the genus-15 curve have degree two and target genus two. If distinct as subfields they would generate its field and Castelnuovo–Severi would give genus at most nine. Consequently the universal four points just determined are exactly those given by \(W_0\to Z,B\). For any span the joint image is therefore the pullback generically. Joint minimality implies that its normalized pullback is connected and recovers the source and both maps.
+
+Finally \(X\to Z\) must have exactly the stated indices. On the normalized pullback both maps to \(X,W_0\) are étale, the latter since its composite to \(B\) is étale. Conversely the prescribed indices give two étale projections, and the four general images in \(B\) are distinct. After pulling \(X\) and the original genus-15 atlas to one common étale refinement over the marked \(Z\), the families of divisors agree. Trace zero and the osculating pencil descend through that refinement, so this gives precisely the three-node case.
