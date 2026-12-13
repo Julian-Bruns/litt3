@@ -1,6 +1,6 @@
 # A finite test for prescribed simple ramification on the étale tower in characteristic three
 
-Let \(X/\overline{\mathbf F}_3\) be a smooth projective connected curve of genus \(b+1\ge2\), \(S\) any reduced effective divisor and \(H=K_X(-S)\). Use absolute Frobenius \(F\), and the [plane of locally exact forms](../../Definitions/theta_cartier.md) \(B_1\) with scalars acting by cubes. Set
+Let \(X/\overline{\mathbf F}_3\) be a smooth projective connected curve of genus \(b+1\), \(S\) any reduced effective divisor and \(H=K_X(-S)\). Use absolute Frobenius \(F\), and the [plane of locally exact forms](../../Definitions/theta_cartier.md) \(B_1\) with scalars acting by cubes. Set
 \[
   E_S=\ker(B_1\longrightarrow F_*(K_X|_S)),\qquad
   E_0'=E_S,\qquad E_{i+1}'=F^*E_i'\otimes H^{-1}.
@@ -22,6 +22,12 @@ If \(\pi:Y\to X\) is a connected double with branch set \(S\), write \(\pi_*\mat
                   \pi_*B_{1,Y}=B_{1,X}\oplus(E_S\otimes L).
 \]
 Thus one may test projective periodicity of the **anti-invariant summand** alone. By the [critical branch test](the_common_cover_problem_for_cyclic_covers_branched_at_the_critical_points_of_a_pencil.md), universality in characteristic three is equivalent to \(X\sim Y\) for doubles with this periodicity, where \(\sim\) requires a connected common finite étale source.
+
+For \(X=\mathbf P^1\), the bundle \(E_S\) splits as
+\[
+             \mathcal O(-1-d(S))\oplus\mathcal O(-1-|S|+d(S))
+\]
+with \(d(S)\) from [branch interpolation](../jacobians/ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md#nearest-ordinary-partition). In particular an even set of at least two points is the full simple critical set of a rational function **exactly when its hyperelliptic double is ordinary**. For a double of genus \(g\) the function has degree \(g+2\).
 
 ## A sharp weighted count
 

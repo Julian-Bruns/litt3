@@ -12,7 +12,7 @@ One may restrict the test to
 \[
                   N\mid g_X-1,\qquad N\mid\deg t .
 \]
-In particular, in characteristic three one may impose \(3\mid\deg t\). On these doubles [every Tango class supplies a conjugate pair](ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md#when-the-double-produces-a-pair). The test requires an actual common cover.
+In particular, in characteristic three one may impose \(3\mid\deg t\). On these doubles [every Tango class supplies a conjugate pair](ramification_in_the_field_of_an_exact_class_over_a_critical_double.md#when-the-double-produces-a-pair). The test requires an actual common cover.
 
 Equivalently, **any** function constant under finite étale pullback is constant on all curves if and only if it agrees across these tests.
 

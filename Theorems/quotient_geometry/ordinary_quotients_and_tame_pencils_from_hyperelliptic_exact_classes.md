@@ -24,17 +24,6 @@ There are \(4m(b-l)\) marked points on \(Y\), namely the ramification divisor of
                      \delta_X\le \frac rb-\frac{3j}{2mb}.
 \]
 
-## When the double produces a pair
-
-More generally let \(U\) be any smooth projective connected curve with a separable \(t\) having only simple ramification. Let \(Y\to U\) be a connected double branched precisely there, with \(Y\) hyperbolic, involution \(\sigma\), ramification divisor \(D\) and composite \(T\). The next assertion persists upon connected étale base change on \(U\) with connected pullback.
-
-Every [Tango class](../cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md) on \(Y\) gives a pair with its involution conjugate. Write the class uniquely as \([(T-u^3)dT]\) as in the [coincidence test](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md#counting-coincidences-at-a-triple-different). The pair difference has **all zeros of order three** precisely when
-\[
-  u(P)^3=T(P)\quad(P\in D),\qquad
-                   \Gamma(u,u\circ\sigma)-D\ \text{is reduced}.
-\]
-Here \(\Gamma\) is the coincidence divisor. Each missed mark forces a zero of order at least six. The test concerns this conjugate pair.
-
-Equivalently one can work entirely on \(U\) to test whether **any double** with this branch set has a Tango class. Necessarily \(3\mid\deg t\). Take the [Cartier divisors](../cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md#tango-classes) for remainder the ramification divisor of \(t\). No class in this test is exact. A successful double exists precisely when one divisor is even. To have only triple zeros in the conjugate difference require also that its half be reduced and miss the ramification points.
+[The field of an exact class](ramification_in_the_field_of_an_exact_class_over_a_critical_double.md) has a quantitative ramification constraint throughout this tower. In particular every Tango class on \(Y\) gives a pair with its involution conjugate.
 
 [Proof and exact choice of branch subset](../../Proofs/quotient_geometry/ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md)

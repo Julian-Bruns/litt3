@@ -44,13 +44,3 @@ The involution of \(C\) acts as minus one on \(H^1(C,\mathcal O)\), hence on all
 Form \(W\) by adjoining \(z^2=I\) on \(C\). The map to \(X\) uses \(zy\), giving the usual connected étale double from the split \(I,J\). Take \(Y=W\times_C U\). It is connected by coprimality. Its projection to \(W\) is étale. The deck translations and the simultaneous negation of \(z\) and lifted involution on \(U\) give the full group over \(X\). The map to \(U\) is branched exactly above \(I\), where \(t\) has simple ramification. This proves the index-four assertion. The formula for \(\beta\) shows both that \(dT\) has the prescribed class and that the simple pole divisor is pulled back from \(X\). Two doubles over \(U\) with this branch set have identical completed extensions at all points. A connected component of their normalized fibre product is étale over both. Composition gives the asserted common source.
 
 The marked values are one translation orbit for each point of \(C\) above \(I\). In the [coincidence count](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md#counting-coincidences-at-a-triple-different) take \(u\) constant, the cube root of the repeated value. Its new residual degree is \(2mr-3j\), as claimed.
-
-## Conjugates on any such double
-
-On \(Y\) the different of \(T\) is \(3D\). The coincidence test for a Tango class requires \(\Gamma(T,u^3)=3H\) for a nonempty reduced \(H\le D\). At each hit \(u\) must be unramified since \(T\) has index four and the contact has order three. Thus \(u\ne u\circ\sigma\). The conjugate has the same hit set, and \(\Gamma(u,u\circ\sigma)\ge D\). The divisor of the difference divided by three is
-\[
-               \Gamma(u,u\circ\sigma)-D+2(D-H).
-\]
-Its reducedness gives exactly the last test. All the ramification statements persist under the specified base change.
-
-Finally any exact class on \(U\) with remainder the critical points of \(t\) would pull back to an invariant Tango class on \(Y\), just excluded. The [double test](../cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md#tango-classes) now gives the last formulation, since the critical divisor has degree \(2g_U-2+2\deg t\).
