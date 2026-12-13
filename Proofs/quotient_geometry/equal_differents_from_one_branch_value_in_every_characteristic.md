@@ -13,3 +13,5 @@ Choose a nonzero exact regular differential \(\omega\) of the stated zero orders
              D_f=\operatorname{div}(df)+2(f)_\infty=(2mp+1)D.
 \]
 Thus \(D_f=f^*((2+1/(mp))[\infty])\) on each side, as required.
+
+For simultaneous connectedness apply [independence of affine pencils](../../Theorems/quotient_geometry/independence_of_affine_pencils_after_all_pullbacks_of_bounded_ramification.md) with bound zero on the complements of the poles. Scaling preserves every displayed different exponent and pole order. This step can scale each prescribed differential by a nonzero constant. The projective pullbacks are étale over the smooth completion, so connectedness on the dense open suffices.

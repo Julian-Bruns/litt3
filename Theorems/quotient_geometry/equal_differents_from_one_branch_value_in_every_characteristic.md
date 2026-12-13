@@ -11,6 +11,8 @@ where \(\delta\) is the different exponent. One may instead retain given nonzero
 
 On **any** connected component \(C\) of the normalized fibre product, the resulting finite separable maps \(a_i:C\to X_i\) have exactly the same different divisor. Thus their cotangent lines have the same image in \(K_C\) and their degrees times \(g_{X_i}-1\) agree. The common different may be nonzero.
 
+Allowing independent nonzero scalar multiples of the differentials, one can also choose the pencils so the normalized fibre product is connected and **remains connected after pulling back any connected finite étale covers of all the \(Y_i\) simultaneously**. Equivalently \(\pi_1(C)\to\prod_i\pi_1(Y_i)\) is onto. The \(Y_i\) are the chosen preliminary étale levels, which may have degree greater than one over \(X_i\).
+
 More generally, for finite separable maps of curves to any common smooth base, the projections have equal differents on every component if and only if the downstairs differents are pullbacks of one rational divisor on the base.
 
 For [matching Frobenius algebras with small relative different](simultaneous_frobenius_matching_with_small_relative_different.md), including the cyclic cubic comparison in characteristic three, use the more specialized local equations there.

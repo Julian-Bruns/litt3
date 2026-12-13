@@ -6,6 +6,9 @@ The common-cover question asks for two finite étale maps from one smooth projec
 
 - [Every curve is a double quotient of an étale level of one genus-two curve. Double and cubic tests for universality in all characteristics.](quotient_geometry/tame_covers/universality_is_closure_under_small_cyclic_quotients_of_one_tower.md)
 - [Arbitrary finite jets of separable maps from one étale tower.](quotient_geometry/tame_covers/arbitrary_finite_jets_of_separable_maps_from_one_etale_tower.md)
+- [One puncture per curve and any open joint image on all étale covers.](quotient_geometry/one_puncture_and_prescribed_images_on_all_etale_covers.md)
+- [A unit differential on an affine cover with no factor of bounded ramification.](quotient_geometry/affine_covers_with_a_nowhere_vanishing_exact_differential_and_no_factor_of_bounded_ramification.md)
+- [Independence of affine pencils after all pullbacks of bounded ramification.](quotient_geometry/independence_of_affine_pencils_after_all_pullbacks_of_bounded_ramification.md)
 - [Two-point maps with uniform indices three and four in characteristic two.](quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_three_and_four_on_every_tower_in_characteristic_two.md)
 - [Two-point maps with uniform indices on every tower in odd characteristic.](quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_tower_in_odd_characteristic.md)
 - [Realizing logarithmic canonical lines by finite separable pullback.](quotient_geometry/tame_covers/realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md)
@@ -90,7 +93,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Strict growth, finite length and recognition by the mixed Roquette cubic.](cartier_and_spin/strict_growth_and_finite_length_for_cubic_roquette_systems.md)
 - [Every differential is a sum of six cubic pencil outputs on an étale level.](cartier_and_spin/every_differential_is_a_sum_of_six_cubic_pencil_outputs_on_an_etale_level.md)
 - [A cubic degree bound in odd characteristic via a four-dimensional space of projective structures.](quotient_geometry/cubic_degree_bound_for_frobenius_matching_via_projective_structures.md)
-- [Equal differents on every component from one branch value in every characteristic.](quotient_geometry/equal_differents_from_one_branch_value_in_every_characteristic.md)
+- [Equal differents and simultaneous connectedness over all further étale levels from one branch value.](quotient_geometry/equal_differents_from_one_branch_value_in_every_characteristic.md)
 - [Triple ramification with distinct branch values in characteristic two, in every sufficiently large degree of the right parity.](quotient_geometry/tame_covers/triple_ramification_by_elementary_modifications_in_characteristic_two.md)
 - [Triple ramification with prescribed theta characteristic, including weak cubics in characteristic three.](quotient_geometry/tame_covers/triple_ramification_on_a_fixed_curve_with_prescribed_theta_characteristic.md)
 - [Lattès maps interpolate finite sets, including first jets with prescribed wild branching in characteristics two and three.](quotient_geometry/tame_covers/lattes_maps_interpolate_finite_sets_over_algebraic_closures_of_finite_fields.md)
