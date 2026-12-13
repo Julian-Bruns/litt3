@@ -44,6 +44,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Positive filtrations on Frobenius descents of direct images.](cartier_and_spin/positive_filtrations_on_frobenius_descents_of_direct_images_over_tango_towers.md)
 - [All nonconstant jet coefficients in power frames can be prescribed up to an explicit degree bound.](cartier_and_spin/prescribing_nonconstant_jets_in_power_frames_on_an_etale_level.md)
 - [The even-theta double of the duplication cover detects degree-one lines.](jacobians/the_even_theta_double_of_the_duplication_cover_detects_degree_one_lines.md)
+- [Rank-two interpolation detects exactly the Tango lines at the boundary of Raynaud theta.](jacobians/rank_two_interpolation_and_the_tango_locus_inside_raynaud_theta.md)
 - [Lifting an ordinary character makes a degree-zero subline positive.](jacobians/lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md)
 - [Prescribing the linear Laurent coefficient at every simple pole of a moving divisor in characteristic two.](jacobians/prescribing_the_linear_laurent_coefficient_at_every_simple_pole_in_characteristic_two.md)
 - [Polynomial representations and sums of Fourier–Mukai supports.](jacobians/polynomial_functors_preserve_the_sum_bound_on_fourier_mukai_support.md)
