@@ -207,6 +207,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Every hyperelliptic étale tail admits bounded-degree domination preserving all connected target covers.](quotient_geometry/primitive_bounded_degree_domination_of_etale_tails.md)
 - [Every hyperelliptic étale tail realizes arbitrary equivariant Jacobian factors, with unbounded multiplicities in a single cyclic Prym.](jacobians/galois_jacobian_summands_in_hyperelliptic_etale_tails.md)
 - [A zero mixed norm reconstructs a span over a pencil and forces degree-three first legs to be cyclic.](curve_arithmetic/zero_mixed_norm_reconstructs_etale_spans_over_pencils.md)
+- [Zero trace in degree three forces a cyclic quotient or one of at most seven families over a fixed plane quartic.](curve_arithmetic/zero_trace_in_degree_three_and_the_flexes_of_a_plane_quartic.md)
 - [Completely split rational fibres force unit Frobenius traces on every nontrivial tame deck representation.](curve_arithmetic/totally_split_levels_have_unit_frobenius_traces.md)
 - [Permutation factors and group cohomology bound \(p\)-rank on tame covers, exclude every degree-five Bolza cover from mapping étale to an ordinary hyperbolic curve, and constrain normal-Sylow spans in unbounded degree.](cartier_and_spin/permutation_factors_bound_p_rank_on_etale_spans.md)
 - [Three-rank of tame alternating sextics and the nonsplit central cubic above both six-letter quotients.](cartier_and_spin/three_rank_and_the_central_cubic_on_tame_alternating_sextics.md)
