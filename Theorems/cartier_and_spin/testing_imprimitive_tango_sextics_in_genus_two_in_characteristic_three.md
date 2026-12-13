@@ -22,6 +22,8 @@ The [SageMath program](../../Proofs/cartier_and_spin/genus_two_score_search.py) 
 * **`thirty_sixths`** divided by \(36\) is a lower bound for \(\tau(X)\). A value of \(24\) proves equality to \(2/3\). The older `sixths` rounds down. A submaximal value gives no upper bound. The search also uses fixed forms on the first doubles and higher doubles of hyperelliptic sextics. The `bridge` field gives a common degree to the reference curve from the [sixty genus-two classes](../quotient_geometry/quartic_maps_join_genus_two_classes_in_characteristic_three.md). Saved records are checked again for these covers when read. Other score witnesses alone do not supply a bridge.
 * In the examples, `23T` records the lower marking and orbit size, trace type, upper split, hyperellipticity and three counts in thirty-sixths. They refer to the triple, aligned cross pairs and shifted cross pairs, with equal entries when all the cross pairs are conjugate. For a cyclic cubic at the top, both cross fields give the best row. The additional comparisons `32T` and `translate` give the best count out of four on a mixed double and the total out of eight for a pair and its cyclic translate. These run only when the earlier score is submaximal.
 
+**Completed calculation.** Over the four exact degrees the search certified \(\tau=2/3\) for \(21/27,\ 129/351,\ 1\,056/6\,552,\ 7\,892/132\,678\) keys, respectively. All 9,093 positive imprimitive tests were among these 9,098 certificates. The other five came from the extra bridge and four higher doubles. The other 130,510 keys remain undecided by this computation.
+
 Run from the root with `sage -python Proofs/cartier_and_spin/genus_two_score_search.py` and one of the following options.
 
 * `--check` compares to direct enumeration.
