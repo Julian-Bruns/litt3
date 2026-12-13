@@ -1,6 +1,6 @@
 # Theorem index
 
-The common-cover question asks for two finite étale maps from one smooth projective connected source. The default characteristic here is five. The reconstruction results apply in every positive characteristic. A degree bound below refers to the named endpoint. [Span and degree conventions](../Definitions/roquette_bolza_spans.md) · [Definitions](../Definitions) · [Lean proofs](../Proofs/Lean)
+The common-cover question asks for two finite étale maps from one smooth projective connected source. The default characteristic here is five. The reconstruction results apply in every positive characteristic. A degree bound below refers to the named endpoint. [Span and degree conventions](../Definitions/roquette_bolza_spans.md) · [Definitions](../Definitions) · [Earlier formalizations](#earlier-formalizations)
 
 ## Reductions of the full common-cover question
 
@@ -432,7 +432,6 @@ The common-cover question asks for two finite étale maps from one smooth projec
 ## Obstructions and counterexamples
 
 - [All Roquette classes have unbounded Cartier kernels in unramified cyclic towers after a degree-six étale step.](cartier_and_spin/unbounded_cartier_growth_in_roquette_cover_classes.md)
-- [Superseded degree-five Bolza calculation and audit of the formal Cartier step.](cartier_and_spin/complete_degree_five_ordinary_exclusion_on_bolza_via_desale_ramanan_resolvent_and_wronskian_sym6_oracle.md)
 - [Bolza-class pairs admit jointly minimal common covers without clumps.](examples/clumpless_correspondences_throughout_the_bolza_common_cover_class.md)
 - [A clumpless finite étale correspondence in characteristic two.](examples/a_clumpless_finite_etale_correspondence_in_characteristic_two.md)
 - [Cartier zero orders recover the hyperelliptic branch set \(x=\phi(x)^p\).](quotient_geometry/cartier_zero_orders_recognize_roquette_branch_points.md)
@@ -619,8 +618,6 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Infinite three-discriminant Shimura collapse (\(X_0^D(N)\bmod5\) for all torsion-free \(D\in\{6,14,21\}\)) into the Bolza class, explicit equations of trivial-\(\operatorname{Aut}_{\mathrm{red}}\) simple RM \(C_{23}\bmod5:y^2=x^5+2x^3+x+1\) (Bolza class) and \(C_{26,3}\bmod5:y^2=x^5+x^3+x+2\) / \(X_0^{26}(3)\bmod5:W^2=4t^{12}+t^8+t^6+4t^4+1\) (\(\mathcal S_{26}\bmod5\) class), and strict mod-\(5\) non-isomorphism \(X_0(26)\bmod5\not\cong\mathcal S_{26}\bmod5\).](deformations/infinite_three_discriminant_shimura_collapse_and_explicit_mod_five_models_of_c23_x026_c263.md)
 - [Unconditional mod-\(5\) identification \(\mathcal S_{39}\bmod5\cong Z_{\mathrm{Cand}_0}:w^2=s^8+s^6+4s^4+2s^2+4\) via split/non-split genus-\(3\) census, Deuring Weierstrass ordinarity, and \(W_5\) Mochizuki rigidity; exact \(\mathbf Q\)-reconstruction \(X_{39}:y^2=-7u^8+30u^7-21u^6-48u^5+37u^4+48u^3-21u^2-30u-7\); explicit smooth connected finite étale collapse \(\mathcal S_{39}\bmod5\xleftarrow{d_1\mid24}Z_{\mathrm{conn}}\xrightarrow{2d_1\mid48}B\); and infinite four-discriminant Shimura collapse (\(D\in\{6,14,21,39\}\), all \(X_0^{39}(N)\bmod5\) with \(\gcd(N,195)=1\)).](deformations/characteristic_five_collapse_of_torsion_free_shimura_s39_into_bolza_and_exact_equation.md)
 
-## Formal proofs
+## Earlier formalizations
 
-The Lean sources retain their `Definitions`, `Theorems`, and `Solutions` module names. A formal declaration certifies its typed statement. The scope of a prose theorem appears on its own statement page. For a local build, place the three configuration files from the [pinned Lean project](https://github.com/Julian-Bruns/litt3/tree/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Formalization) beside the three module directories in a separate working copy. The project pins Lean 4.27.0-rc1 and Mathlib. From that directory, `lake build +Solutions.Jacobians.ActualGlobalModuleTensorUnitNaturality` checks the indicated module with its imports.
-
-The earlier published [theorem collection](https://github.com/Julian-Bruns/litt3/tree/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Theorems) and [proof collection](https://github.com/Julian-Bruns/litt3/tree/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Proofs) remain available at their original revision.
+The [earlier Lean project](https://github.com/Julian-Bruns/litt3/tree/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Formalization) includes build files, exact statements and coverage records. The [later Lean sources](https://github.com/Julian-Bruns/litt3/tree/a0bfea1aa0698a1d2f0eb57b3a6a24b6f3ddc0d9/Proofs/Lean) include minor edits. A checked declaration certifies its typed statement only.
