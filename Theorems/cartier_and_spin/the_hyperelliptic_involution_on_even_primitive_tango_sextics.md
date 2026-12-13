@@ -11,7 +11,16 @@ The hyperelliptic involution lifts to \(C\). The cover \(C\to\mathbf P^1_x\) is 
 * **Inner.** The group is \(G\times C_2\), with \(G=A_5\) or \(A_6\). The central involution is free on \(C\). On \(Y\) its quotient is an elliptic curve \(E\). The map \(x:E\to\mathbf P^1\) has degree six with profile \(2,2,1,1\) at each point of \(W\), unramified elsewhere. The normalization of \(E\times_{\mathbf P^1}X\) is \(Y\).
 * **Outer.** The group is \(\mathrm{PGL}_2(\mathbf F_9)\) with \(G=A_6\). The involution exchanges the two inequivalent degree-six quotients of \(C\) over \(X\). It does not lift to \(Y\).
 
-In **both** cases the three-rank of \(C\) is at least \(10\) for \(A_5\), at least \(19\) for \(A_6\). In the inner case the *other* action of \(G\) on the [six coordinates](six_coefficients_classify_the_genus_four_curves_with_six_tango_classes.md) gives an additional restriction. For \(A_6\) the corresponding elliptic quotient is **ordinary**. For \(A_5\) the five moving coordinates give a degree-five intermediate cover whose central quotient has genus two and positive three-rank.
+The [three-rank formulas for tame sextics](three_rank_and_the_central_cubic_on_tame_alternating_sextics.md) give
+\[
+\begin{array}{c|cc}
+ &\gamma_Y&\gamma_C\\ \hline
+ A_5\text{ inner}&\ge1&\ge13\\
+ A_6\text{ inner}&\ge2&\ge82\\
+ A_6\text{ outer}&\ge1&\ge46 .
+\end{array}
+\]
+In each case \(\gamma_Y\le3\). For inner \(A_6\) both elliptic quotients are ordinary. For \(A_5\) the degree-five intermediate cover has central quotient of genus two and positive three-rank.
 
 ## Exact elliptic test
 
