@@ -123,6 +123,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A quartic differential, a discriminant and linear signed residues for trace-zero Tango sextics.](cartier_and_spin/a_quartic_differential_and_a_signed_residue_test_for_tango_sextics.md)
 - [Two critical pencils and a linear Frobenius test recover six Tango classes and their least level.](cartier_and_spin/two_critical_pencils_and_frobenius_for_six_tango_classes.md)
 - [Every Tango sextic over genus two of three-rank zero has eight simple quartic zeros. The test on three parameters.](cartier_and_spin/the_eight_simple_zeros_of_a_tango_sextic_in_three_rank_zero_genus_two.md)
+- [Even primitive Tango sextics force a hyperelliptic lift. The two quotient types and an elliptic test.](cartier_and_spin/the_hyperelliptic_involution_on_even_primitive_tango_sextics.md)
 - [Elliptic sextics for Artin–Schreier quintics. A family of 75 independent covers and the second six-letter action.](quotient_geometry/elliptic_sextics_for_artin_schreier_quintics_in_characteristic_three.md)
 - [The first new Tango degree on a polynomial Artin–Schreier quintic is five or six. All classes on the elliptic sextics.](cartier_and_spin/first_new_tango_classes_on_artin_schreier_quintics.md)
 - [Six Tango classes on a quadric and a cubic. At least three pairs attain the distinct maximum in genus four. A test for cyclic cubics.](cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
