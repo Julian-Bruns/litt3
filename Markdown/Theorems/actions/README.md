@@ -1,0 +1,42 @@
+# Finite actions, jets and deformations
+
+[All papers](../README.md) · [PDF](../../../Papers/actions.pdf)
+
+When the two maps have no common quotient, there may still be local data preserved by both. Jets record how a correspondence transports a local parameter. We study which finite actions extend along the tower, how large the resulting orbits can be, and how simultaneous lifting restricts them. The examples distinguish avoiding points from avoiding equations on jets.
+
+The PDF includes the necessary proofs from [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md).
+
+## Extending finite group schemes
+
+- [Lifting finite actions through Frobenius on the special linear group](lifting_finite_actions_through_frobenius_of_special_linear_groups.md)
+- [Lifting torsors on the tower and comparing connected Nori kernels](lifting_finite_torsors_on_the_etale_tower.md)
+- [The étale action and a finite jet at one point determine torsor monodromy](one_point_detects_the_monodromy_of_every_finite_torsor.md)
+- [Generating local monodromy by jets and retaining it on affine curves](finite_jets_generate_local_monodromy_and_preserve_it_on_an_affine_line.md)
+- [Independent translates of connected quotients](independent_translates_of_connected_quotients_under_the_etale_fundamental_group.md)
+- [A separable degree condition for full special linear Frobenius kernels](full_frobenius_kernels_on_the_etale_tower_via_nonperiodic_antecedents.md)
+
+## From a point to its jets
+
+- [Jet density for correspondences without clumps](jet_density_for_clumpless_etale_correspondences.md)
+- [Smooth jet orbit reductions and Frobenius roots of the canonical line](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md)
+- [The first free jet determines all orbit closures](the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md)
+- [Testing every fibre against a finite space of jet functions with one diagram](one_etale_span_tests_all_fibres_against_a_finite_space_of_jet_functions.md)
+- [Simple compatible bundles on correspondences with dense jet orbits](simple_compatible_bundles_on_jet_dense_etale_spans.md)
+- [Determining simple compatible bundles by the minimum Frobenius slope](simple_bundles_on_clumpless_spans_from_the_minimum_frobenius_slope.md)
+
+## Dense orbits and avoidance
+
+- [Two tame rotations suffice for clumplessness and jet density](two_tame_rotations_force_dense_orbits_of_all_jets.md)
+- [Two triangle maps give dense jet orbits in every odd characteristic](jet_dense_etale_correspondences_from_three_tame_fibres_in_every_odd_characteristic.md)
+- [A common cover of Fermat four and five with dense jet orbits in characteristic three](fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md)
+- [Unbounded rank of jet evaluation over one finite field](pointed_etale_words_of_unbounded_generic_jet_evaluation_rank.md)
+- [Uniformly small intersections of fibres](uniformly_small_fibre_intersections_from_one_infinite_return.md)
+- [Avoiding equations on every jet fibre in odd characteristic](uniform_avoidance_of_jet_equations_on_every_fibre_in_odd_characteristic.md)
+- [Two initial breaks force dense jet orbits in characteristic two](two_initial_breaks_force_dense_jet_orbits_in_characteristic_two.md)
+
+## Lifting a correspondence
+
+- [First Frobenius instability bounds deformations of coreless diagrams](first_frobenius_instability_bounds_deformations_of_coreless_spans.md)
+- [A coreless diagram lifting to $W_2$ has one clump and no tangent](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
+- [A Cartier defect on the joint trace kernel of a diagram without a clump](one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)
+- [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)

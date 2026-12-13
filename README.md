@@ -2,7 +2,7 @@
 
 [Do any two smooth projective connected curves of genus at least two over the algebraic closure of a finite field have a common finite étale cover?](https://www.problemsilike.com/3) The question is open.
 
-[**All PDFs**](Papers/) · [**Download all 15 papers**](Papers/common-etale-covers.zip) · [Theorem index](Theorems/README.md)
+[**All PDFs**](Papers/) · [Theorem index](Markdown/Theorems/README.md)
 
 | Paper | Main result or question |
 | --- | --- |
@@ -30,4 +30,4 @@ The construction problem asks for those relations on a single cover, with no com
 
 For a counterexample it would suffice to find one curve with only finitely many distinct images of étale self-correspondences. The ramification bounds apply when the maps have a common quotient. The papers on local coordinates, deformations and monodromy study what can still be controlled without one.
 
-These are AI-assisted research notes. [Building the papers](Books/README.md)
+These are AI-assisted research notes.
