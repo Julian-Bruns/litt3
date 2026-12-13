@@ -6,7 +6,7 @@ Character spaces separate the old Jacobian from the contributions of a cover. Fr
 
 ## Main results
 
-- [Arbitrary equivariant Jacobian factors on hyperelliptic towers in odd characteristic](../jacobians/galois_jacobian_summands_in_hyperelliptic_etale_tails.md)
+- [Prescribed group actions on Jacobian factors and Cartier modules by bounded domination](../jacobians/galois_jacobian_summands_in_hyperelliptic_etale_tails.md)
 - [Frobenius rank on translates and the components of Raynaud theta](../jacobians/frobenius_rank_on_abelian_translates_and_the_components_of_raynaud_theta.md)
 - [Cartier powers and block lengths on abelian $p$-towers](../cartier_and_spin/raynaud_theta_controls_unramified_cyclic_p_towers.md)
 - [Controlling Newton slopes and the $p$-part of the degree by theta orders](../jacobians/isogeny_sieves/raynaud_theta_bounds_newton_slopes_in_cyclic_p_towers.md)

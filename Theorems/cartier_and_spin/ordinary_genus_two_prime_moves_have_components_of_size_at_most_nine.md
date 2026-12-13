@@ -1,21 +1,5 @@
 # Prime moves among ordinary genus-two curves in characteristic two
 
-## Primary confluence in characteristic two
-
-Let \(k\) be algebraically closed of characteristic two. For any hyperbolic smooth projective connected \(X\), successively take effective stack quotients by involutions, retaining inertia. Every maximal chain ends at the same isomorphism class \(M_2(X)\). Two such curves have a connected common finite étale cover with both geometric monodromy groups 2-groups exactly when their terminal orbicurves are isomorphic.
-
-Writing \(\gamma,g\) for the 2-rank and genus of \(X\), the product of degrees in any chain is at most
-\[
- \begin{cases}
-  4(\gamma-1)&\gamma\ge2,\\
-  2g-2&\gamma=1,\\
-  |\operatorname{Aut}(X)|&\gamma=0 .
- \end{cases}
-\]
-This supplies the remaining prime and characteristic for [primary confluence](../quotient_geometry/confluent_terminal_primary_orbicurves_shimura_mod_five_marks_and_adjoint_trace_invariance.md).
-
-[Proof](../../Proofs/cartier_and_spin/ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md#primary-confluence-in-characteristic-two)
-
 ## Double covers
 
 In characteristic two over an algebraically closed field write the [ordinary genus-two curves](two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md) as

@@ -38,11 +38,6 @@ A single Jacobian can change dramatically on passing to a cover. Instead conside
 
 - [Genus-two covers of the Shimura curve of discriminant six](../deformations/genus_two_non_shimura_bolza_controls_shimura_collapse_and_p_divisible_no_go_barrier.md)
 - [The discriminant-fourteen Shimura curve in the Bolza class and its distinct Witt lift](../deformations/characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
-- [Computing a canonical lift modulo $5^5$ and comparing it with Bolza](../deformations/explicit_five_adic_mochizuki_canonical_lifting_bolza_s6_calibration_and_cubic_adjoint_trace_field_bound.md)
-- [Discriminants 21 and 38 via the level-11 curve of discriminant six](../deformations/characteristic_five_collapse_of_s21_s38_x037_and_real_quadratic_shimura_into_bolza_and_m2_mochizuki_atlas.md) · computation
-- [Simple ordinary examples with real multiplication and a link to discriminant 26](../deformations/torsion_free_shimura_bolza_simple_rm_curves_x0629_coarse_s26_bridge_and_x3_all_twists.md) · computation
-- [Towers of discriminants 6, 14 and 21 in the Bolza class](../deformations/infinite_three_discriminant_shimura_collapse_and_explicit_mod_five_models_of_c23_x026_c263.md) · computation
-- [An explicit common cover for discriminant 39 and Bolza](../deformations/characteristic_five_collapse_of_torsion_free_shimura_s39_into_bolza_and_exact_equation.md)
 
 ## Projective systems and Hecke actions
 
