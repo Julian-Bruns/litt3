@@ -1,9 +1,0 @@
-# Rigid maps of bounded degree
-
-[Statement](../../Theorems/deformations/rigidity_and_cartier_duality_of_arakelov_tight_abelian_schemes.md). Let \(E\) be the Hodge bundle of a family of dimension \(r\). The tangent map to the moduli stack of polarized abelian varieties is \(T_X\hookrightarrow\operatorname{Sym}^2E^\vee\) given by Kodaira–Spencer. Its cokernel \(N\) has no sections by the [equal-slope quotient argument](conjugate_extension_class_detects_w2_liftability_of_arakelov_tight_families.md#detecting-vanishing). First-order deformations with moving source are governed by the two-term tangent complex of the map, so their space is \(H^0(N)=0\).
-
-By Zarhin's trick replace \(A\) by the principally polarized \((A\times A^\vee)^4\). The original prime-to-\(p\) polarization identifies the two Hodge bundles and preserves the canonical Kodaira–Spencer condition. The new family retains strong semistability and the same ordinary locus.
-
-Fix \(n\ge3\) prime to \(p\). A connected component \(Y\) of the symplectic frame torsor of the new \(n\)-torsion is Galois étale over \(X\) of degree at most \(|\operatorname{Sp}_{16r}(\mathbf Z/n)|\). Thus \(g_Y\) is bounded. The classifying map to the fine moduli scheme has degree \(8r(g_Y-1)\) for the Hodge line, ample on the [Satake compactification](https://doi.org/10.1007/978-3-662-02632-8). Such maps with smooth sources belong to a finite-type moduli stack over \(\mathbf F_p(\zeta_n)\), for instance by the graph construction using the tricanonical embedding of the source and a fixed very ample power on the target.
-
-Each map in question is an isolated reduced point by rigidity. Hence there are finitely many, all over \(\overline{\mathbf F}_p\). Each \(Y\) has finite automorphism group, so only finitely many Galois quotients arise, also over \(\overline{\mathbf F}_p\). The nonordinary set on \(X\) is the image of the one on \(Y\).

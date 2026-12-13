@@ -30,7 +30,7 @@ In every rank \(h\ge 2g-3\) the leading coefficient for \(\gamma_m\) is \(g-1\).
 
 **Varying primes.** For any fixed positive-dimensional \(B\subseteq J\), on the levels with character group \(B[N]\) and degree \(N^{2\dim B}\) the normalized value \(e_U(V)/[\Pi:U]\) is \(r_V(B)+O_{X,V,B}(1/N)\) as \(N\to\infty\) through all integers prime to \(p\).
 
-**Comparison with Cartier.** For a \(\mathbf Z_p^j\)-tower with levels \(Y_m\), let \(B\) be the Zariski closure of its [formal character group](../cartier_and_spin/raynaud_theta_controls_unramified_cyclic_p_towers.md), transported to \(J\). Then
+**Comparison with Cartier.** For a \(\mathbf Z_p^j\)-tower with levels \(Y_m\), let \(B\) be the Zariski closure of its [formal character group](raynaud_theta_controls_unramified_cyclic_p_towers.md), transported to \(J\). Then
 \[
  \lim_{m\to\infty}\frac{\operatorname{rank} C^a_{Y_m}}{[Y_m:X]}=r_{\mathbf 1}(B)
  \qquad(a\ge b).

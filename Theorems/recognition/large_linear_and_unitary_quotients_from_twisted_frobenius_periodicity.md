@@ -1,0 +1,14 @@
+# Large linear and unitary quotients from twisted Frobenius periodicity
+
+Let \(X/\overline{\mathbf F}_p\) be a smooth projective connected curve of genus at least two with model over \(\mathbf F_q\). Write \(\Pi=\pi_1(X)\). Fix **any** \(n\ge2\). On bundles write \(V\) for pullback by the relative \(q\)-Frobenius using the model, \(\sigma\) for the action of the \(q\)-power field automorphism, and \(\Phi_{p^a}\) for absolute Frobenius pullback of exponent \(a\). Thus \(\Phi_q=\sigma V\).
+
+For every \(L\in\operatorname{Pic}^0(X)[n]\), every nonempty open in the stable rank \(n\) moduli of trivial determinant and every sufficiently large \(r\), there is an \(E\) in the open satisfying
+\[
+                         V(E)\simeq \sigma^r E\otimes L.
+\]
+It comes from an étale representation \(\rho:\Pi\to\mathrm{SL}_n(\overline{\mathbf F}_p)\). After conjugation its image contains \(C=\mathrm{SL}_n(\mathbf F_t)\) or \(\mathrm{SU}_n(t)\) for a power \(t\) of \(p\), and is contained in the normalizer of \(C\). One may require \(t\) larger than any prescribed bound. The projective image lies between the corresponding simple group \(S\) and \(\mathrm{PGL}_n(\mathbf F_t)\) or \(\mathrm{PGU}_n(t)\).
+
+* If \(\gcd(n,q-1)=1\), one obtains **surjections onto \(C\)** by taking \(L=1\) and \(r+1\) divisible by the order of \(\sigma\) on the geometric \(n\)-torsion. Thus every such curve has these quotients in arbitrarily high ranks, and in each allowed rank over arbitrarily large fields. The alternative between the two types is left open.
+* If \(\sigma\) fixes all \(n\)-torsion and \(q\equiv1\bmod n\), any \(\mathbf F_q\)-automorphism \(d\) of the curve preserving the kernel of \(\mathbf P\rho\) satisfies \(d^*L=L^{\pm p^a}\) for some \(a\ge0\). This distinguishes conjugate kernels in [wreath extensions](wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md).
+
+[Proof](../../Proofs/recognition/large_linear_and_unitary_quotients_from_twisted_frobenius_periodicity.md)

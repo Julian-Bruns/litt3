@@ -11,5 +11,5 @@ eta=du/v. Then genus(C_alpha)=2 and div(eta)=2O, as established in the
 This is a second explicit genus-two partner for the fixed genus-nine \(X\) in
 [fixed_pair](fixed_pair.md). It differs from both the original
 genus-twenty-five \(Y\) and the
-[selected main genus-two partner](../Theorems/quotient_geometry/bounded_atlas_partner_finiteness.md).
+[selected main genus-two partner](../Theorems/towers/bounded_atlas_partner_finiteness.md).
 No common-cover exclusion is part of this definition.

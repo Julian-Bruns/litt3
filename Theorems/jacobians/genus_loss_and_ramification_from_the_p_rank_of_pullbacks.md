@@ -43,7 +43,7 @@ On a ramified map, \(0\le D(V)\le(g_C-g)\dim V\). For \(1\le t\le g\), the chara
 
 ## The kernel as a module
 
-For arbitrary \(\alpha\), \(H^1(K,k)\) is injective as a smooth \(\Pi_X\)-module. In the [additive presentation](../cartier_and_spin/the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md) let \(N_T\) be the limit of first coherent cohomology and \(R_X\) the locally constant functions on \(\Pi_X\). Up to isomorphism,
+For arbitrary \(\alpha\), \(H^1(K,k)\) is injective as a smooth \(\Pi_X\)-module. In the [additive presentation](the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md) let \(N_T\) be the limit of first coherent cohomology and \(R_X\) the locally constant functions on \(\Pi_X\). Up to isomorphism,
 \[
    H^1(K,k)\oplus N_C^K \simeq N_X\oplus R_X^{\,g_C-g}.
 \]

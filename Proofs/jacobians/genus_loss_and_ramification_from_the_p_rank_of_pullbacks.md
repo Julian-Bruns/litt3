@@ -15,7 +15,7 @@ Both Euler functions are additive, so \(D\) is additive. Consequently \(\operato
  D(W^\vee)+(g_C-1)\dim W-e_{\Pi_C}(\alpha^*W^\vee)
      =(g_C-1)\dim W-e_{\Pi_X}(W^\vee).
 \]
-This is the multiplicity on the right, by the [additive presentation](../cartier_and_spin/the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md). Its proof by removing one point also gives the presentation in genus one. Equality of socles determines these injectives since every nonzero submodule contains a simple one.
+This is the multiplicity on the right, by the [additive presentation](the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md). Its proof by removing one point also gives the presentation in genus one. Equality of socles determines these injectives since every nonzero submodule contains a simple one.
 
 ## The full exponent cover
 
@@ -56,4 +56,4 @@ At \(t=1\) and trivial coefficients only finitely many characters can have \(D=0
         =\frac{1}{|G^\vee|}\sum_{\chi\in G^\vee}D(\chi),
         \qquad |G^\vee|=|G_{p'}|.
 \]
-For \(g=1\) we have \(e_{\Pi_X}(\chi)\le0\), so only the fixed finite exceptional set for \(e_{\Pi_C}<1\) on \(C\) matters. Pullback on characters is injective. For \(g\ge2\) there are only finitely many maps up to target isomorphism. Indeed the degree \(d\) is bounded by Hurwitz. The integral endomorphisms \(f^*f_*\) have bounded Rosati norm since they are self-adjoint with square \(d f^*f_*\) and rank \(2g\) on a rational Tate module. They belong to a lattice with positive definite norm. Their images [determine the embedded fields](../../Theorems/jacobians/field_intersection_and_the_relative_prym.md). Taking the largest exceptional count proves uniformity.
+For \(g=1\) we have \(e_{\Pi_X}(\chi)\le0\), so only the fixed finite exceptional set for \(e_{\Pi_C}<1\) on \(C\) matters. Pullback on characters is injective. For \(g\ge2\) there are only finitely many maps up to target isomorphism. Indeed the degree \(d\) is bounded by Hurwitz. The integral endomorphisms \(f^*f_*\) have bounded Rosati norm since they are self-adjoint with square \(d f^*f_*\) and rank \(2g\) on a rational Tate module. They belong to a lattice with positive definite norm. Their images [determine the embedded fields](../../Theorems/towers/field_intersection_and_the_relative_prym.md). Taking the largest exceptional count proves uniformity.

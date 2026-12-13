@@ -1,36 +1,47 @@
-# Results by question
+# Common étale covers
 
-[The common-cover problem](../README.md) is open. Each guide starts with the main results and groups the supporting arguments by use. Follow a statement to its proof. The label *computation* flags results catalogued as relying on a calculation.
+Each paper includes the statements and proofs in its folder. Appendices contain all preceding results used in the proofs, recursively. You can start with any paper. The order below is useful for reading several without repeating the appendices. The common cover problem remains open.
 
-## What survives a change of curve?
+[Introduction](../README.md) · [Building the papers](../Books/README.md)
 
-- [Étale towers](Guide/towers.md) · Equality of fields, symmetries and the finite or infinite alternative.
-- [Fundamental groups](Guide/groups.md) · Recovering additive cohomology and extending finite actions.
-- [Products of differentials](Guide/quadrics.md) · Recovering the field from quadratic relations.
-- [Jacobians](Guide/jacobians.md) · Growth, characters and descent.
-- [Families of abelian varieties](Guide/families.md) · Passing invariants between curves by Weil restriction.
+## General results
 
-## Can we construct the two maps?
+1. [Étale towers and common quotients](towers/README.md) · [PDF](../Papers/towers.pdf)
 
-- [Cyclic quotients](Guide/quotients.md) · Reaching every target from one tower.
-- [Approximation](Guide/approximation.md) · Why even very little ramification can matter.
-- [Exact recovery](Guide/recognition.md) · Testing a given pair of maps on fundamental groups.
-- [Vector bundles](Guide/bundles.md) and [interpolation](Guide/sections.md) · Producing sections with prescribed local behaviour.
-- [Exact differentials](Guide/exact.md) and [equations for specific targets](Guide/equations.md) · From zero orders to a map.
+2. [Cohomology and interpolation on étale covers](sections/README.md) · [PDF](../Papers/sections.pdf)
 
-## Can we rule out every possible pair of maps?
+3. [Common covers of hyperelliptic curves](partners/README.md) · [PDF](../Papers/partners.pdf)
 
-- [Common quotients](Guide/ramification.md) · Bounding degrees by ramification.
-- [Local coordinates](Guide/jets.md) · What remains when no common quotient exists.
-- [Deformations](Guide/lifts.md) · Trying to lift both maps together.
-- [Roquette curves](Guide/roquette.md) · Testing the extent of the quotient method on a family.
+## Fundamental groups and Jacobians
 
-## What do the examples teach us?
+4. [The fundamental group and the recovery of maps](recognition/README.md) · [PDF](../Papers/recognition.pdf)
 
-- [Characteristic two](Guide/two.md) · Matching wild ramification.
-- [Small genera](Guide/genus-two.md) · Explicit common covers across very different curves.
-- [Bolza and the genus-62 curve](Guide/bolza.md) · An open pair and the limits of existing exclusions.
+5. [Jacobians and cohomology on towers](jacobians/README.md) · [PDF](../Papers/jacobians.pdf)
 
-## Earlier formalizations
+## Constructing maps
 
-The [earlier Lean project](https://github.com/Julian-Bruns/litt3/tree/20d4380cf1a8d2d3c07d848aa573d5a2e77c4d8f/Formalization) includes build files, exact statements and coverage records. The [later Lean sources](https://github.com/Julian-Bruns/litt3/tree/a0bfea1aa0698a1d2f0eb57b3a6a24b6f3ddc0d9/Proofs/Lean) include minor edits. A checked declaration certifies its typed statement only.
+6. [Exact differentials and principal parts](primitives/README.md) · [PDF](../Papers/primitives.pdf)
+
+7. [Cyclic quotients and approximate covers](pencils/README.md) · [PDF](../Papers/pencils.pdf)
+
+## Actions and deformations
+
+8. [Finite actions, jets and deformations](actions/README.md) · [PDF](../Papers/actions.pdf)
+
+9. [Abelian schemes and Witt lifts](lifts/README.md) · [PDF](../Papers/lifts.pdf)
+
+## Exact differentials and low characteristics
+
+10. [Exact classes in characteristic three](tango/README.md) · [PDF](../Papers/tango.pdf)
+
+11. [Correspondences in characteristic two](involutions/README.md) · [PDF](../Papers/involutions.pdf)
+
+## Applications to Roquette curves
+
+12. [Ramification and permutation groups](monodromy/README.md) · [PDF](../Papers/monodromy.pdf)
+
+13. [Differential equations for a second map](equations/README.md) · [PDF](../Papers/equations.pdf)
+
+14. [The Bolza and Roquette correspondences](bolza/README.md) · [PDF](../Papers/bolza.pdf)
+
+15. [Symmetries and quaternionic monodromy](orbits/README.md) · [PDF](../Papers/orbits.pdf)

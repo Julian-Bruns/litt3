@@ -2,7 +2,7 @@
 
 [Statement](../../Theorems/jacobians/cohomology_of_all_finite_character_twists_at_finitely_many_primes.md)
 
-The image of \(\Pi\) is finite. We may start with a representation defined over \(\mathbf F_{p^s}\). In general, all simple factors have such models since the finite group algebra over \(\overline{\mathbf F}_p\) has split semisimple quotient and its radical stays nilpotent after scalar extension. The function \(e_V\) is [additive](../../Theorems/cartier_and_spin/the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md) by \(p\)-cohomological dimension one. Also \(h^0_V\) is supported on the finite list of characters whose inverses are constituents of \(V\). We explain the passage through extensions below.
+The image of \(\Pi\) is finite. We may start with a representation defined over \(\mathbf F_{p^s}\). In general, all simple factors have such models since the finite group algebra over \(\overline{\mathbf F}_p\) has split semisimple quotient and its radical stays nilpotent after scalar extension. The function \(e_V\) is [additive](../../Theorems/jacobians/the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md) by \(p\)-cohomological dimension one. Also \(h^0_V\) is supported on the finite list of characters whose inverses are constituents of \(V\). We explain the passage through extensions below.
 
 ## A bounded number of generic steps
 
@@ -26,7 +26,7 @@ is lower semicontinuous. Indeed use relative Frobenius, transporting the input b
 \]
 At a torsion point take \(j\ge bn\) a sufficiently large multiple of its period. Thus \(e_V(\chi)\le r\) on every prime-to-\(p\) torsion point of the translate.
 
-On a dense open the ranks for \(j=bn,bn+1\) are both \(r\) and \(H^0\) vanishes. An orbit staying in this open has \(h^1_V=e_V=r\), by the same equality of successive images at every step. Assume \(T\in\Gamma\), enlarging \(S\) if needed. By the [finite-prime torsion-coset theorem](../../Theorems/jacobians/torsion/uniform_torsion_cosets_on_bounded_degree_subvarieties.md), the \(\Gamma\)-points in the complement are covered by finitely many proper abelian translates in that complement based at \(\Gamma\)-points. Include their entire \([Q]\)-orbits. There are still only finitely many since each translating point is periodic and \([Q]\) carries each abelian subvariety onto itself. On \(\Gamma\) this also covers every backward iterate. The remaining \(\Gamma\)-points are dense by density of prime-power torsion in \(B\) for any prime in \(S\). This proves the claimed maximum and its generic formula.
+On a dense open the ranks for \(j=bn,bn+1\) are both \(r\) and \(H^0\) vanishes. An orbit staying in this open has \(h^1_V=e_V=r\), by the same equality of successive images at every step. Assume \(T\in\Gamma\), enlarging \(S\) if needed. By the [finite-prime torsion-coset theorem](../../Theorems/jacobians/uniform_torsion_cosets_on_bounded_degree_subvarieties.md), the \(\Gamma\)-points in the complement are covered by finitely many proper abelian translates in that complement based at \(\Gamma\)-points. Include their entire \([Q]\)-orbits. There are still only finitely many since each translating point is periodic and \([Q]\) carries each abelian subvariety onto itself. On \(\Gamma\) this also covers every backward iterate. The remaining \(\Gamma\)-points are dense by density of prime-power torsion in \(B\) for any prime in \(S\). This proves the claimed maximum and its generic formula.
 
 ## Decomposition and effectivity
 

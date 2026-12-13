@@ -13,7 +13,7 @@ The original pair consists of the smooth projective models
 \(X:y^3=F(x)\) and \(Y:z^2=L(t)(L(t)-1)(t-4)\), base changed to \(k\).
 Here \(g(X)=9\) and \(g(Y)=25\). A subsequent genus-nine/genus-two pair retains this
 same \(X\) and uses the selected genus-two member \(Y_t\) of the
-[five-branch family](../Theorems/quotient_geometry/bounded_atlas_partner_finiteness.md).
+[five-branch family](../Theorems/towers/bounded_atlas_partner_finiteness.md).
 The separate [backup definition](backup_genus_two_curve.md) fixes
 another genus-two member.
 Write \(O\) for the point of \(X\) above infinity and

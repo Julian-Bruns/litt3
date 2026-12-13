@@ -1,0 +1,42 @@
+# A Cartier divisor for fixed forms on étale levels and all hyperelliptic sources
+
+Work on a smooth projective connected curve \(X\) over an algebraically closed field of characteristic \(p\). A nonzero rational differential \(\alpha\) modulo multiplication by \(p\)-th powers specifies
+\[
+  \operatorname{div}\alpha=pA+R,\qquad 0\le R_P<p.
+\]
+At fixed \(R\) these classes correspond to \(p\)-th roots of \(\omega_X(-R)\). For \(\mathcal C\alpha\ne0\) define the **Cartier divisor**
+\[
+  B_\alpha=\operatorname{div}(\mathcal C\alpha)-A,\qquad
+  D_\alpha=\frac{B_\alpha-R}{p-1}.
+\]
+The first is effective. Both depend only on the class and commute with étale pullback.
+
+* A regular nonzero Cartier-fixed form in this class exists on some finite étale level exactly when \(\mathcal C\alpha\ne0\) and \(D_\alpha\) is effective integral.
+* In that case the smallest level is any connected component of the normalization in
+  \[
+                 z^{p-1}=\mathcal C\alpha/\alpha .
+  \]
+  Every other realizing level factors through it. The form \(z^p\alpha\) has divisor pulled back from \(pD_\alpha+R\) and is unique up to prime-field scaling.
+
+## Hyperelliptic towers
+
+Assume \(p\) odd, \(X\) hyperelliptic of genus at least two, and
+\(p\mid 2g_X-2-\deg R\). We now ask for **any class** on **any hyperelliptic connected finite étale source** over \(X\) with remainder the pullback of \(R\).
+
+Unless \(R\) is invariant under the involution there is no such form. Otherwise take the unique invariant class \([\alpha]\) with this remainder. Apply the test above. If it passes, the smallest realizing level has degree one or two. In degree two it comes from a partition of the branch set into two nonempty even parts. There is a hyperelliptic realizing level exactly in degree one or when one part has size two. In particular every positive answer with hyperelliptic source already occurs in degree at most two. The whole zero profile on all such sources is forced.
+
+## Binary test for zero remainder
+
+Let \(p\) be odd, \(X:y^2=f(x)\) with \(f\) a squarefree binary form of degree \(2b+4\), \(b=g_X-1\) divisible by \(p\). Put \(m=(p-1)/2\) and form the binary polynomial
+\[
+ P=\sum_{j=0}^{(p-1)b/p}\bigl([x^{pj+p-1}]f^m\bigr)^{1/p} x^j
+\]
+of degree \((p-1)b/p\). Include infinity throughout.
+
+* A nonzero fixed form in the invariant class exists on some étale level exactly when \(P\ne0\) and \(P=c^m U^{p-1}\) with \(c\) squarefree dividing \(f\). The least degree is one for constant \(c\) and two otherwise, with partition \(c,f/c\).
+* All zeros have order **exactly \(p\)** iff also \(U\) is reduced and coprime to \(f\). The smallest source is hyperelliptic iff \(\deg c=0\) or \(2\).
+* In characteristic three and genus four a single quadratic therefore tests every higher hyperelliptic level. It must either have a double root away from the branch set or two distinct roots in it to attain the [distinct maximum](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md).
+
+Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources. On a prime-degree elliptic step in the same characteristic the calculation can be [inverted by trace](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md).
+
+[Proof](../../Proofs/tango/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Other remainders on a given hyperelliptic curve](hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)
