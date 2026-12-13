@@ -20,6 +20,8 @@ The lower bound of the invariance theorem now gives \(2/3\) at \(H_1\), hence on
 
 ## Counting by residual divisors
 
+For the unrestricted distinct count, étale pullback preserves the ratio exactly. A connected component of a fibre product transfers any witnessed ratio to any other endpoint with a common cover. It also transfers attainment. Forgetting the field, group and escape conditions can only increase the supremum.
+
 On a further étale level different exact classes stay different. Their logarithmic differences are nonzero rational forms and separable pullback is injective. The residual divisor pulls back and both its degree and \(g_Y-1\) scale by the same factor. Composition and a connected component of a fibre product thus prove invariance for each \(j\).
 
 A [generating fixed pair exists on some level](a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md), so there are forms to count. The [pair bijection](tango_pairs_and_five_term_relations_in_characteristic_three.md) identifies the possible residual divisors for \(j=2\) with the reduced remainders of \(\operatorname{div}h\) modulo three. Their degrees are \(2(g_Y-1)-3\sum_P\lfloor\operatorname{ord}_P(h)/3\rfloor\). This proves the formula and attainment assertions.

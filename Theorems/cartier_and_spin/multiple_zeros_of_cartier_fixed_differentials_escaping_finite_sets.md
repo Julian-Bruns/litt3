@@ -14,13 +14,15 @@ Then \(\eta\) is a common-cover invariant and
 \]
 The same conclusion holds if only zeros of order exactly three count, or if one allows any larger class of groups as in the definition. In particular **any strict upper bound below \(2/3\)** for a curve in this characteristic separates it from the Fermat quartic. It must control every initial cover and fixed field of definition.
 
-## A version counting triples with multiplicity
+## Distinct and weighted counts on unrestricted levels
+
+Write \(\tau(X)\) for the supremum of \(\deg D(h)/(g_Y-1)\) over **all** connected finite étale \(Y\to X\) and nonzero geometric regular Cartier-fixed \(h\) on \(Y\). It is a common-cover invariant, as is the existence of an attaining level. A single level with every zero of order three certifies \(\tau=2/3\). A finite list of unsuccessful levels gives no strict upper bound. See the [Cartier divisor](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) for a test covering whole families of levels.
 
 On all connected finite étale levels over \(X\) let \(\delta_j(X)\) be the infimum of \(\deg R/(g_Y-1)\) over reduced effective \(R\) admitting at least \(j\) distinct classes of rational exact differentials with divisor \(R\) modulo three. Use \(+\infty\) for an empty set. These are common-cover invariants. Write \(\delta_1\) for the [exact-form defect](critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md).
 
 Give each zero of \(h\) weight \(\lfloor\operatorname{ord}_P(h)/3\rfloor\), now including all points on all finite étale levels, without restrictions on constants or groups. Then
 \[
-  \eta(X)\ \le\ \sup_{Y,h}
+  \eta(X)\ \le\ \tau(X)\ \le\ \sup_{Y,h}
     \frac{\sum_P\lfloor\operatorname{ord}_P(h)/3\rfloor}{g_Y-1}
        =\frac{2-\delta_2(X)}3\ \le\ \frac{2-\delta_1(X)}3 .
 \]
