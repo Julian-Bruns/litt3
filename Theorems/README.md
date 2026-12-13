@@ -512,7 +512,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [A reciprocal Newton slope gives an isogeny-invariant lower bound on the length of a nilpotent Cartier block.](cartier_and_spin/small_newton_slopes_force_long_nilpotent_cartier_blocks.md)
 - [A polynomial Hasse-jet certificate for single-point torsion.](jacobians/torsion/superelliptic_single_point_torsion_test.md)
 - [An étale map from an ordinary hyperelliptic double to a supersingular genus-two curve constrains both branch parts.](jacobians/supersingular_factors_on_the_two_parts_of_a_hyperelliptic_double.md)
-- [Bounded-degree subvarieties meet finite-prime torsion in uniformly many cosets.](jacobians/torsion/uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
+- [Effective uniform torsion cosets on all bounded-degree subvarieties at a finite set of primes.](jacobians/torsion/uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 - [Prescribing primary components on subvarieties of abelian varieties over a finite field closure.](jacobians/torsion/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md)
 - [A dense locally cyclic subgroup avoiding a proper closed set.](jacobians/torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md)
 - [Compute fixed two-torsion pairing ranks from arbitrary branch orbits.](jacobians/torsion/weil_pairing_on_fixed_two_torsion_from_branch_orbits.md)
