@@ -31,30 +31,17 @@ The divisor of a rational differential $df$ records local ramification modulo th
 - [A ternary digit test on Artin–Schreier cubics and their quotients](../cartier_and_spin/a_digit_test_for_one_moving_remainder_on_artin_schreier_cubics_and_their_involution_quotients.md)
 - [When a moving remainder forces a trigonal map](../cartier_and_spin/the_rank_four_curves_with_one_moving_remainder.md)
 - [The Cartier quadratic map and exact classes on doubles](../cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md)
-- [Doubles of cyclic cubics over genus two](../cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md)
-- [Exceptional parameters on tetrahedral covers](../cartier_and_spin/three_exceptional_parameters_for_tango_differences_on_tetrahedral_covers.md)
 - [A polynomial test for Tango classes of prescribed étale degree](../cartier_and_spin/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)
 - [Maximal planes of Tango classes and three wild fibres](../cartier_and_spin/maximal_planes_of_tango_classes_and_three_wild_fibres.md)
-- [Counting differences between two families of classes by resultants](../cartier_and_spin/counting_differences_between_families_of_tango_classes_by_resultants.md)
 - [Orthogonal evaluation spaces and the sign test for triples](../cartier_and_spin/two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md)
 
 ## Configurations of six classes
 
-- [A quartic differential and signed residues for trace-zero sextics](../cartier_and_spin/a_quartic_differential_and_a_signed_residue_test_for_tango_sextics.md)
-- [Recovering six classes and their least level from critical pencils](../cartier_and_spin/two_critical_pencils_and_frobenius_for_six_tango_classes.md)
-- [Eight simple zeros over genus two of three-rank zero](../cartier_and_spin/the_eight_simple_zeros_of_a_tango_sextic_in_three_rank_zero_genus_two.md)
-- [The hyperelliptic involution on even primitive sextics](../cartier_and_spin/the_hyperelliptic_involution_on_even_primitive_tango_sextics.md)
 - [Elliptic sextics for Artin–Schreier quintics](../quotient_geometry/elliptic_sextics_for_artin_schreier_quintics_in_characteristic_three.md)
-- [The first new Tango degree on a polynomial Artin–Schreier quintic](../cartier_and_spin/first_new_tango_classes_on_artin_schreier_quintics.md)
 - [Six classes on a quadric and a cubic](../cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
 - [Classifying the genus-four examples by six coefficients](../cartier_and_spin/six_coefficients_classify_the_genus_four_curves_with_six_tango_classes.md)
 - [Generating relations of length six on two quadrics](../cartier_and_spin/all_generating_relations_of_length_six_by_curves_on_two_quadrics.md)
 - [Trigonal curves with six generating classes and no proper hyperbolic étale quotient](../cartier_and_spin/trigonal_curves_with_six_generating_tango_classes_and_no_proper_hyperbolic_etale_quotient.md)
 - [Quadratic sections from two-torsion in genus four](../cartier_and_spin/quadratic_sections_with_six_tango_classes_from_etale_doubles_in_characteristic_three.md)
-- [Testing solvable Tango sextics in genus two](../cartier_and_spin/testing_imprimitive_tango_sextics_in_genus_two_in_characteristic_three.md)
-- [The two Frobenius orbits admitting imprimitive sextics in three-rank zero](../cartier_and_spin/imprimitive_degree_six_and_the_first_tango_degree_in_three_rank_zero_genus_two.md)
-- [Classifying Tango cubics over hyperelliptic curves of genus three](../cartier_and_spin/all_tango_cubics_over_a_hyperelliptic_curve_of_genus_three.md)
-- [The conic of extra triple zeros on a genus-two double](../cartier_and_spin/a_conic_explains_the_extra_triple_zeros_after_a_genus_two_double.md)
-- [A binary quartic for mixed Tango doubles in hyperelliptic genus four](../cartier_and_spin/a_binary_quartic_detects_all_mixed_tango_doubles_of_a_hyperelliptic_genus_four_curve.md)
 
 For the conditions that recognize an actual second map see [Roquette and Hermitian targets](equations.md).

@@ -44,4 +44,4 @@ For zero remainder upstairs use \(R=B\). Unless \(3\mid 2g_X-2-\deg B\) there ar
 \]
 for an effective integral divisor \(L\) on \(X\). This is the [Cartier divisor](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md). Then \(\operatorname{div}w=3\pi^*L\). The pair difference has only triple zeros exactly when \(L\) is reduced and misses \(B\).
 
-[Proof](../../Proofs/cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md) · [Realizing one class in any characteristic](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [The genus-four test](a_binary_quartic_detects_all_mixed_tango_doubles_of_a_hyperelliptic_genus_four_curve.md)
+[Proof](../../Proofs/cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md) · [Realizing one class in any characteristic](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md)

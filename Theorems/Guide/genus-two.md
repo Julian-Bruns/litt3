@@ -34,6 +34,7 @@ Explicit maps give starting points for testing any proposed obstruction. A posit
 
 ## When a small map forces another
 
+- [Lifting the hyperelliptic involution through a projective bundle](../cartier_and_spin/the_hyperelliptic_involution_on_even_primitive_tango_sextics.md)
 - [Two required surface quotients from the Prym of a hyperelliptic double](../jacobians/odd_prym_degree_forces_two_surface_quotients.md)
 - [Low-degree elliptic tests for eigentorsion above a cubic Bolza level](../jacobians/isogeny_sieves/low_norm_elliptic_subcurves_detect_cubic_eigentorsion.md) · computation
 - [Character restrictions on small hyperelliptic sheet orbits](../quotient_geometry/hyperelliptic_canonical_traces_detect_every_small_sheet_orbit.md)

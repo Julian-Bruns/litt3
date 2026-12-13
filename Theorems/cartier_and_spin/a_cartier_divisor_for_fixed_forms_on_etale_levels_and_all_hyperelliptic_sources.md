@@ -39,6 +39,4 @@ of degree \((p-1)b/p\). Include infinity throughout.
 
 Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources. On a prime-degree elliptic step in the same characteristic the calculation can be [inverted by trace](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md).
 
-[Genus-two search with certificates](testing_imprimitive_tango_sextics_in_genus_two_in_characteristic_three.md#genus-two-search)
-
 [Proof](../../Proofs/cartier_and_spin/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Other remainders on a given hyperelliptic curve](hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)
