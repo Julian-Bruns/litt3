@@ -159,6 +159,13 @@ def cubic_profile(pts, I, check=False):
     return profile(cubic(pts, I), check)
 
 
+def score_bridge(key):
+    """Include the degree-five triangle move beyond the primary and cubic class."""
+    # C5 has key (0, 0). Its degree-five bridge to H_1 composes with the
+    # cyclic cubic bridge to H_{-1}. Their degrees are coprime over H_1.
+    return 15 if tuple(key) == (0, 0) else bridge_from_key(key)
+
+
 def paired_sextic(key):
     """Nonhyperelliptic two-and-six family. Geometric membership, over the key field."""
     if key[0] == 0:
@@ -463,7 +470,7 @@ def extend_batch(source, path, cubics=False):
 def certificates(f, check=False):
     """Return the lower bound, census and branch choices for one input."""
     key = genus_two_key(f)
-    bridge = bridge_from_key(key)
+    bridge = score_bridge(key)
     cyclic = bool(key[0] == 2 and key[1] - key[2] + key[3] == 1)
     paired = paired_sextic(key)
     best = 4 if bridge or cyclic or paired else 0
@@ -532,6 +539,12 @@ def records(path):
                     d["paired"] = paired_sextic(key)
                     if d["paired"]:
                         d["sixths"] = 4
+                if d["key"] == [0, 0] and not d["bridge"]:
+                    # Historical batches omitted the triangle move.
+                    d["bridge"] = score_bridge(d["key"])
+                    d["sixths"] = 4
+                    if "thirty_sixths" in d:
+                        d["thirty_sixths"] = 24
                 yield d
 
 
@@ -755,7 +768,13 @@ def check():
         )
         naive.update(C)
     assert naive == Counter({0: 27826, -1: 294, 3: 146, 7: 49, 5: 31, 2: 4})
-    assert full == 20
+    assert full == 21
+    x = PolynomialRing(GF(3), "x").gen()
+    c5 = x**5 + 1
+    assert genus_two_key(c5) == (0, 0)
+    cert = certificates(c5)
+    assert cert["bridge"] == 15 and not cert["imprimitive"]
+    assert cert["thirty_sixths"] == 24
     print("exhaustive F3", naive, full, "maxima")
     for r in range(1, 6):
         k = GF(3**r)
