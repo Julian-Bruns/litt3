@@ -1,6 +1,6 @@
 # Every nontrivial kernel permits arbitrary finite lifts on the étale tower
 
-Let \(X/\overline{\mathbf F}_p\) be a smooth projective connected curve of genus at least two. Write \(\Pi=\pi_1(X)\). All homomorphisms are continuous, and all groups profinite. Fix a surjection \(\alpha:\Pi\to H\) with **nontrivial kernel**. The image \(H\) is allowed to be infinite.
+Let \(X\) be a smooth projective connected curve of genus at least two over an algebraically closed field. Write \(\Pi=\pi_1(X)\). All homomorphisms are continuous, and all groups profinite. Fix a surjection \(\alpha:\Pi\to H\) with **nontrivial kernel**. The image \(H\) is allowed to be infinite.
 
 1. For every finite group \(B\) there is an open subgroup \(V\le\Pi\) and a surjection
    \[

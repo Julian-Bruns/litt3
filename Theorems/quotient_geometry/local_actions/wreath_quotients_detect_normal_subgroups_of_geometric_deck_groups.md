@@ -1,6 +1,6 @@
 # Wreath quotients detect normal subgroups of geometric deck groups
 
-Let \(\Pi=\pi_1(X)\) for a smooth projective connected curve of genus at least two over \(\overline{\mathbf F}_p\), in **any** characteristic. Fix a finite continuous quotient \(\Pi\twoheadrightarrow D\). For every prime \(n>\max(4,p,|D|)\) there is a lift onto a group \(J\) with
+Let \(\Pi=\pi_1(X)\) for a smooth projective connected curve of genus at least two over an algebraically closed field \(k\). Fix a finite continuous quotient \(\Pi\twoheadrightarrow D\). Use \(p=\operatorname{char} k\) in positive characteristic. In characteristic zero take any sufficiently large auxiliary prime \(p\), depending on the quotient. For every prime \(n>\max(4,p,|D|)\) there is a lift onto a group \(J\) with
 \[
                         S^D\ \le J\ \le A\wr D,
                      \qquad  J\longrightarrow D

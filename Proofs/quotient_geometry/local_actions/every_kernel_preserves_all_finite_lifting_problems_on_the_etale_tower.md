@@ -4,7 +4,7 @@
 
 ## One independent finite quotient
 
-Put \(N=\ker\alpha\). Choose a finite quotient \(D\) detecting an element of \(N\) and a prime \(n>\max(4,p,|D|,|B|+2)\). Take the [high-rank wreath quotient](wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md)
+Put \(N=\ker\alpha\). Choose a finite quotient \(D\) detecting an element of \(N\), take \(p\) as in the wreath theorem, and choose a prime \(n>\max(4,p,|D|,|B|+2)\). Take the [high-rank wreath quotient](wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md)
 \[
                  \psi:\Pi\to J\le A^D\rtimes D .
 \]

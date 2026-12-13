@@ -1,6 +1,6 @@
 # Every separating family of normal subgroups is cofinal
 
-Let \(C/\overline{\mathbf F}_p\) be a smooth projective connected curve of genus \(g\ge2\) and \(\Pi=\pi_1(C)\). This applies anew on every connected finite étale level.
+Let \(C/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field and \(\Pi=\pi_1(C)\). This applies anew on every connected finite étale level.
 
 **Cofinality.** A nonempty family of continuous homomorphisms out of \(\Pi\) separates its elements if and only if every finite quotient of \(\Pi\) factors through the image of **one** member. No closure of the family under products is required. In particular any family of connected Galois covers with trivial intersection of the defining subgroups dominates every finite étale cover.
 
@@ -12,7 +12,7 @@ More generally, let \(L_i\) be closed subgroups, each subnormal by a finite chai
 \]
 If cofinality fails, the intersection contains a nontrivial closed characteristic subgroup of \(\Pi\).
 
-**A single test for ramification.** For any nontrivial finite quotient \(D\) of \(\Pi\), there is a nontrivial closed characteristic subgroup \(K\) killed by **every** map of \(\Pi\) through whose image \(D\) does not factor. Take \(D=H_1(C,\mathbf F_\ell)\) for any prime \(\ell\ne p\). For any \(1\ne u\in K\) and every finite separable map \(f:C\to X\) to a smooth projective connected curve,
+**A single test for ramification.** For any nontrivial finite quotient \(D\) of \(\Pi\), there is a nontrivial closed characteristic subgroup \(K\) killed by **every** map of \(\Pi\) through whose image \(D\) does not factor. Take \(D=H_1(C,\mathbf F_\ell)\) for any prime \(\ell\ne\operatorname{char} k\). For any \(1\ne u\in K\) and every finite separable map \(f:C\to X\) to a smooth projective connected curve,
 \[
                      f\text{ is étale}\quad\Longleftrightarrow\quad f_*(u)\ne1 .
 \]

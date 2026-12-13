@@ -1,6 +1,6 @@
 # Étale commensurators have trivial local centralizers and large compact kernels
 
-Let \(G=\operatorname{Aut}_k(M)\) in the Krull topology for the maximal étale field \(M\) of a smooth projective connected hyperbolic curve over \(k=\overline{\mathbf F}_p\) in any positive characteristic.
+Let \(G=\operatorname{Aut}_k(M)\) in the Krull topology for the maximal étale field \(M\) of a smooth projective connected hyperbolic curve over an algebraically closed field \(k\) of any characteristic \(p\ge0\).
 
 1. Every nontrivial closed subgroup of \(G\) with open normalizer has trivial centralizer in \(G\). Thus every open subgroup of \(G\) has trivial quasi-center, no nontrivial abelian locally normal subgroup, and the two-element centralizer lattice. In particular no open subgroup decomposes as a nontrivial topological direct product. A faithful continuous homomorphism from an open subgroup to a finite product of Hausdorff groups has a faithful coordinate.
 2. For every nontrivial closed normal subgroup of infinite index in a geometric deck group and every finite set of primes different from \(p\), one open subgroup of the normal subgroup has infinite-dimensional \(\mathbf F_\ell\)-valued first cohomology for every prime \(\ell\) in that set. In particular it is infinitely generated as a profinite group.
