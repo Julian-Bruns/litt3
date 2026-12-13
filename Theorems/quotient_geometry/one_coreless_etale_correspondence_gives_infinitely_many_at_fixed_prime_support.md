@@ -1,29 +1,30 @@
-# One coreless étale correspondence gives infinitely many at fixed prime support
+# Finitely many or infinitely many common covers?
 
-Let \(X,Y\) be smooth projective connected curves of genus at least two over an algebraically closed field of any characteristic. Work with actual finite étale maps \(X\leftarrow Z\to Y\) and count [jointly minimal spans](../../Definitions/correspondences.md) up to isomorphism over the two endpoints. Joint normalization removes only the repetitions from refining the source. A core means a nonconstant common subfield inside \(k(Z)\).
+Let the curves be smooth, projective, connected and of genus at least two over an algebraically closed field, in any characteristic. Two curves are in the same **class** if they share a finite étale cover.
 
-**If there is one span without a core, there are infinitely many jointly minimal ones without a core.** They can be taken from components of alternating products of the given span and its transpose, retaining the two endpoints and normalizing the outer images. Both degrees tend to infinity. This answers the smooth projective, algebraically closed field case of [Krishnamoorthy's Question 3.21](https://arxiv.org/pdf/1704.00335#page=8).
-
-## A uniform separation
-
-Fix any finite set \(S\) of primes. Retain all spans whose two geometric monodromy groups have orders supported on \(S\).
-
-* There are only finitely many jointly minimal spans with a core in this collection. Their two degrees are effectively bounded in terms of just \(g_X,g_Y\), the characteristic and \(S\).
-* If there is a span without a core in this collection, the infinitely many above stay in the same collection. Thus the set of joint images is either finite and entirely cored, or infinite with only finitely many cored members.
-
-In particular, for two **given** finite étale maps one can decide whether they have a core by bounding the alternating Galois closures. The bound depends on the monodromy of the input. This does not decide existence of a first common cover.
+Count diagrams \(X\leftarrow C\to Y\) with both maps finite étale by their images in \(X\times Y\). This removes repetitions from further covers of \(C\). Equivalently, take \(C\) to be the normalization of the image and count up to isomorphism over \(X,Y\). A diagram has a **core** if a nonconstant function on \(C\) is the pullback of a function from both endpoints.
 
 ## The whole common-cover class
 
-On a common maximal étale field \(M\), let \(U,V\) be the geometric deck groups of \(X,Y\). In any compactly generated open subgroup \(A\subseteq\operatorname{Aut}_k(M)\) containing them, only finitely many double cosets \(UaV\) give a core, and \(U\) has only finitely many compact overgroups inside \(A\).
+Exactly one alternative holds.
 
-**Every increasing sequence of compact open subgroups of \(G=\operatorname{Aut}_k(M)\) stabilizes**, with no prime restriction. Every compact subgroup is contained in a maximal compact open subgroup. For any nonempty family of endpoint fields embedded on this tower, some finite subfamily already has their full intersection. This includes the case where the intersection consists of constants.
+1. **Finite.** Each pair in the class has finitely many images, all with a core. One [orbifold](../../Definitions/orbifolds.md) receives étale maps from every curve in the class, compatible with every finite étale map in the class.
+2. **Infinite.** Every pair has infinitely many images without a core. Both degrees tend to infinity. For each pair one finite set of primes suffices for the orders of the monodromy groups of both legs of all these diagrams.
 
-Thus there are exactly two alternatives for the entire common-cover class.
+This includes pairs \(X=Y\) and allows arbitrary finite étale changes of either endpoint.
 
-* \(G\) is compact. One effective orbifold admits atlases from **every** curve in the class, compatible with every finite étale map between them. For each pair there are only finitely many joint images, all with a core.
-* \(G\) is noncompact. **Every pair** admits infinitely many jointly minimal spans without a core, on one fixed finite set of monodromy primes for that pair.
+## What one diagram implies
 
-In particular infinitely many joint images between any one pair already imply the second alternative. Arbitrary finite étale changes of either endpoint are allowed throughout.
+**One diagram without a core gives infinitely many distinct images without a core.** Take components of alternating fibre products of that diagram and its transpose, keeping the outer endpoints. No new monodromy primes are needed. This answers the projective case over algebraically closed fields of [Krishnamoorthy’s Question 3.21](https://arxiv.org/pdf/1704.00335#page=8).
+
+For a fixed finite set of primes \(S\), the images **with** a core and both monodromy orders supported on \(S\) have effectively bounded degrees in terms of \(g_X,g_Y\), the characteristic and \(S\). In particular one can test for a core on any given diagram. The bound gives no test for existence of a first common cover.
+
+## The group statement
+
+On the [maximal étale field](cored_orbifold_bridge.md) \(M\), let \(U,V\) be the deck groups of two endpoints and \(G=\operatorname{Aut}_k(M)\). The finite alternative is equivalent to compactness of \(G\).
+
+* In any compactly generated open subgroup \(A\) containing \(U,V\), only finitely many double cosets \(UaV\) give a core. There are only finitely many compact groups between \(U\) and \(A\).
+* Every increasing sequence of compact open subgroups of \(G\) stabilizes. Every compact subgroup lies in a maximal compact open subgroup.
+* Any nonempty family of endpoint fields in \(M\) has a finite subfamily with the same intersection, even if the intersection is constant.
 
 [Proof](../../Proofs/quotient_geometry/one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)

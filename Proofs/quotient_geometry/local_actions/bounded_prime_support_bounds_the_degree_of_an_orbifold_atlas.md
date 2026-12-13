@@ -26,7 +26,7 @@ In all cases \(J\) has a normal elementary abelian \(p\)-subgroup, possibly triv
 \[
                       R=F p^{1+F(2g-1)} .
 \]
-Indeed \(H\) is an étale quotient of the [\(2g\)-generated curve group](relators_and_the_largest_cohomology_defect_on_the_etale_tower.md). Intersect its image with the elementary abelian subgroup and use Schreier's generator bound.
+Indeed \(H\) is an étale quotient of the [\(2g\)-generated curve group](https://stacks.math.columbia.edu/tag/0C0P) by lifting and specialization. Intersect its image with the elementary abelian subgroup and use Schreier's generator bound.
 
 ## Crossing the threshold
 
@@ -57,7 +57,7 @@ So \(N\) has at most \(k=1+R(2g-1)+t\) generators, using Schreier on \(H_0\) and
         |N|\le (t!)^{(t!)^k},\quad |H|\le R|N|,\quad
         d\le |G|\le 81\bigl(1+(g-1)|H|\bigr)^4
 \]
-by the [curve automorphism bound](../bounded_atlas_partner_finiteness.md). This proves the claim about every minimal normal subgroup and gives an effective bound when the indicated simple groups have bounded order.
+by [Stichtenoth’s bound, including the Hermitian exception](https://arxiv.org/pdf/1804.03398#page=1). In the exceptional genus \(g_D=u(u-1)/2\), \(u\ge3\), the order of \(\operatorname{PGU}(3,u)\) is less than \(u^8\le81g_D^4\). This proves the claim about every minimal normal subgroup and gives an effective bound when the indicated simple groups have bounded order.
 
 For uniqueness, two distinct minimal normal subgroups have trivial intersection. Modding out one would embed the other into a small quotient \(J\), which has an abelian normal subgroup of index at most \(F\). A nonabelian simple factor of order greater than \(F\) cannot embed there.
 

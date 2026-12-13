@@ -427,7 +427,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Exact classification of all genus-2 covers of \(\mathcal S_6\bmod5\), char-5 collapse of four incommensurable char-0 Shimura curves, genus-2 non-\(\mathcal S_6\) Bolza-class controls (including purely mixed-fibre rank-2 families on \(C_1\) and trivial-\(\operatorname{Aut}_{\mathrm{red}}\) \(A_4\) curves), and the \(p\)-divisible-group no-go barrier.](deformations/genus_two_non_shimura_bolza_controls_shimura_collapse_and_p_divisible_no_go_barrier.md)
 - [The discriminant-fourteen Shimura curve in the Bolza class and its distinct Witt lift.](deformations/characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
 - [Explicit five-adic Mochizuki canonical lifting to modulo 3125, exact Bolza–\(\mathcal S_6\) Shimura calibration, and unconditional cubic lower bound on the adjoint trace field degree of \(\mathcal E_{\mathrm{Moch}}\) on explicit genus-two curves over \(\mathbf F_5\) (including trivial \(\operatorname{Aut}_{\mathrm{red}}\)).](deformations/explicit_five_adic_mochizuki_canonical_lifting_bolza_s6_calibration_and_cubic_adjoint_trace_field_bound.md)
-- [Transfer of pointed actions. The orbit fields of any subgroup share a quotient exactly when it preserves a Galois level.](quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md)
+- [Pointed group actions transfer to the tower. When do they force unbounded degrees?](quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md)
 
 ## Obstructions and counterexamples
 
@@ -457,7 +457,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Successive Cartier ranks exclude missing Roquette block lengths on quotients.](cartier_and_spin/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md)
 - [Roquette \(p\)-torsion periods exclude positive-genus tame cores and constrain mixed norms.](cartier_and_spin/roquette_p_torsion_periods_separate_tame_common_quotients.md)
 - [Completed branch extensions determine the effective quotient orbifold.](quotient_geometry/local_actions/completed_local_orbifold_rigidity.md)
-- [An existing common field gives both curves an orbifold quotient.](quotient_geometry/cored_orbifold_bridge.md)
+- [Counting common covers by double cosets and detecting a common quotient by compactness.](quotient_geometry/cored_orbifold_bridge.md)
 - [Cyclic two-power covers obstruct tame rational Roquette cores.](quotient_geometry/tame_rational_roquette_cores_obstructed_by_cyclic_two_power_covers.md)
 - [Coprime Roquette genus defects bound cored span degrees uniformly after normalization.](quotient_geometry/coprime_roquette_defects_bound_cored_span_degrees.md)
 - [The one-mark wild core is a genus-four \(A_5\) quotient and admits no \(R_{25}\) atlas.](quotient_geometry/local_actions/one_mark_wild_roquette_cores_reduce_to_the_genus_four_a5_atlas.md)
