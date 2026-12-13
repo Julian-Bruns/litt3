@@ -310,6 +310,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Every nontrivial kernel permits arbitrary finite lifts on a further cover while keeping the whole image.](quotient_geometry/local_actions/every_kernel_preserves_all_finite_lifting_problems_on_the_etale_tower.md)
 - [The common kernel of all ramified maps and abelian quotients is projective and solves every finite lifting problem with \(p\)-solvable kernel surjectively.](quotient_geometry/local_actions/finite_lifting_problems_on_the_common_kernel_of_all_ramified_maps.md)
 - [Finite torsors lift on the étale tower for every solvable connected kernel. The connected Nori kernel has a universal prosolvable quotient.](quotient_geometry/local_actions/lifting_finite_torsors_with_solvable_connected_kernel_on_the_etale_tower.md)
+- [The étale action and one point through a bounded order determine the monodromy of any finite torsor.](quotient_geometry/local_actions/one_point_detects_the_monodromy_of_every_finite_torsor.md)
+- [Finite jets generate local monodromy. Polynomial graphs preserve it at all heights.](quotient_geometry/local_actions/finite_jets_generate_local_monodromy_and_preserve_it_on_an_affine_line.md)
 - [The connected Nori kernel has independent special linear Frobenius kernels at all heights.](quotient_geometry/local_actions/full_frobenius_kernels_on_the_etale_tower_via_nonperiodic_antecedents.md)
 - [Étale commensurators have trivial local centralizers and large compact kernels.](quotient_geometry/local_actions/etale_commensurators_have_trivial_local_centralizers.md)
 - [Compact tower kernels constrain mixed Roquette norms.](jacobians/compact_tower_kernels_constrain_mixed_roquette_norms.md)
