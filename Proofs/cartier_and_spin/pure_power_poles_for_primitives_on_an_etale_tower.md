@@ -8,7 +8,7 @@ On any one level a list \(Q^p\) is exactly the polar part of a primitive of \(\o
 
 ## Prescribed approximation and jets
 
-Write \(D_i=F_*^i\mathcal O/\mathcal O\), with \(D_0=0\). We use the uniform step in the [extension proof](../jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md#the-obstruction-and-its-uniform-vanishing). For \(p^i\deg A<\lambda_X\), pullback kills \(H^1(D_i(-A))\) for an effective divisor \(A\). One can also globally generate that bundle. Indeed in the proof with a positive line filtration, generate the line factors and lift their sections by the same uniform annihilation steps. In the relative version using the elementary bound, the factors are \(F_*^j(B_1(-p^j A))\), \(j<i\). To generate such a factor one needs sections on thickenings of length \(p^j\) in the inner bundle. Increase the initial degree until the strict quotient bound persists with this extra length at any point. Interpolation gives all values on every sheet of a uniform further level. This proves both versions.
+Write \(D_i=F_*^i\mathcal O/\mathcal O\), with \(D_0=0\). When \(p^i\deg A<\lambda_X\), the bundle \(D_i(-A)\) for an effective divisor \(A\) admits a positive line filtration uniformly in \(A\). Use the [uniform step of the extension proof](../jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md#the-obstruction-and-its-uniform-vanishing). We can both generate this bundle and kill pullback on its first cohomology, also in the relative version.
 
 The desired regular class modulo \(q\)-th powers is a section of \(D_a(-D)\). Its restriction over \(Z\) is fixed by the jets. For a prescribed differential use
 \[

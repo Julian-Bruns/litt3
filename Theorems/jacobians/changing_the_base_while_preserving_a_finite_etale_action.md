@@ -9,7 +9,15 @@ Let \(X/k\) be a smooth projective connected curve of genus at least two over an
 \]
 On \(T_i'\) the pullback of \(E\) is globally generated and the pullback map on \(H^1\) vanishes. For a finite subscheme \(L\subset T_i\), if \(E(-L)\) satisfies the bound, all prescribed jets on \(L\) lift simultaneously on every sheet of \(T_i'\). The degree of \(X'/X\) may be required to be divisible by any fixed integer. The base change need not be Galois.
 
-**Prescribed finite actions upstairs.** Given finite group surjections \(B_i\twoheadrightarrow D_i\), one can simultaneously lift the natural maps \(\pi_1(T_i')\to D_i\) surjectively to \(B_i\). Moreover the representations on different sheets can have the full possible joint image. Label the sheets \(D/D_i\) using coset representatives. Inducing the given maps to \(D_i\) gives a homomorphism
+## The exact line filtration survives all these requirements
+
+Fix bundles \(E_i\) on the \(T_i\). The [filtration by lines on the étale tower](positive_line_filtrations_and_cohomology_on_the_etale_tower.md) is unchanged if one uses only the allowed changes of base. More precisely, for any real \(t_i\), the pullback of \(P_{>t_i}E_i\) has a full flag by lines of normalized degree \(>t_i\) on one such level. Its generic fibre is spanned by individual lines of these degrees there. Degrees on \(T_i'\) are divided by \([X':X]\). In particular all the jumps are unchanged, without asserting attainment at an endpoint.
+
+The generation, annihilation and interpolation conclusions above also hold with the sharp quotient hypothesis replaced by the exact condition of a positive last jump, imposed on \(E(-L)\) for interpolation. This is uniform for bounded ranks whenever the positive flags can be obtained on fixed auxiliary covers of the \(T_i\). These auxiliary covers may be arbitrary and need not themselves be allowed changes of base.
+
+## Prescribed finite actions upstairs
+
+Given finite group surjections \(B_i\twoheadrightarrow D_i\), one can simultaneously lift the natural maps \(\pi_1(T_i')\to D_i\) surjectively to \(B_i\). Moreover the representations on different sheets can have the full possible joint image. Label the sheets \(D/D_i\) using coset representatives. Inducing the given maps to \(D_i\) gives a homomorphism
 \[
              D\longrightarrow\prod_i D_i\wr_{D/D_i}D .
 \]

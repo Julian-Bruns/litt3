@@ -47,6 +47,6 @@ can occur in \(0\to A^{-1}\to V\to A\to0\). The interval is nonempty in rational
 
 ## Preserving finite actions
 
-Any sufficiency assertion using only \(\lambda_X\ge p b/(p-1)\) holds simultaneously on finitely many intermediate curves in a finite étale Galois diagram, by [changing the base while preserving the original actions](changing_the_base_while_preserving_a_finite_etale_action.md). In this setting the marks must already be separated on an allowed level.
+All sufficiency assertions hold simultaneously on finitely many intermediate curves in a finite étale Galois diagram, by [changing the base while preserving the original actions](changing_the_base_while_preserving_a_finite_etale_action.md). In this setting the marks must already be separated on an allowed level.
 
 [Proof](../../Proofs/jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md)

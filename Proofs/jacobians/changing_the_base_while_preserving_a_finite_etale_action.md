@@ -36,3 +36,17 @@ Use the [uniform positive-line construction](finite_etale_covers_kill_first_coho
 After each change \(Z'\) is still connected with group \(D\). Properties already achieved persist under further pullback. This allows successive treatment of any finite list of intermediate curves. To pass to the [uniform bundle theorem](a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md), its initial degree increase can be made on \(X\) by a cyclic cover of large prime order. All subsequent operations are uniform positive-line steps on the current intermediate curve, so the very same filtration argument applies. Interpolation follows from the restriction sequence.
 
 Finally, apply the first induction construction on the base itself with \(B=D\times C_m\). Taking the kernel of \(C_m\) after this lift keeps the image \(D\) and makes the total degree divisible by \(m\). To keep already realized additional finite actions during any further construction, enlarge the finite Galois cover being preserved to include their joint Galois closure.
+
+## Descending the conclusion by trace
+
+Suppose \(w:W\to T\) is any connected finite étale cover on which \(w^*E\) has a positive line filtration. Enlarge the Galois diagram over \(X\) to include \(W\). We will preserve this enlarged finite action too.
+
+Trace
+\[
+             H^1(W,w^*E)\longrightarrow H^1(T,E)
+\]
+is onto, even for degrees divisible by \(p\). Indeed the sheaf trace is onto étale locally by summation, and its kernel has no \(H^2\). Trace commutes with the changes of base. On \(W\), use one uniform positive-line step per flag factor as proved above. This kills the map on first cohomology on \(W\), hence also on \(T\). The base-changed curve over \(T\) need not dominate \(W\). Interpolation follows as before.
+
+For generation, first increase the base degree until even the smallest positive line degree on the new \(W\) exceeds \(\deg w\). The initial degrees are positive integers so this works uniformly. Then for **every** point \(z\) of the current \(T\) the pulled-back bundle twisted down by \(w^*z\) still has a positive filtration. Apply the same uniform argument to \(E(-z)\). Arbitrary values above any \(z\) now lift on all sheets, giving generation. No quotient onto the trivial line can occur, as pulling it to the new \(W\) would contradict its positive flag. The [elementary generation argument](positive_line_filtrations_and_cohomology_on_the_etale_tower.md) therefore produces a positive flag on the new \(T\) itself.
+
+Finally choose a rational \(h>t\) smaller than all jumps of \(P_{>t}E\), ignoring the zero subbundle. On a permitted level choose a line of normalized degree \(h\) by degree divisibility. Twist this subbundle down by that line. It has a positive flag on some auxiliary cover by definition. Apply the trace argument and undo the twist. Generation supplies individual line maps spanning the generic fibre and saturation can only increase their degrees. No larger subspace can occur because all the allowed levels are finite étale levels. The argument applies simultaneously to a finite list by enlarging the diagram and taking a common rank bound.

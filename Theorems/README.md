@@ -54,7 +54,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Uniform first nongap and jet generation on prime cyclic covers.](jacobians/a_uniform_first_nongap_bound_on_prime_cyclic_covers.md)
 - [Arbitrary very ampleness on one étale cover for all positive lines, with prescribed disjointness.](jacobians/arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md)
 - [A sharp vector bundle bound for uniform annihilation, generation and interpolation with prescribed disjointness.](jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md)
-- [Change the base of a finite étale diagram without losing the sheet actions. Interpolate upstairs and prescribe independent finite lifts.](jacobians/changing_the_base_while_preserving_a_finite_etale_action.md)
+- [Keep any finite étale action while realizing the full line filtration, interpolating upstairs and prescribing independent finite lifts.](jacobians/changing_the_base_while_preserving_a_finite_etale_action.md)
 - [The filtration by degrees of lines on the étale tower and an exact count of surviving cohomology.](jacobians/positive_line_filtrations_and_cohomology_on_the_etale_tower.md)
 - [A quadratic section bound on every cover over a subcanonical pencil.](jacobians/a_quadratic_bound_for_sections_above_a_subcanonical_pencil.md)
 - [The extra sections at torsion twists have a uniform average bound in every rank.](jacobians/a_uniform_bound_for_extra_sections_at_torsion_twists.md)

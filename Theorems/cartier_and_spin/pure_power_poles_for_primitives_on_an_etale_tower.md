@@ -34,7 +34,7 @@ If \(df\) is free, the arbitrary jet prescription is possible when
 \]
 One can then require separability, and even order of vanishing of \(df\) exactly \(q\,\mathrm{mult}(D)\) at every point over \(D\).
 
-At fixed \(X,q\) one cover suffices for all the indicated data. With \(\lambda_X\) replaced in the sufficient bounds by \(p b/(p-1)\) this works simultaneously on intermediate curves by [changing the base while preserving the original actions](../jacobians/changing_the_base_while_preserving_a_finite_etale_action.md).
+At fixed \(X,q\) one cover suffices for all the indicated data. This works simultaneously on intermediate curves by [changing the base while preserving the original actions](../jacobians/changing_the_base_while_preserving_a_finite_etale_action.md).
 
 ## Fixed poles and one branch value
 
