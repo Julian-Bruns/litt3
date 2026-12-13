@@ -4,6 +4,9 @@ The common-cover question asks for two finite étale maps from one smooth projec
 
 ## Reductions of the full common-cover question
 
+- [One common étale cover without a shared quotient gives infinitely many joint images without one, with a fixed set of monodromy primes.](quotient_geometry/one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)
+- [A uniform atlas degree bound from the primes of the stabilizer. Large atlases require large simple groups.](quotient_geometry/local_actions/bounded_prime_support_bounds_the_degree_of_an_orbifold_atlas.md)
+- [The wild fibre on every large atlas. The degree has bounded prime-to-characteristic part.](quotient_geometry/local_actions/uniform_bounds_at_the_wild_fibre_of_large_orbifold_atlases.md)
 - [Every curve is a double quotient of an étale level of one genus-two curve. Double and cubic tests for universality in all characteristics.](quotient_geometry/tame_covers/universality_is_closure_under_small_cyclic_quotients_of_one_tower.md)
 - [Arbitrary finite jets of separable maps from one étale tower.](quotient_geometry/tame_covers/arbitrary_finite_jets_of_separable_maps_from_one_etale_tower.md)
 - [One puncture per curve and any open joint image on all étale covers.](quotient_geometry/one_puncture_and_prescribed_images_on_all_etale_covers.md)
