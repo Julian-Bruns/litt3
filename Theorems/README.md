@@ -39,6 +39,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Arbitrary very ampleness on one étale cover for all positive lines.](jacobians/arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md)
 - [A sharp vector bundle bound for étale annihilation, generation and interpolation.](jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md)
 - [The filtration by degrees of lines on the étale tower and an exact count of surviving cohomology.](jacobians/positive_line_filtrations_and_cohomology_on_the_etale_tower.md)
+- [A quadratic section bound on every cover over a subcanonical pencil.](jacobians/a_quadratic_bound_for_sections_above_a_subcanonical_pencil.md)
+- [Cofinal section growth and upper bounds on the Cartier kernel. One quarter in characteristic two and five ninths on Tango towers in characteristic three.](jacobians/cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md)
 - [The number of jumps, one jump for each iterated Cartier kernel, direct images and a rank-independent tensor product bound.](jacobians/etale_line_slopes_under_frobenius_and_tensor_products.md)
 - [Line filtrations of Frobenius algebra representations. A finite rule for sections and reduction to one exact-form invariant at height one.](quotient_geometry/etale_line_filtrations_of_frobenius_algebra_representations.md)
 - [A single section determines the image of cup products with Frobenius powers on the tower.](jacobians/one_section_for_extensions_by_frobenius_direct_images.md)
