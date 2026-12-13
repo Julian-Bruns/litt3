@@ -41,7 +41,7 @@ Failure rules out the prescribed class on arbitrary étale levels. The exclusion
 
 ## Genus-two search
 
-The [SageMath search](../../Proofs/cartier_and_spin/genus_two_score_search.py) combines this test with [cyclic cubics](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#cyclic-cubics-over-genus-two) and the [thirteen recognized bridges](../quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md). It covers all hyperelliptic sources above a cubic or a double followed by a cubic, and also the indicated nonhyperelliptic doubles. For any one squarefree branch polynomial use `certificates(f)`. Its `sixths` divided by six is a lower bound for \(\tau\). Four proves the maximum. Only `bridge` here certifies an actual common cover with the reference curve.
+The [SageMath search](../../Proofs/cartier_and_spin/genus_two_score_search.py) combines this test with [cyclic cubics](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#cyclic-cubics-over-genus-two), the [two-and-six family](all_tango_cubics_over_a_hyperelliptic_curve_of_genus_three.md#a-family-over-genus-two) and the [thirteen recognized bridges](../quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md). It covers all hyperelliptic sources above a cubic or a double followed by a cubic, and also the indicated nonhyperelliptic doubles. For any one squarefree branch polynomial use `certificates(f)`. Its `sixths` divided by six is a lower bound for \(\tau\). Four proves the maximum. Only `bridge` here certifies an actual common cover with the reference curve.
 
 Run from the root with `sage -python Proofs/cartier_and_spin/genus_two_score_search.py` and one of the following options.
 

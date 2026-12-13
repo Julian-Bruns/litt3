@@ -158,6 +158,14 @@ def cycles(f, L):
             orbit.append(z)
             z = z**q
         assert z == orbit[0]
+        # any_root may choose different conjugates between runs. Begin
+        # each cycle at the same element so saved chart indices reproduce.
+        if len(orbit) > 1:
+            i = min(
+                range(len(orbit)),
+                key=lambda j: tuple(map(int, orbit[j].polynomial().list())),
+            )
+            orbit = orbit[i:] + orbit[:i]
         for _ in range(m):
             yield from orbit
 

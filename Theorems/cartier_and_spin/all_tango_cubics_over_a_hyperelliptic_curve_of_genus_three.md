@@ -63,4 +63,14 @@ has a nonhyperelliptic finite étale level of degree six carrying a regular Cart
 
 This is exactly the two-and-six case when \(D\) is an étale double of a genus-two curve, \(h\) comes from its elliptic quotient, and the two selected marks are interchanged by the involution on the line. The three-rank of \(X\) is one except when \(a^2+b^2=0\), when it is zero.
 
+For the [geometric parameters](../quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md#degenerate-critical-sets), the rank-zero member has key \(1\). The rank-one keys \((I,J)\) in the family are exactly
+\[
+ \begin{split}
+ I&=\big(u^2(1-u)(1+u)^2\big)^3,\\
+ J&=(1-u)(1+u)^4(1-u-u^2-u^3)^2(1+u-u^2)^2
+ \end{split}
+ \qquad(u\ne0,\pm1).
+\]
+Thus membership takes a single polynomial gcd over the key field.
+
 [Proof](../../Proofs/cartier_and_spin/all_tango_cubics_over_a_hyperelliptic_curve_of_genus_three.md)

@@ -61,4 +61,12 @@ The form is \(h=Q(w)^3\,dw/y\), up to sign. On the Galois closure the three conj
 
 For every fixed \(c\) the locus in projective \(G\)-space is an open subset of a linear image of \(\{[Q^2]\}\), irreducible of codimension \(b\). Its distinct maximum locus is dense and nonempty. Over a finite field of size \(N\) containing \(c\), the proportion among admissible projective \(G\)'s with this maximum on \(Y\) is \(N^{-b}(1+O_b(N^{-1}))\). Each such \(X\) has unrestricted distinct score \(2/3\). A pair of classes supplies no second étale map to a fixed target by itself.
 
+## Testing a branch root without lifting it
+
+Still in the cubic case, put \(F=HG\). At each finite root \(t_0\) of \(F\) compute \(R=F''(t_0)/F'(t_0)\). The Cartier polynomial \(\mathcal L_{2b}(G)\) vanishes at an upper branch point over \(t_0\) exactly when
+\[
+                        H(t_0)R^3-R=b .
+\]
+There is then exactly one such point on the upper branch line. In particular, if \(b=2\) and the Cartier quartic has four simple finite roots, **one of the four marks from \(G\)** must pass this equation for a fixed descendant to exist. This is the fast rejection in the [genus-two search](../../Proofs/cartier_and_spin/genus_two_score_search.py).
+
 [Proof](../../Proofs/cartier_and_spin/cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md)

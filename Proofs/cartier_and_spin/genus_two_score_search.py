@@ -3,6 +3,7 @@
 Use certificates(f) for one squarefree branch polynomial over a finite
 field. The lower bound is sixths/6. Only sixths=4 proves a numeric score.
 'bridge' also certifies the escaping maximum by an actual common cover.
+'paired' detects the two-and-six family with a nonhyperelliptic sextic.
 
 One worker, one JSON record per completed key. To run or resume:
   sage -python genus_two_score_search.py --out /tmp/zeros.jsonl --degrees 1 2
@@ -103,6 +104,71 @@ def double(pts, I):
     return F, vals
 
 
+def ruled_out_quartic(c, roots):
+    """Fast necessary condition for a fixed descendant after a cubic over genus three.
+
+    G is monic quartic, H=t^3+t^2+c. The returned True proves failure.
+    For the trace argument see the elliptic Cartier theorem.
+    """
+    t, u, v, w = roots
+    x, y = t + u, v + w
+    l, m = t * u, v * w
+    g3, g2, g1, g0 = -x - y, l + m + x * y, -l * y - m * x, l * m
+    # Descending coefficients of the Cartier polynomial with scalars cubed.
+    a = 1 + g3
+    if not a:
+        return False
+    c2 = c * c
+    c3 = c2 * c
+    c5 = c2 * c3
+    b = c2 * g3 - c * g2 + g1 + g0
+    h = -c3 * a + (c2 + c3) * g2 + c2 * g0
+    d = c5 * (c * a - g3 - g2)
+    e = c5 * c3 * g3
+    diff = a * e - b * d
+    # The quartic discriminant in characteristic three.
+    if not diff**3 + h * h * (diff * diff + h * (h * a * e - a * d * d - b * b * e)):
+        return False
+    # Four distinct finite roots would have to be branch points.
+    # At least one must lie above a zero of G. Test all four without
+    # adjoining any of the three preimages.
+    for t in roots:
+        cube = t**3
+        H, D = cube + t * t + c, cube - g2 * t + g1
+        Z = t * D - g2 * H
+        if not Z**3 + (H * D - Z) * H * D * D:
+            return False
+    return True
+
+
+def cubic_profile(pts, I, check=False):
+    if len(pts) == 8:
+        c, roots = chart(
+            [pts[i] for i in I], [t for j, t in enumerate(pts) if j not in I]
+        )
+        if c is None:
+            return -1, 0
+        if ruled_out_quartic(c, roots):
+            if check:
+                assert profile(cubic(pts, I), True) == (0, 0)
+            return 0, 0
+    return profile(cubic(pts, I), check)
+
+
+def paired_sextic(key):
+    """Nonhyperelliptic two-and-six family. Geometric membership, over the key field."""
+    if key[0] == 0:
+        return key[1] == 1
+    if key[0] != 1:
+        return False
+    i, j = key[1:]
+    u = PolynomialRing(i.parent(), "u").gen()
+    c = i ** (3 ** (i.parent().degree() - 1))
+    first = u**2 * (1 - u) * (1 + u) ** 2 - c
+    second = (1 - u) * (1 + u) ** 4 * ((1 - u - u**2 - u**3) * (1 + u - u**2)) ** 2 - j
+    return first.gcd(second).degree() > 0
+
+
 def profile(f, check=False):
     """Return a code and a guaranteed count in sixths.
 
@@ -172,7 +238,8 @@ def certificates(f, check=False):
     key = genus_two_key(f)
     bridge = bridge_from_key(key)
     cyclic = bool(key[0] == 2 and key[1] - key[2] + key[3] == 1)
-    best = 4 if bridge or cyclic else 0
+    paired = paired_sextic(key)
+    best = 4 if bridge or cyclic or paired else 0
     pts, n = split(f)
     q = int(f.base_ring().order())
     p = frobenius(pts, q)
@@ -202,8 +269,7 @@ def certificates(f, check=False):
         assert a in I
         top, subsets = double_orbits(vals, a != I[0], q**m)
         for J, h in subsets:
-            G = cubic(top, J)
-            v, score = profile(G, check)
+            v, score = cubic_profile(top, J, check)
             best = max(best, score)
             DC[v] += m * h
             if v > 0:
@@ -218,16 +284,29 @@ def certificates(f, check=False):
         "C": C,
         "D": D,
         "DC": DC,
+        "paired": paired,
         "examples": examples,
         "steps": steps,
     }
 
 
 def records(path):
+    fields = {}
     if path.exists():
         with path.open() as old:
             for line in old:
-                yield json.loads(line)
+                d = json.loads(line)
+                if "paired" not in d:
+                    # Older complete records predate the two-and-six family.
+                    r = d["r"]
+                    if r not in fields:
+                        fields[r] = ordered_field(GF(3**r))
+                    rank, *digits = d["key"]
+                    key = (rank, *(fields[r][i] for i in digits))
+                    d["paired"] = paired_sextic(key)
+                    if d["paired"]:
+                        d["sixths"] = 4
+                yield d
 
 
 def run(path, degrees, ranks):
@@ -274,13 +353,14 @@ def report(path):
         c["curves"] += 1
         c["bridge"] += int(bool(d["bridge"]))
         c["cyclic"] += int(d["cyclic"])
+        c["paired"] += int(d["paired"])
         c["weighted"] += int(
-            bool(d["bridge"] or d["cyclic"])
+            bool(d["bridge"] or d["cyclic"] or d["paired"])
             or any(int(v) >= 2 for typ in ("C", "DC") for v in d[typ])
         )
         c["full"] += int(d["sixths"] == 4)
         c["half_or_more"] += int(d["sixths"] >= 3)
-    print("degree rank curves bridge cyclic weighted full half_or_more")
+    print("degree rank curves bridge cyclic paired weighted full half_or_more")
     for group, c in sorted(totals.items()):
         print(
             *group,
@@ -290,6 +370,7 @@ def report(path):
                     "curves",
                     "bridge",
                     "cyclic",
+                    "paired",
                     "weighted",
                     "full",
                     "half_or_more",
@@ -339,7 +420,7 @@ def check():
     for digits, key in moduli_representatives(1):
         f = model_from_key(key)
         pts, _n = split(f)
-        small = certificates(f)
+        small = certificates(f, check=True)
         A, B, C = Counter(), Counter(), Counter()
         for I in combinations(range(6), 4):
             F = cubic(pts, I)
@@ -361,6 +442,15 @@ def check():
         naive.update(C)
     assert naive == Counter({0: 27826, -1: 294, 3: 146, 7: 49, 5: 31, 2: 4})
     print("exhaustive F3", naive)
+    for r in range(1, 6):
+        k = GF(3**r)
+        x = PolynomialRing(k, "x").gen()
+        for a in k:
+            b = 1 - a
+            if a * b * (a - b):
+                f = x * (x + 1) * (-b * b * x**3 + b * x**2 + a * x - a * a)
+                assert paired_sextic(genus_two_key(f))
+    print("paired family checked through degree five")
 
 
 if __name__ == "__main__":

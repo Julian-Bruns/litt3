@@ -65,6 +65,12 @@ Consequently \(M_j=\operatorname{Tr}(Z^j\phi)\) satisfies
 \]
 Inverting gives \(\operatorname{Tr}(\phi^2)=W^2-M_1^2+WM_2\). Since \(D^2W=H W''+tW'\), this proves the formula. Conversely every \(W\) arises from \(Q=\mathcal L_b(W)\), so the calculation is reversible.
 
+## Testing upper branch roots
+
+Write \(F_Y=H'(w)G(U,V)=F(t)V^{2b}/(dt/dw)^2\) in the cubic coordinates of the statement. Every upper branch point above a finite root \(t_0\) is unramified on the line. There \(F_Y''/F_Y'=R\,dt/dw-b/w\), by logarithmic differentiation of the simple zero. The terms involving the second derivative of \(t\) cancel in characteristic three. The Cartier polynomial vanishes precisely when \(F_Y''=0\), since its cube is \(-F_Y''\).
+
+Over a zero of \(G\), the equation is \(Z=y_E R/b\) in the Artin–Schreier coordinate above, using \(w\,dt/dw=y_E/Z\). It selects one of the three points over a chosen elliptic point precisely when \(H R^3-R=b\). Negating the elliptic point preserves the selected \(w\). Above a finite zero of \(H\) the unique unramified inverse is \(w=-t_0^2\), with \(w\,dt/dw=-1\), giving the same test. For a squarefree quartic all four roots must be branch points by the invariant root criterion. Only three finite ones can come from the selected elliptic marks.
+
 ## Nonempty open
 
 After cubing coefficients \(\mathcal L_{2b}\) is an invertible linear map. The projective squares have dimension \(b\) since squaring is injective on projective points, and span the ambient projective space by polarization. Thus for general \(Q\) the resulting \(G\) misses each of the four fixed branch points, including infinity. Likewise \(Q\) is reduced and misses the fixed four points upstairs.

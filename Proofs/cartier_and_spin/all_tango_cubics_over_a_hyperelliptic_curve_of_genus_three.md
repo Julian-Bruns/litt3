@@ -78,3 +78,5 @@ Here \(v=s-r t^3,\ u=(a-bt^2)v\). Write \(\alpha^3=s,\ \beta^3=r\), so \(\alpha^
       =\left(\alpha\beta\,\frac{(\alpha-\beta t)^2}{t}\right)^3 .
 \]
 For the last equality use \(g^3-g=u z/t^3\) and \(v^2 B-u^2 A=v^2(a^2+b^2 t^6)\). Over \(t=\alpha/\beta\) one has \(x^3=a/b\) and \(P(x)=b x^2(x+1)^2\ne0\). There are four points of \(V\), each with \(g^2=1\) and \(S^3-S=0\). The cross difference vanishes at the two points with \(S=\pm1\) over each. Its orders are divisible by three, so these exhaust the canonical degree 24 on \(Z\). This gives four distinct triple zeros on \(Y\).
+
+For the keys, let \(t_0^3=a/b\). The triple and simple critical arguments are \(t_0,-t_0^3\), distinct exactly for \(t_0^2+1\ne0\). In that case substitute \(x=(t_0 X+t_0^3)/(X-1)\), clearing the sixth power of the denominator. The rank-one formulas give the displayed pair with \(u=t_0/(t_0^2+1)\). Conversely any allowed \(u\) gives such a \(t_0\) by a quadratic, and \(a=t_0^3/(1+t_0^3)\). In the remaining case substitute \(x=t_0+1/X\). The quadruple-root formula gives key one using \(t_0^2=-1\).
