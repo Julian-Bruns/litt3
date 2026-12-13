@@ -46,6 +46,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [The extra sections at torsion twists have a uniform average bound in every rank.](jacobians/a_uniform_bound_for_extra_sections_at_torsion_twists.md)
 - [The Harder–Narasimhan polygon gives uniform cohomology on the entire étale tower. Every fixed Cartier kernel has zero limiting density.](jacobians/cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md)
 - [The number of jumps, one jump for each iterated Cartier kernel, direct images and a rank-independent tensor product bound.](jacobians/etale_line_slopes_under_frobenius_and_tensor_products.md)
+- [Frobenius descent of filtered bundles, every semistable rank-two bundle and the exact threshold for extensions.](jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md)
 - [Line filtrations of Frobenius algebra representations. A finite rule for sections and reduction to one exact-form invariant at height one.](quotient_geometry/etale_line_filtrations_of_frobenius_algebra_representations.md)
 - [A single section determines the image of cup products with Frobenius powers on the tower.](jacobians/one_section_for_extensions_by_frobenius_direct_images.md)
 - [A one-point reduction and an exact pole count for positive sublines of rank-two extensions.](jacobians/one_mark_and_pole_counts_for_positive_sublines_in_rank_two.md)
