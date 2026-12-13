@@ -1,19 +1,19 @@
-# Two-dimensional tame character traces detect supersingular factors
+# Detecting supersingular factors by one trace
 
-Let \(C\to\mathbf P^1\) be a geometrically connected tame abelian Galois cover over \(\mathbf F_q\), with constant deck group of exponent \(m\). Suppose \(q=p^{2b}\) and \(p^b\equiv-1\bmod m\). Let \(V_\chi\) be a two-dimensional character summand of \(H^1(C)\), with \(q\)-Frobenius trace \(s_\chi\in\mathbf Z[\zeta_m]\). Its eigenvalues are \(p^b\) times roots of unity exactly when
+Let a finite abelian group act over \(\mathbf F_{q^2}\) on an abelian variety, where \(q\) is a power of \(p\). Suppose a character \(\chi\) of order \(m\) occurs with multiplicity two in first étale cohomology. Assume some power of \(p\) acts by inversion modulo \(m\). Then its Frobenius trace \(s_\chi\) determines whether the character space contributes to a geometric supersingular factor:
 \[
- s_\chi\in p^b\mathbf Z[\zeta_m].
+    \text{one eigenvalue is }q\text{ times a root of unity}
+    \quad\Longleftrightarrow\quad
+    s_\chi\in q\mathbf Z[\zeta_m]
+    \quad\Longleftrightarrow\quad
+    \text{both are}.
 \]
-If this divisibility fails, the summand supplies no eigenvalue of any geometric supersingular isogeny factor. This is a one-trace test, including when the coefficient field has several primes over \(p\).
+This applies in particular to the Jacobian of a curve with the given action.
 
-## The cubic cover of the ordinary Roquette companion
+## Four rational branch points
 
-Over \(\overline{\mathbf F}_5\), let \(O_{63}\) be the ordinary genus-\(62\) curve \(y^2=x^{126}+x^{63}+1\). Its connected cyclic étale cubic cover \(Z_0\to O_{63}\) given by \(t^3=y-x^{63}-3\) has **no finite étale map to Bolza** \(B:y^2=x^5-x\).
+Let \(q=p^n\) with \(p\) odd, \(n\ge2\) and \(\ell=(q+1)/2\) prime. Take a cyclic Kummer curve \(v^\ell=f(u)\) over \(\mathbf F_p\) with exactly four branch points, all rational. Place one at infinity and remove zeros and poles away from the branch set by changing the Kummer generator.
 
-In fact every separating map \(Z_0\to B\) descends to the genus-\(22\) curve
-\[
- Z_9:\quad r^9=\frac{(2t^3-1)(t^3-1)}{t^3}
-\]
-through the ramified degree-seven map \(Z_0\to Z_9\), \(r=x^7\). The Prym of this ramified map contains no geometric supersingular factor. The exclusion concerns this specified cubic cover.
+The Jacobian has a supersingular factor over the algebraic closure exactly when the curve is maximal over \(\mathbf F_{q^2}\). Equivalently \(f\) takes an \(\ell\)-th power value at exactly \(4q-6\) nonbranch inputs in that field.
 
-[Proof and exact character-sum calculation](../../../Proofs/jacobians/isogeny_sieves/two_dimensional_character_traces_detect_supersingular_factors.md)
+[Proof](../../../Proofs/jacobians/isogeny_sieves/two_dimensional_character_traces_detect_supersingular_factors.md)

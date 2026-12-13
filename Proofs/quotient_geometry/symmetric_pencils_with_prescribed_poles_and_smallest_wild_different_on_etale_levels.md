@@ -18,7 +18,7 @@ The quotient line has degree \(a\). Every line subbundle of \(E\) has degree at 
 
 Apply [ordinary lifting](../jacobians/lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) to obtain a filtration by positive lines after one finite étale change, uniformly in the inputs. In characteristic three use the [ordinary Prym character](../jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). Otherwise take any nontrivial character of a cyclic cover with ordinary Prym. Riemann–Roch supplies a twisted section since \(a>b\). Existence of the ordinary character used above follows from [Raynaud's theorem](../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes).
 
-On one further level make this plane separate all subschemes of a prescribed length by [uniform very ampleness](../jacobians/arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md). Take length at least four, with an extra allowance to encode any prescribed jets in local frames. We can first enlarge the degree to have \(\deg v^*D\ge p+3\), applying very ampleness last.
+On one further level make this plane separate all subschemes of a prescribed length by [uniform very ampleness](../jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md). Take length at least four, with an extra allowance to encode any prescribed jets in local frames. We can first enlarge the degree to have \(\deg v^*D\ge p+3\), applying very ampleness last.
 
 ## The map
 

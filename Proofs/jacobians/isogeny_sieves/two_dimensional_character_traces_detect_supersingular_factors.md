@@ -1,60 +1,17 @@
-# Proof of the one-trace test and cubic exclusion
+# Proof by duality at every prime over \(p\)
 
-## The two-dimensional test
+[Statement](../../../Theorems/jacobians/isogeny_sieves/two_dimensional_character_traces_detect_supersingular_factors.md)
 
-Write \(K=\mathbf Q(\zeta_m)\). Character projections and the trace formula give Frobenius characteristic polynomials in \(K\), with the coefficient Galois action carrying the polynomial of \(\chi\) to that of the conjugate character. Poincaré duality pairs the roots for \(\chi^{-1}\) with \(q/\alpha\) for the roots \(\alpha\) for \(\chi\). The cyclotomic Galois automorphism \(\zeta_m\mapsto\zeta_m^{p^b}\) sends \(\chi\) to \(\chi^{-1}\) and preserves every \(p\)-adic prime of \(K\). Indeed the primes over \(p\) are unramified and cyclotomic Frobenius at each is \(\zeta_m\mapsto\zeta_m^p\). Hence for each such prime the two slopes in the summand, with \(v(q)=1\), are symmetric under \(\lambda\mapsto1-\lambda\).
+Average a polarization to make it invariant. It pairs the roots for \(\chi^{-1}\) with \(q^2/\alpha\) for the roots \(\alpha\) for \(\chi\). Character projection puts the characteristic polynomial in \(\mathbf Q(\zeta_m)\) and commutes with coefficient conjugation. Indeed traces of Frobenius powers composed with group elements are rational by the characteristic polynomial theorem for abelian varieties. The coefficients are integral since the eigenvalues are.
 
-If one root is \(p^b\) times a root of unity, this symmetry gives slope \(1/2\) for both roots at every prime over \(p\). Thus the trace is divisible by \(p^b\) in \(\mathbf Z[\zeta_m]\). Conversely, if the trace is divisible there, at any prime where the two slopes differ the smaller would be strictly below \(1/2\) and equal the slope of their sum. The divisibility excludes this, so both roots have slope \(1/2\) at every prime over \(p\). Dividing them by \(p^b\) then yields algebraic integers with all conjugates of absolute value one, by the Weil bounds and integrality of curve Frobenius eigenvalues. Kronecker's theorem makes them roots of unity. The geometric supersingular-factor claim follows since a supersingular abelian variety has such eigenvalues after any finite field of definition, and enlarging that field raises eigenvalues to the extension degree.
+Inversion preserves each prime over \(p\) by the cyclotomic hypothesis. Hence at every such prime the two slopes, normalized by \(v(q^2)=1\), are symmetric about \(1/2\). One supersingular root therefore forces both slopes to be \(1/2\) everywhere, giving the divisibility. Conversely unequal slopes would give the trace the smaller slope. Divisibility rules that out. Dividing the roots by \(q\) gives algebraic integers with all conjugates of absolute value one, hence roots of unity by Kronecker.
 
-## The specified cubic cover
+## Four rational branch points
 
-Take \(u=t^3\). Eliminating \(y\) from the Kummer equation for \(Z_0\) gives the two equations over the \(u\)-line
-\[
- x^{63}=f(u)=\frac{(2u-1)(u-1)}u,\qquad t^3=u .
-\]
-The two Kummer extensions are disjoint, since the unique cubic subextension of the first ramifies at \(u=1\) and the second is unramified there. The product deck group \(C_{63}\times C_3\) is constant over \(\mathbf F_{5^6}\). The original map \(Z_0\to O_{63}\) is étale because \(y-x^{63}-3\) is a unit away from the two points at infinity, with divisor \(63(P_\infty^+-P_\infty^-)\). The latter follows from \((y-x^{63}-3)(y+x^{63}+3)=2\) and the pole of order 63 on one sheet. The ramified quotient \(Z_0\to Z_9\) fixes \(t,x^7\). Its group is the subgroup \(\mu_7\subset\mu_{63}\), which acts with fixed points above \(u=1\).
+Primality forces \(n\) to be a power of two by factoring \(p^n+1\) if \(n\) has an odd factor greater than one. Thus \(\operatorname{ord}_\ell(p)=2n\), since \(p^n\equiv-1\bmod\ell\). Each nontrivial character occurs twice by the tame Euler characteristic formula. There is no invariant part.
 
-Index the characters by \((k,j)\in(\mathbf Z/63)\times(\mathbf Z/3)\). The new part for \(Z_0\to Z_9\) is exactly the sum of those with \(7\nmid k\). Their inertia exponents modulo 63 at the four branch points \(1,1/2,0,\infty\) are \(k,k,-k+21j,-k-21j\), all nonzero. The tame rank-one Euler characteristic on this four-punctured line is \(-2\). The degree-zero and degree-two compactly supported cohomology vanish since the character is nontrivial, so each \(V_{k,j}\) has dimension two. If \(\rho\) takes a multiplicative generator of \(\mathbf F_{5^6}\) to \(\zeta_{63}\), its trace, up to simultaneous character inversion, is
-\[
- s_{k,j}=-\sum_{u\in\mathbf F_{5^6}\setminus\{0,1,1/2\}}\rho(f(u))^k\rho(u)^{21j}.
-\]
-No missing-point terms occur because every inertia character is nontrivial.
+Use a rational coordinate over \(\mathbf F_p\) with a branch point at infinity. Divide the defining function by an \(\ell\)-th power to remove all finite zeros and poles of order divisible by \(\ell\).
 
-The following finite calculation computes the largest exponent \(e\) such that \(s_{k,j}\) belongs to \(5^e\mathbf Z[\zeta_{63}]\) by using the integral power basis of the cyclotomic ring. For \(e=0,1,2\), the respective counts are \(54,96,12\), exhausting the \(162\) new characters.
+Let \(N_j\) count the nonbranch affine values of \(u\) for which the defining function has logarithm \(j\bmod\ell\) with respect to a generator of \(\mathbf F_{q^2}^\times\). The trace of a nontrivial character is \(-\sum_jN_j\zeta_\ell^j\) up to a change of primitive root. The character has dimension two. By the criterion above, it supplies a supersingular factor precisely when this trace belongs to \(q\mathbf Z[\zeta_\ell]\). The integral power basis of the prime cyclotomic field shows that this occurs exactly when all \(N_j\) have the same residue modulo \(q\).
 
-```sage
-from collections import Counter
-
-q = 5^6
-F = GF(q, 'a')
-generator = F.multiplicative_generator()
-logs = {}
-u = F(1)
-for exponent in range(q-1):
-    logs[u] = exponent % 63
-    u *= generator
-assert u == 1 and len(logs) == q-1
-
-histogram = Counter()
-for u, log_u in logs.items():
-    f = (2*u-1)*(u-1)/u
-    if f:
-        histogram[(logs[f], log_u % 3)] += 1
-assert sum(histogram.values()) == q-3
-
-R.<z> = PolynomialRing(ZZ)
-cyclotomic = R(cyclotomic_polynomial(63))
-powers = [z^exponent % cyclotomic for exponent in range(63)]
-counts = Counter()
-for k in range(63):
-    if k % 7 == 0:
-        continue
-    for j in range(3):
-        trace = -sum(count * powers[(k*log_f+21*j*log_u) % 63]
-                     for (log_f, log_u), count in histogram.items())
-        valuation = min(c.valuation(5) for c in trace.list() if c)
-        counts[valuation] += 1
-assert counts == {0: 54, 1: 96, 2: 12}
-```
-
-Since \(5^3\equiv-1\bmod63\), the one-trace test excludes a geometric supersingular factor in every new summand. Consequently the supersingular isogeny factors of \(JZ_0\) all come from \(JZ_9\). As \(JB\) is supersingular, [isogeny multiplicity descent](../../../Theorems/jacobians/bounded_isogeny_multiplicities_force_curve_quotients_to_descend.md) sends every separating map \(Z_0\to B\) through \(Z_9\). This forces ramification over the fixed points of \(\mu_7\). Thus the given étale first leg \(Z_0\to O_{63}\) cannot have a finite étale Bolza leg.
+Their sum is \(q^2-3\). Since \(2\ell\equiv1\bmod q\), their common residue is \(q-6\). Write \(N_j=q-6+q c_j\) with \(c_j\ge0\), so that \(\sum_jc_j=\ell+2\). Frobenius permutes the affine inputs and multiplies their logarithms by \(p\). Therefore the \(c_j\) are constant on the nonzero orbits of length \(2n\), and \(c_0\equiv\ell+2\equiv3\bmod 2n\). The cyclic curve has genus \(\ell-1\) and point count \(\ell N_0+4\). Its Weil bound gives \(N_0\le4q-6\), hence \(c_0\le3\). It follows that \(c_0=3\) and the curve is maximal. Conversely maximality makes every eigenvalue equal to \(-q\).

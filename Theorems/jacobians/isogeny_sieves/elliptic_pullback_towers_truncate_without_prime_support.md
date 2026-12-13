@@ -12,6 +12,4 @@ The Cartier kernel is bounded in dimension by the sum of the multiplicities of t
 
 In odd characteristic, the same finite truncation applies to first legs over a genus-two \(X\) whose geometric Galois closure has group \(A\rtimes C_2\), with \(A\) finite abelian of odd order and inversion action, provided its intermediate étale double \(W\to X\) satisfies the same theta condition on its elliptic Prym. For a fixed \(X\) one takes the bound over the finitely many eligible doubles. In characteristic five, the wild exponent bound is \(5\) for a supersingular target, including Bolza.
 
-For \(X:y^2=x^5+x^3+2x+2\), no such generalized dihedral first leg admits an étale Bolza leg, in arbitrary degree and with all odd primes allowed. Also, the degree-\(42\) map from \(O_{63}\) through \(O_3\) to its ordinary elliptic quotient bounds \(a\) by \(168\) on the entire corresponding elliptic pullback tower and gives wild exponent bound \(125\) for Bolza maps.
-
 [Proof](../../../Proofs/jacobians/isogeny_sieves/elliptic_pullback_towers_truncate_without_prime_support.md)

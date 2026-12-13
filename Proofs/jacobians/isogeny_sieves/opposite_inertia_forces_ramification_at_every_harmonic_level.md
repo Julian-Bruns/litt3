@@ -6,12 +6,19 @@ v^h=z^b(z-1)^a(z+1)^{h-a},\qquad a=1,\quad 0<b<h.
 \]
 Here a constant coefficient over \(\mathbf F_5\) can be absorbed into the generator since \(h\) is odd. Over the algebraic closure the same normal form defines a model over \(\mathbf F_5\).
 
-The [Cartier calculation for opposite pairs](prime_harmonic_levels_exclude_opposite_inertia_supersingular_factors.md#a-cartier-cycle-with-positive-stable-rank) is valid with this \(h\). For each \(j'\) on the orbit of \(1\) under multiplication by five, the arrow from \(5j'\) to \(j'\) on the one-dimensional eigenspaces is zero precisely when
+For a unit \(j\bmod h\) in \(1,\ldots,h-1\), a basis of the regular differentials of weight \(v^{-j}\) is
+\[
+ v^{-j}z^{\lfloor jb/h\rfloor}(z-1)^{\lfloor ja/h\rfloor}
+         (z+1)^{\lfloor j(h-a)/h\rfloor}\,dz .
+\]
+These are the smallest allowed exponents at the three finite marks. At infinity the order is \(jb-h\lfloor jb/h\rfloor-1<h\), leaving no room for another polynomial factor.
+
+For each \(j'\) on the orbit of \(1\) under multiplication by five, the arrow from \(5j'\) to \(j'\) on the one-dimensional eigenspaces is zero precisely when
 \[
 [z^{4-s}](z-1)^t(z+1)^{4-t}=0,\qquad
 t=\lfloor5\{j'a/h\}\rfloor,\quad s=\lfloor5\{j'b/h\}\rfloor .
 \]
-The formula uses regularity at the four branch points and factoring fifth powers. In the exact-order-\(h\) summand all four inertia exponents remain nonzero under unit scaling.
+To see this, remove fifth powers from the displayed form of weight \(5j'\). What remains is \(z^s(z-1)^t(z+1)^{4-t}\,dz\). Its degree is at most eight, so only the degree-four coefficient enters Cartier.
 
 If \(b\equiv4\bmod5\), double both exponents modulo \(h\). This is a unit scaling and gives \(a=2\) and \(b\equiv3\) or \(0\bmod5\), since \(h\equiv3\bmod5\). Thus \(a\in\{1,2\}\) and \(b\not\equiv4\bmod5\). The digits \(t\) along \(1,5,\ldots,5^{n-1}\) are the base-five digits of \(2a-1\), padded to length \(n\), since \(q a/h=2a-a/h\). The next \(n\) digits complement them to four because \(q\equiv-1\bmod h\). The same description holds for \(s\) with \(2b-1\). Hence \(t=0,4\) except at the two units-digit positions, where \(t\) is odd and \(s\ne2\). For \(t=0,4\) all coefficients in the displayed degree-four polynomial are nonzero. For \(t=1,3\) only its middle coefficient vanishes. The entire primitive cycle is invertible.
 
