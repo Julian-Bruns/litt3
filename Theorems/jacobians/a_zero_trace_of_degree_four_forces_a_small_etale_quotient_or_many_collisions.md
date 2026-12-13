@@ -29,7 +29,7 @@ Differentiate the defining section of \(R\) along \(X\) in the Frobenius frames 
 The first case is exactly when the section and its first two derivatives are generically dependent. In this case every cluster in a fibre has the same size, with distinct tangents. Apart from the smooth case the following list is exhaustive as necessary conditions.
 
 * The fibre divisors span a fixed pencil. The maps come from its [Galois quotient](../curve_arithmetic/zero_mixed_norm_reconstructs_etale_spans_over_pencils.md) and \(f\) factors into two étale doubles.
-* The [quartic pencils](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md) vary with three theta nodes. Then \(p=5,\ Y\simeq\{y^2=x^5-x\}\) and \(b=7d\) with \(X\) nonhyperelliptic admitting a separable map of degree \(d\) to a genus-two curve. Here \(\delta=60d\).
+* The [quartic pencils](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md) vary with three theta nodes. Then \(p=5,\ Y\simeq\{y^2=x^5-x\}\) and \(b=7d\) with \(X\) nonhyperelliptic admitting a separable map of degree \(d\) to a genus-two curve. Here \(\delta=60d\). [An explicit example](../quotient_geometry/doubling_three_weights_on_the_bolza_line_in_characteristic_five.md) has \(d=2\).
 * They vary with four nodes. Then \(p=5\) or \(7\), \(Y\) has an elliptic double quotient, \(f\) factors into two étale doubles, and \(X\) maps separably to an elliptic curve in degree between \(2b/3\) and \(4b/(p-2)\).
 
 In the last two cases \(\delta\ge4b\). In particular over \(R_{125}\) with **primitive** quartic monodromy one must have \(\delta\ge122+2l\). Nonzero trace and other joint degrees remain open under this test.
