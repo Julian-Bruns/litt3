@@ -116,7 +116,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Two Gauss steps and the local scalar for Hermitian covers.](cartier_and_spin/two_gauss_steps_and_the_local_scalar_for_hermitian_covers.md)
 - [Additive equations and the partition of a Hermitian fibre.](cartier_and_spin/additive_equations_and_the_partition_of_a_hermitian_fibre.md)
 - [One differential and an additive test for Hermitian étale covers.](cartier_and_spin/one_differential_and_an_additive_test_for_hermitian_etale_covers.md)
-- [Generating series closed under Wronskian roots are Hermitian planes.](cartier_and_spin/generating_linear_series_closed_under_roots_of_wronskians_are_hermitian_planes.md)
+- [Closure under Wronskian roots gives either a Hermitian plane with prescribed different or a flag of concurrent series.](cartier_and_spin/generating_linear_series_closed_under_roots_of_wronskians_are_hermitian_planes.md)
 - [A rank-three extension and a gap in support length test for Hermitian covers, including degrees divisible by the characteristic.](cartier_and_spin/a_support_gap_for_hermitian_covers_by_a_rank_three_extension.md)
 - [A tame ramification formula for the parity of the a-number in characteristic two.](cartier_and_spin/parity_of_the_a_number_under_tame_maps_in_characteristic_two.md)
 - [Projective Frobenius descent, a criterion for index seven, and all levels on ordinary curves in characteristic two.](cartier_and_spin/projective_frobenius_descent_of_every_even_degree_rank_two_bundle_in_characteristic_two.md)
