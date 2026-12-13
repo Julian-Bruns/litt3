@@ -403,6 +403,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Coprime Roquette cores reduce to bounded-degree genus-two spans.](quotient_geometry/local_actions/coprime_roquette_cores_reduce_to_bounded_genus_two_spans.md)
 - [Canonical rings and divisors on a cored quotient](quotient_geometry/cored_ring_and_marking_spectrum.md)
 - [A degree bound from shared Cartier spaces for hyperelliptic doubles of \(x=\phi(x)^p\).](quotient_geometry/degree_gap_from_shared_cartier_spaces_on_roquette_covers.md)
+- [Recover both legs of any étale span from two fixed pencils. All intermediate fields on a pencil tower.](quotient_geometry/recovering_both_legs_of_an_etale_span_from_two_pencils.md)
+- [Exact monodromy on every étale level over a symmetric or alternating pencil, with the central cubic exception.](quotient_geometry/the_monodromy_above_a_symmetric_or_alternating_pencil_on_every_etale_level.md)
 - [Independent pencils preserve full étale monodromy after bounded index loss.](quotient_geometry/disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index.md)
 - [Moving one exceptional orbit lets common covers avoid finite sets.](quotient_geometry/displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md)
 - [Bolza is the residue level at two and three for discriminant six.](quotient_geometry/bolza_is_the_residue_level_at_two_and_three_for_discriminant_six.md)

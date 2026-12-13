@@ -39,7 +39,7 @@ The trace of the triple, meaning the sum of its logarithmic derivatives in any c
 
 The three classes belong to one \(\mathcal T_R\) precisely when the trace is regular and \(\operatorname{div}(t\,dt)\equiv R\bmod3\). The two completing classes then have common remainder the zero orders of the trace modulo three. **All five** lie in \(\mathcal T_R\) precisely when \(\operatorname{div}(dt)\equiv R\bmod3\) and every index over \(\mathbf P^1(\mathbf F_3)\) is divisible by three. Their differences span \(1,t,t^2\) times \(dt/(t^3-t)\) over the prime field.
 
-**Generating differences.** For five in a single configuration, differences generating the canonical line require \(R=0\). Such a five-term dependence with generating differences exists exactly when three independent forms of \(V\) generate the canonical line and satisfy a smooth conic equation over \(\mathbf F_3\). Equivalently there is a map \(t\) étale off the four rational values with different equal to index over them. It has degree \(g_X-1\).
+**Generating differences.** For five in a single configuration, differences generating the canonical line require \(R=0\). Such a five-term dependence with generating differences exists exactly when three independent regular Cartier-fixed forms generate the canonical line and satisfy a smooth conic equation over \(\mathbf F_3\). Equivalently there is a map \(t\) étale off the four rational values with different equal to index over them. It has degree \(g_X-1\).
 
 There are curves with this last property. A positive answer to the common-cover problem in characteristic three thus requires such five classes on some étale level of every tower.
 
