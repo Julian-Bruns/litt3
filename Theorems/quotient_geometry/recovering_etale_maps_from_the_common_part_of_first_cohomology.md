@@ -45,4 +45,4 @@ Let \(T\to X\) be the largest étale intermediate cover of **\(C/X\)**. There ex
 
 This is also a finite test on the supplied data. If a solution of first degree at most \(m\) exists, every comparison starting over the intersection of all index-at-most-\(m\) subgroups of \(\Pi_X\) allows this replacement. The bound \(m\) is an input. Failure on such a level excludes degrees through that bound. It gives no upper bound for a solution.
 
-[Proof](../../Proofs/quotient_geometry/recovering_etale_maps_from_the_common_part_of_first_cohomology.md) · [Application to arbitrarily small ramification](arbitrarily_small_relative_different_from_two_branch_values.md#comparison-with-a-known-solution)
+[Finite characters with an explicit modulus](../jacobians/finite_character_agreement_and_the_degree_of_a_separable_comparison.md) · [Proof](../../Proofs/quotient_geometry/recovering_etale_maps_from_the_common_part_of_first_cohomology.md) · [Application to arbitrarily small ramification](arbitrarily_small_relative_different_from_two_branch_values.md#comparison-with-a-known-solution)
