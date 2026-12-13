@@ -15,6 +15,8 @@ to and between finite \(k\)-group schemes, assume the identity component of \(\k
 
 More generally, if \(P_X\twoheadrightarrow D\twoheadrightarrow G\) is prescribed, one can realize the whole fibre product \(D\times_G H\) over \(D\) on such a level. The étale part of the kernel is arbitrary. All assertions apply anew on every connected finite étale cover.
 
+**Diagrams of covers.** For finitely many problems on intermediate curves \(T_i\) of one connected étale Galois cover \(Z\to X\), one can make all the lifts on \(T_i\times_X Y\) by a single change of the base \(Y\to X\), keeping \(Z\times_X Y\) connected. The kernels can have different ranks and actions on the different curves.
+
 **The part unchanged by étale covers.** Pullback identifies the connected kernel \(\Lambda_Y\) with \(\Lambda_X\). Every diagram
 \[
                  \Lambda_X\twoheadrightarrow B\longleftarrow A
