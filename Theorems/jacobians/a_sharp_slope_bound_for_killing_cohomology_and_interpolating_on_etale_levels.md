@@ -9,7 +9,7 @@ for every nonzero quotient bundle \(Q\), including \(E\). For semistable bundles
 * On a connected finite étale level \(v:V\to X\), pullback kills \(H^1(X,E)\). The direct limit of \(H^1\) along the étale tower is zero.
 * One can arrange that \(v^*E\) is globally generated. At any finite list of points of the pointed inverse limit one can prescribe arbitrary finite jets of a section on some level. More precisely for a finite subscheme \(Z\subset X\), if \(E(-Z)\) satisfies the hypothesis, one can lift arbitrary \(E|_Z\) data simultaneously on every sheet above \(Z\).
 
-One cover of \(X\) suffices for generation and cohomology annihilation for **all such bundles of bounded rank**. The same cover suffices for the stated interpolation on subschemes of the base satisfying the twisted bound.
+One cover of \(X\) suffices for generation and cohomology annihilation for **all such bundles of bounded rank**. The same cover suffices for the stated interpolation on subschemes of the base satisfying the twisted bound. For a finite set of primes \(S\) it can be taken Galois with solvable group and abelianization of order prime to \(S\), hence disjoint from any fixed finite étale Galois cover by suitable choice of \(S\).
 
 The strict inequality is sharp even for stable bundles of rank \(p^a\), \(a\ge1\). The proof uses [annihilation for positive lines](finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md).
 

@@ -2,7 +2,7 @@
 
 Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\).
 
-**One cover for all positive lines.** There is a connected finite étale cover on which the pullback of **every** line bundle of positive degree is globally generated and the pullback maps on their first cohomology groups are all zero. The same cover therefore suffices for all the interpolation problems below.
+**One cover for all positive lines.** There is a connected finite étale cover on which the pullback of **every** line bundle of positive degree is globally generated and the pullback maps on their first cohomology groups are all zero. For any finite set of primes \(S\) the cover can be taken Galois with solvable group of derived length at most six and abelianization of order prime to \(S\). In particular it can be disjoint from any prescribed finite étale Galois cover. This applies also to the simultaneous interpolation above a subscheme of the base.
 
 **Economical covers for effective lines.** There is a connected finite étale cover \(v:V\to X\) such that simultaneously for every nonzero effective divisor \(D\) on \(X\),
 \[

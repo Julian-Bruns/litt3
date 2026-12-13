@@ -8,7 +8,24 @@ Let \(X\) be smooth projective connected of genus \(g\ge2\) over an algebraicall
 \]
 are both surjective. Both kernels have countably infinite dimension. The second space is locally nilpotent for \(F\). In particular the two spaces with their respective semilinear operators, considered separately without multiplication, have isomorphism types independent of \(X\).
 
-More concretely for each \(a\ge1\), **one connected finite étale level** makes every regular differential from \(X\) lift through \(C^a\) to a regular differential. A lift may be chosen with any prescribed finite jets at finitely many points of the inverse limit consistent with the local Cartier formula. For \(q=p^a\) and a finite subscheme of the base of length \(d\) satisfying \((q-1)d<g-1\), this works simultaneously on all sheets for jets modulo the \(q\)-th power of its ideal, pulled back from that subscheme's \(q\)-fold thickening.
+## Uniform lifts with coefficients
+
+For \(a\ge1\) and relative \(F:X\to X^{(a)}\), \(q=p^a\), put \(B_a=F_*\mathcal O_X/\mathcal O_{X^{(a)}}\) and \(b=g-1\). If \(F^*E\) is semistable, both \(B_a\otimes E\) and \(B_a^\vee\otimes\omega_{X^{(a)}}\otimes E\) are semistable of slope \(b+\mu(E)\).
+
+For fixed \(a\) and a bound on \(r=\operatorname{rk}E\), **one** connected finite étale Galois cover works simultaneously for every such \(E\) with
+\[
+                       r(q-1)(d-\mu(E))< b,\qquad d\ge0.
+\]
+It can have solvable group with abelianization of order prime to any finite list of primes, in particular be disjoint from a given finite étale Galois cover. On this level the two bundles above become globally generated and pullback kills their first cohomology, even after twisting them down on the base by any effective divisor of degree \(d\). In particular all classes in the target of each arrow
+\[
+ \begin{split}
+ H^1(X,F^*E)&\ \xleftarrow{F^*}\ H^1(X^{(a)},E),\\
+ H^0(X,\omega_X\otimes F^*E)&\ \xrightarrow{C^a}\ H^0(X^{(a)},\omega_{X^{(a)}}\otimes E)
+ \end{split}
+\]
+lift after pullback. The Cartier lifts allow compatible prescribed jets on the \(q\)-fold thickening of a divisor of degree \(d\) on the base, on every sheet.
+
+If \(E\) is nonzero and \(F^*E\) is semistable of slope zero, the spaces of sections of both bundles can be made arbitrarily large under the same disjointness condition. At finitely many distinct points of the pointed inverse limit one can prescribe arbitrary compatible finite jets of Cartier lifts on some level.
 
 In particular, one can arrange a nonzero **exact** regular differential with only simple zeros in odd characteristic, or only double zeros in characteristic two. Over a finite field closure in characteristics two and three one [cyclic étale step with prime avoidance](../jacobians/generation_of_stable_rank_two_bundles_by_cyclic_etale_covers.md) suffices for this.
 

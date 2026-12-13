@@ -1,16 +1,24 @@
 # Proof by killing cohomology of the Cartier kernels
 
-[Statement](../../Theorems/cartier_and_spin/cartier_and_frobenius_are_surjective_on_the_etale_tower.md). Use the bundle
-\[
- B_a=F_*^a\mathcal O/\mathcal O
-\]
-of rank \(q-1\), \(q=p^a\), on the twist. It is semistable of slope \(g-1\). Indeed \(B_1\) is the [stable Raynaud bundle](../../Definitions/theta_cartier.md) and the successive extra factors are \(F_*^i B_1\). Frobenius pushforward preserves semistability here. For one step pull back a subbundle of \(F_*E\) and filter by the diagonal ideal. In the graded factors \(E\otimes\omega^i,\ 0\le i<p\), the ranks obtained are nonincreasing in \(i\), by differentiating on the first factor at the generic point. A leading term at order \(i>0\) gives one of order \(i-1\), with coefficient multiplied by \(-i\) in a separating parameter. Thus the weighted mean of the indices is at most \((p-1)/2\), giving the slope inequality by semistability of \(E\). The slope stays \(g-1\) when it starts there.
+[Statement](../../Theorems/cartier_and_spin/cartier_and_frobenius_are_surjective_on_the_etale_tower.md).
 
-The [strict quotient bound](../jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) applies to \(B_a\) and its Serre dual \(B_a^\vee\otimes\omega\), even after subtracting a divisor of degree \(d\) as in the statement. These constructions commute with étale base change. Kill their first cohomology by such a change. In
+## Semistability with coefficients
+
+At one Frobenius step write \(U=F^*E\), assumed semistable. Pull back a subbundle of \(F_*U\) and filter by the diagonal ideal. In the graded factors \(U\otimes\omega^i,\ 0\le i<p\), the ranks obtained are nonincreasing in \(i\) by differentiating on the first factor at the generic point. A leading term of order \(i>0\) gives one of order \(i-1\) with factor \(-i\) in a separating parameter. This proves semistability of \(F_*U\) by bounding the weighted mean index by \((p-1)/2\). The same proof applies to any semistable \(U\).
+
+For a subbundle of \(B_1\otimes E\), take its preimage in \(F_*F^*E\). On pullback the included \(F^*E\) maps isomorphically to grade zero. The remaining grades \(1\le i<p\) therefore filter the pulled-back subbundle itself, with nonincreasing ranks. Their mean index is at most \(p/2\), giving the slope bound \(\mu(E)+g-1\) after division by \(p\). This is the actual slope by Riemann–Roch. At higher steps the filtration of \(B_a\) has factors the successive Frobenius pushforwards of the one-step bundles. Tensor by \(E\) and use the projection formula. Intermediate pullbacks are semistable since the last one is. The one-step calculation and preservation of semistability by pushforward give semistable factors of the same asserted slope. Dualize the result for \(E^\vee\) and twist by the canonical line for the other bundle.
+
+## Lifting and interpolation
+
+The [strict quotient bound](../jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) applies to both bundles after twisting down by a divisor of degree \(d\) by the displayed inequality, with the stated uniformity and avoidance. All constructions commute with étale base change. Tensor the sequence
 \[
- 0\to\mathcal O\to F_*^a\mathcal O\to B_a\to0
+  0\to\mathcal O\to F_*\mathcal O_X\to B_a\to0
 \]
-this makes every pulled-back first cohomology class lift under \(F^a\). In the dual sequence the map \(F_*^a\omega\to\omega\) is iterated Cartier, giving the other surjectivity. In a parameter it retains exponents \(qj+q-1\), sending them to \(j\) and taking \(q\)-th roots of coefficients. For prescribed jets, local lifts agreeing with the data have differences in the dual kernel twisted down by the indicated divisor. Kill its first cohomology instead. Arbitrary finite jets at chosen points of the inverse limit work by first passing to a large enough level.
+and its canonical dual by \(E\). The first sequence identifies the obstruction to Frobenius lifting in first cohomology with a class in \(H^1(B_a\otimes E)\). In the second the map \(F_*\omega_X\to\omega_{X^{(a)}}\) is iterated Cartier. To prescribe jets, choose compatible local lifts. Their differences lie in the dual kernel tensored with \(E\) and twisted down by the indicated divisor. Kill the first cohomology map for this bundle. This proves both uniform statements.
+
+For arbitrary jet lengths at points of the inverse limit first pass to a sufficiently large level separating the points. In slope zero any fixed degree \(d\) is allowed on sufficiently large levels. For growth of the kernel section spaces take the preliminary level cyclic of large prime order avoiding the fixed primes, then the [iterable Galois construction](../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#avoiding-prescribed-quotients) there. Interpolation of arbitrary values at \(d\) points gives at least \(d(q-1)r\) independent sections.
+
+## Scalar differentials and the two limits
 
 For \(a=1\), the kernel on forms is the bundle of locally exact forms, whose global sections are exact in the function field. On a suitable étale level it is generated by global sections. If \(p>2\), a double zero in a parameter costs two independent linear conditions since the first two coefficients are free. Thus a general section has only simple zeros. If \(p=2\) only even powers occur. First take a level of genus greater than three. The same bound applies after subtracting twice any point on the twist. One can therefore make evaluation onto length-two jets of this line bundle surjective everywhere on a further single level. For each point this follows simultaneously above it by interpolation. Use openness of jet generation, properness of the cover, and a finite subcover and common refinement as in the proof for global generation. A zero of order at least four now costs two conditions. This proves the claim about zeros.
 
