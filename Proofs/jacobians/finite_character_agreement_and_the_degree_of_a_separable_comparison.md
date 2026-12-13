@@ -26,6 +26,14 @@ By the factorization above, the nonzero characteristic roots of \(N\) are the ro
 \]
 This follows by interchanging two rectangular factors on Tate modules. The dimension count shows this endomorphism is an isogeny. Its determinant is its degree, independent of the auxiliary prime. All the displayed factors are isogenies, so the degree contains the product \(\deg s^\vee\deg s=\nu^2\). The eigenvalue bound gives the upper estimate.
 
-Identify characters with \(m\)-torsion by Kummer theory after a choice of primitive root of unity. A character in \(S_m\) lies in \(\ker u\). Its image under \(r_0\) lies in \(\ker s\), with at most \(m^{2r}\) possibilities in each fibre. This proves the estimates.
+For every integer \(m\) there is a functorial identification
+\[
+  H^1_{\rm et}(T,\mathbf Z/m)
+       =\operatorname{Hom}(J_T[m],\mathbf Z/m)
+       =\operatorname{Hom}(\mu_m,J_T)
+\]
+using group schemes. Indeed the Abel map induces an [isomorphism on abelian fundamental groups](https://www.jmilne.org/math/articles/1986c.pdf#page=29) (Milne, Proposition 9.1). On an abelian variety the quotient of the fundamental group modulo \(m\) is \(J_T[m](k)\) by the Tate module description, including the étale part at the characteristic. Cartier duality gives the second identification. Pullback on characters acts by the Picard pullback.
 
-If \(m^2>de\) and every character comes from the first side, then \(m^{2g_Y}\le m^{2r}(de)^{g_Y-r}\) forces \(r=g_Y\). The one-sided rational trace bound makes the joint degree over \(X\) one, so \(g\) factors through \(f\). The converse follows by pullback. Applying this to the two largest étale intermediate covers gives the recovery assertions by the kernel criterion in the same theorem. In the least-genus assertion, factorization \(C\to A\to B\) of the second quotient gives an étale map \(A\to B\) by transitivity of ramification. Thus \(A\) already covers both endpoints, forcing \(A=C\).
+Thus every character counted by \(S_m\) factors as a map \(\mu_m\to\ker u\). Its projection to \(\ker s\) has at most \(\nu\) possibilities by Cartier duality, since \((\ker s)^D(k)\) has order at most \(\nu\). Each fibre has size at most \(|\operatorname{Hom}(\mu_m,A)|=m_0^{2r}m_p^{\gamma_A}\). If \(r=0\), the same bound \(\nu\) holds on the union of all character orders by taking least common multiples.
+
+If every character comes from the first side, comparison with \(m_0^{2g_Y}m_p^{\gamma_Y}\) and \(\gamma_A\le\gamma_Y\) forces \(r=g_Y\) when \(m_0^2>de\). For ordinary \(Y\) use \(\gamma_Y=g_Y,\ \gamma_A=r\) in positive characteristic. The one-sided rational trace bound makes the joint degree over \(X\) one, so \(g\) factors through \(f\). The converse follows by pullback. Applying this to the two largest étale intermediate covers gives the recovery assertions by the kernel criterion in the same theorem. In the least-genus assertion, factorization \(C\to A\to B\) of the second quotient gives an étale map \(A\to B\) by transitivity of ramification. Thus \(A\) already covers both endpoints, forcing \(A=C\).

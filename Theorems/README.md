@@ -14,6 +14,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Least genus, shortest paths and descent on the whole étale tower.](quotient_geometry/least_genus_and_the_order_of_common_etale_covers.md)
 - [Prescribing which common degrees occur through any finite bound.](quotient_geometry/prescribing_the_degrees_of_common_etale_covers_up_to_any_finite_bound.md)
 - [Two distinct étale maps separate under deformation of the target. Bounded covers of a general curve have a unique map back.](deformations/separating_two_etale_maps_by_deforming_the_target.md)
+- [The shared profinite quotient on every étale level. Bounds from self-intersection and an exact character formula.](quotient_geometry/common_quotients_of_fundamental_groups_and_the_self_intersection_of_a_comparison.md)
 - [Agreement of finite characters above the geometric mean of the degrees forces factorization.](jacobians/finite_character_agreement_and_the_degree_of_a_separable_comparison.md)
 - [Detecting and recovering an étale span from the common part of first cohomology. An all-level gap for the product trace.](quotient_geometry/recovering_etale_maps_from_the_common_part_of_first_cohomology.md)
 - [One independent pole gives connected products on all étale levels even when other local fields agree.](quotient_geometry/one_independent_pole_for_two_point_maps_and_all_etale_pullbacks.md)
