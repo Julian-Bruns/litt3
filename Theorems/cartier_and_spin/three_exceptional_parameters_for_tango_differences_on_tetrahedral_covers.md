@@ -26,4 +26,12 @@ The Galois closure \(Z\to X\) is étale with group \(A_4\). It carries **six con
 
 Each exceptional row gives one Frobenius orbit of parameters. The first is a collision on the \(x\)-line, the other two arise at branch points. The table gives lower bounds on the full tower. In particular, even using all conjugates of a solvable sextic class need not give the distinct maximum.
 
-[Proof](../../Proofs/cartier_and_spin/three_exceptional_parameters_for_tango_differences_on_tetrahedral_covers.md)
+## Every next double in the three exceptional rows
+
+In each exceptional row, \(Y\) is ordinary of genus seven. The following stronger statements are by **exact finite-field calculation**.
+
+* On \(Y\) there are exactly two Tango classes.
+* Of the \(2^{14}-1\) connected étale doubles of \(Y\), only \(Z\) acquires any more. On \(Z\) there are exactly six.
+* No regular nonzero Cartier-fixed form on any of these doubles attains \(2/3\). Among forms whose zero divisors are multiples of three, the table is sharp there. The unrestricted best count on these doubles is seven in the second and third rows and either six or seven in the first.
+
+[Verification program](../../Proofs/cartier_and_spin/tetrahedral_doubles.py) · [Proof](../../Proofs/cartier_and_spin/three_exceptional_parameters_for_tango_differences_on_tetrahedral_covers.md)

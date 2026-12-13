@@ -83,3 +83,48 @@ for d, a, b in [(p.discriminant(),p,p.derivative()), (J.resultant(f),J,f)]:
 ```
 
 Finally \(g_Z-1=12\) by étaleness. Dividing the counts by twelve gives the table.
+
+## All doubles of the exceptional sextics
+
+Use the [Cartier quadratic map](the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md) on \(Y\). It lists the Tango classes on \(Y\) as its zeros, and exchanged pairs on doubles by the nonzero values with even divisor. We verify the assertion in the three exceptional rows with [a SageMath calculation](tetrahedral_doubles.py).
+
+### Splitting the candidates
+
+Use the logarithmic derivative relative to \(\omega\). Its invariant part is \(\Lambda\omega\), with the 81 choices
+\[
+  \Lambda=(x+g)S+r+s' x+t(S^2-x^2)
+\]
+of the [cyclic cubic calculation](tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md#enumerating-all-classes). Indeed one such origin is \(xS\omega\), and translations are the regular Cartier-fixed forms. The involution of \(Y/C\) splits translations into two eigenspaces.
+
+For zero anti-invariant part use the three projections on \(C\), since evenness is unchanged by étale pullback. The program checks the fifteen representatives of that test. For a change \(x'=x+g\) use \(A'=A+g^3-g,\ E'=f(-g)\). Only \(g=r=s'=t=0\) passes up to the symmetries. Its translates have values \(Q_i\omega^2\). The first gives the old pair on \(Y\), and the other two give the same connected double \(Z\) of \(Y\) with four more classes in all.
+
+For the other eigenspace put
+\[
+   L=T-\frac{k}{1-w}(1+x_0x),\qquad X'=x-x_0,\qquad
+   G\in\langle Q,X'L,L^2\rangle .
+\]
+All anti-invariant regular differentials are \(G\omega/\sqrt Q\). Indeed divide by \(\sqrt Q\omega\). On the elliptic quotient the three ratios \(1,X'L/Q,L^2/Q\) have pole orders \(0,3,2\) at contact and no other poles. The line \(L\) has order two since the cubic agrees with the smooth conic through order five. On \(C\) the orders double, which is allowed by the zeros of \(\sqrt Q\omega\) on \(Y\). This gives three independent sections, the entire anti-invariant dimension \(7-4\).
+
+With primes denoting \(d/dx\), Cartier fixation is exactly
+\[
+                         G^3=-(fQG)'' .
+\]
+Indeed multiply the differential by \((y\sqrt Q)^3\) and apply Cartier. The program writes the three right sides in the cubed basis by evaluation, using \(T'=x(T+k)/(T+1+x^2)\). The cubed basis suffices because Cartier preserves regularity and the sign. Over fields of degrees \(36,72,48\) over the prime field respectively, the three equations give three linearly independent fixed solutions over the coefficient field. This proves ordinarity and geometric completeness. In a fixed basis the coefficients of any further fixed solution belong to \(\mathbf F_3\). Negation by the involution leaves thirteen nonzero directions to check.
+
+### Rejecting the remaining candidates
+
+For each of the \(81\cdot13\) choices with nonzero anti-invariant part, let \(M\omega^4\) be the norm to \(C\) of the quadratic value. By the translation formula and \(y Q'=-x S Q\),
+\[
+ M=\left(B-\Lambda^2-y\Lambda'-G^2/Q\right)^2
+                  -\frac{\big((\Lambda+xS)G-yG'\big)^2}{Q}.
+\]
+It must vanish identically or have even divisor for a pass. Project this quartic differential to the lines of \(x\) and \(x+aS\) for \(a\) a generator of the coefficient field, \(a\ne\pm1\). Each function has pole divisor equal to the six simple zeros of \(\omega\). Hence the norm of the **function** \(M\) to each line is a polynomial of degree at most 24. Its zeros have multiplicities divisible by three by the Cartier quadratic map. Write the polynomial in the cube of the line coordinate, using nine values. A pass requires both resulting octics to vanish or be squares up to scalar.
+
+The program evaluates \(M\) at ten split \(x\)-fibres and checks the tenth norm against interpolation. For the other projection it first recovers \(M\) in the basis
+\[
+             x^i S^j (S^2-x^2)^k,\qquad
+              j\le1,\quad k\le2,\quad i+j+k\le4
+\]
+with nonnegative exponents. These are 21 regular sections after multiplying by \(\omega^4\), independent by the degree-six equation in \(S\), and \(h^0(4K_C)=21\). At \(x+aS=r\) take the resultant against the monic normalization of \((S^3-S)^2-f(r-aS)\). This computes the norm also in nonreduced fibres.
+
+The sole survivor in each row is \(\Lambda=xS,\ G=\pm Q\), with value zero, precisely the original two classes. No converse to the projected square tests is needed. The [pair correspondence](tango_pairs_and_five_term_relations_in_characteristic_three.md) now gives the last assertion. Indeed eight distinct multiple zeros of a regular fixed form in genus thirteen use all 24 degrees and give a pair of Tango classes. Seven such zeros can leave a nonzero remainder of degree three, which the Tango test does not address.
