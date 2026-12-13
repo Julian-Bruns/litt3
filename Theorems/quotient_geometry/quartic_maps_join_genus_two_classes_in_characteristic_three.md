@@ -25,7 +25,7 @@ The shared genus-two atlas is
 \[
  A(w):\quad y^2=z^6-z^4+(r-r^3)z^3-z^2+1.
 \]
-It has degrees eight and four to the two lines respectively. Together with the fivefold triangle, these moves account for every merger beyond primary and cubic moves. The component of \(T(w)\) has size \(25\) except as follows.
+It has degrees eight and four to the two lines respectively. The [theta divisor of exact forms](../jacobians/the_genus_two_theta_divisor_and_its_degree_four_incidence_curve.md) recovers the quartic and its connected degree-four pullback to \(X_r:y^2=x(x^4-x^2+r^2)\). Together with the fivefold triangle, these moves account for every merger beyond primary and cubic moves. The component of \(T(w)\) has size \(25\) except as follows.
 
 | Condition | Size |
 |---|---:|
