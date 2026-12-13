@@ -10,7 +10,11 @@ Let \(b\) be the first positive lower break of the wild group \(P\), and \(Q=|P/
 \[
                    a,\ T,\ m,\ b,\ Q\ \le C .
 \]
-Thus the prime-to-\(p\) part of **every** atlas degree is at most \(C^2\). The order of the whole wild group has not been bounded here.
+Thus the prime-to-\(p\) part of **every** atlas degree is at most \(C^2\). More precisely, at **each** positive lower break \(h\) write \([P:P_{h+1}]=p^{s_h}\). Then
+\[
+           p^{\lceil s_h/2\rceil}\mid a(h+1)+2g-2 .
+\]
+This bounds the size of every fixed jet image independently of \(d\). It leaves the last break and total wild order open.
 
 For the coarse map \(f\) the differential \((df)^m/f^{m-1}\) is regular with zero divisor
 \[

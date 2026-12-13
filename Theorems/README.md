@@ -4,7 +4,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 
 ## Reductions of the full common-cover question
 
-- [One common étale cover without a shared quotient gives infinitely many joint images without one, with a fixed set of monodromy primes.](quotient_geometry/one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)
+- [One orbifold for the entire class or infinitely many coreless joint images for every pair at fixed monodromy primes.](quotient_geometry/one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)
 - [A uniform atlas degree bound from the primes of the stabilizer. Large atlases require large simple groups.](quotient_geometry/local_actions/bounded_prime_support_bounds_the_degree_of_an_orbifold_atlas.md)
 - [The wild fibre on every large atlas. The degree has bounded prime-to-characteristic part.](quotient_geometry/local_actions/uniform_bounds_at_the_wild_fibre_of_large_orbifold_atlases.md)
 - [Every curve is a double quotient of an étale level of one genus-two curve. Double and cubic tests for universality in all characteristics.](quotient_geometry/tame_covers/universality_is_closure_under_small_cyclic_quotients_of_one_tower.md)
@@ -507,7 +507,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Cubic maps between lines with double marks and three elliptic classes on one genus-thirteen curve.](quotient_geometry/cubic_maps_between_lines_with_double_marks_and_three_elliptic_classes.md)
 - [One Bolza level has a uniform triple elliptic fibre.](quotient_geometry/tame_covers/one_triple_elliptic_fibre_on_an_etale_bolza_level.md)
 - [Intersection fields control which étale refinements preserve orthogonality.](jacobians/orthogonal_curve_maps_after_etale_base_change.md)
-- [Swan divisibility restricts first wild breaks and tame ramification.](quotient_geometry/local_actions/ramification_constraints.md)
+- [Bounded mean ramification and stabilization of increasing unions of finite wild groups.](quotient_geometry/local_actions/bounded_mean_ramification_and_increasing_unions_of_wild_groups.md)
+- [Swan divisibility at every wild break uses the full quotient through that break.](quotient_geometry/local_actions/ramification_constraints.md)
 - [Invariant principal parts descend after Frobenius to an elementary abelian subextension.](quotient_geometry/local_actions/invariant_principal_parts_and_elementary_abelian_subextensions.md)
 - [Two elliptic branch profiles recognize split-pencil partners of Bolza.](quotient_geometry/two_complete_branch_profiles_on_one_fixed_ordinary_elliptic_curve.md)
 - [Two pluricanonical sections recover a map and its different](cartier_and_spin/two_sections_and_one_derivative_recover_a_curve_from_a_birational_linear_system.md)

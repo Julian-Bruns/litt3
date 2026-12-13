@@ -1,28 +1,13 @@
-# First-break Swan divisibility and tame ramification constraints
+# Swan divisibility at every wild break
 
-Version1,2026-09-14.
+Let a finite \(p\)-group \(G\) act faithfully and \(k\)-linearly on \(k[[z]]\) over a perfect field of characteristic \(p>0\). Write \(G_i\) for the lower groups and \(\epsilon(G)=\sum_{i\ge1}(|G_i|-1)\) for the Swan conductor of the regular representation.
 
-Let \(k\) be perfect of characteristic \(p>0\), and let a nontrivial
-finite \(p\)-group \(G\) act faithfully and \(k\)-linearly on \(k[[z]]\).
-Use the lower ramification groups \(G_i\), and put
+For **every** positive lower break \(h\) put \(p^{s_h}=[G:G_{h+1}]\). Then
 \[
- \epsilon=\sum_{i\ge1}(|G_i|-1).
+           p^{\lceil s_h/2\rceil}\mid\epsilon(G)+h .
 \]
-If \(b\) is the first positive break and
-\(|G/G_{b+1}|=p^r\), then
-\[
- p^{\lceil r/2\rceil}\mid\epsilon-b(|G|-1).
-\]
-The same statement applies to every subgroup, using its own lower
-filtration \(H_i=H\cap G_i\).
+The exponent uses the entire quotient through \(h\). Equivalently one can subtract \(h|G|\) inside the divisibility. The same modulus divides every subsequent break difference and the change in \(\epsilon\) on passing to \(G/G_{h+1}\) acting on the invariant disc. All assertions apply to subgroups with their induced lower filtration.
 
-Suppose the action extends to \(I=G\rtimes C_t\), with \(p\nmid t\).
-Write its positive lower breaks as \(b_1<\cdots<b_\ell\), and put
-\(r_i=\dim_{\mathbf F_p}(G_{b_i}/G_{b_i+1})\). Then
-\[
- t\mid b_i(p^{r_i}-1),\qquad t\mid\epsilon,
- \qquad b_1\equiv\cdots\equiv b_\ell\not\equiv0\pmod p.
-\]
-These are necessary constraints on actual local actions.
+If the action extends to \(I=G\rtimes C_t\), with \(p\nmid t\), write \(p^{r_h}=[G_h:G_{h+1}]\). Then \(t\mid h(p^{r_h}-1)\) at each positive break and \(t\mid\epsilon(G)\). All positive breaks have the same nonzero residue modulo \(p\).
 
-[Proof and exact references](../../../Proofs/quotient_geometry/local_actions/ramification_constraints.md).
+[Proof and references](../../../Proofs/quotient_geometry/local_actions/ramification_constraints.md) · [Consequence for increasing unions](bounded_mean_ramification_and_increasing_unions_of_wild_groups.md)

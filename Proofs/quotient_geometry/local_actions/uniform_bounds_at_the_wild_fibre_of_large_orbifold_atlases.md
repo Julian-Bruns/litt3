@@ -55,4 +55,6 @@ This gives \(A\le A_*\), since in the large case \(A<U<Q\le R^2\). Always \(U\le
  C=42B+B(B+1)(B+2)+B A_*+b_*Q_* A_* .
 \]
 
+For any positive break \(h\), use \(a\epsilon=(aT/m)q+a+B\), where \(aT/m=u\) is integral. [Swan divisibility at \(h\)](ramification_constraints.md) gives the displayed congruence since \(p^{s_h}\mid q\).
+
 Finally the order of the displayed differential above zero is \(m(m-1)-(m-1)m=0\). Above infinity it is \(m(\epsilon-1)-e=mB/a\), and elsewhere it is zero.

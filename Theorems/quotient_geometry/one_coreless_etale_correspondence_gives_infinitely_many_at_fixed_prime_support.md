@@ -17,6 +17,13 @@ In particular, for two **given** finite étale maps one can decide whether they 
 
 On a common maximal étale field \(M\), let \(U,V\) be the geometric deck groups of \(X,Y\). In any compactly generated open subgroup \(A\subseteq\operatorname{Aut}_k(M)\) containing them, only finitely many double cosets \(UaV\) give a core, and \(U\) has only finitely many compact overgroups inside \(A\).
 
-Consequently, if **any** two curves in one common-cover class admit a span without a core, **every** pair in that class admits infinitely many such joint images, with a fixed finite set of monodromy primes for each pair. A further finite étale change of either endpoint is allowed here. The other possibility is that every compactly generated open subgroup is compact. In that case any finite family of endpoint fields in \(M\) has a common nonconstant subfield.
+**Every increasing sequence of compact open subgroups of \(G=\operatorname{Aut}_k(M)\) stabilizes**, with no prime restriction. Every compact subgroup is contained in a maximal compact open subgroup.
+
+Thus there are exactly two alternatives for the entire common-cover class.
+
+* \(G\) is compact. One effective orbifold admits atlases from **every** curve in the class, compatible with every finite étale map between them. For each pair there are only finitely many joint images, all with a core.
+* \(G\) is noncompact. **Every pair** admits infinitely many jointly minimal spans without a core, on one fixed finite set of monodromy primes for that pair.
+
+In particular infinitely many joint images between any one pair already imply the second alternative. Arbitrary finite étale changes of either endpoint are allowed throughout.
 
 [Proof](../../Proofs/quotient_geometry/one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)

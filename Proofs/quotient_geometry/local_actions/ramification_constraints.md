@@ -1,45 +1,32 @@
-# Proof: first-break Swan divisibility and tame ramification constraints
+# Proof by the denominators of consecutive upper breaks
 
 [Statement](../../../Theorems/quotient_geometry/local_actions/ramification_constraints.md).
 
 Use Serre's lower groups \(G_i\), break function \(i_G\), and graded
 maps \(\theta_i\). The standard inputs are in
-[Serre, *Local Fields*, IV§1 Proposition4; IV§2 Propositions7,9,11;
+[Serre, *Local Fields*, IV§1 Proposition4; IV§2 Propositions 7, 9, 10, 11;
 VI§2 Theorem1′ and Proposition2, Corollary1′](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/Serre-Local.pdf#page=68).
 These chapters assume a separable residue extension, so they apply to
 the totally ramified extension \(k((z))/k((z))^G\).
 
-## First-break divisibility
+## Break differences
 
-For a complex representation \(V\), Serre's Artin conductor \(f(V)\)
-gives the integral Swan conductor
+Write the positive breaks as \(b_1<\cdots<b_\ell\), put \(s_i=s_{b_i}\), \(s_0=0\), and set
 \[
- \operatorname{Sw}(V)=f(V)-\operatorname{codim}V^G
- =\sum_{i\ge1}\frac{|G_i|}{|G|}\operatorname{codim}V^{G_i}.
+             u_i=\frac{1}{|G|}\sum_{a=1}^{b_i}|G_a| .
 \]
-Thus \(\operatorname{Sw}(\mathbf C[G])=\epsilon\), and the regular
-representation gives
-\[
- \epsilon-b(|G|-1)
- =\sum_{\rho\ne1}\dim\rho\,
-       \bigl(\operatorname{Sw}(\rho)-b\dim\rho\bigr).            \tag{1}
-\]
-Put \(A=G/G_{b+1}\). Its irreducible characters are linear and, except
-for the trivial character, have Swan conductor \(b\); their terms vanish.
-Twist the remaining irreducibles by \(A^\vee\). Swan conductors are
-constant on each orbit: above \(b\) the restrictions agree, while at
-indices \(1,\ldots,b\) every member is nontrivial irreducible and has
-zero \(G\)-invariants.
+For each \(i\) take a complex irreducible \(V\) of \(G/G_{b_i+1}\) which is nontrivial on \(G_{b_i}\). It exists by the regular representation. The invariant spaces for the lower groups are zero through \(b_i\) by normality and full thereafter. Thus the Swan conductor is \(u_i\dim V\), an integer.
 
-If \(\dim\rho=p^a\) and its twisting stabilizer has order \(p^s\),
-the stabilizing characters give distinct character lines in
-\(\operatorname{End}(\rho)\). Hence \(s\le2a\), and also \(s\le r\).
-The orbit contributes
+The last group \(G_{b_i}/G_{b_i+1}\) is central in this quotient by the lower commutator rule. It acts by scalars, so character orthogonality gives
 \[
- p^{r-s+a}\bigl(\operatorname{Sw}(\rho)-bp^a\bigr)
+            (\dim V)^2\le [G:G_{b_i}]=p^{s_{i-1}} .
 \]
-to (1). Its exponent is at least
-\(\max(a,r-a)\ge\lceil r/2\rceil\), proving the divisibility.
+Since irreducible degrees of a finite \(p\)-group are powers of \(p\), the denominator of \(u_i\) divides \(p^{\lfloor s_{i-1}/2\rfloor}\). Consequently
+\[
+ b_{i+1}-b_i=p^{s_i}(u_{i+1}-u_i)
+           \ \in\ p^{\lceil s_i/2\rceil}\mathbf Z .
+\]
+Also \(\epsilon(G)+b_\ell=|G|u_\ell\) is divisible by \(p^{\lceil s_\ell/2\rceil}\). Subtract successive differences to obtain the assertion for every break. The quotient \(A=G/G_{b_i+1}\) has \(\epsilon(A)+b_i=p^{s_i}u_i\) by transitivity of differents, or by applying the Swan formula to its inflated regular representation. This gives the quotient assertion.
 
 ## Tame characters and positive breaks
 
