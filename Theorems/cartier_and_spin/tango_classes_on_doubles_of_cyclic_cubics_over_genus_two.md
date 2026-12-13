@@ -72,6 +72,8 @@ Count the distinct zeros on \(C\) of the quartic differential \(D\omega^4\), giv
 \]
 When \(n=8\) every difference between the two pairs has only triple zeros. Use a connected component of the fibre product of the two doubles over \(C\), of degree at most twelve over \(X\).
 
+For the conic test this calculation gives [exactly three exceptional orbits](three_exceptional_parameters_for_tango_differences_on_tetrahedral_covers.md) where none of the fifteen differences on the Galois closure attains the distinct maximum.
+
 These are results on the indicated levels. A failure says nothing about unrelated sextics or unbounded towers.
 
 [Proof](../../Proofs/cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md) · [SageMath test](../../Proofs/cartier_and_spin/cyclic_cubic_doubles.py)

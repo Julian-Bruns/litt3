@@ -124,6 +124,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [All pairs of exact classes, the counts with prescribed poles and the unique completion of any triple.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
 - [The Cartier quadratic map recovers exact classes on all doubles with prescribed branch and invariant remainder.](cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md)
 - [Tango classes on doubles of cyclic cubics over genus two. A conic in three-rank one and three quartics in the ordinary case.](cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md)
+- [Three exceptional parameters for Tango differences on tetrahedral covers. All fifteen conjugate pairs can have repeated zeros.](cartier_and_spin/three_exceptional_parameters_for_tango_differences_on_tetrahedral_covers.md)
 - [A polynomial on the base curve tests Tango classes of every prescribed étale degree.](cartier_and_spin/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)
 - [A quartic differential, a discriminant and linear signed residues for trace-zero Tango sextics.](cartier_and_spin/a_quartic_differential_and_a_signed_residue_test_for_tango_sextics.md)
 - [Two critical pencils and a linear Frobenius test recover six Tango classes and their least level.](cartier_and_spin/two_critical_pencils_and_frobenius_for_six_tango_classes.md)
