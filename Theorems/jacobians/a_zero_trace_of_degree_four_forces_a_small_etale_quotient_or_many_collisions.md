@@ -11,13 +11,27 @@ be finite étale maps of smooth projective connected curves. Suppose \(b=g_X-1>0
 \]
 This is a condition on regular differentials alone. No common quotient is assumed.
 
-Write \(\delta=p_a(R)-g_W\), the total singularity defect, counting each unordered pair of coincident local branches with its intersection multiplicity. Then \(p\mid20b-\delta\). **If \(\delta<2b\)** there are only the following possibilities.
+Write \(\delta=p_a(R)-g_W\), counting pairs of coincident local branches with their intersection multiplicities. Then
+\[
+             p\mid20b-\delta,\qquad
+             \delta=0\quad\text{or}\quad\delta\ge2b .
+\]
+**Smooth case.** If \(\delta=0\) then \(p=5\). There is a finite étale map \(X\to D_0\) of genus \(1+4/k_0\) on the target, with \(k_0=1,2\) or \(4\). The image \(R\) is pulled back from a smooth connected curve in \(D_0\times Y\) finite étale of degrees \(4,16/k_0\) there. In characteristic three a smooth joint image with this zero trace is impossible as well.
 
-* \(p=5,\ \delta=0\). There is a finite étale map from \(X\) to a curve of genus \(2,3\) or \(5\).
-* \(p=7,\ \delta=4b/3\). In particular \(3\mid b\).
+For \(X=R_{125}:y^2=x^{125}-x\) there is [no proper hyperbolic étale quotient](../cartier_and_spin/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md). Thus for **any genus-two target**, including Bolza, a degree-four span as above must have \(\delta\ge125\).
 
-In either case there are \(k_0\in\{1,2,4\}\), a curve \(D_0\) of genus \(1+4/k_0\), a separable map \(X\to D_0\) and a smooth connected curve \(W_0\subset D_0\times Y\) of degree four over \(D_0\) and finite étale of degree \(4(p-1)/k_0\) over \(Y\). One recovers \(W\) as the normalization of \(X\times_{D_0}W_0\). The maps from \(X,W_0\) to \(D_0\) have matching uniform indices dividing four, all one when \(p=5\). The precise construction uses a [complete curve of quartic pencils](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md). The alternatives are necessary conditions. In characteristic three a smooth joint image with this zero trace is impossible as well.
+## The first two derivatives
 
-For \(X=R_{125}:y^2=x^{125}-x\) there is [no proper hyperbolic étale quotient](../cartier_and_spin/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md). Thus for **any genus-two target**, including Bolza, a degree-four span as above must have \(\delta\ge125\). Larger defects, nonzero trace and other joint degrees remain open under this test.
+Differentiate the defining section of \(R\) along \(X\) in the Frobenius frames supplied by trace zero. Let \(l\) count the zeros of its projective derivative with multiplicities. There is a second gap
+\[
+                 \delta-2l=0\quad\text{or}\quad\delta-2l\ge2b .
+\]
+The first case is exactly when the section and its first two derivatives are generically dependent. In this case every cluster in a fibre has the same size, with distinct tangents. Apart from the smooth case the following list is exhaustive as necessary conditions.
+
+* The fibre divisors span a fixed pencil. The maps come from its [Galois quotient](../curve_arithmetic/zero_mixed_norm_reconstructs_etale_spans_over_pencils.md) and \(f\) factors into two étale doubles.
+* The [quartic pencils](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md) vary with three theta nodes. Then \(p=5,\ Y\simeq\{y^2=x^5-x\}\) and \(b=7d\) with \(X\) nonhyperelliptic admitting a separable map of degree \(d\) to a genus-two curve. Here \(\delta=60d\).
+* They vary with four nodes. Then \(p=5\) or \(7\), \(Y\) has an elliptic double quotient, \(f\) factors into two étale doubles, and \(X\) maps separably to an elliptic curve in degree between \(2b/3\) and \(4b/(p-2)\).
+
+In the last two cases \(\delta\ge4b\). In particular over \(R_{125}\) with **primitive** quartic monodromy one must have \(\delta\ge122+2l\). Nonzero trace and other joint degrees remain open under this test.
 
 [Proof](../../Proofs/jacobians/a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md)

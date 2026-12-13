@@ -43,13 +43,49 @@ Finally \(\xi k_0=4a\) by multiplication by two. The component has positive thet
 
 ## The hyperbolic case and its involution
 
-For any component the subline evaluation on its normalization has degree \(a\). Indeed write \(\mathcal N\) for the universal subline and \(h\) for this degree. The vanishing of the top Chern class of \(H\otimes\mathcal N^{-1}\) gives \(2h-2a=0\) by the same Poincaré formula. Degree one is impossible. In degree two a normalization of genus at least two would have a unique hyperelliptic pencil, contradicting variation of the evaluation lines in its Picard variety. They vary because the mixed class has square \(-2a\). Thus if \(g_D\ge2\), its component has degree at least three, and four is the only possibility since no degree-one component can remain. Then \(k_0\) is a power of two dividing \(g_Z-1\le4\).
+For any component the subline evaluation on its normalization has degree \(a\). Indeed write \(\mathcal N\) for the universal subline and \(h\) for this degree. The vanishing of the top Chern class of \(H\otimes\mathcal N^{-1}\) gives \(2h-2a=0\) by the same Poincaré formula. Degree one is impossible. In degree two a normalization of genus at least two would have a unique hyperelliptic pencil, contradicting variation of the evaluation lines in its Picard variety. They vary because the mixed class has square \(-2a\). The determinant divisor is reduced by the tangent calculation. If reducible, it must therefore consist of two smooth elliptic translates of theta degree two, meeting in four nodes by adjunction. The four intersection points are a coset of the two-torsion of either elliptic curve, since all are two-torsion in the surface. Translating by this subgroup fixes both components and hence the bundle by reconstruction, giving \(k_0=4\). An integral divisor cannot normalize to an elliptic curve, as the image of an elliptic curve in an abelian variety is a smooth elliptic translate. Thus in the integral case \(a=4\), \(g_Z=5-s\) with \(s\le3\) nodes, and \(k_0\) is a power of two dividing \(g_Z-1\le4\).
 
 The hyperelliptic involution of \(Y\) pulls \(H\) back to an isomorphic bundle, since it inverts the subline set, which is symmetric by Serre duality, and the set determines \(H\). Thus inversion on the normalization pulls the pencils back by this involution. A fixed parameter lies over a two-torsion subline \(N\). This is a node. This is impossible for \(g_Z=5\) since the integral divisor has arithmetic genus five. At a fixed parameter the pencil lies in \(H^0(K_Y^2)\), on which the hyperelliptic involution acts by a scalar.
 
+## Even fibres
+
+Write a candidate even fibre as the square of a section of \(K_Y N^{-1}M\), with \(M^2=\mathcal O_Y\). For \(N\ne M\) this space has dimension one. Its generator squares into the pencil exactly when it lifts to \(H\otimes M\). In fact the connecting map to \(H^1(NM)\) is tested by pairing with this same generator, which evaluates the functional of the pencil on its square. Thus \(M\) must be a node, and the generator is the wedge of the sublines \(N,M\) of \(H\).
+
+At \(N=M\) the condition is the nondegenerate binary quadratic from the node calculation, now on \(H^0(K_Y)\) via the boundary isomorphism. Its two roots are precisely the two limits of the wedge direction along the branches. Indeed the derivative of the moving subline on each branch is a nonzero element of \(H^0(K_Y)\), giving the first term of the wedge. The two tangents are distinct and the squares remain in the pencil. Directions for distinct nodes cannot agree since the half-divisor recovers \(M\).
+
+Use the actual universal subline \(\mathcal N\subset H\) on the product. Its restriction at a fixed point of \(Y\) has degree \(-a\) on \(Z\). In the pencil written with \(K_Y^2\mathcal N^{-2}\) the wedge square vanishes exactly twice at each branch above \(M\). There are \(a/2\) such branches. Saturating therefore gives degree \(a\), or \(-a\) after removing the degree-\(2a\) twist to normalize. The other line factor has the same degree, proving semistability after any finite pullback. Disjoint sections give the asserted splitting and projective trivialization.
+
+For \(s=4\), the four nodes are a coset of the two-torsion of either elliptic component after translation. Their product in \(J_Y\) is trivial. On the target line of each pencil take the double branched at these four directions. Its pullback to \(Y\) splits. Indeed the sum of the four half-divisors has line bundle \((K_YN^{-1})^4\) by that product, the pullback of \(\mathcal O(2)\). Thus \(Y\) maps by degree two to the elliptic double. There are finitely many involutions of \(Y\) and invariance under any given one is closed on the parameter curve. Hence a single elliptic double works throughout. In the fibres with a fifth even direction, Riemann–Hurwitz gives exactly ten units of ramification, already used up by the five fibres. All have two points.
+
+## Three nodes
+
+At a node the pencil is a line in the space of binary quadratics on the hyperelliptic line, since it is in \(H^0(K_Y^2)\). Every other node gives a quadratic cutting out a pair of distinct Weierstrass values, by the pair description of nontrivial two-torsion. Two such pairs cannot overlap since the pencil is basepoint free. For three nodes the three pairwise differences thus give a partition of the six values. Write \(Q_i\) for the quadratic of the pair opposite node \(i\). At node \(i\) the pencil is spanned by the other two quadratics. They cannot span \(Q_i\) as well, since then the product of the three nodes would give a fourth node by the square test.
+
+Use the discriminant pairing on binary quadratics, normalized so the three \(Q_i\) have norm one. Write \(u,v,w\) for their pairings in order \(12,13,23\). No square \(u^2,v^2,w^2\) equals one, since the corresponding pairs have disjoint roots. In the pencil at node one the two squares of linear forms give the two directions with a canonical half-divisor. Either direction is a quadruple fibre if its linear form vanishes at a Weierstrass value. This must be in pair one, by basepoint freeness. Equivalently that square is orthogonal to \(Q_1\).
+
+Thus at least one such quadruple occurs at node one exactly when
+\[
+                     u^2+v^2-2uvw=0 ,
+\]
+by testing \(vQ_2-uQ_3\) for zero discriminant, and both occur when \(u=v=0\). Each direction is the extra direction on one of the two branches. With at least three extra quadruples, either one node has two and another at least one, or all three have one. In the latter case the three equations force \(u^2=v^2=w^2=uvw\), necessarily zero. The former also forces all pairings zero. Up to coordinates the three quadratics are then
+\[
+                         XZ,\quad X^2-Z^2,\quad X^2+Z^2 .
+\]
+This gives the curve in the statement. In the pencil at each node the two squares are harmonic relative to the two pair quadratics, directly in these coordinates. Their roles as section and extra direction switch between the two branches.
+
+## Counting quadruple fibres on a section
+
+The half-divisor can be \(2y\) only where
+\[
+              N=M K_Y(-2y).
+\]
+The map \(y\mapsto M K_Y(-2y)\) has theta degree eight and meets \(M\) at the six Weierstrass points. It does not map into any component of the determinant divisor. Indeed its image generates the Jacobian by differences and the map is generically one-to-one, since two different equivalent doubled points would be hyperelliptic fibres. For an elliptic component this leaves at most two further intersections. At \(M\) itself no quadruple occurs in the five-direction case.
+
+In the three-node configuration with six extra quadruples, the intersection with the integral divisor has degree sixteen. The two branches at \(M\) contribute at least twelve in total from the six Weierstrass points. Each branch is tangent to the displayed map at its own Weierstrass point. Indeed its tangent in \(H^1(\mathcal O_Y)\) annihilates the corresponding canonical differential by the quadratic equation at the node, so is evaluation at its zero. This also gives the tangent of the doubled Abel map. At tangency the contact is at least three. Inversion preserves both smooth branches being compared and acts as minus one on tangent space. In odd local coordinates for inversion the graphs are odd, so their contact is odd. This uses all sixteen intersections.
+
 ## The cost
 
-Apply the [maximal-step theorem](curves_of_pencils_and_their_first_unstable_frobenius_pullback.md). Pull back to \(Z\), where the \(n\)-th step is still maximal by étaleness. On \(Z^{(-n)}\) the second fundamental map identifies the tangent line with the vertical tangent of the pulled-back projective pencil at its maximal subline. This identification respects inversion since the action on the pencil is pulled through Frobenius. At a fixed point the first tangent would have sign minus and the second sign plus, which is impossible. Thus there are no nodes and \(g_Z=5\).
+Apply the [maximal-step theorem](curves_of_pencils_and_their_first_unstable_frobenius_pullback.md). Pull back to \(Z\), where the \(n\)-th step is still maximal by étaleness. A node would give semistability of this pullback by the even-fibre calculation. Thus there are no nodes and \(g_Z=5\).
 
 Let \(d\) be the degree of \(C\to D^{(-n)}\), so \(g_C-1=4d/k_0\). The dual of the bundle carrying the sublines, up to a line twist, is the pullback of \(E\) by degree \(p^{n-e}d\). The universal evaluation line on \(D\) at any one parameter has degree zero by normalization. Thus the twisting line has degree \(-t\). Comparing degrees gives
 \[

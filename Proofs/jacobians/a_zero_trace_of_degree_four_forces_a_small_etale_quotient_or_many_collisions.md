@@ -24,36 +24,74 @@ The second fundamental map for \(U\) kills \(s\), so is a map
 \[
             T_X(B)\longrightarrow (V/U)\otimes K_X .
 \]
-This map is independent of the frame of \(L\). The degree of the target minus that of the source is \(\delta-2b-2l\). Since this number is negative for \(\delta<2b\), the map vanishes. Hence \(U=F^*E_X\otimes L\) for a rank-two subbundle \(E_X\subset V_0\). Indeed the projective coordinates of the annihilator of \(U\) have ratios with zero derivative, hence are \(p\)-th powers, and the resulting subbundle extends by saturation.
+This map is independent of the frame of \(L\). The degree of the target minus that of the source is \(\delta-2b-2l\). If this map is nonzero, the three derivatives of orders zero through two are generically independent and \(\delta-2l\ge2b\). Otherwise \(U=F^*E_X\otimes L\) for a rank-two subbundle \(E_X\subset V_0\). Indeed the projective coordinates of the annihilator of \(U\) have ratios with zero derivative, hence are \(p\)-th powers, and the resulting subbundle extends by saturation.
 
 The pencils are basepoint free. If the two generators vanish at some fixed \(y\) on a fibre, both evaluations in pulled-back frames vanish to order at least \(p\) in the \(X\)-variable there. This is impossible for \(s\). After removing the local factor of the derivative defining \(B\), the second generator at a zero of \(s\) therefore evaluates to a unit. The order calculation above gives \(m_i=1+\operatorname{ord}_x B\) for **every** \(i\).
 
 In fact \(\delta=2l\). Locally expand \(s\) in the two pulled-back generators as \(s_0+\tau(u)s_1\) up to a unit, with \(u\) a parameter at \(x\) and \(\tau(0)=0\). At the point in question \(s_1\) is a unit. For \(m=m_i\) the first terms of total degree \(m\) in local coordinates \(u,v\) are nonzero multiples of \(u^m\) and \(v^m\) alone, since the variations of the generators start at order \(p\) and \(\operatorname{ord}_x\tau=m\). The \(m\) tangents are distinct. Summing \(\binom m2\) over the \(4/m\) clusters gives \(2(m-1)\).
 
-## The degree equations
+## A curve of pencils
 
-The map from \(X^{(1)}\) to the space of pencils is nonconstant since \(\deg V_0<0\) and the underlying universal line is normalized. Let \(D\) normalize the image and let \(E\) be its tautological pencil. Factor the map, including the first Frobenius, as a separable map from \(X\) to \(D^{(-n)}\) followed by Frobenius of degree \(q=p^n,\ n\ge1\). In \(U\) the distinguished line \(\mathcal O_X\) has degree strictly larger than its quotient because \(l<b\). This is the unique maximal line, with slope difference \(2b-l\). It is not horizontal at the generic point. Thus the first unstable pullback of \(E\) is its \(n\)-th and \(g_D\ge2\), by the [connection argument](curves_of_pencils_and_their_first_unstable_frobenius_pullback.md#a-maximal-step-forces-étaleness). Explicitly, separable pullback preserves semistability and scales unstable gaps. An earlier instability would make the maximal line horizontal at the last step. Its nonzero second fundamental map bounds the last gap by \(2g_D-2\).
+All remaining arguments assume that the second fundamental map vanishes. If the pencil is constant, apply the [fixed pencil theorem](../curve_arithmetic/zero_mixed_norm_reconstructs_etale_spans_over_pencils.md). Every ramified fibre has type \(22\) or \(4\). By Hurwitz their counts solve \(2n_2+3n_4=10\), so there are at most two four-cycles. Modulo the normal Klein group in \(S_4\), only these four-cycles can give inertia and their images have order two. A tame Galois cover of the line with at most two branch points is cyclic by Hurwitz. Thus the group has order dividing eight and is imprimitive. The degree is four also after base change so the blocks persist.
 
-Use the [fixed bundle for quartic pencils](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md). Pull back by the étale quotient \(Z^{(-n)}\to D^{(-n)}\) of degree \(k_0\mid4\) and take a connected component \(X'\). Put \(z=g_Z-1\le4\), \(b'=g_{X'}-1\), and \(d=\deg(X'\to Z^{(-n)})\). The latter map is separable. On \(Z\) the normalized pencil has degree \(-8\), so on \(Z^{(-n)}\) its \(n\)-th pullback has slope difference \(2j\) with \(1\le j\le z\). Its maximal line has degree \(-4q+j\). Pullback of this line is the line of \(s\) after removing \(L\). Hence
+Otherwise let \(D\) normalize the curve of pencils. The map from \(X\) to \(D\) factors as a separable map to \(D^{(-n)}\) followed by Frobenius of degree \(q=p^n\), with \(n\ge1\). Use the [quartic pencil theorem](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md), with \(Z\to D\) étale of degree \(k_0\) and \(a=\deg_Z\Theta\). Pass to one connected component \(X'\) of the pullback by \(Z^{(-n)}\to D^{(-n)}\). Write \(b'=g_{X'}-1\), let \(d=\deg(X'\to Z^{(-n)})\), and write \(l'\) for the pulled-back degree of \(B\).
+
+In the pencil normalized on \(Y\), pulled to \(X'\), the incidence selects a line of degree \(-4b'\), by removing \(L\). The pencil has degree \(-2aqd\). Put
 \[
-             M=4q-j=\frac{4b'}{d},\qquad
-             2dj=(2b-l)\frac{b'}b .
+           J=4b'-aqd,\qquad l'=2b'+2J .
 \]
-In particular \(4z\le M<8j\), using Hurwitz and \(l<b\). The incidence already descends to \(Z_0=Z^{(-n)}\) by evaluating the maximal line in the pencils. Its divisor has degree \(M\) over \(Y\), and no fibre over \(Y\) is contained in it since the same holds after pullback.
+The second equation follows either by taking degrees of \(U\), or from the vertical derivative of the selected line, in the vertical tangent bundle of degree \(2J\).
 
-Now \(4q<9j\le36\). When \(\delta=0\) the equations force \(M=4j\), hence \(4q=5j\), excluding characteristic three. For \(p\ge5\) the possibilities \((q,j,M,z)\) are
+Let \(s_0\) count the nodes of the determinant divisor. A collision now requires an even fibre. If \(s_0=0\) there is none, hence \(l'=0\). The vertical derivative is an isomorphism. The [first unstable step argument](curves_of_pencils_and_their_first_unstable_frobenius_pullback.md#a-maximal-step-forces-étaleness) makes the separable map \(X\to D^{(-n)}\) étale and the selected line the pullback of the unique maximal line on that twist. Thus \(b'=4d\) and \(0=10b'-8qd\) force \(q=5\). Evaluating this maximal line gives a divisor on \(D^{(-1)}\times Y\) whose pullback is \(R\). It is connected, smooth and étale over both factors by étale descent over the first and composition over the second. Its degrees follow from Hurwitz.
+
+## The node sections
+
+Suppose \(s_0>0\). For each of the [node sections](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md#even-fibres), the selected line meets its pullback with total multiplicity \(J\), by the determinant of the two lines. They differ generically since \(R_x\) is generally reduced. At every such meeting the order is \(m=2\) or \(4\), since the node section is constant to order \(q-1\) and the local coordinate \(\tau\) has order \(m\). The same order rule applies for a meeting with the extra direction over a node, using a local Frobenius frame. The contribution to \(l'\) is \(m-1\) in each case.
+
+Thus \(J\ge0\), so \(\delta\ge4b\). Let \(M\) count the points of \(X'\) using extra directions, without multiplicities. In the integral case
 \[
-          (5,4,16,4),\qquad (5,3,17,3\text{ or }4),\qquad (7,4,24,4).
+   2qd+\tfrac52J=l'\ \le\ \tfrac34s_0 J+3M,\qquad M\le 2s_0d .
 \]
+This excludes one node.
 
-## The odd degree cannot occur
+### Two nodes
 
-Inversion on \(Z\) acts on its pencils by the hyperelliptic involution of \(Y\). Thus the descended divisor is invariant under the two involutions together, since the maximal line is unique. For \(z=4\) inversion is free. The divisor over any Weierstrass point therefore has even degree.
+The inequalities give \(q=5,\ J\le2d,\ M\ge10d/3\). Compare the selected lines on the \(d\) sheets over \(Z^{(-1)}\). Suppose there are \(r\) identical copies of each as rational lines on a Galois closure. Let \(M_z\) count the points using the extra direction above each of the four marked parameters \(z\). Then
+\[
+                 \sum_z M_z(M_z-r)\ \le\ J(d-r).
+\]
+Indeed on a Galois closure of degree \(N\) each ordered pair of distinct lines meets with total degree \(2JN/d\). Above \(z\) with index \(h\) on the closure a point of index \(i\) on \(X'\) gives \(i\) sheets meeting the extra direction to order at least \(2h/i\). Weight each of these sheets by \(1/i\). A pair of distinct lines contributes at least \(2h\) times the product of the weights. The weights sum to \(M_z\) and at most \(r\) is lost per first sheet from identical lines. Sum over the \(N/h\) points and divide by \(2N\).
 
-For \(z=3\) an involution cannot act freely by Hurwitz. At any fixed point inversion acts trivially on the projective pencil. But \(j=z\) makes the second fundamental map of the maximal line an isomorphism by degree. It identifies the tangent line of \(Z_0\) there with the tangent line of the projective pencil at the selected point. These have opposite characters, a contradiction. This identification is equivariant since the pencil action before Frobenius preserves its pulled-back projective connection.
+If \(r/d\le1/2\), Cauchy–Schwarz would give
+\[
+ (10/3)(5/6-r/d)\le 2(1-r/d),
+\]
+which fails throughout that interval. Hence the selected line descends to \(Z^{(-1)}\) and \(j=J/d\le2\). Its vertical derivative has degree \(4+2j\) and is nonzero. At a marked parameter where the extra direction is used, let \(v\) be the local order of contact downstairs. Then \(v\mid m\), all indices there are \(m/v\), and the derivative downstairs spends \(v-1\) zeros there. Thus the sum of these \(v\)'s is at most \(8+2j\). The total contribution upstairs from the extra directions divided by \(d\) is at most three quarters of this sum. Consequently
+\[
+          10+\tfrac52 j\le\tfrac32 j+\tfrac34(8+2j),
+\]
+impossible for \(j\le2\).
 
-## Conclusion
+### Three nodes
 
-In both remaining cases \(j=z=4,\ n=1\). The second fundamental map is everywhere an isomorphism. The descended divisor is therefore smooth and étale over \(Y\), since at any zero the derivative in the \(Z_0\) direction is nonzero by basepoint freeness. The same construction before passing to \(Z\) gives the divisor \(W_0\) on \(D_0=D^{(-1)}\), pulling back to the one on \(Z_0\). It is connected since its pullback by \(X\to D_0\) is \(R\), and its étale degree over \(Y\) is \(M/k_0\).
+Here \(k_0=1\) by the genus formula, and \(J>0\) because in the trivial projective pencil the selected line is a separable function of degree \(J\). If at most two extra directions are quadruple fibres, the extra contribution is at most \(10d\). This contradicts \(2qd+J/4\le10d\). Thus the [three-node calculation](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md#three-nodes) applies, giving the asserted \(Y\) and six extra quadruple directions. In particular \(q\le 9\), hence \(p=5\) or \(7\).
 
-The map \(W\to W_0\) is étale since the composite to \(Y\) is étale. At any pair of points over \(D_0\) the common normalization is étale over both curves, so the two local indices coincide. Each fibre thus has one index dividing four. Substituting in \(\delta=2l\) gives the two asserted values. For \(p=5\), \(4b'/d=16=4z\) forces étaleness. Already \(X\to D^{(-1)}\) is étale, with genus \(1+4/k_0\) on the target. For \(R_{125}\), \(2b=122\) and divisibility by five raises the bound to 125.
+Let \(K\) count quadruple meetings on the three sections. They occur only over the six marked parameters, so
+\[
+       2qd+J=K+3M,\qquad K+M\le6d,\qquad 4M\le3J .
+\]
+Indeed the three sections contribute \(3J/2+K\) to the derivative. The last inequality counts the three extra values of the function, each used with order four. Thus
+\[
+            (4q-12)d\le J\le(18-2q)d.
+\]
+Only \(q=5,\ J=8d,\ b=7d\) is possible. It forces \(M=6d,\ K=0\). In particular all six marked fibres on \(X\) over \(Z^{(-1)}\) are unramified. This map to a genus-two curve is impossible for hyperelliptic \(X\). The hyperelliptic fibres would push to hyperelliptic fibres and all \(2b+4\) Weierstrass points would lie over six points of a degree-\(d\) map.
+
+### Four nodes
+
+Here \(a=2,\ k_0=4\), and all pencils factor through one fixed elliptic double of \(Y\). The joint image over \(X\) and that elliptic quotient has degree two over \(X\) because its general fibre is the underlying pair of two-point fibres. Its normalization gives an intermediate étale double.
+
+Write \(K\) for the number of quadruple meetings on the four sections. There are at most two parameters per section giving them. All extra directions have multiplicity two, so
+\[
+             2b'=K+M,\qquad K\le\min(J,8d),\qquad M\le4d.
+\]
+Using \(J=4b'-2qd\) gives \((q-2)d\le b'\le6d\). Hence \(q=5\) or \(7\). The separable degree from \(X\) to \(D^{(-1)}\) is \(4db/b'\), giving the stated bounds.
