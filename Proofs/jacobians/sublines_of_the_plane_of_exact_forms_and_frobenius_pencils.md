@@ -2,31 +2,23 @@
 
 [Statement](../../Theorems/jacobians/sublines_of_the_plane_of_exact_forms_and_frobenius_pencils.md)
 
-The local Wronskian of the two entries is invertible by assumption. A change of frame for \(G\) has entries killed by differentiation on \(C\), since they are \(q\)-th powers. The Wronskian therefore gives an isomorphism \(F^*\det G\simeq L^2 K_C\). This proves the degree formula.
+## Bounding the largest line
 
-A nonzero \(M\to G\) gives a nonzero map \(F^*M\to L\). Indeed, locally factor the largest common power of a parameter out of the entries of \(M\to G\). This contributes a multiple of \(q\) to the zero multiplicity on \(C\). The primitive pair contributes zero or one, by independence on first jets. Thus the zero divisor has degree \(m\) and all multiplicities are zero or one modulo \(q\).
+An inclusion \(G\hookrightarrow F_*L\) sends every nonzero \(M\to G\) to a nonzero \(F^*M\to L\) by adjunction. Its divisor has degree \(m\). The construction works in families since the section is nonzero on each fibre. The map to the symmetric power is proper. For a given divisor \(D\), the equality \(F^*M=L(-D)\) leaves finitely many \(M\) since Frobenius pullback on degree-zero Picard varieties is an isogeny. For fixed \(M\) the section determines the original map up to scalar.
 
-Taking this divisor defines a finite morphism
+Thus \(T\le\ell/q\) with \(\epsilon=0\) at equality. Otherwise use \(\epsilon\le1\). Apply the [rank-two dimension formula](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md), observing \(d-b-T-\epsilon\le T\) by \(e_T\le\epsilon\).
+
+In the first-jet case the Wronskian gives an isomorphism \(F^*\det G\simeq L^2 K_C\), since the transition entries from \(G\) are killed by differentiation. Factoring out the common zero of a line map contributes a multiple of \(q\) to the adjoint order. The primitive pair contributes zero or one by first-jet independence. Substituting for \(\ell\) proves the range, using integrality of \(t\). If \(t=\ell/q\) and \(I_t\ne\varnothing\), the maximal lines are isolated with \(d-2T=2b/q\). The weighted inequality is the counting part of the same formula.
+
+## Prescribing the remainder
+
+For \(B_{1,C}\) use the local entries \(dz,z\,dz\) over cubes. Its determinant is \(K_{C^{(3)}}\) by the perfect alternating pairing \((df,dg)\mapsto\mathcal C(f\,dg)\). Impose vanishing at \(R\) by taking
 \[
-                      I_t(G)\longrightarrow\operatorname{Sym}^m C .
+ E_R=\ker\big(B_{1,C}\to F_*(K_C|_R)\big)
+                   \subset F_*(K_C(-R)).
 \]
-For families the universal map after pullback along \(F\) gives a relative effective divisor, since it is nonzero on each fibre. The map is proper. Given a zero divisor \(D\), the identity \(F^*M=L(-D)\) leaves finitely many \(M\) since pullback on degree-zero Picard varieties is an isogeny. For fixed \(M\) the induced linear map to \(H^0(L\otimes F^*M^{-1})\) is injective, so \(D\) determines the map up to scalar. Apply the [complete-family bound](complete_families_of_divisors_with_multiplicities_zero_or_one_modulo_q.md) and use \((2m-(q-2)b)/q=d-b-2t\).
+This removes one dimension per point, so \(\det E_R=K_{C^{(3)}}(-R^{(3)})\), of degree \(3t\).
 
-## Expected dimension
+An exact form of divisor \(3D+R\) gives a map \(M=\mathcal O(D^{(3)})\to E_R\) by sending the canonical rational section to the form. Locally one divides by cubes, preserving exactness. Conversely the adjoint of any line map in degree \(t\) is an isomorphism \(F^*M\simeq K_C(-R)\). Evaluating a rational frame gives an exact class with precisely this remainder. These constructions are inverse and \(M^3=\det E_R\), by twisting the adjoint isomorphism.
 
-For completeness, write \(e=d-b-2t\). Over \(\operatorname{Pic}^t\) compute the cohomology of \(G\otimes M^{-1}\) by a map of bundles \(A\to B\), using a sufficiently large auxiliary divisor and restriction to it. Then \(I_t(G)\) is the zero scheme on the projective bundle of lines in \(A\) of the universal section of \(B(1)\). Hence every component has dimension at least
-\[
-               g+\operatorname{rk} A-1-\operatorname{rk} B=e .
-\]
-
-If \(e\ge0\), nonemptiness follows as well. If the fibre maps \(A\to B\) were injective, \(B-A\) would be represented by a bundle of rank \(b-e\). Negative rank is impossible. Otherwise Grothendieck–Riemann–Roch in rational cohomology gives
-\[
-                  c(B-A)=\exp(2\Theta),
-\]
-where \(\Theta\) is the principal theta class. Indeed for a normalized Poincaré line on the degree-zero Jacobian, the pushforward of half the square of its mixed first Chern class is \(-\Theta\), and higher powers vanish by the curve degree. Tensor with a fixed bundle of rank two and degree \(d-2t\), then negate the cohomology class. This gives Chern character \(b-e+2\Theta\), proving the formula. Thus \(c_{b-e+1}\ne0\) since \(b-e+1\le g\), a contradiction.
-
-In the stated range \(e\ge0\) and \(\lceil m/q\rceil\le e\). The zero scheme consequently has the expected codimension everywhere in a smooth ambient space and is a local complete intersection.
-
-If \(e\ge g\) every line of degree \(t\) works by Riemann–Roch. For \(0\le e<g\), push the fundamental cycle of the zero scheme to \(\operatorname{Pic}^t\). The projective bundle formula applied to \(c_{\operatorname{rk} B}(B(1))\) gives \(c_{g-e}(B-A)\ne0\), so the image has dimension \(e\).
-
-For \(B_1\) take \(q=3\) and the adjoint of the inclusion into \(F_* K_C\). The two entries locally are \(dz,z\,dz\), giving the required first jets. Here \(d=2b\) and \(L=K_C\).
+Hence if any such line exists then \(T=t\), \(\epsilon=0\), and each \(M\) determines just one class. For \(t<0\), two distinct saturated lines would wedge to a nonzero map of degree \(2t\) into degree \(3t<2t\). Otherwise use \(d-2T=t\) and \((\det E_R)M^{-2}=M\) in the weighted bound. A regular representative exists exactly for effective \(D\) up to linear equivalence. Finally use the [pair bijection](../cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md) with \(R=0\) to count the fixed forms by ordered distinct pairs. For ordinary curves \(f=b+1\) and \(2^{4/3}<3\).

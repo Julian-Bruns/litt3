@@ -1,9 +1,9 @@
 # Proof by choosing the dimension of a Prym
 
-[Statement](../../Theorems/jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). Set \(a=\lfloor b\rho\rfloor\). We construct a connected degree-four étale cover \(C\to X\) with an involution whose quotient \(C\to Z\) is branched at \(8a\) points. Riemann–Hurwitz then gives
+[Statement](../../Theorems/jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). Use any \(a\) as in the last assertion. For the unconditional thresholds set \(a=\lfloor b\rho\rfloor\). We construct a connected degree-four étale cover \(C\to X\) with an involution whose quotient \(C\to Z\) is branched at \(8a\) points. Riemann–Hurwitz then gives
 \[
  b_C=4b,\qquad g_Z-1=2b-2a,\qquad
-                  \dim P=2s,\quad s=b+a\le b_C/3 .
+                  \dim P=2s,\quad s=b+a .
 \]
 
 ## Choosing the double
@@ -17,12 +17,14 @@ Choose \(4a\) of the branch points over \(U'\). Take \(Z\to U'\) a double branch
 
 ## Sections and improvement
 
-Apply the [Prym theorem](a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md) to \(C\to Z\). For the pullback of a line \(A\) one needs
+Apply the [Prym theorem](a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md) to \(C\to Z\) when \(T_C+\nu_C\le b_C-s=3b-a\). This always holds for \(a\le b/3\) since \(T_C+\nu_C\le\lceil 2b_C/3\rceil\) by the [Frobenius pencil bound](sublines_of_the_plane_of_exact_forms_and_frobenius_pencils.md). If the condition fails then \(T_C\ge3b-a\) with equality forcing \(\nu_C=1\). In the final example the only larger degree possible is \(8b/3\), exactly the Tango case.
+
+For the pullback of a line \(A\) one needs
 \[
                        4\deg A>4b-s=3b-a .
 \]
 This follows from the asserted inequality. Indeed the only rounding issue is \(b\rho=b/3\) with \(b=3k+1\) or \(3k+2\), when \(3b-a=8k+3\) or \(8k+6\), neither divisible by four. The order assertion is the [ordinary orbit criterion](an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md).
 
-If \(X\) carries a Tango class, its line \(N\subset B_{1,X}\) has degree \(2b/3\). A twisted section for \(N\) would give a section of \(B_{1,Y}\otimes T\), contradicting ordinariness.
+If \(X\) carries a Tango class, its line \(N\subset B_X\) has degree \(2b/3\). A twisted section for \(N\) would give a section of \(B_Y\otimes T\), contradicting ordinariness.
 
-Use [ordinary character lifting](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) for the uniform assertions on rank-two bundles. In particular for the normalized plane \(B_1N^{-1}\) the quotient by the trivial subline has degree \(2b-2t\). The given bound on \(t\) is exactly the line threshold on this quotient. Twist the resulting positive line back and use the residual formula \(2-3t/b\).
+Use [ordinary character lifting](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) for the uniform assertions on rank-two bundles. In particular for the normalized plane \(B_XN^{-1}\) the quotient by the trivial subline has degree \(2b-2t\). The given bound on \(t\) is exactly the line threshold on this quotient. Twist the resulting positive line back and use the residual formula \(2-3t/b\).

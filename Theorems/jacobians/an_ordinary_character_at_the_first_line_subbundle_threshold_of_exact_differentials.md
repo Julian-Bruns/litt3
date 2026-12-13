@@ -4,7 +4,7 @@ Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an alge
 \[
              p\equiv\epsilon\pmod{em},\qquad \epsilon\in\{1,-1\}.
 \]
-Thus one can use the whole Jacobian when \(m\mid g\), and also Pryms of doubles of even Prym dimension in characteristic three. Let \(B_1\) be the bundle of locally exact forms on \(X\).
+Thus one can use the whole Jacobian when \(m\mid g\), and also Pryms of doubles of even Prym dimension in characteristic three. On each curve \(V\) use the absolute Frobenius convention \(B_V=F_*\mathcal O_V/\mathcal O_V\), equivalently [the relative bundle](../../Definitions/theta_cartier.md) \(B_{1,V^{(-1)}}\) on \(V\). Write \(B_1=B_X\).
 
 **One coset.** For a line \(\beta\in J_X\) of finite order prime to \(p\), an [ordinary character](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) of the form
 \[

@@ -13,7 +13,10 @@ Compose an Abel map with the dual of the inclusion, using the Jacobian polarizat
   1. \(W_s(G)\) meets every coset of \(P\) in \(\operatorname{Pic}^s X\).
   2. \(H^0(Y,u^*(G\otimes\alpha)\otimes T)\ne0\) for every \(\alpha\in J_X\).
 
-In fact choose \(L_0\in\operatorname{Pic}^s X\) as in the proof. If the coset \(L_0\alpha^{-1}P\) misses \(W_s(G)\), sections for \(\alpha\) twisted further by \(z\in P\) can occur only when \(\pm m\lambda(z)\) belongs to a translate of the sum of \(h-1\) copies of \(f(X)\).
+More precisely, choose \(L_0\in\operatorname{Pic}^s X\) as in the proof. For fixed \(\alpha\), consider sections in (2) with \(\alpha\) replaced by \(\alpha z\), \(z\in P\).
+
+* If \(L_0\alpha^{-1}P\) meets \(W_s(G)\), sections exist for every \(z\).
+* Otherwise sections can occur only when \(\pm m\lambda(z)\) belongs to a translate of the sum of \(h-1\) copies of \(f(X)\).
 
 For \(P=J_X\) one can take \(e=1\). This is the multiplication-by-\(m\) cover, \(s=g/m\), and (1) means exactly that \(G\) has a subline of degree at least \(s\). The exceptional set when (1) fails lies in the preimage of a theta translate under multiplication by \(m\).
 

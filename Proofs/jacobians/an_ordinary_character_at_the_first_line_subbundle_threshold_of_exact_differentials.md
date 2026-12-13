@@ -2,9 +2,9 @@
 
 [Statement](../../Theorems/jacobians/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md). The slope of \(B_1\) is \(g-1\) by the sequence for \(F_*\mathcal O\). For any finite-order line \(U\) of order prime to \(p\) on \(Y\), the sequence
 \[
-              0\to U\to F_*U^p\to B_{1,Y}\otimes U\to0
+              0\to U\to F_*U^p\to B_Y\otimes U\to0
 \]
-identifies \(H^0(B_{1,Y}\otimes U)\) with the kernel of Frobenius on \(H^1(U)\). Indeed the map on global sections of the first two terms is an isomorphism, also for the trivial line. Thus ordinariness is equivalent to vanishing for the whole power orbit. The exact-forms bundle commutes with étale pullback.
+identifies \(H^0(B_Y\otimes U)\) with the kernel of Frobenius on \(H^1(U)\). Indeed the map on global sections of the first two terms is an isomorphism, also for the trivial line. Thus ordinariness is equivalent to vanishing for the whole power orbit. The exact-forms bundle commutes with étale pullback.
 
 When \(\epsilon=-1\) we may replace \(U\) by \(U^{-1}\) without changing the vanishing, by the perfect alternating Cartier pairing \(B_1^\vee K_X=B_1\), Serre duality and Euler characteristic zero. In fact for odd \(p\) the pairing on local primitives is \((a,b)\mapsto\mathcal C(a\,db)\), nondegenerate by the local power basis. Thus we need to test
 \[

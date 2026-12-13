@@ -9,13 +9,15 @@ There is one connected abelian étale \(u:D\to C\) of two-power degree and a cha
 \]
 For general \(\alpha\in J_C\) one has \(H^0(D,u^*(G\otimes\alpha)\otimes T)=0\) if and only if the norms of lines of degree \(s\) mapping nontrivially to \(G\) do not fill \(\operatorname{Pic}^s Z\).
 
-In **characteristic three** for \(G=B_{1,C}\) this always works when \(s\le b/3\). In this range one can replace \(T\) by an ordinary twist \(T\otimes u^*\alpha\) of finite order prime to three, retaining the line assertion. See the [uniform consequence on the base](an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md).
+## Deciding the norm condition
 
-## Two criteria for other planes
+Let \(T_G\) be the largest subline degree of \(G\) and \(\nu_G\in\{0,1\}\) the dimension of their locus in the Picard variety.
 
-For \(b=4s\), the locus of lines of degree \(s\) mapping nontrivially to \(G\) has dimension at most \(2s\), hence has proper norm image, in either of the following situations.
+* If \(T_G+\nu_G\le b-s\), the norm image is proper.
+* If \(T_G>b-s\), it is full. The image is also full at \(T_G=b-s\) if the norms of the maximal lines vary in positive dimension.
 
-1. Every subline has degree at most \(2s\), and \(C\) has no degree-two quotient of genus below \(s\).
-2. On one of the [multiplication covers](multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md) with \(s\ge1000\), assume \(\det G=K_C,\ h^0(G)\le s/100\) and \(K_C N^{-3}\) effective for each saturated subline \(N\) of degree greater than \(2s\).
+This leaves only \(T_G=b-s,\ \nu_G=1\) with finitely many norms of maximal lines undecided by these rules.
+
+In **characteristic three** use the plane \(B_C=F_*\mathcal O_C/\mathcal O_C\) for absolute Frobenius. Whenever the norm image is proper for \(G=B_C\), one can replace \(T\) by an [ordinary character](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) \(T\otimes u^*\alpha\) of order dividing \(4\ell\) for any sufficiently large prime \(\ell\), retaining the line assertion. This always works when \(s\le b/3\). See the [uniform consequence on the base](an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md).
 
 [Proof](../../Proofs/jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md)
