@@ -46,6 +46,25 @@ The invariant class of \(dw/y\) on \(Y\) has Cartier ratio \(\mathcal L_{2b}(G)\
 
 On the Galois closure adjoin both \(y'\) and \(z\) with \(z^2=G(t,1)\), so \(y=y'z V^b\). This is connected by the disjoint branch sets. The translations by \(K\) fixing \(z\) and the simultaneous negation of \(y',z\) give the six automorphisms over \(X\). The three conjugates of \(h\) are the translates of \((Q(w)^3/w^{2b})\omega/z\). The trace formula proves the quadratic identity.
 
+## Reconstruction from the trace
+
+Put \(\phi=Q(w)^3/w^{2b}\), \(W=\operatorname{Tr}\phi\) and \(Z=y'/w\). The inverse formula in degree \(b\) says \(Q=\mathcal L_b(W)\), and \(W\,dt/x\) is the trace of \(h\) by the displayed coordinates. The three translates of \(Z\) are the roots of
+\[
+                        Z^3-Z=y_E .
+\]
+Indeed \(y'(H'(w)-w^2)/w^3=y_E\) by differentiation of \(U/V\), and \(Z\) has simple poles over the origin but is not pulled back from a function with a single simple pole there.
+
+For \(D=d/\omega\), the identities \(Dw=y'\), \(Dt=y_E\) give
+\[
+           DZ=-t,\qquad D\phi=b Z\phi .
+\]
+Consequently \(M_j=\operatorname{Tr}(Z^j\phi)\) satisfies
+\(M_0=W,\ bM_1=DW,\ M_2=D^2W+btW\), using \(b^2=1\) in the field. The trace pairing on \(1,Z,Z^2\) has matrix
+\[
+ \begin{pmatrix}0&0&-1\\0&-1&0\\-1&0&-1\end{pmatrix}.
+\]
+Inverting gives \(\operatorname{Tr}(\phi^2)=W^2-M_1^2+WM_2\). Since \(D^2W=H W''+tW'\), this proves the formula. Conversely every \(W\) arises from \(Q=\mathcal L_b(W)\), so the calculation is reversible.
+
 ## Nonempty open
 
 After cubing coefficients \(\mathcal L_{2b}\) is an invertible linear map. The projective squares have dimension \(b\) since squaring is injective on projective points, and span the ambient projective space by polarization. Thus for general \(Q\) the resulting \(G\) misses each of the four fixed branch points, including infinity. Likewise \(Q\) is reduced and misses the fixed four points upstairs.

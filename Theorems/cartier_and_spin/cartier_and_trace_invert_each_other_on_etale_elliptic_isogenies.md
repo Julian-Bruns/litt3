@@ -43,7 +43,7 @@ Fix \(p=q=3\), \(b\ge1\) prime to three, \(c\ne0\), and take
 \]
 These steps give [all étale cubics between hyperelliptic curves](../quotient_geometry/solvable_etale_maps_between_hyperelliptic_curves_by_prime_quartic_nine_and_sixteen_steps.md) in these genera up to coordinates and the choice of four branch points.
 
-The following are equivalent.
+The following are equivalent. For a double before this step see the [conic test](a_conic_explains_the_extra_triple_zeros_after_a_genus_two_double.md).
 
 1. \(Y\) has a [Tango class](tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md).
 2. \(Y\) has two such classes, equivalently a nonzero regular Cartier-fixed form with all orders divisible by three.
@@ -51,6 +51,11 @@ The following are equivalent.
    \[
      G(t,1)=\operatorname{Tr}_{E'/E}\!\left(\frac{Q(w)^6}{w^{4b}}\right).
    \]
+4. For a nonzero binary form \(W\) of degree \(b\), using ordinary derivatives in \(t\),
+   \[
+     \boxed{G(t,1)=(1+bt)W^2+t WW'+H(t)\big(WW''-(W')^2\big).}
+   \]
+   Here \(Q=\mathcal L_b(W)\) and the trace of the fixed form down to \(X\) is \(W\,dt/x\).
 
 The form is \(h=Q(w)^3\,dw/y\), up to sign. On the Galois closure the three conjugates satisfy \(\sum_i h_i^2=\omega^2\). The [distinct maximum](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) holds on \(Y\) exactly when \(Q\) has simple roots disjoint from the branch set above, including infinity.
 

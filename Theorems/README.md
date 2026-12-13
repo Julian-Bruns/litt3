@@ -124,6 +124,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Exactly nine pairs of different genus-two curves share a non-Galois étale cubic in characteristic three.](quotient_geometry/nine_pairs_of_genus_two_curves_with_a_common_non_galois_cubic_in_characteristic_three.md)
 - [All component sizes for primary and cubic moves in genus two. The sharp bound is forty and the score target has thirteen classes.](quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md)
 - [Branch points and exterior Cartier matrices test for direct maps from hyperelliptic curves.](cartier_and_spin/branch_points_test_cartier_fixed_planes_on_a_hyperelliptic_curve.md)
+- [A conic accounts for the extra component of triple zeros after a genus-two double.](cartier_and_spin/a_conic_explains_the_extra_triple_zeros_after_a_genus_two_double.md)
 - [Cartier on an étale elliptic isogeny has an inverse by trace. All hyperelliptic cubics with Tango classes when the base genus is not one modulo three.](cartier_and_spin/cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md)
 - [One Cartier divisor tests every hyperelliptic source in the divisible degrees. Genus-two search with certificates on étale levels.](cartier_and_spin/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md)
 - [Cartier-fixed forms on hyperelliptic curves by residual divisor. A linear list tests the largest possible number of multiple zeros.](cartier_and_spin/hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)
