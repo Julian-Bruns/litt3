@@ -6,7 +6,21 @@ Use the [degree-five triangle](tame_covers/hyperelliptic_curves_with_three_total
 \[
          ab=-t^5,\qquad (1-a)(1-b)=-(1-t)^5.
 \]
-In \(z=t+1\) the branch polynomial of the double is \(z^2(z^2+1)^2-(1-z^2)\). Substitution \(w=1/z\) and multiplication by \(-w^6\) gives \((w^3-w)^2-1\), the discriminant for \(x\) on \(H_1\). Thus the triangle result gives the two étale legs to \(H_1,C_5\) and also a span with Fermat of degree five. The [cubic differential criterion](../cartier_and_spin/the_critical_values_of_one_cubic_differential_in_characteristic_three.md) identifies \(H_{-1}\), whose discriminant is \((w^2+1)(w^4+1)\), with the Fermat quartic up to common cover. Compose by choosing connected components of étale fibre products.
+In \(z=t+1\) the branch polynomial of the double is \(z^2(z^2+1)^2-(1-z^2)\). Substitution \(w=1/z\) and multiplication by \(-w^6\) gives \((w^3-w)^2-1\), the discriminant for \(x\) on \(H_1\). Thus the triangle result gives the two étale legs to \(H_1,C_5\) and also a span with Fermat of degree five.
+
+On \(H_{-1}\) put \(s=w^3-w,\ y=x+1/x\), so \(y^2=s^2+1\). Then
+\[
+        T=w+1/s,\qquad T^3-T=(s^2+1)^2/s^3=y^4/s^3 .
+\]
+The eight points over \(\mathbf P^1(\mathbf F_3)\) in the \(w\)-line are simple poles of \(T\). The six zeros of \(y\) therefore account for all ramification, with index four over the three finite prime-field values, since \(6\cdot3=2g-2+2\cdot8\). The Fermat quartic has the same indices over three values by its fourth-power map. Match the values by a projectivity. The completed extensions agree everywhere by tameness, so any component of the normalized product gives two étale maps. Compose spans by taking connected components of étale fibre products.
+
+## An étale cubic over the genus-two curve
+
+Inverting \(w\) in the discriminant model of \(H_1\) gives
+\[
+ u=1/w,\qquad P=u-u^3,\qquad v^2=P^2+(1+u^2)^3 .
+\]
+The equation \(z^3-z=P+v\) gives a connected étale cubic. At the two infinities \(v=a(u^3+u)+O(1)\) with \(a^2=-1\), so the polar part of \(P+v\) is \((cu)^3-cu\) for \(c=-1-a\). This proves étaleness. A global root would have at most simple poles there, hence lie in \(\langle1,u\rangle\) by Riemann–Roch. Its two leading coefficients would agree, whereas the two values of \(c\) differ.
 
 ## Two rotations
 

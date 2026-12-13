@@ -40,12 +40,12 @@ Here the genus-two reference is \(H_{-1}\), with \(H_\lambda:t^3-t=x+\lambda/x\)
 
 | Source of classes | Number | Degree on both legs |
 |---|---:|---:|
-| [Original primary and cubic component](primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md#the-component-of-the-score-target) | 13 | \(1,2,3,6,12\) as there |
+| [Original primary and cubic component](primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md#the-component-of-thirteen-classes) | 13 | \(1,2,3,6,12\) as there |
 | \(C_5:c^5=a(1-a)\) | 1 | 15 |
 | \(T(-1)\) | 11 | 16 |
 | \(T(1)\) | 15 | 24 |
 | \(H_\lambda\) for the two roots of \(\lambda^2+\lambda=1\) | 20 | 192 |
 
-In particular \(y^2=x^5-x^3-x\) occurs in the third row. By exact field of moduli of degree \(1,2,3,4,6\) over the prime field there are respectively \(6,14,18,16,6\) classes. The [test](../../Proofs/quotient_geometry/genus_two_elliptic_moves.py) generates the table from branch points and matches [geometric keys](four_critical_values_classify_genus_two_curves_in_characteristic_three.md) over the coefficient field. All sixty have [two-form score one](../cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md#a-score-with-a-gap) and [escaping mass two thirds](../cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md).
+In particular \(y^2=x^5-x^3-x\) occurs in the third row. By exact field of moduli of degree \(1,2,3,4,6\) over the prime field there are respectively \(6,14,18,16,6\) classes. The [test](../../Proofs/quotient_geometry/genus_two_elliptic_moves.py) generates the table from branch points and matches [geometric keys](four_critical_values_classify_genus_two_curves_in_characteristic_three.md) over the coefficient field.
 
 [Proof](../../Proofs/quotient_geometry/quartic_maps_join_genus_two_classes_in_characteristic_three.md)

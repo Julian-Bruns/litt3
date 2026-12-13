@@ -21,9 +21,9 @@ In particular even with [non-Galois cubics](nine_pairs_of_genus_two_curves_with_
 
 The proof gives a finite procedure using only marked lines and the nine cubic pairs. For all nontriangular tame quotients and the fivefold triangle as well, use the [larger component theorem](quartic_maps_join_genus_two_classes_in_characteristic_three.md).
 
-## The component of the score target
+## The component of thirteen classes
 
-The [two-form target](../cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md#a-score-with-a-gap) is \(H_{-1}\). Its 2-primary class consists of itself and
+The 2-primary class of \(H_{-1}\) consists of itself and
 \[
        y^2=t^6+t^4+1,\qquad y^2=(t^2-1)(t^4-i),\quad i^2=-1 .
 \]
@@ -41,8 +41,6 @@ Use the [critical-value coordinates](four_critical_values_classify_genus_two_cur
 | 2 | \((c,c-c^2,-1-c),\ c^3-c=-1\) | 6 |
 | 2 | \((c,c^2,-1-c^2),\ c^3-c=-1\) | 12 |
 
-In particular the [extremal genus-four curve with only three pairs attaining two distinct triple zeros](../cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#classification-in-genus-four) shares a connected étale cover with \(H_{-1}\), of respective degrees two and six.
-
-All thirteen have two-form score one and over a finite field closure [escaping mass](../cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) two thirds. For a uniform reduced rational sextic divisor on the line over \(\mathbf F_{3^r}\), the exact probability of landing in this component is \(13/3^{3r}\) if \(3\mid r\), and \(4/3^{3r}\) otherwise.
+For a uniform reduced rational sextic divisor on the line over \(\mathbf F_{3^r}\), the exact probability of landing in this component is \(13/3^{3r}\) if \(3\mid r\), and \(4/3^{3r}\) otherwise.
 
 [Proof](../../Proofs/quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md) · [Test a given curve](../../Proofs/quotient_geometry/genus_two_branch_sets.py)

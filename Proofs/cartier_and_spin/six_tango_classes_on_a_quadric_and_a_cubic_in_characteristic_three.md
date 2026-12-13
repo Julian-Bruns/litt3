@@ -102,4 +102,4 @@ Take \(L=-1-Q\) in affine coordinates. Set \(x=t+u,\ P=x-x^3,\ y=t^3-t-P\). The 
 \[
              y^2=P^2+(1+x^2)^3=1+x^2+x^4-x^6 .
 \]
-This is the curve \(H_1\) by inverting the hyperelliptic coordinate in the [Artin–Schreier model](../quotient_geometry/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md). The equation \(t^3-t=P+y\) gives degree at most three. Degree at least three and étaleness at degree three follow from the following observation. Over the affine \(x\)-line the extension is étale. At infinity \(y=R x^3-x/R+O(1)\) with \(R^2=-1\), so the polar part of \(P+y\) is \(c^3 x^3-c x\) with \(c=1/R-1\). Hence it splits over each completion there. The map is everywhere étale, and the genus forces degree three.
+This gives exactly the [connected étale cubic over \(H_1\)](../quotient_geometry/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md#an-étale-cubic-over-the-genus-two-curve) with \(u\) there replaced by \(x\), and \(z=t\).
