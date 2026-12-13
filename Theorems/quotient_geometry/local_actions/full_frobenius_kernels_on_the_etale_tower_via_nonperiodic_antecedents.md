@@ -6,7 +6,7 @@ For a smooth projective connected curve \(X\) of genus at least two over \(k=\ov
 \]
 using Nori's fundamental group scheme and viewing the étale group as a proconstant group scheme. This connected kernel is unchanged by pointed connected finite étale pullback. A finite connected quotient of it is realized by a saturated torsor on some such level.
 
-For \(n\ge2,\ e\ge1\) set \(G_{n,e}=\ker(\mathrm{SL}_n\xrightarrow{F^e}\mathrm{SL}_n^{(e)})\). Suppose \((n,p)\ne(2,2)\). **Every** finite quotient \(\Lambda_X\twoheadrightarrow B\) extends to a surjection
+For \(n\ge2,\ e\ge1\) set \(G_{n,e}=\ker(\mathrm{SL}_n\xrightarrow{F^e}\mathrm{SL}_n^{(e)})\). **Every** finite quotient \(\Lambda_X\twoheadrightarrow B\) extends to a surjection
 \[
                         \Lambda_X\twoheadrightarrow B\times G_{n,e}.
 \]
