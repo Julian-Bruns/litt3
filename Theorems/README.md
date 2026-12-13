@@ -76,6 +76,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Triple ramification with distinct branch values in characteristic two, in every sufficiently large degree of the right parity.](quotient_geometry/tame_covers/triple_ramification_by_elementary_modifications_in_characteristic_two.md)
 - [Triple ramification with prescribed theta characteristic, including weak cubics in characteristic three.](quotient_geometry/tame_covers/triple_ramification_on_a_fixed_curve_with_prescribed_theta_characteristic.md)
 - [Lattès maps interpolate finite sets, including first jets with prescribed wild branching in characteristics two and three.](quotient_geometry/tame_covers/lattes_maps_interpolate_finite_sets_over_algebraic_closures_of_finite_fields.md)
+- [Invariant exact classes on hyperelliptic curves give ordinary quotients, tame index-four pencils and a conjugate-pair test.](quotient_geometry/ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md)
 - [The full problem reduces to comparing a curve with a ramified double of genus twice its genus plus one.](quotient_geometry/a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md)
 
 ## Reconstruction from Cartier-fixed differentials
@@ -112,7 +113,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Wild primary confluence and the bound of nine for prime moves. A shared marked fibre gives a one-sided test.](cartier_and_spin/ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md)
 - [Tango triples give an Artin–Schreier coordinate and an explicit genus-two test for every étale cubic.](cartier_and_spin/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md)
 - [Pairs of exact forms with the same residual divisor, the count by Cartier-fixed forms, and five-term relations.](cartier_and_spin/tango_pairs_and_five_term_relations_in_characteristic_three.md)
-- [The Cartier quadratic map detects all new exact classes on étale doubles.](cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md)
+- [The Cartier quadratic map recovers exact classes on all doubles with prescribed branch and invariant remainder.](cartier_and_spin/the_cartier_quadratic_map_and_all_new_exact_classes_on_etale_doubles.md)
 - [Tango classes on doubles of cyclic cubics over genus two. A conic in three-rank one and three quartics in the ordinary case.](cartier_and_spin/tango_classes_on_doubles_of_cyclic_cubics_over_genus_two.md)
 - [A polynomial on the base curve tests Tango classes of every prescribed étale degree.](cartier_and_spin/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)
 - [A quartic differential, a discriminant and linear signed residues for trace-zero Tango sextics.](cartier_and_spin/a_quartic_differential_and_a_signed_residue_test_for_tango_sextics.md)
