@@ -2,7 +2,7 @@
 
 Let \(T\to X\) be a connected finite étale Galois cover of smooth projective connected curves over an algebraically closed field \(k\) of characteristic \(p>0\). Suppose its group is \(P\rtimes Q\) with \(P\) a normal \(p\)-Sylow, and put \(W=T/P\). Write \(N_V\) for the Frobenius-nilpotent summand of \(H^1(V,\mathcal O_V)\), \(A=k[P]\), and \(I\) for the augmentation ideal of \(A\). Let \(L\) be the least integer with \(I^L=0\).
 
-Then \(N_T\) is free over \(A\) of rank \(\dim_k N_W\), with a \(Q\)-equivariant identification \(N_T/IN_T=N_W\). If \(F^s N_W=0\), let \(\rho\) be the smallest positive \(i<L\) for which
+If \(F^s N_W=0\), let \(\rho\) be the smallest positive \(i<L\) for which
 \[
 \operatorname{Hom}_Q\!\left(N_W^{(s)},(I^i/I^{i+1})\otimes_kN_W\right)\ne0,
 \]

@@ -1,14 +1,12 @@
 # Proof of the augmentation bounds
 
-## Exact nilpotent cohomology and the filtration
+## The augmentation filtration
 
-For a finite \(\mathbf F_p[P]\)-module \(M\), let \(\mathcal E(M)\) be the vector bundle descended from the constant bundle on \(T\) over \(W\). Coordinatewise Frobenius in the trivialization defines Frobenius on its cohomology. The functor
+By [additive reconstruction](../../Theorems/cartier_and_spin/the_fundamental_group_and_additive_cohomology_on_all_etale_covers.md) applied over \(W\), \(N_T\) is projective over \(A\), hence free since \(A\) is local. The norm on a free module identifies its coinvariants with its invariants. Here this map is trace followed by pullback, which identifies \(N_W=N_T^P\). Consequently \(N_T/IN_T=N_W\) by trace, equivariantly for \(Q\). Multiplication induces the canonical isomorphisms
 \[
-M\longmapsto H^1(W,\mathcal E(M))_{\mathrm{nil}}
+ (I^i/I^{i+1})\otimes_k N_W \ \simeq\ I^iN_T/I^{i+1}N_T ,
 \]
-is exact. Indeed \(H^0(W,\mathcal E(M))\) is the space of invariant constant sections, with bijective Frobenius. The finite-dimensional nilpotent and bijective summands of semilinear Frobenius are functorial and taking either summand is exact. Apply this to the long cohomology sequence and use \(H^2=0\) on the curve.
-
-For the regular module the functor gives \(N_T\), and for the trivial module it gives \(N_W\). In the regular module, each augmentation power is the sum of the images of right multiplications by its elements. Applying the exact functor to these image and sum descriptions identifies the induced subspaces with \(I^iN_T\) for the deck action. The quotient \(I^i/I^{i+1}\) carries trivial left \(P\)-action, so the resulting graded pieces are \((I^i/I^{i+1})\otimes_k N_W\), with conjugation by the complement on the first factor. Here the augmentation powers can all be formed over \(\mathbf F_p\) before scalar extension. At \(i=0\) the quotient map is induced by the augmentation, which is the trace of the cover. In particular \(\dim N_T=|P|\dim N_W\). Lifts of a basis of \(N_T/IN_T\) generate \(N_T\) over \(A\) by Nakayama's lemma. The dimension identity proves freeness.
+as one checks in a free basis. They respect the conjugation action on the first factor.
 
 Choose a \(Q\)-equivariant linear splitting of \(N_T\to N_W\) by averaging. Since \(F^s\) vanishes on \(N_W\), its value on the splitting lies in \(IN_T\). For each \(1\le i<\rho\), if that value lies in \(I^iN_T\) its projection to the next graded piece is a \(Q\)-map from \(N_W^{(s)}\), hence zero. Thus its value lies in \(I^\rho N_T\). Frobenius commutes with the deck transformations and acts on coefficients of \(A\) by their \(p\)-th powers, preserving \(I^i\). It follows that \(F^s(I^iN_T)\subseteq I^{i+\rho}N_T\). Iteration proves the bound.
 
