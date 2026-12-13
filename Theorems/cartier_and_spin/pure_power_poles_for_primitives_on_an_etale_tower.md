@@ -15,6 +15,29 @@ In particular, at any nonempty finite set with chosen parameters \(t\), one can 
 
 When \(q=p\) and \(\mathcal O(R)\) is canonical, **every** connected finite étale cover of degree divisible by \(p\) suffices for the free-pole assertion. This also holds if \(R\) contains a canonical divisor. In particular any polar terms of orders divisible by \(p\) above \(p\operatorname{div}\omega\) may be fixed for a nonzero exact regular form.
 
+## Approximation by powers
+
+Write \(b=g-1\) and \(\lambda_X=p\eta(B_1)\) as in the [extension threshold](../jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md). The free-pole assertion allows the following additional conditions. Fix effective divisors \(D,Z\), with \(Z\) disjoint from \(D,R\) and the given poles of \(P\), and \(\deg Z<\deg R\).
+
+* At every point over \(D\) require \(f\equiv h^q\bmod\mathfrak m^{q\,\mathrm{mult}(D)}\) for a local meromorphic \(h\) allowed to vary. In particular \(D\) may contain all the poles.
+* On \(qZ\) prescribe arbitrary regular jets. All the indicated jets are pulled back to every sheet.
+
+If \(df=\omega\) is prescribed, require \(\omega\) exact and regular, vanishing on \(qD\), and the derivatives of the prescribed jets to agree with \(\omega\bmod qZ\). These data suffice when
+\[
+           a=1\quad\text{or}\quad (q/p)\deg(D+Z)<\lambda_X .
+\]
+Here differentiation modulo \(qZ\) is well defined since \(p\mid q\).
+
+If \(df\) is free, the arbitrary jet prescription is possible when
+\[
+                         q\deg(D+Z)<\lambda_X .
+\]
+One can then require separability, and even order of vanishing of \(df\) exactly \(q\,\mathrm{mult}(D)\) at every point over \(D\).
+
+At fixed \(X,q\) one cover suffices for all the indicated data. With \(\lambda_X\) replaced in the sufficient bounds by \(p b/(p-1)\) this works simultaneously on intermediate curves by [changing the base while preserving the original actions](../jacobians/changing_the_base_while_preserving_a_finite_etale_action.md).
+
+## Fixed poles and one branch value
+
 **Fixed poles.** Let \(\xi_\omega=[\operatorname{pp}(f_0)^{1/p}]\) for any rational primitive \(f_0\) of \(\omega\). Write \(v_{\rm nil}\) for the projection to the nilpotent factor of Frobenius \(F\) on first cohomology. On some connected finite étale cover one can achieve \(\operatorname{pp}(f)=P^q\) exactly if and only if
 \[
                    F^{a-1}[P]_{\rm nil}=\xi_\omega.
