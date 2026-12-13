@@ -21,6 +21,24 @@ If \(W\to U\) is étale, then
 \]
 This bound is attained exactly when \(t\) has a fibre consisting entirely of critical points, using the class of \((t-v)dt\) at such a value, with \(dt\) for infinity. It applies in particular to invariant classes on the double after arbitrary connected étale base change on \(U\).
 
+## A quadratic restriction from all conjugate pairs
+
+For this part take the **smallest** field \(W\) and \(d>1\). The first bound below holds for any double \(Y\to U\) with nonempty reduced branch set \(S\), without a pencil. Write \(f_x\) for the number of fixed letters of inertia at \(x\in S\) in the \(d\)-letter action, and \(r=\deg R/[Z:Y]\). Then
+\[
+          \sum_{x\in S}\frac{f_x(f_x-1)}{d(d-1)}
+                        \ \le\ \frac{2(g_Y-1)+8r}{3}.
+\]
+
+Return to the critical double and suppose the class is Tango. Let \(u:W\to\mathbf P^1\) be its parameter, so the class is \([(t-u^3)dt]\) with the usual convention at infinity. At \(x\in S\) let \(m_x\) count sheets where \(u^3\) misses \(t(x)\), counting a ramified point twice. Then
+\[
+ \begin{split}
+ f_x&\le m_x,\qquad
+ \sum_{x\in S} m_x=d|S|-2nd/3-2\deg u,\\
+ \sum_{x\in S}\frac{m_x^2-f_x}{d(d-1)}&\le\frac{2(g_Y-1)}3.
+ \end{split}
+\]
+For example on any ordinary genus-two hyperelliptic curve, as \(d\) grows, the mean fraction of moved sheets of the class field over the six branch points is at least \(2/3-O(1/d)\), and \(\deg u/d\ge 2/3-O(1/d)\).
+
 ## When the double produces a pair
 
 On \(Y\) write \(\sigma\) for the involution, \(D\) for its fixed divisor and \(T\) for the composite with \(t\). This part persists under connected finite étale base change on \(U\).

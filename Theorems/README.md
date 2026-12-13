@@ -9,6 +9,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Two-point maps with uniform indices three and four in characteristic two.](quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_three_and_four_on_every_tower_in_characteristic_two.md)
 - [Two-point maps with uniform indices on every tower in odd characteristic.](quotient_geometry/tame_covers/two_point_maps_with_uniform_indices_on_every_tower_in_odd_characteristic.md)
 - [Realizing logarithmic canonical lines by finite separable pullback.](quotient_geometry/tame_covers/realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md)
+- [Prescribed Laurent coefficients at cubic poles test all Tango classes and the distinct maximum on every tower in characteristic three.](quotient_geometry/interpolation_and_descent_at_the_cubic_poles_on_every_tower_in_characteristic_three.md)
 - [One-branch maps of break four or two from exact powers.](quotient_geometry/tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md)
 - [Monomial quintic completions at every pole on higher Roquette towers. One scalar class remains for Bolza.](quotient_geometry/tame_covers/monomial_quintic_poles_and_the_remaining_scalar_for_bolza.md)
 - [Uniform completed fields off a small exceptional divisor for all large powers on one level.](quotient_geometry/tame_covers/one_branch_maps_with_prescribed_wild_completions_off_a_small_divisor.md)
@@ -79,7 +80,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [In characteristic two every sufficiently large reduced set is exactly the critical set of a simply ramified map, with interpolation and distinct branch values.](quotient_geometry/prescribing_every_critical_point_of_a_map_in_characteristic_two.md)
 - [Projective periodicity decides prescribed simple ramification on the entire étale tower in characteristic three.](quotient_geometry/a_finite_test_for_prescribed_simple_ramification_on_the_etale_tower_in_characteristic_three.md)
 - [The full problem reduces to a tame cyclic cover branched exactly at the critical points of a simple pencil.](quotient_geometry/the_common_cover_problem_for_cyclic_covers_branched_at_the_critical_points_of_a_pencil.md)
-- [The defect bounds how many sheets of the field of an exact class must ramify over a critical double.](quotient_geometry/ramification_in_the_field_of_an_exact_class_over_a_critical_double.md)
+- [Inertia bounds each orbit of pairs of exact classes and measures the loss of distinct triple zeros.](cartier_and_spin/inertia_and_the_loss_of_distinct_triple_zeros_in_characteristic_three.md)
+- [The ramification forced in the field of an exact class over a double. Quadratic bounds from all conjugate pairs.](quotient_geometry/ramification_in_the_field_of_an_exact_class_over_a_critical_double.md)
 - [Invariant exact classes on hyperelliptic curves give ordinary quotients and tame index-four pencils.](quotient_geometry/ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md)
 - [The full problem reduces to comparing a curve with a ramified double of genus twice its genus plus one.](quotient_geometry/a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md)
 
