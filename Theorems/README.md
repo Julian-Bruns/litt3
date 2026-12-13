@@ -297,6 +297,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Generic stability of associated bundles and the adjoint quotient on finitely many étale levels.](jacobians/generic_stability_of_the_adjoint_quotient_on_finitely_many_etale_levels.md)
 - [Twisted Frobenius periodicity gives large linear and unitary quotients of the fundamental group.](quotient_geometry/local_actions/large_linear_and_unitary_quotients_from_twisted_frobenius_periodicity.md)
 - [Regular wreath actions with simple factors of unbounded rank detect every normal subgroup.](quotient_geometry/local_actions/wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md)
+- [Every separating family of normal subgroups is cofinal. A single element detects ramification of all separable maps out of a fixed curve.](quotient_geometry/local_actions/every_separating_family_of_normal_subgroups_is_cofinal.md)
 - [Every nontrivial kernel permits arbitrary finite lifts on a further cover while keeping the whole image.](quotient_geometry/local_actions/every_kernel_preserves_all_finite_lifting_problems_on_the_etale_tower.md)
 - [The connected Nori kernel has independent special linear Frobenius kernels at all heights.](quotient_geometry/local_actions/full_frobenius_kernels_on_the_etale_tower_via_nonperiodic_antecedents.md)
 - [Étale commensurators have trivial local centralizers and large compact kernels.](quotient_geometry/local_actions/etale_commensurators_have_trivial_local_centralizers.md)
