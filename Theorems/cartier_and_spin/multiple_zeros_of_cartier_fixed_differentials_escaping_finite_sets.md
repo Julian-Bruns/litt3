@@ -14,6 +14,8 @@ Then \(\eta\) is a common-cover invariant and
 \]
 The same conclusion holds if only zeros of order exactly three count, or if one allows any larger class of groups as in the definition. In particular **any strict upper bound below \(2/3\)** for a curve in this characteristic separates it from the Fermat quartic. It must control every initial cover and fixed field of definition.
 
+A [wild fibre over a positive-genus curve](moving_zeros_of_logarithmic_forms_from_a_wild_fibre.md) under the stated hypotheses gives a positive lower bound. This applies to every polynomial Artin–Schreier quintic, even with the further monodromy restricted to two-groups.
+
 ## Distinct and weighted counts on unrestricted levels
 
 Write \(\tau(X)\) for the supremum of \(\deg D(h)/(g_Y-1)\) over **all** connected finite étale \(Y\to X\) and nonzero geometric regular Cartier-fixed \(h\) on \(Y\). It is a common-cover invariant, as is the existence of an attaining level. A single level with every zero of order three certifies \(\tau=2/3\). A finite list of unsuccessful levels gives no strict upper bound. See the [Cartier divisor](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) for a test covering whole families of levels.

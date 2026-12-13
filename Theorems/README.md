@@ -86,6 +86,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Completing a Cartier-fixed form to a basepoint-free pencil.](cartier_and_spin/a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md)
 - [Escaping mass of divisors on étale towers and its lower bound from correspondences.](quotient_geometry/escaping_mass_of_divisors_on_etale_towers.md)
 - [Escaping multiple zeros have full mass in the Fermat quartic class. Weighted mass equals the defect formula for pairs of exact classes.](cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md)
+- [A wild fibre gives positive escaping mass for zeros of every prescribed minimum order. Includes every Artin–Schreier quintic in characteristic three.](cartier_and_spin/moving_zeros_of_logarithmic_forms_from_a_wild_fibre.md)
 
 ## Small characteristics
 
