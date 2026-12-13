@@ -57,6 +57,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Frobenius pencils. A weighted count of exact classes with any fixed remainder in characteristic three.](jacobians/sublines_of_the_plane_of_exact_forms_and_frobenius_pencils.md)
 - [The zero divisor of a complete family of saturated lines recovers an étale map from a numerical gap.](jacobians/a_gap_for_complete_families_of_saturated_sublines_of_frobenius_pencils.md)
 - [The other projection gives a curve of pencils. First Frobenius instability recovers an étale map and the complete degree-three spectrum.](jacobians/curves_of_pencils_and_their_first_unstable_frobenius_pullback.md)
+- [Complete curves of quartic pencils on a genus-two curve come from one stable bundle and have genus at most five.](jacobians/complete_curves_of_quartic_pencils_on_a_genus_two_curve.md)
+- [Zero trace from genus two in degree four forces a small étale quotient or many collisions. At least 125 for Roquette 125 in characteristic five.](jacobians/a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md)
 - [A bound for special series away from low-genus double quotients.](jacobians/a_dimension_bound_for_special_series_away_from_low_genus_double_quotients.md)
 - [Prym characters on doubles. Testing the norm condition from the largest line degree.](jacobians/a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md)
 - [Small a-number and large genus of all small-degree quotients on one sequence of covers.](jacobians/multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md)
