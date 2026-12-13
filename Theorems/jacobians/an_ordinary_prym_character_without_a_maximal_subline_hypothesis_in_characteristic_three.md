@@ -17,6 +17,8 @@ One may take \(u\) of two-power degree and \(T\) of order dividing \(4\ell\) for
 * **One finite étale cover of \(X\)** makes every rank-two bundle with a degree-zero subline and degree strictly above \((3-\rho)b/4\) contain a positive line. If all line quotients are positive, one also obtains global generation and zero pullback on first cohomology, simultaneously.
 * With \(B_X=F_*\mathcal O_X/\mathcal O_X\) for absolute Frobenius, every saturated subline \(N\subset B_X\) of degree \(t<(5+\rho)b/8\) can be strictly improved in normalized degree after finite étale pullback. Thus an [exact-form defect](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md) on \(X\) strictly above \((1-3\rho)/8\) cannot minimize the defect on the tower.
 
+In particular, on **every** tower some \(B_1\) has a subline of degree strictly greater than \((g-1)/2\) at that level.
+
 For \(\rho=1/3\) this improves **every positive defect on \(X\)**. For some invariant lines on a hyperelliptic curve a [much smaller cover](ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md#improving-exact-differentials) suffices. For arbitrary higher levels the unconditional choice remains \(\rho=0\), ruling out an attained minimum above \(1/8\). The argument gives no bound on an unattained infimum.
 
 ## Trading the threshold for a maximal line

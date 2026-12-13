@@ -4,14 +4,13 @@ Over an algebraically closed field of characteristic \(p\) take \((p,r)=(3,4)\) 
 
 A regular exact form \(\omega\) with \(\operatorname{div}\omega=rD\), \(D\) reduced, gives after finite étale pullback a map \(f\) to the line, unramified off infinity. Its pole divisor is \(pD\) with \(D\) pulled back, and \(df=\omega\). Every completed extension above infinity is cyclic of degree \(p\) and break \(r\). Conversely any such one-branch map gives such an exact form on its source.
 
-In characteristic three the [general construction](exact_fourth_powers_and_uniform_break_four_on_every_tower_in_characteristic_three.md) now gives this on **every** étale tower. The following direct arguments give smaller starting levels in some cases. In the two applications of rank zero use a finite field closure.
+For a map obtained from \(\omega\), one may prescribe any cyclic completions of break \(r\) on **fewer than \(\deg D/r\)** chosen poles. This holds on all sheets of a further étale cover, keeping \(df\) and the pole divisor.
 
-* In characteristic three, **every odd-genus curve of 3-rank zero**. More generally suppose the genus is odd and the bundle \(B_1\) of locally exact forms has a line subbundle \(N\) of degree at least \((g-1)/2\). Such an \(N\) always exists. It suffices that the inequality is strict or that equality holds and \(N^4/K\) has order prime to three, with \(K\) canonical on the twist.
-* In characteristic five, every curve of 5-rank zero and genus two or three.
+## When is the input available?
 
-## A sharp boundary in characteristic three
+In characteristic three this works on every tower. Given any fourth root \(M^4=K\) of the canonical line, one can take \(\omega=s^4\) for a section of \(M\) with simple zeros after finite étale pullback. Such a root exists after an étale double. More precisely \(s\) with \(C(s^4)=0\) form a linear space identified with \(\operatorname{Hom}(M,B_1)\) for the bundle of locally exact forms. Simple zeros correspond to saturated inclusions. After étale pullback \(B_1M^{-1}\) is generated and pullback kills its first cohomology.
 
-On a curve where \(M^4=K\), the simple-zero condition for a section \(0\ne s\in H^0(M)\) with \(s^4\) exact is precisely saturation of the associated \(M\to B_1\), using absolute Frobenius. The space of these sections **before** requiring simple zeros, including zero, is linear. In particular the existence of a one-branch map of the above type somewhere on an étale tower in characteristic three is equivalent to the existence there of a saturated fourth root of \(K\) inside \(B_1\).
+For characteristic five see the [residual degree criterion](../../cartier_and_spin/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) for exact squares with simple roots.
 
 ## Matching the completed fields
 

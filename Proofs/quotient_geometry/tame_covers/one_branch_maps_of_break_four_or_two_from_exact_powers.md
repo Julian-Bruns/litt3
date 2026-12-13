@@ -6,15 +6,11 @@
 
 For \(M^4=K\), adjunction identifies maps \(M\to F_*K\) with sections of \(K M^{-3}=M\). The image is in \(B_1=\ker C\) exactly when the coefficient form in a pulled-back frame of \(M^3\) is Cartier killed. For a nonzero section \(s\) this is equivalent to \(C(s^4)=0\), since the additional factor \(s^3\) pulls out as \(s\). Thus this is a linear kernel. In a local frame the coefficient differential has order equal to \(\operatorname{ord}s\), so that order cannot be two modulo three. The inclusion in \(B_1\) is a subbundle exactly when the order is everywhere less than three, by the local basis \(dz,z\,dz\) over cubes. This proves the saturation criterion. Conversely an exact form with divisor \(4D\) gives \(M=\mathcal O(D)\) and the corresponding section by using the form to identify \(M^4\) with \(K\).
 
-For \(g\) odd the [Mukai–Sakai line bound](https://projecteuclid.org/journals/arkiv-for-matematik/volume-43/issue-1/Mukai-Sakai-bound-for-equivariant-principal-bundles/10.1007/BF02383614.pdf) gives \(N\subset B_1\) with degree at least \((2b-g)/2=(b-1)/2\), hence at least \(b/2\) by integrality. In the equality case trivialize \(N^4/K\) by a cyclic étale cover when its order is prime to three. This order condition holds in 3-rank zero. The inclusion stays saturated.
-
-In the strict case take any fourth root \(M\) of \(K\), available by evenness of \(b\) and divisibility. The bundle \(B_1 M^{-1}\) has a filtration by two positive lines. For the quotient use stability of \(B_1\), so \(\deg N<b\). By [positive line pullback](../../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md), on a finite étale level both lines become globally generated. After further pullback a generating set of the quotient lifts, by killing the cohomology obstructions in the subline. Thus the bundle becomes globally generated and a general section has no zero, giving the required saturated inclusion.
-
-For characteristic five use the [isotropic line theorem](../../cartier_and_spin/squares_killed_by_twisted_cartier_via_isotropic_line_subbundles.md). In the genera claimed all zeros of its square root are simple and the twist can be removed étale locally.
+By the [strict subline bound](../../jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md#sections-and-improvement), on some level \(B_1\) has a subline of degree \(>b/2\), necessarily \(\le 2b/3\) by adjunction into \(F_*K\). Thus \(B_1M^{-1}\) has two positive line factors. The [uniform generation theorem](../../jacobians/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) applies, and a general section of the generated plane is nowhere zero.
 
 ## A primitive with exactly the prescribed poles
 
-Local regular primitives of \(\omega\) exist since polar terms of a primitive are \(p\)-th powers. Taking \(p\)-th roots of their differences gives a cocycle in \(\mathcal O(D)\). Kill its class by the positive line theorem. Corrections by \(p\)-th powers then give a rational primitive with poles bounded by \(pD\). After further étale pullback make \(\mathcal O(D)\) globally generated. Adding a general \(p\)-th power gives equality at all poles. Everywhere else \(df\) is a unit. Conversely a degree-\(p\) cyclic local extension of break \(r\) has different exponent \((p-1)(r+1)=2p+r\), giving the stated divisor of the derivative.
+Local regular primitives of \(\omega\) exist since polar terms of a primitive are \(p\)-th powers. Taking \(p\)-th roots of their differences gives a cocycle in \(\mathcal O(D)\). Kill its class by the [positive line theorem](../../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Corrections by \(p\)-th powers then give a rational primitive with poles bounded by \(pD\). After further étale pullback make \(\mathcal O(D)\) globally generated. Adding a general \(p\)-th power gives equality at all poles. Everywhere else \(df\) is a unit. Conversely a degree-\(p\) cyclic local extension of break \(r\) has different exponent \((p-1)(r+1)=2p+r\), giving the stated divisor of the derivative.
 
 ## Local calculation
 
@@ -39,5 +35,11 @@ In characteristic three those of \(a f^4+b_2 f^2+b_1 f\) in orders four, two and
  \end{aligned}
 \]
 These follow by expanding, using \(f^4=f^3 f\) in characteristic three and replacing \(c z^{-pj}\) by \(c^{1/p}z^{-j}\). No other polar orders survive. Choose \(a\ne0\) to kill the first expression and then the remaining coefficients successively. This polynomial in \(f\) defines an Artin–Schreier extension of break \(r\) over the completed line, since its leading order is prime to \(p\). It splits in the completed source, hence accounts for the entire local degree \(p\).
+
+Conversely fix the local class, so \(a\ne0\) and the \(b_i\) are given. In characteristic five take \(A^3=-1/(2a^4)\) and \(B=-b_1/(2a)\). In characteristic three take
+\[
+ A^5=-a^{-2},\qquad B=0,\qquad C=-b_2/(aA),\qquad D_2=-b_1/(aA^2).
+\]
+These choices annihilate the displayed coefficients. They prescribe \(r\) coefficients per point of a correction by the \(p\)-th power of a section of \(\mathcal O(D)\). The divisor remaining after imposing them has positive degree by hypothesis. Thus on a further level the data lift on all sheets and the kernel line is generated, so we can avoid cancellation at every other pole.
 
 For the specified target the test is that the same expressions vanish with \(a=1\) and all \(b_i=0\) at every pole. Its necessity follows by pulling the target coordinate up an étale cover, and sufficiency by taking a component of the normalized fibre product. Both maps are étale by the equality of completed fields, using Galoisness. For \(p=3\) the projective quartic \(u^3 v-u v^3=f^4\) is Fermat over the algebraic closure. For instance substituting \(u=x+y,\ v=i(x-y)\) with \(i^2=-1\) gives a constant times \(x^4-y^4\).

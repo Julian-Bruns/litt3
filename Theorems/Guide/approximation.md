@@ -22,12 +22,11 @@ The different measures ramification with multiplicities. Even when two maps have
 ## Matching local extensions
 
 - [Laurent coefficients at cubic poles and the Tango condition in characteristic three](../quotient_geometry/interpolation_and_descent_at_the_cubic_poles_on_every_tower_in_characteristic_three.md)
-- [One-branch maps of break four or two from exact powers](../quotient_geometry/tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md)
+- [One-branch maps from exact powers and prescribed cyclic completions](../quotient_geometry/tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md)
 - [Quintic poles on Roquette towers and the remaining scalar for Bolza](../quotient_geometry/tame_covers/monomial_quintic_poles_and_the_remaining_scalar_for_bolza.md)
 - [Prescribed wild completions outside a small divisor](../quotient_geometry/tame_covers/one_branch_maps_with_prescribed_wild_completions_off_a_small_divisor.md)
 - [Monomial local equations on Tango towers](../quotient_geometry/tame_covers/one_branch_maps_with_monomial_local_equations_on_tango_towers.md)
 - [When a second primitive precludes uniform quadratic completions in characteristic two](../quotient_geometry/tame_covers/two_primitives_can_preclude_uniform_quadratic_completions_in_characteristic_two.md)
-- [Exact fourth powers and uniform break four on every tower in characteristic three](../quotient_geometry/tame_covers/exact_fourth_powers_and_uniform_break_four_on_every_tower_in_characteristic_three.md)
 - [Two local coefficients for Hermitian covers](../quotient_geometry/tame_covers/one_branch_maps_with_two_local_coefficients_for_hermitian_covers.md)
 - [Uniform leading terms for one-branch maps at small $p$-rank defect](../cartier_and_spin/uniform_leading_terms_for_one_branch_maps_at_small_p_rank_defect.md)
 - [Normal closures and fibre products at pure power poles](../quotient_geometry/tame_covers/normal_closures_and_fibre_products_at_pure_power_poles.md)

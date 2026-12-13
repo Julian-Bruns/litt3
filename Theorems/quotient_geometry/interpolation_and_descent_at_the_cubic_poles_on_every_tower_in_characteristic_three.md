@@ -1,6 +1,6 @@
 # Interpolation and descent at the cubic poles on every tower in characteristic three
 
-Over an algebraically closed field of characteristic three let \(f:Y\to\mathbf P^1\) be finite separable, étale over the affine line, with all completions at infinity cyclic cubic of lower jumps \(j_P\ge4\). Use smooth projective connected curves. Such an \(f\) with all jumps four exists [on every hyperbolic étale tower](tame_covers/exact_fourth_powers_and_uniform_break_four_on_every_tower_in_characteristic_three.md).
+Over an algebraically closed field of characteristic three let \(f:Y\to\mathbf P^1\) be finite separable, étale over the affine line, with all completions at infinity cyclic cubic of lower jumps \(j_P\ge4\). Use smooth projective connected curves. Such an \(f\) with all jumps four exists [on every hyperbolic étale tower](tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md).
 
 Work on **any** connected finite étale \(Z\to Y\) and use \(f\) for the composite. Let \(D\) be the reduced pole divisor, \(d=\deg D\), \(b=g_Z-1=\sum_{P\in D}(j_P-2)\).
 

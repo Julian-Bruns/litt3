@@ -33,7 +33,7 @@ Saturate the line of the rational exact form in \(B_1\), the rank-two bundle of 
       \deg\lfloor\operatorname{div}(\alpha)/3\rfloor
            =(2b_Z-\deg D_\alpha)/3.
 \]
-Conversely every saturated subline gives one such class. This construction commutes with étale pullback. Refining any level with any common étale source proves invariance in both directions. Take \(\delta_X\) to be the infimum. The [strict middle subline bound](../quotient_geometry/tame_covers/exact_fourth_powers_and_uniform_break_four_on_every_tower_in_characteristic_three.md) gives \(\delta_X<1/2\).
+Conversely every saturated subline gives one such class. This construction commutes with étale pullback. Refining any level with any common étale source proves invariance in both directions. Take \(\delta_X\) to be the infimum. The [strict middle subline bound](../jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md) gives \(\delta_X<1/2\).
 
 Take a rational \(c>\delta_X\). Choose a level with a saturated subline \(N\) of normalized degree greater than \((2-c)/3\). After refinement let \(M\) be any line of degree \((2-c)b_Z/3\), arranging integrality by cyclic étale steps. Degrees prime to three are available by torsion lines. For powers of three first obtain positive three-rank by an ordinary Prym as in the [positive line theorem](../jacobians/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md), then use cyclic cubics, retaining positive rank by Deuring–Shafarevich.
 

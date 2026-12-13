@@ -28,7 +28,7 @@ Use \(b=0\) in the construction below.
 
 ### For \(q=3\) on an arbitrary tower
 
-Take \(L=K,\ E=B_1\) the bundle of locally exact forms. Its coefficients in a parameter are linear in the parameter over cubes, giving the Wronskian assertion. Use [exact fourth powers on every tower](../quotient_geometry/tame_covers/exact_fourth_powers_and_uniform_break_four_on_every_tower_in_characteristic_three.md) to choose \(\omega=df\) with divisor \(4D\) and \((f)_\infty=3D\). Keep \(D\) reduced and pull it back throughout. We can and do require that \(B_1(-D)\) has a filtration by two positive lines, as in that proof. There is an exact sequence
+Take \(L=K,\ E=B_1\) the bundle of locally exact forms. Its coefficients in a parameter are linear in the parameter over cubes, giving the Wronskian assertion. Use [exact fourth powers on every tower](../quotient_geometry/tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md) to choose \(\omega=df\) with divisor \(4D\) and \((f)_\infty=3D\). Keep \(D\) reduced and pull it back throughout. We can and do require that \(B_1(-D)\) has a filtration by two positive lines, as in that proof. There is an exact sequence
 \[
  0\to B_1(-D)\to F_*(K(-3D))
                \xrightarrow{\mathcal C} K(-D)\to0
