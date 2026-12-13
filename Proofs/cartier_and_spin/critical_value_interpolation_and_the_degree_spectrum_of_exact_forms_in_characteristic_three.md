@@ -13,6 +13,19 @@ For simple ramification the contacts at prescribed points are exactly two when t
 \]
 by the class of the diagonal and Riemann–Hurwitz. In particular every Tango class matches all values and has equality, proving the bijection.
 
+## Three times a reduced divisor
+
+Here at an unmarked point a coincidence is simple. At a marked point with a coincidence the contact has order three or four. Indeed the derivative of the difference has order three, and any term of order one or two would contradict this. Therefore \(i_P=3(H_u)_P+(E_u)_P\) with \(E_u\) reduced, precisely the residue of \(d_P+i_P\). The diagonal degree gives the first count.
+
+For distinct \(u,v\), in coordinates making all three values finite near the point, the logarithmic difference is
+\[
+   d\log\frac{t-u^3}{t-v^3}
+        =\frac{(u-v)^3\,dt}{(t-u^3)(t-v^3)} .
+\]
+Changing coordinates alters the argument of the logarithmic derivative only by a cube. This gives divisor \(3D+3\Gamma(u,v)-\Gamma(t,u^3)-\Gamma(t,v^3)\). The [pair bijection](tango_pairs_and_five_term_relations_in_characteristic_three.md) proves the assertion about fixed forms. Substituting \(E_u=E_v\) yields the formula. Since the form is regular and \(E\) reduced, \(B\) is effective. Its support is exactly the set of multiple zeros.
+
+In the trivial plane the saturated line of \(u\) is \(u^*\mathcal O(-1)\). Allowing the specified simple poles increases its degree by one at exactly the points of \(H_u\). This proves the bundle description. More precisely \(G=B_1 N^{-1}\) for the saturated line \(N\) of \(dt\). Take infinity outside the branch values. In the generic fibre send \((a,b)\) to the map \(dt\mapsto(a^3-b^3t)dt\). The integral constant vectors give bundle maps even at a pole since both \(dt\) and \(t\,dt\) have order with floor after division by three equal to \(-1\) there. At a marked point dividing a vector by a parameter is allowed exactly for the specified direction because the contact has order at least three. This gives an inclusion \(G\hookrightarrow B_1 N^{-1}\). The degrees agree since \(\deg N=\deg D-n\) and \(3\deg D=2b_Z+2n\).
+
 ## Varying the normalized degree
 
 Saturate the line of the rational exact form in \(B_1\), the rank-two bundle of locally exact forms for absolute Frobenius. Locally this divides out the common order of the pair \(a,b\), so the line \(N\) has degree

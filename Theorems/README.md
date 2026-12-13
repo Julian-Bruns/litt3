@@ -121,7 +121,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [The first new Tango degree on a polynomial Artin–Schreier quintic is five or six. All classes on the elliptic sextics.](cartier_and_spin/first_new_tango_classes_on_artin_schreier_quintics.md)
 - [Six Tango classes on a quadric and a cubic. At least three pairs attain the distinct maximum in genus four. A test for cyclic cubics.](cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md)
 - [Six coefficients and the outer automorphism of S6 classify the genus-four examples.](cartier_and_spin/six_coefficients_classify_the_genus_four_curves_with_six_tango_classes.md)
-- [Critical-value interpolation and the degree spectrum of exact forms in characteristic three.](cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md)
+- [Critical-value interpolation gives the degree spectrum of exact forms, the pair defect and the distinct score in characteristic three.](cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md)
 - [Two orthogonal evaluation spaces and the sign test for Tango triples.](cartier_and_spin/two_orthogonal_evaluation_spaces_and_the_sign_test_for_tango_triples.md)
 - [Cartier moments give a gap in ramification for tame cyclic targets, including every hyperelliptic target in odd characteristic.](cartier_and_spin/cartier_moments_and_a_ramification_gap_for_tame_cyclic_targets.md)
 - [A single quadratic differential and a ramification fraction above two thirds test every genus-two target in characteristic three.](cartier_and_spin/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md)
