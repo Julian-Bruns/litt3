@@ -10,6 +10,18 @@ One has
 \]
 For the first inclusion twist down on a level by a line of normalized degree rational and just above \(t\). The minimum slope stays strictly above \(b\) in normalized units. Use [separable pullback of slopes](../quotient_geometry/slopes_and_subbundles_of_frobenius_algebra_representations_are_universal.md#separable-descent-facts) and the [strict quotient bound](a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md). For the second, every line above \(t\) maps to zero in the quotient by \(H_{>t}\) on every level. This proves the ordinary slope inequalities.
 
+## Counting jumps
+
+For any bundle \(A\) of rank \(s>0\) the [line-map dimension bound](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md) on large étale levels gives
+\[
+                   \deg A\le s\eta_1(A)+(s-1)b .
+\]
+Indeed on a level of degree \(n\) one can take line degree at least the floor of \(n(\deg A-(s-1)b)/s\). For \(s=1\) use the line itself. Apply this inequality to each successive quotient at a jump \(\lambda\). This quotient has no line above \(\lambda\) on any level because its inverse image would enlarge \(P_{>\lambda}\). Summing gives the upper bound. The lower bound follows from the ordinary slope inequalities. Lines and \(F_*^a\mathcal O\) give the extremes.
+
+Under the strict inequality in the statement, \(db<2b\). If a nonzero proper bundle quotient had last jump at most \(T\), divide out its part strictly above \(T\) to obtain a nonzero quotient \(D\) with \(\eta_1(D)\le T\). Its nonzero kernel in \(E\) also has first jump at most \(T\). Applying the bound separately to these two bundles contradicts strictness.
+
+For \(B_a\) use rank \(q-1\) and degree \((q-1)b\) by Riemann–Roch. Every rational line in it corresponds to a nonzero rational differential killed by iterated Cartier, modulo multiplication by \(q\)-th powers. Its saturation has divisor given by the floors of the orders divided by \(q\), by adjunction to the canonical line. This proves the formula and upper bound. The lower bound follows from the line-map inequality. At \(T=2b/q\) the left side in the strict test is \(2b(1-1/q)\), as needed.
+
 ## Frobenius
 
 The étale base change square for \(F^a\) is cartesian. Thus \(H^1_\infty(F_*^a E)\) is \(H^1_\infty(E)\) with the scalar change. The direct image of the positive part is therefore positive in the sense of the criterion. There can be no positive line in the remaining direct image on any level, by adjunction and the absence of such a line in \(E/P_{>0}E\). This proves the formula at zero. Twisting on a level by a line of arbitrary rational normalized degree and using the projection formula proves it at rational \(t\), hence at all thresholds by right continuity.

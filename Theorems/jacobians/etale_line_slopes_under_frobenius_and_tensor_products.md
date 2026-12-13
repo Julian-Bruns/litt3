@@ -2,6 +2,27 @@
 
 Use the [filtration \(P_{>t}\) by degrees of lines on the étale tower](positive_line_filtrations_and_cohomology_on_the_etale_tower.md) on a curve of genus \(b+1\ge2\) in characteristic \(p>0\). Write \(\eta_i\) for its jumps, \(\mu_i\) for the Harder–Narasimhan slopes, both decreasing with rank multiplicities. Use absolute Frobenius and \(q=p^a\).
 
+## The number of jumps
+
+If \(E\) has rank \(r>0\) and \(d\) distinct jumps, then
+\[
+           0\le \deg E-\sum_{i=1}^r\eta_i(E)\le(r-d)b.
+\]
+Both extremes occur. In particular if \(\eta_1(E)\le T\) and
+\[
+                     r(b+T)-\deg E<2b ,
+\]
+all jumps agree. Every nonzero proper bundle quotient has **all** its jumps strictly above \(T\). These conclusions persist on the tower with degrees normalized as above.
+
+For instance let \(B_a=\ker(C^a:F_*^a K_X\to K_X)\), \(a\ge1\). Its single jump is
+\[
+ \eta(B_a)=
+ \sup_{u,\omega}\frac{2b-\deg R_q(\omega)/\deg u}{q},
+ \qquad
+ \frac{b}{q-1}\le\eta(B_a)\le\frac{2b}{q}.
+\]
+Here \(u:Y\to X\) ranges over connected finite étale levels and \(\omega\ne0\) over rational differentials killed by \(C^a\) there. The coefficients of \(R_q\) are the orders reduced to \(0,\ldots,q-1\). Thus a single line above a threshold in \(B_a\) on one level suffices for a full filtration above it on a further level. See also the [calculation for algebra representations](../quotient_geometry/etale_line_filtrations_of_frobenius_algebra_representations.md).
+
 ## Exact direct image and bounded pullback error
 
 For all vector bundles \(E\) and all real \(t\),
