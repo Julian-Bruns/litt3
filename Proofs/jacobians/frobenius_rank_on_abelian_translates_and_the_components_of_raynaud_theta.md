@@ -2,7 +2,7 @@
 
 [Statement](../../Theorems/jacobians/frobenius_rank_on_abelian_translates_and_the_components_of_raynaud_theta.md)
 
-Absorb the translation in \(E\). Set \(a=\min(d,n(g-1))\). We will test rank \(a\) by summing permutations of \(a\) copies. On cohomology in degree one this alternates the factors. On a general geometric fibre the permutations move different sheets.
+Absorb the translation into the bundles. Write \(M,N,\phi\) for the input data, taking \(M=E,N=F^*E,\phi=1\) in the numerically flat assertion. Set \(a\) to the claimed bound in each case. We can assume \(a>0\). We will test rank \(a\) by summing permutations of \(a\) copies. On cohomology in degree one this alternates the factors. On a general geometric fibre the permutations move different sheets.
 
 ## A family over the dual abelian variety
 
@@ -12,22 +12,24 @@ Write \(A=B^\vee\). Using a base point, let \(u:D\to A\) be the Abel map followe
 \]
 has rank \(a\) at a general tuple. Indeed evaluations at points span the dual of the space of pulled-back differentials, so \(a\le d\) general evaluations are independent. In particular \(h\) is generically finite separable onto its image. Write \(h':X^a\to A'\) for its inverse Frobenius twist, with \(\psi:A'\to A\) the relative \(q\)-Frobenius.
 
-Put \(W=E^{\boxtimes a}\) and \(W'=(F^*E)^{\boxtimes a}\). Consider
+Put \(W=M^{\boxtimes a}\) and \(W'=N^{\boxtimes a}\). Consider
 \[
  T:Rh_*W\longrightarrow \psi_* Rh'_* W'
 \]
-given by Frobenius pullback followed by the sum of all permutations of the factors, with their canonical action on the external tensor product. There is no division by \(a!\).
+given by Frobenius pullback, \(\phi^{\boxtimes a}\), then the sum of all permutations of the factors, with their canonical action on the external tensor product. There is no division by \(a!\).
 
 Apply the ordinary covariant Fourier–Mukai transform with normalized Poincaré line on \(A\times B\). At \(L\in B\) the derived fibres of the two transforms are
 \[
- R\Gamma(D,E\otimes L)^{\otimes a},\qquad
- R\Gamma(X,F^*(E\otimes L))^{\otimes a}.
+ R\Gamma(D,M\otimes L)^{\otimes a},\qquad
+ R\Gamma(X,N\otimes F^*L)^{\otimes a}.
 \]
-This follows from the projection formula, the product rule for degree-zero lines under addition, and Künneth. The fibre map is the tensor power of pullback followed by the permutation sum.
+This follows from the projection formula, the product rule for degree-zero lines under addition, and Künneth. The fibre map is the tensor power of the indicated cohomology map followed by the permutation sum.
 
-Both transforms are sheaves placed in degree \(a\), locally free off a finite set. Indeed each has perfect amplitude \([0,a]\). A degree-zero twist of a semistable degree-zero bundle has a section only when the inverse line occurs among its stable factors. The kernel of pullback on degree-zero lines is finite. Thus off finitely many points only degree \(a\) occurs. Locally at a remaining point use a free complex of length \(a\) over the regular local ring of dimension \(d\). Inductively the cokernel entering position \(i<a\) has projective dimension at most \(i\), hence depth at least \(d-i>0\). Its finite-length kernel at the next differential vanishes. This also shows that the final sheaf has no finite-length subsheaf if \(a<d\).
+Both transforms have perfect amplitude \([0,a]\). Outside the exceptional locus for the target it has cohomology only in degree \(a\), locally free there. In the numerically flat assertion the exceptional locus is finite since the inverse of a twist giving a section must be a stable factor and pullback on degree-zero lines is finite. Thus in both assertions \(c\ge a\).
 
-Suppose the indicated rank is less than \(a\) at the generic point. Permuting degree-one factors supplies the signs, so the transformed map vanishes generically. This holds also in characteristic two by pairing terms with repeated vectors. Its image is therefore of finite length. By [Mukai inversion, Theorem 2.2](https://doi.org/10.1017/S002776300001922X), if \(a=d\) the original map factors through a bundle \(U\) filtered by degree-zero lines. Indeed the inverse transform takes a skyscraper sheaf placed in degree \(d\) to such a line. If \(a<d\), the map is zero.
+In fact the target transform is a sheaf in degree \(a\) everywhere. In a free complex of length \(a\), assume exactness before position \(i<a\). The cokernel entering position \(i\) has projective dimension at most \(i\), hence depth at least \(c-i>0\) at every point of the exceptional locus, by regularity. Its kernel at the next differential is supported there, so must vanish by considering an associated point. For \(a<c\) this also shows that the final sheaf has no nonzero subsheaf supported on the exceptional locus.
+
+Suppose the indicated rank is less than \(a\) at the generic point. Permuting degree-one factors supplies the signs, so the transformed map vanishes generically. This holds also in characteristic two by pairing terms with repeated vectors. Since the source has no cohomology above degree \(a\), the map into the target sheaf in degree \(a\) factors through degree-\(a\) cohomology. Its image is supported on the exceptional locus. For \(a<c\) it vanishes, whence \(T=0\) by [Mukai inversion, Theorem 2.2](https://doi.org/10.1017/S002776300001922X). The remaining possibility is the numerically flat assertion with \(a=c=d\). Here the image is of finite length. Inverting the transform shows that \(T\) factors through a bundle \(U\) filtered by degree-zero lines, since the inverse transform takes a skyscraper sheaf placed in degree \(d\) to such a line.
 
 ## What happens where sheets meet
 
@@ -35,9 +37,9 @@ Take degree zero and use adjunction to obtain
 \[
  \psi^*h_*W\longrightarrow h'_*W'.
 \]
-On a general geometric fibre over the image of \(h'\), its image is the full invariant space on the ordered sheets. Indeed, first restrict to the open sets of the reduced images over which both sum maps are finite étale onto those images. The relative Frobenius square there is Cartesian. Thus before summation the adjoint map identifies the sheets and their coefficient spaces. The action of the symmetric group is free there after excluding the diagonals. A vector on one ordering gives by summation the invariant vector with that prescribed value and zero on other orbits. In particular the map is nonzero, settling \(a<d\).
+On a general geometric fibre over the image of \(h'\), its image is the invariant space on the ordered sheets with coefficients in the external product of the images of \(\phi\). Indeed, first restrict to the open sets of the reduced images over which both sum maps are finite étale onto those images. The relative Frobenius square there is Cartesian. Thus before summation pullback identifies the sheets and then we apply \(\phi\) in each factor. The action of the symmetric group is free there after excluding the diagonals. A vector on one ordering gives by summation the invariant vector with that prescribed value and zero on other orbits. These coefficient spaces are nonzero since each coordinate is general. This excludes \(a<c\) and proves the assertion for arbitrary coefficients.
 
-Now \(a=d\). The map factors through \(\psi^*U\). Take a normal projective model \(P\) of the Galois closure of \(k(X^d)/k(A')\), carrying the Galois action and all the sheet maps \(s:P\to X^d\). For example take the normalization of the closure of the generic ordered list of sheets over \(A'\), with the Galois group permuting the entries. Write \(\pi:P\to A'\). Each pair \(s,t\) gives an evaluation map
+Now \(a=c=d\) and \(\phi=1\). The map factors through \(\psi^*U\). Take a normal projective model \(P\) of the Galois closure of \(k(X^d)/k(A')\), carrying the Galois action and all the sheet maps \(s:P\to X^d\). For example take the normalization of the closure of the generic ordered list of sheets over \(A'\), with the Galois group permuting the entries. Write \(\pi:P\to A'\). Each pair \(s,t\) gives an evaluation map
 \[
  \pi^*\psi^*U\longrightarrow s^*W'\oplus t^*W'.
 \]

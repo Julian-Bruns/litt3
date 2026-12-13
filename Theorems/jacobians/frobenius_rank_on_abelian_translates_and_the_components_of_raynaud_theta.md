@@ -12,6 +12,12 @@ is at least
 \]
 The lower bounds for the factors of any filtration by numerically flat bundles with numerically flat quotients can be added.
 
+**A map with arbitrary coefficients.** More generally let \(g\ge1\) and take any bundles \(M\) on \(D\), \(N\) on \(X\) and nonzero \(\phi:F^*M\to N\). On a fixed translate of \(B\), let \(c\) be the codimension of the locus \(H^0(X,N\otimes F^*L)\ne0\), taking \(c=\infty\) for the empty locus. For general \(L\) on this translate the composite
+\[
+ H^1(D,M\otimes L)\longrightarrow H^1(X,N\otimes F^*L)
+\]
+has rank at least \(\min(d,c-1)\). In particular the bound is \(d\) when the target twists never have sections.
+
 **The rank-loss loci.** Put \(\mathcal B_e=F_*\mathcal O_X/\mathcal O_D\). For \(m>0\), every positive-dimensional abelian translate contained in
 \[
  \{L\in J:h^0(D,\mathcal B_e\otimes L)\ge m\}
