@@ -76,6 +76,8 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Triple ramification with distinct branch values in characteristic two, in every sufficiently large degree of the right parity.](quotient_geometry/tame_covers/triple_ramification_by_elementary_modifications_in_characteristic_two.md)
 - [Triple ramification with prescribed theta characteristic, including weak cubics in characteristic three.](quotient_geometry/tame_covers/triple_ramification_on_a_fixed_curve_with_prescribed_theta_characteristic.md)
 - [Lattès maps interpolate finite sets, including first jets with prescribed wild branching in characteristics two and three.](quotient_geometry/tame_covers/lattes_maps_interpolate_finite_sets_over_algebraic_closures_of_finite_fields.md)
+- [In characteristic two every sufficiently large reduced set is exactly the critical set of a simply ramified map, with interpolation and distinct branch values.](quotient_geometry/prescribing_every_critical_point_of_a_map_in_characteristic_two.md)
+- [The full problem reduces to a tame cyclic cover branched exactly at the critical points of a simple pencil.](quotient_geometry/the_common_cover_problem_for_cyclic_covers_branched_at_the_critical_points_of_a_pencil.md)
 - [Invariant exact classes on hyperelliptic curves give ordinary quotients, tame index-four pencils and a conjugate-pair test.](quotient_geometry/ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md)
 - [The full problem reduces to comparing a curve with a ramified double of genus twice its genus plus one.](quotient_geometry/a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md)
 
