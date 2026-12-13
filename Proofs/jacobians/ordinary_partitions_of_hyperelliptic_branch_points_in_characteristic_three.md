@@ -11,7 +11,7 @@ Consider the kernel bundle of the map on the projective line
 \]
 It has degree \(-|D|\). Its first twist with a section is \(d=d(D)\), by taking cube roots of the equations. Hence its splitting is \(\mathcal O(-d)\oplus\mathcal O(d-|D|)\). In particular when \(c(D)>0\) the minimal polynomial is unique up to scaling.
 
-For \(|D|=2k>0\) write \(f=\prod_{P\in D}(x-P)\). On the double line \(y^2=f\), regular differentials are \(L\,dx/y\), \(\deg L\le k-2\). They are killed by Cartier exactly when \(Lf\) has only degrees zero and one modulo three, by extracting the cube \(1/y^3\). These are exactly the interpolation polynomials of degree at most \(3(k-1)+1\). The space of sections of the twist by \(k-1\) above has dimension \(k-d\), so \(a=k-d=c(D)/2\).
+For \(|D|=2k>0\) the [branch interpolation formula](../cartier_and_spin/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md#the-elementary-modifications) identifies the regular Cartier kernel with the sections of this bundle twisted by \(k-1\), semilinearly. The splitting gives \(a=k-d=c(D)/2\).
 
 ## The moves
 

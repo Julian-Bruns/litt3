@@ -8,6 +8,8 @@ Let \(X\) be smooth projective connected of genus at least two over an algebraic
 
 This is a common-cover invariant. It consists of **all rational numbers strictly above** some real \(\delta_X\in[0,1/2)\), possibly also the endpoint. Zero belongs precisely for a [Tango class](tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md) somewhere in the tower. Thus a positive answer requires \(\mathcal D_X=\mathbf Q_{\ge0}\) for every \(X\), by [examples with five such classes](tango_pairs_and_five_term_relations_in_characteristic_three.md).
 
+The same spectrum **without its endpoint** is exactly the [normalized degrees of separable maps with different divisible by three](../quotient_geometry/symmetric_pencils_with_prescribed_poles_and_smallest_wild_different_on_etale_levels.md#exact-threshold-in-characteristic-three). Every exact class strictly above the endpoint supplies such a map with prescribed simple poles on a further level.
+
 ## One interpolation problem
 
 Fix **any** separable \(t:X\to\mathbf P^1\) of degree \(n\) with only simple ramification, and let \(R\) be its ramification divisor. On \(Z\) of degree \(m\) over \(X\), use \(t\) also for its pullback. Seek any morphism \(u:Z\to\mathbf P^1\) satisfying
