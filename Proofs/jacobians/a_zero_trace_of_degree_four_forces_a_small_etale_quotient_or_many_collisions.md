@@ -88,10 +88,10 @@ Only \(q=5,\ J=8d,\ b=7d\) is possible. It forces \(M=6d,\ K=0\). In particular 
 
 ### Four nodes
 
-Here \(a=2,\ k_0=4\), and all pencils factor through one fixed elliptic double of \(Y\). The joint image over \(X\) and that elliptic quotient has degree two over \(X\) because its general fibre is the underlying pair of two-point fibres. Its normalization gives an intermediate étale double.
+All the pencils factor through one elliptic double \(\pi:Y\to E\) with branch values \(P,Q\). The normalization \(T\) of the joint image over \(X,E\) is an intermediate étale double of \(X\) since the general fibre on \(Y\) consists of two fibres of \(\pi\). Write \(\tau\) for the deck involution on \(T\) and \(a:T\to E\) for its other map. Then \(W\) is the normalized pullback of \(\pi\) since \(W\) is jointly minimal. Both projections from \(W\) are étale, so \(a\) has exactly the indices prescribed by \(\pi\), and \(\deg a=4b\).
 
-Write \(K\) for the number of quadruple meetings on the four sections. There are at most two parameters per section giving them. All extra directions have multiplicity two, so
-\[
-             2b'=K+M,\qquad K\le\min(J,8d),\qquad M\le4d.
-\]
-Using \(J=4b'-2qd\) gives \((q-2)d\le b'\le6d\). Hence \(q=5\) or \(7\). The separable degree from \(X\) to \(D^{(-1)}\) is \(4db/b'\), giving the stated bounds.
+Let \(\mu(u)=P+Q-u\). The two maps \(a,a'=\mu\circ a\circ\tau\) pull back the same differential. Indeed the trace hypothesis applied to a form from \(E\) gives twice the sum of the differential pullbacks by \(a\) and \(a\circ\tau\) equal to zero. The difference \(a-a'\) is nonconstant since otherwise all degree-two divisors on \(E\) so obtained lie in a fixed pencil and hence so do their pullbacks to \(Y\).
+
+Apply the [elliptic pair theorem](../../Theorems/quotient_geometry/two_elliptic_maps_with_two_double_fibres_and_the_same_differential.md). The map \(\gamma:X\to E\) summing the two points has degree \(\deg(a-a')/2=5n\) with inseparable degree five. This gives exactly the degrees and divisibilities stated. The Abel map of the four points is the composite of \(\gamma\) with \(\pi^*:J_E\to J_Y\) up to translation. The latter pulls the principal polarization back in degree two by the norm identity. Thus the theta degree is \(10n\). On the other hand this degree is \(20b-\delta\) by the formula for the normalized direct image at the start of the proof and the [Poincaré calculation](complete_curves_of_quartic_pencils_on_a_genus_two_curve.md#constancy-along-a-complete-curve).
+
+Finally write \(J:E\to\mathbf P^1\) for the degree-ten function in the proof of the elliptic pair theorem, with \(J\circ a=J\circ a'\). The hyperelliptic involution of \(Y\) induces \(\mu\), since hyperelliptic pairs have constant sum and the two ramification points form one such pair. It negates the normalized wild coordinate, so \(J\circ\mu=-J\). Hence \((J\circ a)^2\) comes from \(X\) and gives the same function on \(W\) as \((J\circ\pi)^2\) from \(Y\).
