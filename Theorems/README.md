@@ -17,6 +17,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Large shared monodromy bounds local disagreement on every path. A Frobenius threshold forces étale recovery.](quotient_geometry/compatible_monodromy_bounds_local_disagreement_along_every_path.md)
 - [A reversible walk bounds all paths changing a prescribed label.](quotient_geometry/a_reversible_walk_bound_for_matching_labels_along_every_path.md)
 - [The shared profinite quotient on every étale level. Bounds from self-intersection and an exact character formula.](quotient_geometry/common_quotients_of_fundamental_groups_and_the_self_intersection_of_a_comparison.md)
+- [One cohomology group measures the full index of each projection of a joint image. Open pair projections characterize finite presentability.](quotient_geometry/local_actions/the_index_of_every_projection_from_the_cohomology_of_a_joint_image.md)
 - [Agreement of finite characters above the geometric mean of the degrees forces factorization.](jacobians/finite_character_agreement_and_the_degree_of_a_separable_comparison.md)
 - [Detecting and recovering an étale span from the common part of first cohomology. An all-level gap for the product trace.](quotient_geometry/recovering_etale_maps_from_the_common_part_of_first_cohomology.md)
 - [One independent pole gives connected products on all étale levels even when other local fields agree.](quotient_geometry/one_independent_pole_for_two_point_maps_and_all_etale_pullbacks.md)
