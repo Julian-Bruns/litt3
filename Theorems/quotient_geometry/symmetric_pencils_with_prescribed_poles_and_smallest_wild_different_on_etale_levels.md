@@ -4,7 +4,7 @@ Let \(X\) be smooth projective connected of genus \(b+1\ge2\) over an algebraica
 \[
            \operatorname{div}\alpha + D + S\equiv0\pmod p .
 \]
-Put \(a=(2b+\deg D+\deg S)/p\). Suppose \(a>b\), or just **\(a>3b/4\) in characteristic three**. There is also a sharp simple-pole version below in characteristic three.
+Put \(a=(2b+\deg D+\deg S)/p\). Suppose \(a>b\), or in characteristic three just \(a>(3-\rho)b/4\) with [\(\rho\) from a double](../jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). One can always take \(\rho=0\). For \(\rho=1/3\), including every hyperelliptic curve, this last inequality is automatic. There is also a sharp simple-pole version below in characteristic three.
 
 There is a connected finite étale \(v:Z\to X\) with a separable \(r:Z\to\mathbf P^1\) of full symmetric monodromy satisfying all the following.
 
@@ -26,7 +26,7 @@ The finite wild fibres have unramified sheets. This is a construction of a contr
 Write \(\delta_X\) for the [infimum of normalized residual degrees of exact forms](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md). Let \(R\) consist of the points where \(\operatorname{ord}\alpha\equiv1\bmod3\), and put \(c=\deg R/b\).
 
 * For \(c>\delta_X\) the construction works with **any** admissible \(D\), including \(D=R\). One cover still suffices for all eligible data on \(X\).
-* For \(c=\delta_X\) no nonconstant primitive \(r\) with \(dr/\alpha\) a cube and poles bounded by \(R\) exists on **any** finite étale level. Thus \(c>\delta_X\) is necessary and sufficient for the simple pole prescription. In particular any class with \(c>1/8\) works by [ordinary character lifting](../jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). The [ordinary partition test](../jacobians/ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md) also certifies strictness for hyperelliptic inputs of positive defect whose saturated line has fourth power pulled back from the pencil.
+* For \(c=\delta_X\) no nonconstant primitive \(r\) with \(dr/\alpha\) a cube and poles bounded by \(R\) exists on **any** finite étale level. Thus \(c>\delta_X\) is necessary and sufficient for the simple pole prescription. In particular every class with \(c>(1-3\rho)/8\) works by [ordinary character lifting](../jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md).
 
 Consequently on connected finite étale levels \(Y\to X\), the degrees of separable maps \(t:Y\to\mathbf P^1\) whose **different divisor is a multiple of three** satisfy
 \[

@@ -3,7 +3,7 @@
 Let \(C\) be a smooth projective connected curve of genus \(g=b+1\) over an algebraically closed field of **any characteristic**. Let \(q\ge3\) be any integer. If every divisor in a closed subvariety \(Z\subset\operatorname{Sym}^m C\) has every multiplicity congruent to zero or one modulo \(q\), then
 \[
              \dim Z\ \le\
-             \max\left\{\left\lceil\frac m q\right\rceil,\ 
+             \max\left\{\left\lceil\frac m q\right\rceil,\quad
                          \left\lfloor\frac{2m-(q-2)b}{q}\right\rfloor\right\}.
 \]
 It is essential that the condition hold throughout the complete family, including at collisions.

@@ -1,16 +1,20 @@
-# A theta test for rank \(m\) bundles on the multiplication cover
+# A theta test for rank \(m\) bundles on abelian covers
 
-Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). Suppose \(m\ge2\) divides \(g\) and is prime to \(p\). Put \(d=g/m\). Choose an Abel map \(i:X\hookrightarrow J\), a symmetric principal theta line \(H\) on its Jacobian and \(L^m=i^*H\). On the étale pullback of \([m]\) write \(\pi:Y\to X,\ j:Y\to J\) for the two maps and put
-\[
-                      T=j^*H^m\otimes\pi^*L^{-1}.
-\]
-Then \(T^m=\mathcal O\).
+Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field. Let \(P\subset J_X\) be an abelian subvariety of dimension \(h=ms>0\). Suppose the kernel of its restricted principal polarization \(\lambda:P\to\widehat P\) is killed by \(e\), with \(em\) invertible in the field.
 
-* For **every** line \(A\) of degree at least \(d\), \(H^0(Y,\pi^*A\otimes T)\ne0\).
-* For **every** bundle \(G\) of rank \(m\) and slope \(g-1\), the following are equivalent.
-  1. \(G\) has a line subbundle of degree at least \(d\).
-  2. \(H^0(Y,\pi^*(G\otimes\alpha)\otimes T)\ne0\) for every \(\alpha\in\operatorname{Pic}^0 X\).
+Compose an Abel map with the dual of the inclusion, using the Jacobian polarization, to get \(f:X\to\widehat P\). Form the connected étale cover \(u:Y\to X\) by pulling back \(m\lambda:P\to\widehat P\) along \(f\). There is one character \(T\) on \(Y\) of order dividing \(em\) with both properties below.
 
-In the absence of such a subline the exceptional twists with sections lie in the inverse image of a theta translate under multiplication by \(m\). The threshold is exact. The proof uses a [support bound for polynomial representations](polynomial_functors_preserve_the_sum_bound_on_fourier_mukai_support.md) in positive characteristic.
+* For every line \(A\) of degree at least \(s+g-h\) one has \(H^0(Y,u^*A\otimes T)\ne0\).
+* For every bundle \(G\) of rank \(m\) and slope \(g-1\), let
+  \[
+                 W_s(G)=\{L\in\operatorname{Pic}^s X:H^0(G L^{-1})\ne0\}.
+  \]
+  Then the following are equivalent.
+  1. \(W_s(G)\) meets every coset of \(P\) in \(\operatorname{Pic}^s X\).
+  2. \(H^0(Y,u^*(G\otimes\alpha)\otimes T)\ne0\) for every \(\alpha\in J_X\).
+
+In fact choose \(L_0\in\operatorname{Pic}^s X\) as in the proof. If the coset \(L_0\alpha^{-1}P\) misses \(W_s(G)\), sections for \(\alpha\) twisted further by \(z\in P\) can occur only when \(\pm m\lambda(z)\) belongs to a translate of the sum of \(h-1\) copies of \(f(X)\).
+
+For \(P=J_X\) one can take \(e=1\). This is the multiplication-by-\(m\) cover, \(s=g/m\), and (1) means exactly that \(G\) has a subline of degree at least \(s\). The exceptional set when (1) fails lies in the preimage of a theta translate under multiplication by \(m\).
 
 [Proof](../../Proofs/jacobians/a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md)

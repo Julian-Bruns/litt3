@@ -1,25 +1,22 @@
-# An ordinary Prym character without a maximal subline hypothesis in characteristic three
+# Ordinary characters and strict improvement from a double in characteristic three
 
-Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of characteristic three.
+Let \(X\) be a smooth projective connected curve of genus \(b+1\ge2\) over an algebraically closed field of characteristic three. One can always take \(\rho=0\). If \(X\) admits a double cover \(X\to U\) with \(2r\) branch points, take
+\[
+                        \rho=\min\{r/b,1/3\}.
+\]
+In particular \(\rho=1/3\) for every hyperelliptic curve, and whenever \(r\ge g_U-1\).
 
-There are a connected finite étale \(u:Y\to X\) and an [ordinary character](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) \(T\) of order prime to three on \(Y\) such that
+There is one connected finite étale \(u:Y\to X\) and an [ordinary character](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) \(T\) on \(Y\) with
 \[
             H^0(Y,u^*A\otimes T)\ne0
-               \qquad\text{for every line } A\text{ of degree }>
-                                   3(g-1)/4 .
+          \quad\text{for every line }A\text{ of degree }>
+                                   (3-\rho)b/4 .
 \]
-In particular **one finite étale cover of \(X\)** makes every rank-two bundle with a degree-zero subline and degree strictly above \(3(g-1)/4\) contain a positive line. If all line quotients are positive, one also obtains global generation and zero pullback on first cohomology, simultaneously.
+One may take \(u\) of two-power degree and \(T\) of order dividing \(4\ell\) for any sufficiently large prime \(\ell\). The threshold \(2b/3\) for \(\rho=1/3\) cannot be lowered on a curve carrying a Tango class.
 
-For the bundle \(B_1\) of locally exact forms, **every saturated subline of degree below \(5(g-1)/8\)** can be strictly improved in normalized degree after finite étale pullback. In terms of the [exact-form spectrum](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md), no value above \(1/8\) can be a minimum. This does not bound an unattained infimum by \(1/8\).
+* **One finite étale cover of \(X\)** makes every rank-two bundle with a degree-zero subline and degree strictly above \((3-\rho)b/4\) contain a positive line. If all line quotients are positive, one also obtains global generation and zero pullback on first cohomology, simultaneously.
+* Every saturated subline \(N\subset B_{1,X}\) of degree \(t<(5+\rho)b/8\) can be strictly improved in normalized degree after finite étale pullback. Thus an [exact-form defect](../cartier_and_spin/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md) on \(X\) strictly above \((1-3\rho)/8\) cannot minimize the defect on the tower.
 
-## Subline estimate
-
-On the [multiplication covers](multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md) \(C\) with \(g_C=4s+1,\ s\ge1000,\ a(C)\le s/100\),
-\[
-     \dim\{N\in\operatorname{Pic}^s C:\ h^0(B_{1,C} N^{-1})>0\}\le 2s .
-\]
-This removes the degree restriction on maximal sublines in the [middle-degree Prym argument](a_prym_character_for_the_middle_line_subbundle_bound_in_rank_two.md) on these covers.
-
-The estimate works for any rank-two bundle \(G\) on \(C\) with \(\det G=K_C,\ h^0(G)\le s/100\) and \(K_C N^{-3}\) effective for each saturated subline \(N\) of degree greater than \(2s\). The proof uses the fixed divisor of the tangent series \(K_C N^{-2}\).
+For \(\rho=1/3\) this improves **every positive defect on \(X\)**. For some invariant lines on a hyperelliptic curve a [much smaller cover](ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md#improving-exact-differentials) suffices. For arbitrary higher levels the unconditional choice remains \(\rho=0\), ruling out an attained minimum above \(1/8\). The argument gives no bound on an unattained infimum.
 
 [Proof](../../Proofs/jacobians/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md)

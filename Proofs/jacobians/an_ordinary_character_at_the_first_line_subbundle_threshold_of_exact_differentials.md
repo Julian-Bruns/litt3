@@ -1,15 +1,19 @@
 # Proof by avoiding the whole Frobenius orbit
 
-[Statement](../../Theorems/jacobians/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md). The slope of \(B_1\) is \(g-1\) by the sequence for \(F_*\mathcal O\) and Euler characteristics. Apply the [multiplication-cover test](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md) to \(G=B_1\). Keep \(Y,T\) from there. There is a proper divisor \(D\) of \(\operatorname{Pic}^0 X\) outside which \(u^*(B_1\otimes\alpha)\otimes T\) has no sections.
-
-For any sufficiently large prime \(\ell\ne p\) choose a nonzero \(\ell\)-torsion point \(\alpha\) whose nontrivial multiples all miss \(D\), by [cyclic avoidance](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md).
-
-Take \(T'=T\otimes u^*\alpha\). Since \(p\equiv1\bmod m\), each \(p^j\)-power of \(T'\) still uses \(T\). The exact-forms bundle commutes with étale pullback. The sequence
+[Statement](../../Theorems/jacobians/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md). The slope of \(B_1\) is \(g-1\) by the sequence for \(F_*\mathcal O\). For any finite-order line \(U\) of order prime to \(p\) on \(Y\), the sequence
 \[
               0\to U\to F_*U^p\to B_{1,Y}\otimes U\to0
 \]
-for \(U=(T')^{p^j}\) therefore gives injectivity on first cohomology at every step. After one full period this is bijectivity. The simultaneous assertion for \(A\) follows by replacing \(A\) by \(A\otimes\alpha\) in the line assertion of the same test.
+identifies \(H^0(B_{1,Y}\otimes U)\) with the kernel of Frobenius on \(H^1(U)\). Indeed the map on global sections of the first two terms is an isomorphism, also for the trivial line. Thus ordinariness is equivalent to vanishing for the whole power orbit. The exact-forms bundle commutes with étale pullback.
 
-For the rank-two assertion Mukai–Sakai gives a saturated line of degree at least \((\deg E-g)/2\), hence nonnegative. In degree zero apply the [ordinary lifting argument](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) since \(g-1\ge d\). A positive line already suffices in the other case. The two successive uniform line covers there give the remaining conclusions.
+When \(\epsilon=-1\) we may replace \(U\) by \(U^{-1}\) without changing the vanishing, by the perfect alternating Cartier pairing \(B_1^\vee K_X=B_1\), Serre duality and Euler characteristic zero. In fact for odd \(p\) the pairing on local primitives is \((a,b)\mapsto\mathcal C(a\,db)\), nondegenerate by the local power basis. Thus we need to test
+\[
+          T\otimes u^*\bigl((\beta z)^{(\epsilon p)^i}\bigr)
+\]
+for every \(i\), since \(T^{em}=1\).
 
-For \(p=3\) in the alternative case pull the given line to any connected étale double. Its degree there is strictly above half the new genus minus one half. The [fourth-power construction](../quotient_geometry/tame_covers/one_branch_maps_of_break_four_or_two_from_exact_powers.md#fourth-powers-in-characteristic-three) gives the assertion. Its strict case uses only uniform positive line pullback and works over the stated field.
+By the [abelian cover test](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md), meeting \(W_s(B_1)\) in even one of the indicated cosets forces nonvanishing for every \(z\) at that step. If they all miss, for each of the finitely many powers of \(\beta\) only a proper closed subset of twists in \(P\) can fail. Choose \(z\) of large prime order with all nonzero multiples avoiding the union by [cyclic avoidance](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md). The section assertion follows from the same transform calculation since the twist \(z\) is absorbed in \(P\).
+
+For the uniform assertion, properness on the quotient gives a proper exceptional locus in \(J_X\). Apply cyclic avoidance directly on \(J_X\), then absorb the twist in \(A\).
+
+For the rank-two assertion Mukai–Sakai gives a saturated line of degree at least \((\deg E-g)/2\), hence nonnegative. In degree zero use [ordinary lifting](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) since \(g-1\ge g-h+s\). A positive line already suffices otherwise. The remaining conclusions follow from the uniform positive-line covers there.

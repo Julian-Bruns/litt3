@@ -29,6 +29,13 @@ For this part take the **smallest** field \(W\) and \(d>1\). The first bound bel
                         \ \le\ \frac{2(g_Y-1)+8r}{3}.
 \]
 
+If a **positive** value \(c_0=r/(g_Y-1)\) minimizes normalized defect over the tower, then
+\[
+             \sum_{x\in S}\frac{f_x}{d}
+                 \ \le\ \frac{2(g_Y-1)}3 (1-8c_0).
+\]
+In particular over a genus-two hyperelliptic curve the mean fraction of moved sheets must then be strictly above \(8/9\).
+
 Return to the critical double and suppose the class is Tango. Let \(u:W\to\mathbf P^1\) be its parameter, so the class is \([(t-u^3)dt]\) with the usual convention at infinity. At \(x\in S\) let \(m_x\) count sheets where \(u^3\) misses \(t(x)\), counting a ramified point twice. Then
 \[
  \begin{split}
