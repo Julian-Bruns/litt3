@@ -1,36 +1,52 @@
-# Frobenius descent of filtered bundles and the exact threshold for extensions
+# Frobenius descent of bundles and the exact threshold for extensions
 
-On a smooth projective connected curve \(X\) of genus \(b+1\ge2\) over an algebraically closed field of characteristic \(p>0\), use absolute Frobenius \(F\). Write
+Let \(X/k\) be a smooth projective connected curve of genus \(b+1\ge2\) over an algebraically closed field of characteristic \(p>0\). Use absolute Frobenius \(F\), \(q=p^a>1\), and the [étale line slope](etale_line_slopes_under_frobenius_and_tensor_products.md)
 \[
-  \lambda_X=p\,\eta(B_1),\qquad B_1=F_*\mathcal O_X/\mathcal O_X,\qquad
-          \frac{p}{p-1}b\le\lambda_X\le2b
+ \lambda_X=p\,\eta(B_1),\qquad B_1=F_*\mathcal O_X/\mathcal O_X,\qquad
+       \frac p{p-1}b\le\lambda_X\le2b .
 \]
-using the [single étale line slope of \(B_1\)](etale_line_slopes_under_frobenius_and_tensor_products.md). On a finite étale level multiply degrees and \(\lambda_X\) by its degree.
+On a connected finite étale level multiply degrees and \(\lambda_X\) by its degree.
 
-Let \(E\) have a filtration by line bundles \(L_1,\ldots,L_r\), starting with the subline. If
-\[
-                  \deg L_j-\deg L_i<\lambda_X
-                              \qquad(i<j),
-\]
-then for each \(q=p^a\), on a connected finite étale level there is a filtered bundle \(V\) with \(F^{a*}V\simeq E\) as filtered bundles, pullbacks understood. **Any** chosen \(q\)-th roots of the factors may be used, on the level where they are chosen followed by further étale pullback.
+## Bundles of arbitrary degree
 
-For two factors the threshold is exact for descent of all extension classes with specified roots. For any line \(N\) the natural map
+Fix \(q\) and a rank bound. On **one** connected finite étale \(u:Y\to X\), every vector bundle \(E\) within that bound admits a bundle \(V\) with \(F_Y^{a*}V\simeq u^*E\) in each of the following ranges.
+
+* If \(\lambda_X=2b\), in particular in characteristic two, there is no further restriction.
+* In every characteristic it suffices that the semistable factors of the Harder–Narasimhan filtration have rank at most two. If \(\lambda_X>3b/2\), in particular in characteristic three, rank at most three suffices.
+* More generally for factors of rank at most \(r\ge2\) it suffices that \(2(1-1/(r(r-1)))b<\lambda_X\).
+
+The filtration by these factors descends too. One can prescribe the determinant root \((\det V)^q\simeq u^*\det E\) when chosen in advance, allowing further étale pullback.
+
+## Filtered descent and jets
+
+Suppose \(E\) has a line flag \(L_1,\ldots,L_r\), starting with the subline. If
 \[
-                  F:H^1_\infty(N)\longrightarrow H^1_\infty(N^p)
+                   \deg L_j-\deg L_i < \lambda_X \qquad(i<j),
 \]
-on the étale tower is onto if and only if \(-p\deg N<\lambda_X\). Otherwise the cokernel is infinite-dimensional.
+the whole flag descends on a finite étale level with **any** prescribed roots \(M_i^q=L_i\), starting on the level where these are chosen.
+
+More precisely let \(Z\) be an effective divisor, possibly zero. On \(qZ\) prescribe a basis adapted to the flag inducing on each graded line the Frobenius pullback of a basis of \(M_i|_Z\). This basis can be required to come from a basis of \(V|_Z\), on every sheet, provided
+\[
+               \deg L_j-\deg L_i+q\deg Z<\lambda_X\qquad(i<j).
+\]
+For \(Z=0\) or with the indicated jet bound, one level works for all the data on \(X\) of bounded rank at fixed \(q\).
+
+The threshold for lifting **all** extension classes is exact. For any line \(N\) the map on the étale tower
+\[
+               F^a:H^1_\infty(N)\longrightarrow H^1_\infty(N^q)
+\]
+is onto precisely when \(-q\deg N<\lambda_X\). Otherwise the cokernel has infinite dimension.
 
 ## Rank two
 
-Every semistable rank-two bundle \(E\) admits such a Frobenius descent on the étale tower, for every \(q\). One can normalize the determinant to be trivial by twisting on an étale level. For trivial determinant, **any** line \(A\) with
+For semistable \(E\) of trivial determinant, any line \(A\) with
 \[
              b/2<q\deg A<\lambda_X/2
 \]
-can occur in
-\[
-            0\longrightarrow A^{-1}\longrightarrow V
-                      \longrightarrow A\longrightarrow0 .
-\]
-This holds after further étale pullback with \(F^{a*}V\simeq E\). The interval is always nonempty in rational normalized degrees. An independently known saturated line in \(E\) suffices for the filtered assertion without the lower inequality.
+can occur in \(0\to A^{-1}\to V\to A\to0\). The interval is nonempty in rational normalized degrees. One can prescribe arbitrary determinant-one bases of \(E\) on finitely many jets \(qZ\) at marked lifts, to come from bases of \(V\) on \(Z\). First separate the marks and allow a sufficiently high level with one chosen lift per mark. No initial flag of \(E\) is required.
+
+## Preserving finite actions
+
+Any sufficiency assertion using only \(\lambda_X\ge p b/(p-1)\) holds simultaneously on finitely many intermediate curves in a finite étale Galois diagram, by [changing the base while preserving the original actions](changing_the_base_while_preserving_a_finite_etale_action.md). In this setting the marks must already be separated on an allowed level.
 
 [Proof](../../Proofs/jacobians/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md)

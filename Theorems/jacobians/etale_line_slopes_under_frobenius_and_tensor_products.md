@@ -19,9 +19,16 @@ For instance let \(B_a=\ker(C^a:F_*^a K_X\to K_X)\), \(a\ge1\). Its single jump 
  \eta(B_a)=
  \sup_{u,\omega}\frac{2b-\deg R_q(\omega)/\deg u}{q},
  \qquad
- \frac{b}{q-1}\le\eta(B_a)\le\frac{2b}{q}.
+ \frac{p b}{p-1}\le p\eta(B_1)\le q\eta(B_a)\le2b.
 \]
 Here \(u:Y\to X\) ranges over connected finite étale levels and \(\omega\ne0\) over rational differentials killed by \(C^a\) there. The coefficients of \(R_q\) are the orders reduced to \(0,\ldots,q-1\). Thus a single line above a threshold in \(B_a\) on one level suffices for a full filtration above it on a further level. See also the [calculation for algebra representations](../quotient_geometry/etale_line_filtrations_of_frobenius_algebra_representations.md).
+
+For comparison put \(D_a=F_*^a\mathcal O/\mathcal O\). At \(a=1\) differentiation identifies \(D_1=B_1\). At every height the jumps of \(D_a\) are exactly
+\[
+              \frac{\eta(B_1)}{p^i}
+    \quad\text{with multiplicity }(p-1)p^i,\qquad 0\le i<a .
+\]
+Thus only the first Cartier kernel is needed for the [extension threshold at any height](frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md).
 
 ## Exact direct image and bounded pullback error
 

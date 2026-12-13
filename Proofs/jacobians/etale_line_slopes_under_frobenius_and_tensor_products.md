@@ -20,11 +20,14 @@ Indeed on a level of degree \(n\) one can take line degree at least the floor of
 
 Under the strict inequality in the statement, \(db<2b\). If a nonzero proper bundle quotient had last jump at most \(T\), divide out its part strictly above \(T\) to obtain a nonzero quotient \(D\) with \(\eta_1(D)\le T\). Its nonzero kernel in \(E\) also has first jump at most \(T\). Applying the bound separately to these two bundles contradicts strictness.
 
-For \(B_a\) use rank \(q-1\) and degree \((q-1)b\) by Riemann–Roch. Every rational line in it corresponds to a nonzero rational differential killed by iterated Cartier, modulo multiplication by \(q\)-th powers. Its saturation has divisor given by the floors of the orders divided by \(q\), by adjunction to the canonical line. This proves the formula and upper bound. The lower bound follows from the line-map inequality. At \(T=2b/q\) the left side in the strict test is \(2b(1-1/q)\), as needed.
+For \(B_a\) use rank \(q-1\) and degree \((q-1)b\) by Riemann–Roch. Every rational line in it corresponds to a nonzero rational differential killed by iterated Cartier, modulo multiplication by \(q\)-th powers. Its saturation has divisor given by the floors of the orders divided by \(q\), by adjunction to the canonical line. This proves the formula and upper bound. At height one the lower bound follows from the line-map inequality. At \(T=2b/q\) the left side in the strict test is \(2b(1-1/q)\), as needed.
 
 ## Frobenius
 
 The étale base change square for \(F^a\) is cartesian. Thus \(H^1_\infty(F_*^a E)\) is \(H^1_\infty(E)\) with the scalar change. The direct image of the positive part is therefore positive in the sense of the criterion. There can be no positive line in the remaining direct image on any level, by adjunction and the absence of such a line in \(E/P_{>0}E\). This proves the formula at zero. Twisting on a level by a line of arbitrary rational normalized degree and using the projection formula proves it at rational \(t\), hence at all thresholds by right continuity.
+
+Apply the direct image formula to the successive factors
+\(F_*^i B_1\) of \(D_a\), in order of increasing \(i\). Indeed \(D_j\subset D_a\) comes from the inclusion by \(p^{a-j}\)-th powers, and differentiation identifies \(D_1\) with \(B_1\) in a local parameter. The factors have single jumps \(\eta(B_1)/p^i\) in strictly decreasing order. For any threshold the initial factors above it give a filtration above it, and the remaining quotient has no line above it on any level by projection to the factors. This proves the claimed jumps. Finally \(F_*^{a-1}B_1\subset B_a\) by composition of Cartier operators, proving the improved lower bound for the Cartier kernel.
 
 Pulling back a line filtration gives the second inclusion for pullback. For the other put
 \[
