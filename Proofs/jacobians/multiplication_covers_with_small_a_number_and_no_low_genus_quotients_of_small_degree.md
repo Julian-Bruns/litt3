@@ -2,11 +2,10 @@
 
 [Statement](../../Theorems/jacobians/multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md). Connectedness follows from the Abel universal property as in the [multiplication-cover proof](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md). The deck group \(G\) is the full group of \(2\ell\)-torsion points. Its order gives the genus.
 
-The bundle \(B_1\) of locally exact forms pulls back along étale maps. Its number of sections is the a-number. In the character decomposition only characters on the proper locus
+The bundle \(B_1\) of locally exact forms pulls back along étale maps. A general degree-zero twist has no sections, for instance by the existence of a cyclic étale cover with ordinary Prym in [Raynaud's theorem](finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes). In the character decomposition for the multiplication cover, the [torsion estimate](a_uniform_bound_for_extra_sections_at_torsion_twists.md) therefore gives
 \[
-    \{\alpha\in\operatorname{Pic}^0 X:\ h^0(B_1\otimes\alpha)>0\}
+               a(C)\le g^2(p-1)(2\ell)^{2g-2}.
 \]
-can contribute. Here one may use absolute Frobenius. Properness follows for instance from the existence of a prime cyclic étale cover with ordinary Prym by [Raynaud's theorem](finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes). Frobenius is injective on the nontrivial summands for that cover. A divisor containing the locus contains \(O_X(\ell^{2g-2})\) torsion points of order dividing \(2\ell\) by the [hyperplane count](torsion/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md). Each summand contributes a bounded amount by semicontinuity.
 
 ## Descending a unique subfield
 

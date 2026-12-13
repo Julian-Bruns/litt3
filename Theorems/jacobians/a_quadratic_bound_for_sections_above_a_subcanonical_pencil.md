@@ -14,6 +14,6 @@ In particular
 \[
        h_i\le i+1+\frac{i(i+1)}{4N+2}(d-2)\qquad(0\le i\le 2N+1).
 \]
-In fact \((h_i-i-1)/(i(i+1))\) is nondecreasing from \(1\) to \(2N+1\). This holds even if the sections in low degrees factor through an intermediate curve and even when \(p\mid\deg(Y/U)\). See [cofinal growth](cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md) for the resulting upper bounds on all sufficiently deep open subgroups.
+In fact \((h_i-i-1)/(i(i+1))\) is nondecreasing from \(1\) to \(2N+1\). This holds even if the sections in low degrees factor through an intermediate curve and even when \(p\mid\deg(Y/U)\). For uniform asymptotics over all bundles see [cofinal growth](cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md).
 
 [Proof](../../Proofs/jacobians/a_quadratic_bound_for_sections_above_a_subcanonical_pencil.md)

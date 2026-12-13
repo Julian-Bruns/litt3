@@ -1,21 +1,42 @@
-# Proof by taking fine roots of the canonical line
+# Proof by generic twists and repeated multiplication covers
 
-[Statement](../../Theorems/jacobians/cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md). Use actual finite étale maps throughout. The pointed levels above any given level form an entire tail, with the same upper and lower limits. For two common legs take the source as that level on each tower. One may equivalently use nested sequences eventually dominating each fixed level, because the pointed levels are countable. For a bounded quantity one can choose such a sequence approaching the directed upper limit by choosing successive refinements near the supremum in each tail.
+[Statement](../../Theorems/jacobians/cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md). Write \(b=g-1\) on a curve of genus \(g\).
 
-## Removing the choice of a line
+## The best constant
 
-Compare two lines on a common level. Any line of positive degree \(d\) there becomes effective on a further level. Indeed its class differs from \((d-1)P+Q\) by prime-to-\(p\) torsion for a suitable \(Q\), by [prescribing the \(p\)-component on the Abel curve](torsion/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md). Kill that torsion by a cyclic étale cover. Thus for normalized degrees \(t<t'\), the difference of section dimensions divided by \(b_Y\) is eventually between zero and \(t'-t\). For equal degrees one can twist either by one point on an arbitrarily high preliminary level and use the same estimate, of cost \(1/b\) on that level. In particular the normalized difference tends to zero.
+For any bundle \(E\), the subbundle of Harder–Narasimhan slopes above \(b\) has Euler characteristic \(P_X(E)\), so \(h^0(E)\ge P_X(E)\). Riemann–Roch gives the equality of errors. For a semistable bundle the error is the smaller cohomology dimension. Subadditivity on the filtration therefore gives the bound \(c(X)b\operatorname{rk}E\) for arbitrary \(E\). To see finiteness use Serre duality to reduce to semistable slope at most \(b\). Evaluation at \(g\) distinct points is then injective.
 
-Lines with normalized degrees having denominator prime to \(p\) exist by taking cyclic étale covers of suitable degree. This gives the Lipschitz extension. Negative degree, Riemann–Roch and the single section bound in degree zero give the stated boundary and symmetry formulas.
+If \(f:Y\to X\) is finite étale of degree \(d\), pushforward preserves semistability and divides slopes by \(d\). Indeed, pull back to a Galois closure. One obtains a direct sum of conjugate pullbacks. Semistability is preserved by étale pullback since a maximal destabilizing subbundle would descend from the Galois closure. The slope formula follows from Riemann–Roch. Thus \(c(Y)\le c(X)\), since cohomology and the denominator are unchanged on pushing forward.
 
-## A uniform inequality on a tail
+## The factor of two
 
-Choose a large integer \(N\) prime to \(p\), and a level with \(N\mid b\). Take a line \(D\) with \(D^{2N}=K\) there, using divisibility of the Jacobian on geometric points. By [arbitrary very ampleness](arbitrary_very_ampleness_of_positive_lines_on_one_finite_etale_cover.md) pass to a level \(U\) where \(D\) separates subschemes of length four. It has degree at least three. A general pair of sections gives a simply branched pencil, by the [two-point dimension count](../../Proofs/quotient_geometry/recovering_both_legs_of_an_etale_span_from_two_pencils.md#permutation-groups-and-existence).
+For semistable \(E\) of rank \(r\) and slope \(\mu\le b\), take a general degree-zero twist \(A=E\otimes\alpha\). Write \(h=h^0(A)\). Every contraction
+\[
+ H^0(A)\otimes H^0(A^\vee\omega_X)\longrightarrow H^0(\omega_X)
+\]
+is zero. Indeed on a nonempty open set in the Jacobian the section spaces have constant dimension and commute with base change. Each section lifts along every first-order variation of \(\alpha\). For a tangent vector in \(H^1(\mathcal O_X)\) the obstruction is its cup product with the section, as seen by varying the transition functions. Pair with a dual section and use Serre duality.
 
-On every \(Y\to U\) the [finite section inequality](a_quadratic_bound_for_sections_above_a_subcanonical_pencil.md) applies with \(d=b_Y/N\). Thus the normalized section dimensions at \(i/N\) have nondecreasing successive differences, and after subtracting \((i+1)/b_Y\) and dividing by \(i(i+1)\) they are nondecreasing for \(1\le i\le2N\). Upper limits preserve both properties, the first by writing convexity as an upper bound by linear interpolation. Take arbitrarily large common multiples \(N\) of the prime-to-\(p\) denominators being compared. This proves convexity and monotonicity of \(H_X(t)/t^2\) by continuity. Its value at \(2\) is \(1/4\). Equality at an interior argument forces equality from there to two. Reflection through \(t=1\) gives the entire interval, applying monotonicity once more if necessary.
+The saturated images of the two evaluations have ranks \(r_+,r_-\) with \(r_++r_-\le r\), since they are orthogonal at the generic point. Their slopes are bounded above by \(\mu\) and \(2b-\mu\), respectively, meaning bounds on all Harder–Narasimhan slopes. Apply the estimate for arbitrary bundles on \(X\) to these images. All sections factor through them, so
+\[
+ h\le c(X)b r_+,\qquad
+ h+(b-\mu)r\le c(X)b r_- + (b-\mu)r_-.
+\]
+Adding yields \(h\le c(X)b r/2\).
 
-## Lower limits and Cartier kernels
+## From general twists to all bundles on a cover
 
-Starting from any fixed level, pull back multiplication by a large prime \(\ell\ne p\) on its Jacobian along the Abel map. For a line of degree at most \(b\), only twists in a proper closed subset have sections. The same holds for \(B_1\) by Raynaud's theta theorem. In both cases the [character count](multiplication_covers_with_small_a_number_and_no_low_genus_quotients_of_small_degree.md) gives normalized dimension \(O(\ell^{-2})\), using multiplication by \(\ell\) alone in every characteristic. Riemann–Roch gives the rest of the lower limit formula.
+The cover \(X_m\to X\) corresponds to the kernel of the maximal abelian quotient of exponent dividing \(m\) of the geometric fundamental group. This follows by the Abel map on prime-to-characteristic torsion, or by adjoining simultaneously the Kummer covers of the degree-zero \(m\)-torsion lines. In particular it is characteristic and kills all these lines. For a semistable bundle on \(X_m\), push it to \(E\) on \(X\). By dualizing with the canonical line on \(X_m\) first if needed, assume \(\mu(E)\le b\). Projection formula makes \(E\) invariant under all \(m\)-torsion twists. Thus the [uniform estimate](a_uniform_bound_for_extra_sections_at_torsion_twists.md) gives
+\[
+ h^0(E)\le \tfrac12 c(X)b\operatorname{rk}E+
+                      g^2\operatorname{rk}E/m^2 .
+\]
+This proves the contraction. At each step choose an invertible integer \(m\) making the additive error in the bound on \(c\) at most \(\varepsilon/4\). Take enough steps that \(2^{-j}g_X/b_X\le\varepsilon/2\). The construction is characteristic by transitivity. Monotonicity proves the assertion on every further level. Pullback multiplies the Harder–Narasimhan slopes and \(b\) by the same degree, giving the two limits.
 
-For an arbitrary line filtration use subadditivity of section dimensions. In characteristic two \(B_1\) itself is a line of degree \(b\). In characteristic three use \(B_1\) in absolute Frobenius notation. The two factor degrees normalized by \(b\) are \(s,2-s\). Apply symmetry and the quadratic bound. On a level of even \(b\) the [line-map dimension bound](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md) supplies a line of degree at least \(b/2\). The supremal normalized degree is \((2-\delta_1)/3\) by the [Cartier kernel formula](etale_line_slopes_under_frobenius_and_tensor_products.md#the-number-of-jumps). Take a limit in the estimates. The [multiple-zero theorem](../cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) gives \(\delta_1=0\) on the Fermat quartic tower.
+## Frobenius
+
+Use absolute Frobenius notation for the [bundle \(B_1\) of locally exact forms](../../Definitions/theta_cartier.md). It is semistable of slope \(b_Y\) and rank \(p-1\). For any bundle \(E\) trivialized on a finite étale cover, \(B_1\otimes E\) is semistable of the same slope by pullback to that cover. In
+\[
+      0\longrightarrow E\longrightarrow F_*F^*E
+              \longrightarrow B_1\otimes E\longrightarrow0
+\]
+the map on global sections of the first two bundles is bijective, by descent of constant invariant vectors over a perfect field. Thus the first Frobenius kernel has dimension \(h^0(B_1\otimes E)\). Use the uniform bound on each twist and add the kernel bounds for successive maps. For the trivial line apply Serre duality and the elementary inequality \(\dim\ker C^e\le e\dim\ker C\).

@@ -1,39 +1,51 @@
-# Cofinal section growth and upper bounds for Cartier kernels
+# Uniform cohomology on finite étale covers from the Harder–Narasimhan polygon
 
-Let \(X/\overline{\mathbf F}_p\) be smooth projective connected of genus at least two. Write \(b_Y=g_Y-1\). Take the directed limit over pointed connected finite étale levels, equivalently over shrinking open subgroups of \(\pi_1(X)\). For a real function on levels use
+Let \(X/k\) be a smooth projective connected curve of genus at least two over an algebraically closed field of any characteristic. Put \(b_Y=g_Y-1\). For a vector bundle \(E\) on a curve \(Y\), with Harder–Narasimhan ranks and slopes \((r_i,\mu_i)\), put
 \[
-              \limsup_Y c(Y)=\inf_{U\to X}\ \sup_{Y\to U}c(Y).
+ P_Y(E)=\sum_i r_i(\mu_i-b_Y)_+,\qquad
+ N_Y(E)=\sum_i r_i(b_Y-\mu_i)_+ .
 \]
-Thus an upper bound with arbitrary positive slack must work on **every cover of one fixed level**. Large degree alone need not suffice.
 
-For a line bundle \(L\) on any one level \(Z\), put \(t=\deg L/b_Z\), and use its pullbacks on the levels above it. Define
+**One cover works for all further covers and all ranks.** For every \(\varepsilon>0\) there is a connected finite étale \(U\to X\) such that on every connected finite étale \(Y\to U\), for every vector bundle \(E\) on \(Y\),
 \[
-     H_X(t)=\limsup_Y \frac{h^0(Y,L_Y)}{b_Y},\qquad
-     A_X=\limsup_Y\frac{a(Y)}{b_Y},\qquad
-     a(Y)=\dim\ker(C:H^0(K_Y)\to H^0(K_Y)).
+ \boxed{\quad 0\le h^0(Y,E)-P_Y(E)=h^1(Y,E)-N_Y(E)
+             \le\varepsilon b_Y\operatorname{rk}E .\quad}
 \]
-The first quantity depends only on \(t\), and extends continuously to the reals. Both are unchanged under any finite étale change of endpoint. They use the geometry of the tower. Recovery from the abstract profinite group alone is not asserted.
+Equivalently, for **every** connected finite étale \(Z\to X\) the estimate holds on each component of \(Z\times_X U\), for all bundles there. One can take \(U\) characteristic, by iterating the covers from multiplication on the successive Jacobians.
 
-## Quadratic growth
-
-\(H_X\) is convex and nondecreasing. It vanishes on \(t\le0\), satisfies \(H_X(t)-H_X(2-t)=t-1\), and
+For fixed \(E\) on \(X\) the directed limits over all connected pointed finite étale \(f:Y\to X\) are
 \[
-             \frac{H_X(t)}{t^2}\text{ is nondecreasing on }(0,2],
-       \qquad 0\le H_X(t)\le t^2/4\quad (0\le t\le2).
+ \lim_Y\frac{h^0(Y,f^*E)}{\deg f}=P_X(E),\qquad
+ \lim_Y\frac{h^1(Y,f^*E)}{\deg f}=N_X(E).
 \]
-Equality at any one interior argument forces the whole quadratic on \([0,2]\). The corresponding lower limits for lines and Cartier kernels are \(\max(0,t-1)\) and zero.
+In particular the normalized line profile for \(t=\deg L/b_X\) is exactly \((t-1)_+\). The bound is uniform even for bundles varying with \(Y\). Large degree alone need not suffice.
 
-For a bundle \(E\) with a line filtration on any one level, the upper limit of \(h^0(E_Y)/b_Y\) is bounded by the sum of \(H_X\) on the normalized factor degrees. This gives finite upper certificates even when the filtration is only known on a single curve.
+## An effective contraction
 
-## Cartier kernels
-
-* In characteristic two, \(A_X=H_X(1)\le1/4\).
-* In characteristic three, every saturated line in \(B_1\) on any one level with normalized degree \(s\in[0,2/3]\) gives
+Define
 \[
-          A_X\le 1-s+2H_X(s)\le \frac{1+(1-s)^2}{2}.
+ c(X)=\sup_{E\ne0\ {\rm semistable}}
+       \frac{\min(h^0(E),h^1(E))}{b_X\operatorname{rk}E}.
 \]
-  One can always use \(s=1/2\) as a lower bound for an available degree, giving \(A_X\le5/8\). A Tango class gives \(A_X\le5/9\). More generally take \(s=(2-\delta_1)/3\) for the [infimal exact-form defect](../cartier_and_spin/multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md#distinct-and-weighted-counts-on-unrestricted-levels).
+It is at most \(g_X/b_X\) and never increases under finite étale covers. For \(m>0\) invertible in \(k\), let \(X_m\) be the connected cover obtained by pulling multiplication by \(m\) back along the Abel map. Then
+\[
+          c(X_m)\le \tfrac12 c(X)+\frac{g_X^2}{m^2 b_X}.
+\]
+Thus a finite choice of successive integers certifies the uniform bound.
 
-Consequently a cofinal sequence with \(\limsup a(Y)/b_Y>5/9\) in characteristic three would separate its base from the Fermat quartic. It would also give a positive lower bound on \(\delta_1\). No such sequence is known here. These are upper bounds, not a decision procedure.
+## Consequences for Frobenius
 
-[Proof](../../Proofs/jacobians/cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md) · [Finite inequality on a whole tower](a_quadratic_bound_for_sections_above_a_subcanonical_pencil.md)
+In characteristic \(p>0\), use \(C\) for Cartier on regular differentials and \(a(Y)=\dim\ker C\). On **every** such \(Y\),
+\[
+ \dim\ker C^e \le e\,a(Y)\le e(p-1)\varepsilon b_Y\qquad(e\ge1).
+\]
+For any bundle \(E\) trivialized by a finite étale cover, the corresponding bound is
+\[
+ \dim\ker\big(F^e:H^1(E)\to H^1(F^{e*}E)\big)
+ \le\sum_{j=0}^{e-1}h^0(B_1\otimes F^{j*}E)
+ \le e(p-1)\varepsilon b_Y\operatorname{rk}E .
+\]
+
+Consequently the directed limit of \(a(Y)/b_Y\) is zero on every tower. This also holds for each fixed number of steps. For a varying number of steps the factor \(e\) matters. The result gives no uniform control of the stable rank, which is the \(p\)-rank.
+
+[Proof](../../Proofs/jacobians/cofinal_section_growth_and_upper_bounds_for_cartier_kernels.md) · [Uniform torsion estimate](a_uniform_bound_for_extra_sections_at_torsion_twists.md) · [Bounds on each curve from Cartier powers](../cartier_and_spin/a_genus_bound_from_cartier_rank_and_the_generic_span_of_exact_forms.md)
