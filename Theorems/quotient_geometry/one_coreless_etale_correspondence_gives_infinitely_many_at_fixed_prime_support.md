@@ -17,7 +17,7 @@ In particular, for two **given** finite étale maps one can decide whether they 
 
 On a common maximal étale field \(M\), let \(U,V\) be the geometric deck groups of \(X,Y\). In any compactly generated open subgroup \(A\subseteq\operatorname{Aut}_k(M)\) containing them, only finitely many double cosets \(UaV\) give a core, and \(U\) has only finitely many compact overgroups inside \(A\).
 
-**Every increasing sequence of compact open subgroups of \(G=\operatorname{Aut}_k(M)\) stabilizes**, with no prime restriction. Every compact subgroup is contained in a maximal compact open subgroup.
+**Every increasing sequence of compact open subgroups of \(G=\operatorname{Aut}_k(M)\) stabilizes**, with no prime restriction. Every compact subgroup is contained in a maximal compact open subgroup. For any nonempty family of endpoint fields embedded on this tower, some finite subfamily already has their full intersection. This includes the case where the intersection consists of constants.
 
 Thus there are exactly two alternatives for the entire common-cover class.
 

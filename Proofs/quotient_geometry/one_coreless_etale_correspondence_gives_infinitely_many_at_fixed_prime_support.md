@@ -54,6 +54,8 @@ The three positive integers \(a_n,T_n,m_n\) are bounded. The [increasing union l
 
 Every compact subgroup normalizes a compact open subgroup. Indeed its conjugates of \(U\) form a finite family by compactness, so take their intersection. The product is compact open, and ascending chains terminate.
 
+For the intersection assertion, generate an open subgroup from the deck groups of the family. Its fixed field is the intersection. An open subgroup fixing a nonconstant element of \(M\) is compact. In fact \(M\) is algebraic over the rational field so obtained, and the automorphism group over that field is compact by the finite orbits of all field elements. Now start with one deck group and adjoin another whenever it enlarges the group generated so far. The procedure stops by stabilization or upon reaching a noncompact open subgroup, which already gives constant intersection.
+
 ## The two alternatives
 
 Put all endpoints on one maximal étale field by extending the field identifications along spans. If \(G\) is noncompact it contains a noncompact compactly generated open subgroup. Otherwise start at \(U\) and repeatedly adjoin one element outside the previous compact open, contrary to stabilization. Adjoin the two compact deck groups of any requested pair. This still gives a noncompact compactly generated open subgroup. There are infinitely many double cosets and only finitely many with a core, on the finite prime set found above.

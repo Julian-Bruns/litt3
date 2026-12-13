@@ -400,7 +400,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Exact classification of all genus-2 covers of \(\mathcal S_6\bmod5\), char-5 collapse of four incommensurable char-0 Shimura curves, genus-2 non-\(\mathcal S_6\) Bolza-class controls (including purely mixed-fibre rank-2 families on \(C_1\) and trivial-\(\operatorname{Aut}_{\mathrm{red}}\) \(A_4\) curves), and the \(p\)-divisible-group no-go barrier.](deformations/genus_two_non_shimura_bolza_controls_shimura_collapse_and_p_divisible_no_go_barrier.md)
 - [The discriminant-fourteen Shimura curve in the Bolza class and its distinct Witt lift.](deformations/characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
 - [Explicit five-adic Mochizuki canonical lifting to modulo 3125, exact Bolza–\(\mathcal S_6\) Shimura calibration, and unconditional cubic lower bound on the adjoint trace field degree of \(\mathcal E_{\mathrm{Moch}}\) on explicit genus-two curves over \(\mathbf F_5\) (including trivial \(\operatorname{Aut}_{\mathrm{red}}\)).](deformations/explicit_five_adic_mochizuki_canonical_lifting_bolza_s6_calibration_and_cubic_adjoint_trace_field_bound.md)
-- [Finite local actions force map orbits and coreless correspondences.](quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md)
+- [Transfer of pointed actions. The orbit fields of any subgroup share a quotient exactly when it preserves a Galois level.](quotient_geometry/local_actions/pointed_finite_actions_on_common_covers.md)
 
 ## Obstructions and counterexamples
 
