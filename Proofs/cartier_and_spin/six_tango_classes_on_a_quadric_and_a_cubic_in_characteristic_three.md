@@ -50,6 +50,45 @@ In the mixed case the traces agree. The cross differences now give \(t^2-u^2\) i
 \]
 They hold as polynomial identities since the differences have bidegrees strictly smaller in one variable than \((3,3)\). Mixed partial derivatives contradict each other. Hence every six sum to zero. A seventh is impossible by subtracting two such relations.
 
+## Counting the differences with two triple zeros
+
+Call a pair good if its difference has two distinct zeros, necessarily both triple. Every other pair has a single zero of order six. If the bad pairs contain no triangle, there are at most nine bad pairs by Mantel's inequality. Indeed the endpoint degrees of each bad edge sum to at most six, so the sum of squared degrees is at most six times the edge count. Apply Cauchy.
+
+Otherwise choose the first triple to be a triangle of bad pairs. In its coordinates write
+\[
+                e=Aa+Bb+Cc+Dd,\qquad D\ne0 .
+\]
+The three internal differences in the first triple have equations \(b=ja\), \(j\in\mathbf F_3\). On this conic put \(d'=d-j^2a\), so \(ad'=c^2\). The cubic equation reads \((e+jc)^3=0\) there. Thus the zero divisor is triple the line section
+\[
+              (A+Bj+Dj^2)a+(C+j)c+Dd'=0 .
+\]
+It is supported at one point precisely when
+\((C+j)^2-D(A+Bj+Dj^2)=0\). Vanishing for all three \(j\) gives
+\[
+                 D^2=1,\quad C=-BD,\quad A=DB^2 .
+\]
+On \(a=1\) this says \(L+tu=D(t-Du-DB)^2\). Smoothness forces \(B\notin\mathbf F_3\).
+
+For a cross pair put \(T=t-j,\ U=u-k,\ s=j-Dk,\ w=s-DB\). Its conic is \(T^2+U^2=1\). There the cubic cuts triple the line
+\[
+                  T-DU=w+w^{-1}.
+\]
+Indeed \((L+tu)^3=(T^3-T)(U^3-U)=(TU)^3\) on this conic, and \(L+tu-TU=D(1-w(T-DU)+w^2)\). These are identities on the affine chart of the conic. The section of the cube of the hyperplane line and the cube of the homogenized line therefore agree up to scale everywhere. The line cuts a double point exactly when \((w+w^{-1})^2=-1\), or \(w^4=-1\). This cannot hold at all three values of \(s\), since the remainder of \((s-DB)^4+1\) modulo \(s^3-s\) has quadratic coefficient one. Any successful \(s\) gives three good cross pairs.
+
+The other internal triple is bad as well, by interchanging \(B,C\) in the test. A bad cross pair forces \(B\in\mathbf F_9\setminus\mathbf F_3\) since \(w^4=-1\). Negating \(u\) if needed makes \(D=-1\), and translations and simultaneous negation of \(t,u\) put \(B=i\) with \(i^2=-1\). These coordinate changes preserve the quadric and the product equation, hence identify the smooth curves. Now the ten points are avoided and the cross test fails exactly for \(s=\pm1\), leaving three good pairs.
+
+For this unique case put \(x=t+u,\ P=x-x^3,\ y=t^3-t-P\). The product equation gives
+\[
+           y^2=P^2+(x+i)^6 .
+\]
+The critical values are \(-1,-1,i,-i\), giving smoothness and the stated coordinates. The map has degree at most three by the equation for \(t\), and translations \((t,u)\mapsto(t+1,u-1)\) over the base give equality. Riemann–Hurwitz gives étaleness.
+
+## Cyclic cubics over genus two
+
+Every class on such a cubic moves in a triple by [cubic descent](tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#cubic-descent). Its trace is the pullback of a nonzero fixed form on the base. The hyperelliptic involution of the base lifts, since it acts by inversion on the Jacobian and hence by minus one on the space of étale cyclic cubic characters. Equivalently its invariant part in \(H^1_{\rm et}(X,\mathbf F_3)\) vanishes by averaging down to the line. The lift negates the trace, so sends the triple to a disjoint orbit. There are exactly six classes by the genus-four bound.
+
+By the [genus-two test](tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#genus-two) the cyclic case requires \(F_4^2=-F_6\), forcing ordinariness since \(F_2=1,F_5=0\). In a Cartier-fixed frame with the chosen form \(dx/y\), one has \(F_4=1\) and \(F_6\) is the critical value at infinity. All four rational directions are available. The [critical-value polynomial](../quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md) has root \(-1\) exactly when \(u-v+w=1\). Conversely the criterion constructs a connected étale cyclic cubic with a class, so the count just proved applies.
+
 ## Prime-field sections
 
 At the tenth point the coefficient of \(d\) in \(L\) must be nonzero. On the nine finite points require \(L(1,t,u,Q)+tu\ne0\). Over \(\mathbf F_3\) the quadratic part is \(\pm(t\mp u)^2\). A linear part independent of that direction would give a zero. Completing the square leaves precisely

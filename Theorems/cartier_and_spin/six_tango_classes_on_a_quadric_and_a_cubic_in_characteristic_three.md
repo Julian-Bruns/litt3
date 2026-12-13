@@ -34,6 +34,12 @@ A curve of genus four has at most six Tango classes. It has six **exactly** for 
 \]
 of \(S\), where \(L\) is any linear form. Smoothness just means avoiding the ten listed points. Every such section is ordinary and canonically embedded. Its six classes sum to zero. This describes the curves up to isomorphism, allowing repetitions.
 
+Among the fifteen unordered pairs, **at least three** have a difference with two distinct zeros, both of order three. Three occurs for **one isomorphism class**, and otherwise at least six pairs work. The exceptional curve admits a cyclic étale cubic to the genus-two base with critical coordinates \((-1,-1,1)\), in the [Fermat class](../quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md#the-component-of-the-score-target). In particular every such curve attains the [distinct maximum](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) \(2/3\).
+
+## Cyclic cubics over genus two
+
+A connected étale cyclic cubic over a genus-two curve that carries even one Tango class on the source carries six. Such a cubic exists exactly for ordinary bases with **one or more critical values equal to \(-1\)**, i.e. \(u-v+w=1\) in [critical-value coordinates](../quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md). This is also the precise locus where a cyclic cubic attains the distinct maximum.
+
 ## Recognizing an étale leg
 
 For the six classes on \(X\), the condition

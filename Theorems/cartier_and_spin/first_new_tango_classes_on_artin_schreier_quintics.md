@@ -10,7 +10,7 @@ The smallest degree of a connected finite étale level with a [Tango class](tang
 
 * Through degree four the only class is \([dx]\), with no condition on monodromy. At degree five a new class must have [base polynomial](tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md) moved by \(y\mapsto y+1\).
 * Five occurs at \(a=b=0\). This curve shares a connected étale cover of degrees \(5,5\) with the Bring curve in the Fermat quartic class.
-* Six always suffices even requiring an invariant polynomial. In particular every \(X\) attains [weighted triple mass](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md#a-version-counting-triples-with-multiplicity) \(2/3\). On some finite étale level it attains at least \(2/5\) counting **distinct** multiple zeros per unit of genus minus one. The zeros here lie above a fixed finite set. This gives no lower bound for escaping mass.
+* Six always suffices even requiring an invariant polynomial. In particular every \(X\) attains [weighted triple mass](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md#distinct-and-weighted-counts-on-unrestricted-levels) \(2/3\). On some finite étale level it attains at least \(2/5\) counting **distinct** multiple zeros per unit of genus minus one. The zeros here lie above a fixed finite set. This gives no lower bound for escaping mass.
 
 The degree-four argument also gives a restriction entirely on \(X\). If \(P\) is the point at infinity, \(E_0\in L(8P)\) is nonzero with even divisor and \(E_0^3 dx=dG\) for \(G\in L(18P)\), then \(E_0\) is constant.
 

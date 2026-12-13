@@ -39,7 +39,7 @@ For the given \(h\), the complete list of possibilities is as follows.
  \big(F_4+F_6(\alpha-\beta)^2\big)^2=-F_6 .
 \]
 
-Here \(h\) is the regular logarithmic form produced by the triple construction. These tests concern the existence of a cubic of the indicated type. The proof constructs the covers.
+Here \(h\) is the regular logarithmic form produced by the triple construction. The proof constructs the covers. In the cyclic case [six classes and two distinct triple zeros follow automatically](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#cyclic-cubics-over-genus-two).
 
 For \(i^2=-1\) the curves
 \[
