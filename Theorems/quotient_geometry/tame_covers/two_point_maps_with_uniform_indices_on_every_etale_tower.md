@@ -35,19 +35,28 @@ Use \(r=q\) in the first five rows and \(r=p\) in the last three. The latter giv
 | 5 | 5 | 2 | 1 | 1 |
 | 7 | 7 | 3 | 2 | 1 |
 | \(\ge11\) | \(p\) | \((p-1)/2\) | \((p-3)/2\) | 1 |
-| 2 | \(\ge16\) | \(q+5\) | \(q-1\) | \(4q-10\) |
+| 2 | \(\ge8\) | \(2q-1\) | \(q-1\) | \(q^2-4q+2\) |
 | 3 | \(\ge27\) | \(q+4\) | \(q-1\) | \(3q-8\) |
 | 5 | \(\ge125\) | \(q+2\) | \(q-1\) | \(q-4\) |
 
 ## Uniformity criterion
 
-For the first four rows the following are equivalent.
+Call a hyperbolic Galois cover \(H\to\mathbf P^1\) a model for these parameters if it has exactly the displayed local types with one class at infinity. Here are explicit models, with smooth projective curves understood.
 
-1. Some connected finite étale \(X\to Y\) admits a map as in the row with \(c_P^{q-1}\) **constant at all poles**.
-2. \(Y\) shares a finite étale cover with the following fixed hyperbolic curve \(H_p\), taking smooth projective models.
-   * For \(p=2\) take \(y^2+y=x+1/x+1/(x+1)\). From a uniform map the last étale step over \(X\) has degree dividing twelve.
-   * For \(p=3,5\) use the extension of \(k(u)\) adjoining the \(\alpha\)-th roots of \( (u-i)/u \) for every \(i\in\mathbf F_p^\times\). In characteristic three this is the Fermat quartic.
-   * For \(p=7\) use the Galois closure over \(J\) of \(J=(x^3-1)^3/x^7\).
+* For \(\beta=1\), start with \(J=u^q-u\) and adjoin the \(\alpha\)-th roots of \((u-i)/u\) for every \(i\in\mathbf F_q^\times\). For \(q=3,\ \alpha=4\) this gives the Fermat quartic.
+* For \((q,\alpha,\beta)=(4,3,1)\) a smaller choice is \(y^2+y=x+1/x+1/(x+1)\), of degree twelve over the line.
+* Suppose \(\ell=(q-1)/\beta\) is integral and \(j=\ell\alpha-q\) is a positive divisor of \(\beta\). Take the Galois closure of
+  \[
+                          J=(x^\ell-1)^\alpha/x^q.
+  \]
+  This includes the row for seven, and the last three rows with the sole extra requirement \(4\mid q-1\) in characteristic three.
+
+For **any** model \(H\) the following are equivalent.
+
+1. Some connected finite étale \(X\to Y\) has a map with the displayed indices and local equations and \(c_P^{q-1}\) **constant at all poles**.
+2. \(Y\) shares a finite étale cover with \(H\).
+
+The last étale step over \(X\) has degree dividing the degree of the model. There is also a [comparison when some poles fail](../arbitrarily_small_relative_different_from_two_branch_values.md#one-target-chosen-in-advance).
 
 When \(\beta\nmid q-1\), matching local isomorphism classes does not suffice for the fibre-product argument since conjugate fields can differ.
 

@@ -43,18 +43,18 @@ The degree-\(p\) characters over the tame field are the Artin–Schreier classes
 
 ## Fixed targets
 
-For \(p=2\) use
+For the smaller model in characteristic two use
 \[
              J_H=\frac{(x^2+x+1)^3}{x^2(x+1)^2}.
 \]
 It is invariant under \(\mathrm{PGL}_2(\mathbf F_2)\). The generators \(x\mapsto x+1,1/x\) change the Artin–Schreier right hand side by constants and lift to the curve. Thus the degree-twelve map is Galois. Its local data have \(c_P^3=1\) by the [quadratic differential on this curve](../../cartier_and_spin/one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md). Indeed \(U=(A+Cz^3+\cdots)(dz)^2\) gives \(J=U^3/(dU)^2=(A^3/C^2)z^{-4}+(A^2/C)z^{-1}+O(1)\), hence \(c_P^3=C^2/A^5\). The Galois degree gives the bound on the final step.
 
-For \(p=3,5\) in the fixed-target rows map the specified curve to the line by \(J=u^p-u\). The Kummer group over \(u\) is \((\mathbf Z/\alpha)^{p-1}\) by the independent valuations at \(i\ne0\). Its inertia has order \(\alpha\) at every element of \(\mathbf F_p\) and it is unramified elsewhere. Translations preserve the field since ratios of any two factors are allowed, so the composite is Galois. This has precisely the required local extensions. For \(p=3\) the two fourth powers satisfy a linear relation with nonzero constant and coefficients, giving the Fermat quartic.
+For \(\beta=1\) map the Kummer model to the line by \(J=u^q-u\). The Kummer group over \(u\) is \((\mathbf Z/\alpha)^{q-1}\) by the independent valuations at \(i\ne0\). Its inertia has order \(\alpha\) at every element of \(\mathbf F_q\) and it is unramified elsewhere. Translations preserve the field since ratios of any two factors are allowed, so the composite is Galois. This has precisely the required local extensions. For \(q=3,\alpha=4\) the two fourth powers satisfy a linear relation with nonzero constant and coefficients, giving the Fermat quartic.
 
-For \(p=7\) the indicated rational map has three triple zeros, a pole of order two at infinity and a pole of order seven at zero, with no other ramification by differentiation. At zero put \(x=z^2\). In this tame double extension
+For the rational map in the third construction the \(\ell\) zeros have index \(\alpha\) and the poles have orders \(q\) at zero and \(j\) at infinity. There is no other ramification by differentiation. At zero set \(x=z^\beta\). In this tame extension
 \[
-                   T=\sqrt J=z^{-7}(z^6-1)^{3/2}
+                    T=J^{1/\beta}=z^{-q}(z^{q-1}-1)^{\alpha/\beta}
 \]
-has both indicated polar coefficients nonzero. By the local calculation \(k((z))\) is Galois of degree fourteen over the completed base. The degree-seven subfield is not normal, since an involution over the base acts by inversion on the translation group and its order-two subgroup is not normal. Hence this degree-fourteen field is the full local closure. It also contains the other, tame pole extension. Taking the global Galois closure gives the row.
+has both required polar coefficients nonzero. By the local calculation \(k((z))\) is Galois of degree \(q\beta\) over the completed base. The subgroup fixing \(x\) has trivial core. Indeed it scales \(z\) by \(\mu_\beta\), so scales \(T\) by the inverse of that scalar since \(q\equiv1\bmod\beta\). In the equation \(u^q-u=cT\) this acts faithfully on the translations. A normal subgroup contained in the tame subgroup would commute with those translations, as the intersection is trivial. Thus the local closure already has degree \(q\beta\) and contains the other pole's tame extension by \(j\mid\beta\). In the global Galois closure the completions are the composita of these local closures, as claimed.
 
-All four targets are hyperbolic by Riemann–Hurwitz, since the normalized sum of differents is \((1-1/\alpha)+(q\beta+q-2)/(q\beta)>2\). A common étale source therefore supplies the required uniform map by composition. Conversely rescale \(J\) to identify its common local class with that of the fixed target. At zero the local fields agree by tame uniqueness. A connected component of the normalized fibre product over the line is étale over both curves, giving the claimed source.
+All models are hyperbolic by Riemann–Hurwitz, since the normalized sum of differents is \((1-1/\alpha)+(q\beta+q-2)/(q\beta)>2\). A common étale source therefore supplies the required uniform map by composition. Conversely rescale \(J\) to identify its common local class with that of the fixed target. The last degree divides the model degree by Galois base change. At zero the local fields agree by tame uniqueness. A connected component of the normalized fibre product over the line is étale over both curves, giving the claimed source.
