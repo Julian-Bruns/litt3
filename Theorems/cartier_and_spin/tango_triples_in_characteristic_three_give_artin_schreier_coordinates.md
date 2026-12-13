@@ -2,14 +2,7 @@
 
 ## Triple construction
 
-Work over an algebraically closed field of characteristic three. On a smooth connected projective hyperbolic curve a **Tango class** is a nonzero rational exact differential \(\alpha\) with \(\operatorname{div}\alpha\) divisible by three, modulo multiplication by nonzero cubes of rational functions. Poles are allowed. This uses the level-one Tango condition as in [Hoshi](https://www.kurims.kyoto-u.ac.jp/~yuichiro/rims1917revised.pdf).
-
-Any three distinct Tango classes on \(D\) give a separating function \(t\) on \(D\). Put \(f=t^3-t\). Then
-\[
- h=df/f\ne0\ \text{is regular},\qquad
- \operatorname{div}(t\,dt)\equiv0\pmod3.
-\]
-The permutation group of the triple acts on \(t\) by the corresponding affine transformations of \(\mathbf F_3\), so fixes \(h\). Conversely any separating \(t\) satisfying the displayed conditions gives three distinct classes \((t-a)dt\), \(a\in\mathbf F_3\).
+Work over an algebraically closed field of characteristic three on smooth connected projective hyperbolic curves. Use the [exact-class triple construction](tango_pairs_and_five_term_relations_in_characteristic_three.md#every-triple-and-the-first-dependence) with remainder zero. For the cubic test write \(t\) for the triple coordinate and \(f=t^3-t\).
 
 Let \(3\nmid(g(X)-1)\). A connected finite étale **cubic** \(Y\to X\) can carry a Tango class only if \(X\) has positive 3-rank. More precisely such a cubic exists if and only if the following data exist.
 

@@ -2,19 +2,7 @@
 
 ## Triple construction
 
-The differences \(d\log(\alpha_i/\alpha_j)\) for Tango classes are regular since all orders of the ratios are divisible by three. They are nonzero for distinct classes, since the kernel of the differential on a curve field is the subfield of cubes. The construction is preserved by étale pullback. Invariant classes descend through any finite étale Galois cover. Indeed the ratios of conjugates form a cocycle in the multiplicative group of cubes, so Hilbert 90 gives an invariant representative. Exactness descends by injectivity of separable pullback on differentials and functoriality of Cartier, whose kernel consists of exact forms. Divisor orders are unchanged.
-
-### A triple
-
-In any separating variable \(s\), write \(\alpha_i=u_i\,ds\), \(a_i=u_i'/u_i\), numbering from zero. Exactness in characteristic three gives \(u_i''=0\), hence \(a_i'=-a_i^2\). Set \(H=a_0+a_1+a_2\). The form \(h=H\,ds\) is intrinsic, since it is the sum of the two logarithmic differences with the third class. It is regular and logarithmic. If \(H=0\), differentiating gives \(\sum a_i^2=0\), so \((a_0-a_1)^2=0\), impossible. A nonzero regular logarithmic form gives a nonzero 3-torsion divisor class by dividing the divisor of its argument by three.
-
-Set \(t=(a_0-a_1)/H\), so \(a_1=a_0-tH\) and \(a_2=a_0+(t+1)H\). Substitution gives
-\[
- H'=a_0H+(t^2+t-1)H^2,\qquad t'=(t-t^3)H.
-\]
-The three pairwise differences are, up to signs, \(tH,(t+1)H,(t-1)H\). None vanishes identically. Thus \(t\) separates, \(h=d\log(t^3-t)\), and cycling the entries sends \(t\) to \(t-1\) while swapping the first two negates it.
-
-Every logarithmic difference has zero orders divisible by three. Locally use a parameter \(s\) and multiply each representative by a cube so \(u_i\) is a unit. The numerator \(u_i'u_j-u_j'u_i\) of the difference has zero derivative and is a cube. Thus at finite \(t\), the order of \(h\) is divisible by three by using a nonvanishing factor \(t-a\). At a pole of order \(r\) we have \(\operatorname{ord}(h)-r\equiv0\bmod3\). As \(dt=-(t^3-t)h\) and the divisor of \(t^3-t\) is triple by regularity of \(h\), the required orders of \(t\,dt\) follow. Conversely the divisors of all \(t-a\) agree modulo three, their zeros having triple orders. The forms \((t-a)dt\) are exact and inequivalent by separability.
+Use the [triple coordinate and pair count](tango_pairs_and_five_term_relations_in_characteristic_three.md). The construction is preserved by étale pullback. Invariant classes descend through any finite étale Galois cover since they are points of the exact projective line over cubes in a separating coordinate from the base. Divisor orders are unchanged.
 
 ### Cubic descent
 

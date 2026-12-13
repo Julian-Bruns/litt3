@@ -1,6 +1,6 @@
 # Proof by two logarithmic coordinates on a smooth quadric
 
-[Statement](../../Theorems/cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md). In a local separating coordinate write a class as \(v\,dz\) and use the coefficient \(A=v'/v\) of its logarithmic derivative. Differences are intrinsic. For a triple the sum of these coefficients gives an intrinsic form, its trace in the following calculation. By the [triple construction](tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#triple-construction) it is nonzero, of the form \(h=d\log(t^3-t)\). The three original classes are exactly \([(t-j)dt]\) after ordering. Indeed those forms have the same trace and the same ordered differences after a permutation, and [a difference determines its ordered pair](tango_pairs_and_five_term_relations_in_characteristic_three.md).
+[Statement](../../Theorems/cartier_and_spin/six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md). In a local separating coordinate write a class as \(v\,dz\) and use the coefficient \(A=v'/v\) of its logarithmic derivative. Differences are intrinsic. For a triple the sum of these coefficients gives an intrinsic form, its trace in the following calculation. By the [unique completion of a triple](tango_pairs_and_five_term_relations_in_characteristic_three.md#the-first-possible-dependence), the trace is \(h=d\log(t^3-t)\ne0\) and the three original classes are \([(t-j)dt]\) in their triple coordinate.
 
 ## The surface
 
