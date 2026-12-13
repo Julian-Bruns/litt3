@@ -18,7 +18,7 @@ The following comparisons give the other twelve signatures. A triangle \((a,b,b)
 
 | Signatures | Construction |
 |---|---|
-| \((2,4,6),(3,4,4),(2,6,6),(3,6,6)\) | The [degree-twenty-four Bolza atlas](hecke_tree_centres_bound_common_source_degrees.md) of \((2,4,6)\), and successive equal-mark involutions to it |
+| \((2,4,6),(3,4,4),(2,6,6),(3,6,6)\) | The [degree-twenty-four Bolza atlas](../displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md#the-quaternionic-and-bolza-maps) of \((2,4,6)\), and successive equal-mark involutions to it |
 | \((2,3,12),(3,3,6)\) | The once-marked supersingular elliptic curve of weight two, followed by its order-six quotient. The [Bolza atlas](../../../Theorems/quotient_geometry/one_marked_elliptic_atlases_and_bolza.md) has degree four over the elliptic chart. The equal-mark involution treats \((3,3,6)\) |
 | \((2,4,8)\) | The once-marked ordinary \(j=1728\) elliptic curve of weight two, followed by its order-four quotient. The [ordinary elliptic comparison](../../../Proofs/quotient_geometry/one_marked_elliptic_atlases_and_bolza.md#two-elliptic-classes-on-a-common-source) gives a Bolza level of atlas degree at most eight over it |
 | \((2,3,8),(3,3,4)\) | The preimage of \(S_4\subset\operatorname{PGL}_2(\mathbf F_5)\) in \(\operatorname{Aut}(B)\), and the equal-mark involution from \((3,3,4)\) |

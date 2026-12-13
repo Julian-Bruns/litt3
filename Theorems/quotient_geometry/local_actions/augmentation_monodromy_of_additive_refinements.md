@@ -5,6 +5,6 @@ Let a connected finite étale degree-\(n\) cover \(Y\to X\) of smooth projective
              (D\otimes_{\mathbf F_p}V)\rtimes G .
 \]
 
-For a degree-61 Bolza level with alternating or symmetric monodromy, any successful [one-pole translation test](../../jacobians/two_polar_classes_measure_additive_roquette_descent.md) therefore forces an actual common source whose geometric Galois closure on the Bolza side has an elementary abelian kernel of rank \(60r\), where \(r=1,2,3\) is determined by the periodic polar class. This applies in particular to the degree-61 Bolza pullbacks of the [minimum-orbit triangle covers](hecke_tree_centres_bound_common_source_degrees.md) if the additional one-pole test succeeds there. An arbitrary full Roquette quotient atlas need not give a translation test on the same level.
+In particular, for \(n\ge6\) prime to \(p\) the group hypotheses always hold for \(A_n\), and also for \(S_n\) when \(p\) is odd. Over Bolza in characteristic five, any positive-rank [translation refinement](../../jacobians/two_polar_classes_measure_additive_roquette_descent.md) of such a degree-61 level therefore adds a kernel of rank \(60r\).
 
 [Proof](../../../Proofs/quotient_geometry/local_actions/augmentation_monodromy_of_additive_refinements.md)
