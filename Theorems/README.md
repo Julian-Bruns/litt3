@@ -76,7 +76,7 @@ The common-cover question asks for two finite étale maps from one smooth projec
 - [Ordinary local systems dominate extensions of general torsion lines.](jacobians/ordinary_local_systems_dominate_all_extensions_of_suitable_torsion_lines.md)
 - [The unique stable quotient of functions modulo Frobenius powers.](jacobians/the_unique_stable_quotient_of_the_bundle_of_functions_modulo_frobenius_powers.md)
 - [Equal successive jet ranks force stability under pure pole multipliers for any bundle.](cartier_and_spin/equal_successive_jet_ranks_and_pure_pole_multipliers.md)
-- [Genus bounds for every power of Cartier, including the inequality in van der Geer's Conjecture 14.3.](cartier_and_spin/a_genus_bound_from_cartier_rank_and_the_generic_span_of_exact_forms.md)
+- [Genus bounds for every Cartier power, strict improvement of van der Geer's bound at positive rank in odd characteristic, and equality examples.](cartier_and_spin/a_genus_bound_from_cartier_rank_and_the_generic_span_of_exact_forms.md)
 - [Cartier and Frobenius become surjective. Exact differentials interpolate local jets.](cartier_and_spin/cartier_and_frobenius_are_surjective_on_the_etale_tower.md)
 - [Pure power poles for primitives on an étale tower. A criterion for prescribing all polar parts.](cartier_and_spin/pure_power_poles_for_primitives_on_an_etale_tower.md)
 - [Finite choices of principal parts can be replaced by their prime-field affine span.](cartier_and_spin/finite_choices_of_principal_parts_and_their_prime_field_affine_span.md)

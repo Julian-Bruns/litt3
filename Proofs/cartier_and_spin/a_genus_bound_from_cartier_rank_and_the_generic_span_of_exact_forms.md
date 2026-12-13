@@ -13,11 +13,38 @@ If \(n\ge r_e\), then \(W_n\subset\ker C^e\). Indeed \(C^e(t^q\alpha)=t C^e(\alp
 \[
                    0\le s_n\le u_e\le q-1.
 \]
-If \(r_{e-1}>r_e\), the jet rank lemma gives \(s_{n+1}<s_n\) whenever \(s_n>0\). Hence \(s_{r_e+j}\le (u_e-j)_+\). Summing these bounds gives the residual section estimate, since \(h_n=0\) for large \(n\).
 
-If \(r_{e-1}=r_e\), use the first index \(i\) with \(r_i=r_e\). The space for \(qD_n\) lies in the one for \(p^iD_n\), and \(u_i\le u_e\) (setting \(u_0=0\)) since the kernel only grows and the scalar field shrinks. This gives the section bound also in this case. When \(i=0\), \(g\) general points already kill all regular differentials.
+**The extra condition at positive rank.** We show \(s_{r_e}\le q-2\) if \(p\) is odd and \(0<r_e<g\). Put \(r=r_e\) and take general \(D=A+Q\) of degree \(r+1\). Use the function \(f_Q\) of the [principal-part construction](equal_successive_jet_ranks_and_pure_pole_multipliers.md#producing-a-separating-multiplier). Write it locally as \(a_Pt_P^{-q}+h_P\) at \(P\in D\). Each \(a_P\ne0\), since any \(r\) of the \(r+1\) evaluations are independent on \(\operatorname{im} C^e\).
 
-Imposing \(qD_{r_e}\) costs at most \(qr_e\) conditions. Adding the residual bound proves the genus inequality. Riemann–Hurwitz gives the stated estimate for every cover.
+At a chosen \(P\in A\) we may assume that \(h_P\) is nonconstant modulo \(t_P^q\). Indeed the sequence
+\[
+  0\longrightarrow\mathcal O_X\xrightarrow{F^e} F_*^e\mathcal O_X
+       \longrightarrow F_*^e\mathcal O_X/\mathcal O_X\longrightarrow0
+\]
+identifies global sections of the quotient with \(\ker F^e\) on first cohomology. The section obtained from \(f_Q\) by removing its pure polar terms corresponds to \(\eta_Q\) up to sign. Its value at \(P\) is \(h_P\bmod (k+t_P^q k[[t_P]])\). Since the kernel is nonzero, its sections do not all vanish at a general \(P\). With \(A\) fixed, the \(\eta_Q\) span the kernel even when \(Q\) ranges over any nonempty open set.
+
+The principal parts \(a_P^2 t_P^{-2q}\) have obstruction in \(\operatorname{im}F^e\) since they are \(q\)-th powers. Cancel this obstruction by adding scalar multiples of \(t_P^{-q}\) at \(P\in A\), and realize the resulting principal parts by a rational function \(z\). Then \(f_Q^2-z\) has poles bounded by \(qD\). At the chosen \(P\) the cross term \(2a_Pt_P^{-q}h_P\) contributes a nonzero polar term of order strictly between zero and \(q\). Hence \(f_Q\) and \(f_Q^2-z\) are independent **modulo** \(H^0(\mathcal O_X(q(D-P)))\). Both \(D\) and \(D-P\) are general. Riemann–Roch gives
+\[
+ q-s_r=h^0(\mathcal O_X(qD))-h^0(\mathcal O_X(q(D-P)))\ge2.
+\]
+
+**Summation.** If \(r_{e-1}>r_e\), the jet rank lemma gives \(s_{n+1}<s_n\) for \(n\ge r_e\) whenever \(s_n>0\). Hence \(s_{r_e+j}\le (b_e-j)_+\). Summing these bounds gives the residual section estimate, since \(h_n=0\) for large \(n\).
+
+If \(r_{e-1}=r_e\), use the first index \(i\) with \(r_i=r_e\). The space for \(qD_n\) lies in the one for \(p^iD_n\). One has \(u_i\le u_e\) since the kernel only grows and the scalar field shrinks, and thus \(b_i\le b_e\) for \(i>0\). This gives the section bound also in this case. When \(i=0\), \(g\) general points already kill all regular differentials.
+
+Imposing \(qD_{r_e}\) costs at most \(qr_e\) conditions. Adding the residual bound proves the genus inequality. Riemann–Hurwitz gives the stated estimate for every cover, since pullback of differentials is injective and commutes with Cartier.
+
+## Equality examples
+
+The smooth plane curve \(1+x^{q+1}+y^{q+1}=0\) has genus \(\binom q2\). By adjunction its regular forms have basis \(x^iy^j\,dx/y^q\) for \(i,j\ge0,\ i+j\le q-2\). Here \(y=-(1+x^q x)/y^q\) is linear in \(x\) over \(K^q\), so the coefficient of \(x^{q-1}\,dx\) is always zero. Thus \(C^e=0\).
+
+In characteristic two take the smooth model of \(y^2+y=x^{2g+1}\). The sole branch point is infinity with jump \(2g+1\), so \(dx\) has divisor \((2g-2)\infty_X\) and the genus is \(g\). On the basis \(x^i\,dx\) for \(0\le i<g\), Cartier retains just the odd exponents, giving rank \(\lfloor g/2\rfloor\).
+
+In characteristic three take the curve of bidegree \((3,3)\) on \(\mathbf P^1\times\mathbf P^1\) given by
+\[
+                1+x^3 y^3 +x y^3+x^3 y=0 .
+\]
+It is smooth, since the partials in this chart are \(y^3,x^3\), and in reciprocal coordinates the equation is \(1+u^2+v^2+u^3v^3=0\) with simple boundary intersections. At the remaining corner \(u=1/x=0,\ y=0\) the equation \(u^3+y^3+u^2y^3+y=0\) has nonzero \(y\)-partial, and the other corner is symmetric. A smooth divisor of positive bidegree here is connected by intersection. The genus is four and adjunction gives the basis \(1,x,y,xy\) times \(dx/x^3\). Since \(y=-(1+x^3y^3+y^3 x)/x^3\), only the last form has a nonzero \(x^2\) coefficient over \(K^3\), giving rank one. For other genus-four examples see [Zhou, equation (4)](https://arxiv.org/pdf/2003.12764#page=8).
 
 ## Fixed initial points for one Cartier step
 
