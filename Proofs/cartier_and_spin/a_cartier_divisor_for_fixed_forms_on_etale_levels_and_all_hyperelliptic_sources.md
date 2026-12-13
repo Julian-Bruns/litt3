@@ -17,3 +17,18 @@ In the nontrivial case the realizing double is the compositum of the two double 
 ## Binary test
 
 For \(R=0\) and \(p=3\) take \(\alpha=dx/y\). Then \(\mathcal C\alpha=P\,dx/y\) and \(B_\alpha\) is the pullback of the binary zero divisor of \(P\). Indeed \(\operatorname{div}\alpha\) is \(b\) times the fibre at infinity. Integrality of \(D_\alpha=B_\alpha/2\) gives the squarefree-part test, and reducedness gives the distinct-zero test. The complementary part has degree at least \(2b+4-2b/3>2\).
+
+## Search over genus two
+
+Every intervening curve below a hyperelliptic source is hyperelliptic, and the [line classification](../quotient_geometry/solvable_etale_maps_between_hyperelliptic_curves_by_prime_quartic_nine_and_sixteen_steps.md) applies to each double and cubic. Start with one of the [critical-value representatives](../quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md). A double puts a pair of marks at zero and infinity and takes the square roots of the other marks. To make a cubic put four marks at infinity and the roots of \(t^3+t^2+c\). This normalization is possible precisely when the elliptic double is ordinary. Use
+\[
+  U=s^3-cs+c^3,\quad V=(s+c)^2,\quad t=U/V,\qquad
+  F(s)=(s^3+s^2+c^3)\prod_{a}(U-aV),
+\]
+where \(a\) ranges over the unused marks. Indeed \(t^3+t^2+c=(s^3+s^2+c^3)(dt/ds)^2\) by substitution. The map has a double pole at \(-c\), three other simple ramification points at the roots of \(U-c(s+c)\), and one unramified point above each of the four marks. Thus \(F\), including infinity, is the upper branch set.
+
+The program uses \(P\) with coefficients cubed, and cubes the coefficients of \(F\) when testing common factors. A preliminary affine gcd with \(F''\) detects whether that is needed. Strip the common radical with the branch polynomial repeatedly. Alternating the degrees of the removed layers counts the branch roots of odd multiplicity. The remaining polynomial must be a geometric square. Each branch root contributes one distinct point, every other root two, before multiplying by the degree of the realizing cover. Infinity is handled separately.
+
+Enumerate the fifteen four-subsets of the six marks and the seventy four-subsets above each of fifteen doubles. Supersingular elliptic choices are skipped. The counts in the output are for labelled choices. One representative per Frobenius orbit suffices by invariance of all the tests under field automorphisms. On return to a distinguished pair the square-root coordinates transform by Frobenius, followed by inversion if the endpoints were exchanged, up to simultaneous sign. The sign itself is an automorphism above the base. This explains the second orbit reduction.
+
+The check option enumerates all these choices without orbit reduction over the field of three elements, and compares the possible last doubles with direct construction on test models of genera four and seven. No failed finite list rules out the unrestricted maximum.

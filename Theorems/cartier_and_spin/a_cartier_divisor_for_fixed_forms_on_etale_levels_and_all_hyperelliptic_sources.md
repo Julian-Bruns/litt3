@@ -39,4 +39,14 @@ as a binary form of degree \(2b/3\), and include infinity throughout.
 
 Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources.
 
+## Genus-two search
+
+The [SageMath search](../../Proofs/cartier_and_spin/genus_two_score_search.py) combines this test with [cyclic cubics](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#cyclic-cubics-over-genus-two) and the [thirteen recognized bridges](../quotient_geometry/primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md). It covers all hyperelliptic sources above a cubic or a double followed by a cubic, and also the indicated nonhyperelliptic doubles. For any one squarefree branch polynomial use `certificates(f)`. Its `sixths` divided by six is a lower bound for \(\tau\). Four proves the maximum. Only `bridge` here certifies an actual common cover with the reference curve.
+
+Run from the root with `sage -python Proofs/cartier_and_spin/genus_two_score_search.py` and one of the following options.
+
+* `--check` compares to direct enumeration.
+* `--out /tmp/zeros.jsonl --degrees 1 2 3` runs or resumes by exact field of moduli, up to absolute Frobenius. Append 4 to include 132,678 more classes. `--ranks` restricts the three-ranks.
+* `--out /tmp/zeros.jsonl --report` summarizes the completed records.
+
 [Proof](../../Proofs/cartier_and_spin/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Other remainders on a given hyperelliptic curve](hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)

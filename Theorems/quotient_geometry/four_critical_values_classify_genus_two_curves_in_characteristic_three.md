@@ -23,4 +23,6 @@ No roots or field extensions are needed. In a Cartier-fixed basis the values are
 
 For \(k=\mathbf F_q\), the three lists of \(k\)-rational geometric classes have sizes \(q^2(q-1),q(q-1),q\), respectively. These counts are known, see [Zobernig](https://arxiv.org/abs/2111.07270). More generally for a uniform reduced \(k\)-rational divisor of any degree \(n\ge3\) on the line, **each Frobenius-stable geometric projective orbit has probability \(q^{3-n}\)**. For the sextics one may sample from the union of squarefree monic quintics and sextics, with each polynomial given equal weight.
 
+**Inverse construction.** Over a finite field, fix five critical quartics, one per Frobenius cycle type on four points. They suffice to recover a model over the field of every ordinary key, including repeated values. Only three linear interpolation conditions are needed after matching the two sets of four. For the other ranks the normalized models above give immediate formulas. The implementation enumerates exact fields of moduli modulo absolute Frobenius and reconstructs and checks the keys.
+
 [Proof](../../Proofs/quotient_geometry/four_critical_values_classify_genus_two_curves_in_characteristic_three.md) · [SageMath implementation](../../Proofs/quotient_geometry/genus_two_branch_sets.py)

@@ -26,6 +26,63 @@ def coefficient_cubes(f):
     return f.parent()([c**3 for c in f.list()])
 
 
+def small_square(P):
+    """Geometric square up to a nonzero scalar, on the affine chart."""
+    degree = P.degree()
+    if degree % 2:
+        return False
+    if degree == 0:
+        return True
+    if degree > 4:
+        return all(m % 2 == 0 for p, m in P.factor())
+    a, b, c = P[0], P[1], P[2]
+    if degree == 2:
+        return b * b == a * c
+    d, e = P[3], P[4]
+    if a:
+        v = b * b - a * c
+        return a * a * d == b * v and a**3 * e == v * v
+    return not b and d * d == c * e
+
+
+def fixed_descendant(f):
+    """Test the invariant cube-root class on every etale level.
+
+    Input is a squarefree binary branch form in an affine chart, g=1 mod 3.
+    Return (c,s), with c the size of the odd branch subset and s the
+    number of distinct multiple zeros divided by the degree of the step
+    (1 when c=0, 2 otherwise). Use c=-2 for an exact class and c=-1 for
+    failure. The resulting level is hyperelliptic precisely for c=0,2.
+    """
+    infinity = int(f.degree() % 2)
+    b = (int(f.degree()) + infinity - 4) // 2
+    if b <= 0 or b % 3:
+        raise ValueError("the genus must be one modulo three and at least four")
+    P = section(f, 2)
+    if not P:
+        return -2, 0
+    drop = 2 * b // 3 - P.degree()
+    if not infinity and drop % 2:
+        return -1, 0
+    odd = int(drop % 2)
+    support = (2 - infinity) * int(drop > 0)
+    # P(x^3)=-f''(x). An affine branch intersection is uncommon.
+    if f.gcd(f.derivative(2)).degree():
+        G = P.gcd(coefficient_cubes(f))
+        support += int(G.degree())
+        sign = 1
+        while G.degree():
+            odd += sign * int(G.degree())
+            P = P // G
+            G = P.gcd(G)
+            sign = -sign
+    if not small_square(P):
+        return -1, 0
+    support += 2 * sum(int(p.degree()) for p, m in P.factor())
+    assert odd % 2 == 0 and 3 * support <= 2 * b
+    return odd, support
+
+
 def square_test(P, degree, F=None):
     """Is this binary form of degree 2*degree a geometric square?
 
@@ -38,7 +95,7 @@ def square_test(P, degree, F=None):
     if drop < 0 or drop % 2:
         return False
     if F is None:
-        return all(e % 2 == 0 for _, e in P.factor())
+        return small_square(P)
     if drop > 2 or (drop and F.degree() % 2) or P.gcd(F).degree():
         return False
     # In characteristic three, multiplicity two gives a simple gcd root.

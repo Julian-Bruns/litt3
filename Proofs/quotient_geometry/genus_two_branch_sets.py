@@ -1,13 +1,18 @@
-"""Small-degree certificates for the H_{-1} component in characteristic three.
+"""Genus-two moduli coordinates and certificates for H_{-1} in characteristic three.
+
+moduli_representatives(r) enumerates keys of exact orbit length r.
+model_from_key(key) realizes them without searching over sextics.
 
 For a squarefree quintic or sextic f over a finite field, bridge_degree(f)
 returns a proved common degree for y^2=f and H_{-1}, or None outside the
 13-class component. The degree is not necessarily minimal.
 """
 
-from itertools import combinations, permutations
+from functools import lru_cache
+from itertools import chain, combinations, permutations, product
+from math import lcm
 
-from sage.all import GF, PolynomialRing, matrix
+from sage.all import GF, PolynomialRing, matrix, vector
 
 
 def ratio(t, a, b):
@@ -108,9 +113,148 @@ def genus_two_key(f):
     return 0, f[6] * d**5 / f[1] ** 6
 
 
+def ordered_field(k):
+    if k.degree() == 1:
+        return sorted(k, key=int)
+    return sorted(
+        k, key=lambda x: tuple(map(int, x.polynomial().padded_list(k.degree())))
+    )
+
+
+def moduli_representatives(r, ranks=(0, 1, 2)):
+    """One exact field-of-moduli orbit per geometric class, up to 3-Frobenius."""
+    k = GF(3**r)
+    letters = ordered_field(k)
+    ids = {a: i for i, a in enumerate(letters)}
+    cubed = [ids[a**3] for a in letters]
+    q = len(letters)
+    for rank in ranks:
+        if rank == 0:
+            it = product(range(q))
+        elif rank == 1:
+            it = product(range(1, q), range(q))
+        elif rank == 2:
+            it = product(range(q), range(q), range(1, q))
+        else:
+            raise ValueError("the 3-rank must be 0, 1 or 2")
+        for a in it:
+            b = a
+            for _ in range(1, r):
+                b = tuple(cubed[i] for i in b)
+                if b <= a:
+                    break
+            else:
+                yield (rank,) + a, (rank,) + tuple(letters[i] for i in a)
+
+
+def cycles(f, L):
+    """Roots ordered in consecutive q-Frobenius cycles, with multiplicity."""
+    q = int(f.base_ring().order())
+    R = PolynomialRing(L, "x")
+    for p, m in sorted(f.factor(), key=lambda z: z[0].degree()):
+        z = R(p).any_root()
+        orbit = []
+        for _ in range(p.degree()):
+            orbit.append(z)
+            z = z**q
+        assert z == orbit[0]
+        for _ in range(m):
+            yield from orbit
+
+
+@lru_cache(None)
+def critical_templates(k):
+    """One possible derivative for each Frobenius permutation on the four critical points."""
+    R = PolynomialRing(k, "x")
+    ans = {}
+    # Adding a cube leaves the critical quartic unchanged.
+    letters = ordered_field(k)
+    prefix = list(
+        dict.fromkeys(
+            [
+                k.zero(),
+                k.one(),
+                -k.one(),
+                k.gen(),
+                k.gen() + 1,
+                k.gen() - 1,
+                k.gen() ** 2,
+            ]
+        )
+    )
+    for a, b, c, d in chain(product(prefix, repeat=4), product(letters, repeat=4)):
+        if not (b * c - a * d):
+            continue
+        f = R([0, a, b, 0, c, d])
+        W = f.derivative()
+        shape = tuple(
+            sorted(
+                [int(p.degree()) for p, e in W.factor()]
+                + ([1] if W.degree() == 3 else [])
+            )
+        )
+        if shape not in ans:
+            ans[shape] = f
+            if len(ans) == 5:
+                return ans
+    raise AssertionError("a twist of the critical quartic is missing")
+
+
+@lru_cache(None)
+def linear_template(k, shape):
+    f = critical_templates(k)[shape]
+    W = f.derivative()
+    L = GF(3 ** (int(k.degree()) * lcm(*shape)))
+    roots = ([None] if W.degree() == 3 else []) + list(cycles(W, L))
+    M = f[2] * f[4] - f[1] * f[5]
+    rows = []
+    scale = []
+    const = []
+    for z in roots[:3]:
+        if z is None:
+            rows.append([0, 0, 1])
+            scale.append(L(f[4] ** 3 / M))
+            const.append(L.zero())
+        else:
+            rows.append([1, z**3, z**6])
+            scale.append((L(f[2]) + L(f[5]) * z**3) ** 3 / L(M))
+            const.append(L(f[1]) * z + L(f[2]) * z**2 + L(f[4]) * z**4 + L(f[5]) * z**5)
+    inv = matrix(L, rows).inverse()
+    return f, L, inv, scale, const, {L(t): t for t in k}
+
+
+def model_from_key(key):
+    """Realize a geometric key over Sage's standard GF(3**r) in that field."""
+    rank, *a = key
+    k = a[0].parent()
+    R = PolynomialRing(k, "x")
+    if rank == 0:
+        (u,) = a
+        f = R([1, 1, 0, 0, 0, 0, u]) if u else R([0, 1, 0, 0, 0, 0, 1])
+    elif rank == 1:
+        u, v = a
+        f = R([v, 0, 1, 1, 0, 0, u / v**2]) if v else R([1, 0, 1, 0, 0, 0, u])
+    else:
+        u, v, w = a
+        P = R([w, v, u, -1, 1])
+        shape = tuple(sorted(int(p.degree()) for p, e in P.factor() for _ in range(e)))
+        f0, L, inv, scale, const, descend = linear_template(k, shape)
+        vals = list(cycles(P, L))
+        coeff = inv * vector(L, [a * c - b for a, b, c in zip(scale, const, vals)])
+        a, b, c = map(descend.__getitem__, coeff)
+        f = f0 + R([a, 0, 0, b, 0, 0, c])
+    assert genus_two_key(f) == key, (key, f)
+    return f
+
+
 def bridge_degree(f):
     """Recognize the full primary and cubic component in the coefficient field."""
-    rank, *values = genus_two_key(f)
+    return bridge_from_key(genus_two_key(f))
+
+
+def bridge_from_key(key):
+    """Proved degree to H_{-1} from a precomputed geometric key, if recognized."""
+    rank, *values = key
     if rank == 1 and tuple(values) == (1, 0):
         return 2
     if rank != 2:
