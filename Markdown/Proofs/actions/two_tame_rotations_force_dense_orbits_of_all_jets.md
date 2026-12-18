@@ -1,6 +1,6 @@
 # Proof by testing a pluricanonical form at one point
 
-[Statement](../../Theorems/actions/two_tame_rotations_force_dense_orbits_of_all_jets.md). Suppose there is a finite point orbit. Its reduced divisor \(D\) on \(X\) is nonempty and pulled back equally on both legs of every path from \(X\) to itself, using the component of the iterated fibre product realizing the path. This holds because every step is étale and membership in the orbit is preserved in both directions.
+[Statement](../../Theorems/actions/two_tame_rotations_force_dense_orbits_of_all_jets.md). Suppose there is a finite orbit of the return spans on \(X\). Its reduced divisor \(D\) is nonempty and pulled back equally on both legs of every path from \(X\) to itself, using the component of the iterated fibre product realizing the path. This holds because every step is étale and membership in the orbit is preserved in both directions.
 
 Take the smallest \(m>0\) for which some nonzero \(m\)-canonical form \(\sigma\) has divisor \(nD\) for an integer \(n>0\). Such a multiple exists by torsion of degree-zero lines over a finite field closure. All returns preserve the germ of \(\sigma\) up to constant since two sections with the same divisor on a connected projective curve are proportional.
 
@@ -14,8 +14,6 @@ Order one gives \(N=-2k\) in the field since \(A\ne0\). In order two the binomia
 
 ## Density for the collection
 
-Use the [orbit closure argument for groups of parameter changes](jet_density_for_clumpless_etale_correspondences.md). Its reduction to a subgroup and its higher-order commutator argument work for every odd prime. They show that at a first failure of density, a minimal closed invariant family has in every fibre a single coset of a subgroup of the order-\(n\) parameter group. In order one that subgroup is finite, which the rational tensor argument there excludes. At higher orders it projects bijectively on points to the preceding group, impossible for \(n\ge4\).
+Apply the [third-jet criterion](jet_density_for_clumpless_etale_correspondences.md#the-first-three-coefficients) at the specified vertex to all return spans there. The preceding argument excludes finite orbits there, so the tangent-orbit hypothesis holds. Failure of density would give a compatible reduction at order two to scalings or at order three to fractional linear jets.
 
-In order two, after a common right translation, this subgroup is the scalings. In order three it is the fractional linear jets. Indeed the calculation there with \(v(a)=a_3/a_1-(a_2/a_1)^2\) uses only \(p\ne2\) to show \(v=0\) on the translated subgroup. We do not need to recover a projective connection by multiplying by three.
-
-At the specified point an invariant coset in order two would give a coordinate up to scaling, and in order three a coordinate modulo fractional linear substitutions. Each rotation has just one invariant class in either case, its linearizing coordinate. In normalized coordinates \(z+a z^2+b z^3\) these classes are measured by \(a\) and \(b-a^2\), respectively, on which scaling has weights one and two. The two rotations disagree in each case. This excludes the remaining orders.
+In a linearizing coordinate each rotation fixes exactly one class of either kind. Indeed for coordinates normalized as \(z+a z^2+b z^3\), the classes are measured by \(a\) and \(b-a^2\), respectively. A rotation acts with weights one and two, and its order exceeds two. Our two rotations disagree in each class by the two tests. This proves density at the specified vertex, and a path to any other vertex carries density there by the two finite étale projections.

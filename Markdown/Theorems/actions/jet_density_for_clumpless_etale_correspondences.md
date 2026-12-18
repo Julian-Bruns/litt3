@@ -1,15 +1,16 @@
 # Jet density for clumpless étale correspondences
 
-Let a finite connected collection of smooth projective hyperbolic curves over an algebraically closed field of characteristic \(p\ge5\) be joined by finite étale spans. Here connected refers to the graph of curves, and a single span between two copies is allowed. Transport points along edges in either direction. Suppose **no point has finite orbit**. For one span this is exactly absence of a [clump](../../Definitions/correspondences.md).
+Assume the [tangent-orbit hypothesis](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md) in odd characteristic. In particular we may take a finite connected collection of smooth projective hyperbolic curves joined by finite étale spans, with **no finite point orbit** under transport in either direction. A single span between two copies is allowed. For one span this is exactly absence of a [clump](../../Definitions/correspondences.md).
 
-Let \(P_n(X)\) consist of parametrizations of a point of \(X\) to order \(n\), i.e. maps from \(\operatorname{Spec}k[z]/z^{n+1}\) with nonzero first derivative, \(n\ge1\). Lift a parametrization uniquely through a chosen point of one leg and project along the other.
+Write \(P_n(X)\) for parametrizations of points of \(X\) to order \(n\), i.e. maps from \(\operatorname{Spec} k[z]/(z^{n+1})\) with nonzero first derivative. Lift a parametrization uniquely through a chosen point of one leg and project along the other.
 
 The following are equivalent.
 
-1. There is no compatible family of [rational projective connections](../../Definitions/projective_connections.md) on the curves, meaning that the pullbacks agree on each span.
-2. For **every** starting parametrization, its orbit is Zariski dense in \(P_n(X)\) on every curve, for every finite order \(n\).
-3. One orbit is dense on one curve at order three.
+1. For **every** starting parametrization, the orbit is dense on every component at every order.
+2. One orbit is dense on one component at order three.
+3. Degrees two and three are both free.
+4. There is neither a compatible rational affine connection nor a compatible reduction to fractional linear third jets.
 
-A sufficient condition is a path fixing a point whose germ has the form \(z+c z^3+O(z^4)\), \(c\ne0\). In particular the [clumpless spans without projective connections in the Bolza class](../partners/clumpless_correspondences_throughout_the_bolza_common_cover_class.md) have dense orbits at every order. The assertion is about varying paths. A separate argument gives [simultaneous tests on one connected source](one_etale_span_tests_all_fibres_against_a_finite_space_of_jet_functions.md).
+For \(p\ge5\) these conditions are also equivalent to **absence of a compatible family of [rational projective connections](../../Definitions/projective_connections.md)**, or just to degree three being free. A sufficient condition in this range is a return germ \(z+c z^3+O(z^4)\), \(c\ne0\). In particular the [clumpless spans without projective connections in the Bolza class](../partners/clumpless_correspondences_throughout_the_bolza_common_cover_class.md) have dense orbits at every order. The assertion concerns varying paths. A separate argument gives [simultaneous tests on one connected source](one_etale_span_tests_all_fibres_against_a_finite_space_of_jet_functions.md).
 
 [Proof](../../Proofs/actions/jet_density_for_clumpless_etale_correspondences.md)

@@ -1,24 +1,23 @@
 # Proof by the first two breaks and conjugation of vector fields
 
-[Statement](../../Theorems/actions/two_initial_breaks_force_dense_jet_orbits_in_characteristic_two.md). Suppose some point has finite orbit. On the curve carrying the two germs the intersection with that orbit is a nonempty finite set. A positive canonical power has a form with divisor a multiple of this set by torsion of degree-zero line bundles. Take the smallest such power. Every return preserves this form up to scalar because its pullbacks along the path have equal divisors. If the power is even, the logarithmic derivative of the coefficient gives a nonzero invariant meromorphic differential, since a zero derivative would permit taking a square root. Thus we have a preserved meromorphic form of odd weight \(k\).
+[Statement](../../Theorems/actions/two_initial_breaks_force_dense_jet_orbits_in_characteristic_two.md). Suppose there is a nonempty finite set on the curve carrying the two germs, invariant under all return spans on this curve. A finite orbit anywhere in the collection would give such a set by connectedness. A positive canonical power has a form with divisor a multiple of this set by torsion of degree-zero line bundles. Take the smallest such power. Every return preserves this form up to scalar because its pullbacks along the path have equal divisors. If the power is even, the logarithmic derivative of the coefficient gives a nonzero invariant meromorphic differential, since a zero derivative would permit taking a square root. Thus we have a preserved meromorphic form of odd weight \(k\).
 
 At the specified point let its order be \(N\), possibly negative or zero. Each germ has linear coefficient one, so the scalar is one. Comparing the first relative coefficient under the first germ gives \(Na=0\). Comparing the second under the second germ gives \((N+k)b=0\). This is impossible.
 
 ## Jet groups
 
-Use the [smooth reductions and scalar normalization](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md). Each higher projection of the orbit groups is an isomorphism or has the full additive kernel. The two tangent returns force full kernels in degrees two and three by their breaks.
+Use the [free-degree rules and characteristic-two exception](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#free-degrees). A cubic break gives an element of the kernel at degree three by expressing the return in a frame of \(Z_3\) at the point. In particular three is free and then so is two since \(\binom32\) is odd. For a collection one can apply the theorem at the chosen vertex to all return spans there. The finite-orbit argument above excludes any finite orbit of these returns, and transport along a path to any other vertex carries density there by the two finite étale projections.
 
-For the general even-genus assertion the first positive derivative exponent is two by the canonical degree bound. Hence some group element has nonzero cubic term. Moving the centre by a square-zero element forces a free quadratic term. If the degree-three projection has trivial kernel, scalar conjugation on multiplier-one jets gives a graph \(c=\lambda b^2\) for the quadratic and cubic coefficients \(b,c\), with \(\lambda\ne0\). Translate the centre by \(e\), \(e^4=0\), as allowed by the same reduction theorem. The new coefficients in degrees one through three are \(1+c e^2,b+c e,c\). Hence \(c(1+c e^2)=\lambda(b+c e)^2\), forcing \(\lambda=1\). This is exactly the fractional linear subgroup.
+In general a free cubic term forces \(D=2\), i.e. \(h=1\). Conversely when \(D=2\), degree two is free and either three is free or \(H_3\) is exactly the fractional linear subgroup. By the [canonical quotient](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#canonical-quotient) and [passage from a reduction to charts](the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md#from-a-reduction-to-charts), the latter alternative is equivalent to a unique compatible projective structure over fourth powers. At an even-genus vertex the degree bound \(2\mid D\mid 2g-2\) gives \(D=2\).
 
-Now let \(n\ge4\) be the first failure after order three. The Lie algebra of the normalized group in order \(n\) must contain each vector field \(z^i\partial_z\) for \(1\le i<n\), with zero top coefficient, by the isomorphic projection and distinct scalar weights. It cannot contain a vector with nonzero top coefficient. Conjugate by a lift of the substitution \(g\) below. On vector fields use the action \(z^i\mapsto g^i/g'\). The unknown top term of \(g\) cannot affect degree \(n\) for the chosen \(i\).
+Suppose degree three is free and let \(n\ge4\) be the first failure of density. Every positive multiple of \(D=2\) is free, so \(n\) is odd. The Lie algebra of the normalized group in order \(n\) must contain each vector field \(z^i\partial_z\) for \(1\le i<n\), with zero top coefficient, by the isomorphic projection and distinct scalar weights. It cannot contain a vector with nonzero top coefficient. Conjugate by a lift of the substitution \(g\) below. On vector fields use the action \(z^i\mapsto g^i/g'\). The unknown top term of \(g\) cannot affect degree \(n\) for the chosen \(i\).
 
 | Order | \(i\) | \(g\) below order \(n\) |
 |---|---|---|
-| \(n\) even | \(n-1\) | \(z+z^2\) |
 | \(n\equiv1\bmod4\) | \(n-2\) | \(z+z^2\) |
 | \(n\equiv3\bmod4\) | \(n-4\) | \(z+z^3\) |
 
-In the first two rows the top coefficient is \(i\) or \(\binom i2\), respectively, hence one. In the last row \(g^i/g'=z^i(1+z^2)^{i-1}\), with top coefficient \(\binom{i-1}2=1\) in the field. This contradiction proves the density assertion.
+In the first row the top coefficient is \(\binom i2=1\) in the field. In the second row \(g^i/g'=z^i(1+z^2)^{i-1}\), with top coefficient \(\binom{i-1}2=1\) in the field. This contradiction proves the density assertion.
 
 ## Uniformity
 
