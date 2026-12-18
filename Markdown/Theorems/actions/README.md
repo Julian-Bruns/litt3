@@ -17,8 +17,8 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 
 ## From a point to its jets
 
+- [Canonical jet quotients and Frobenius roots](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md)
 - [Jet density for correspondences without clumps](jet_density_for_clumpless_etale_correspondences.md)
-- [Smooth jet orbit reductions and Frobenius roots of the canonical line](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md)
 - [The first free jet determines all orbit closures](the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md)
 - [Testing every fibre against a finite space of jet functions with one diagram](one_etale_span_tests_all_fibres_against_a_finite_space_of_jet_functions.md)
 - [Simple compatible bundles on correspondences with dense jet orbits](simple_compatible_bundles_on_jet_dense_etale_spans.md)
