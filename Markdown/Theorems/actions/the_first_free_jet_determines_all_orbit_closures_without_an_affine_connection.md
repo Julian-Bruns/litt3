@@ -1,16 +1,17 @@
 # The first free jet determines all orbit closures without an affine connection
 
-Let \(X\leftarrow C\to Y\) be a clumpless finite étale span of smooth projective hyperbolic curves over \(\overline{\mathbf F}_p,\ p\ge3\). Assume there is no compatible rational affine connection. This is automatic if one endpoint has \(p\nmid g-1\). Use the [parametrized jet spaces and transport along paths](jet_density_for_clumpless_etale_correspondences.md).
+Let a finite connected diagram of finite étale spans of smooth projective hyperbolic curves over an algebraically closed field of odd characteristic \(p\) have no finite point orbit. This includes a single clumpless span \(X\leftarrow C\to Y\). Assume there is no compatible rational affine connection, equivalently [height zero](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#frobenius-height). This is automatic if one vertex has \(p\nmid g-1\).
 
-Exactly one of the following holds.
+Use [parametrized jets](jet_density_for_clumpless_etale_correspondences.md) and let \(m\) be the first free degree after two, with \(m=\infty\) if none occurs.
 
-1. Every orbit is dense at every order. For \(p\ge5\) this occurs precisely when there is no compatible rational projective connection.
-2. There is a largest positive integer \(e\) for which the span preserves a [level-\(e\) Frobenius-projective structure](../pencils/triple_ramification_by_elementary_modifications_in_characteristic_two.md#the-construction-at-higher-frobenius-levels). At every level with \(p^e>3\) where it exists it is unique. Put \(q=p^e>3\). In local projective coordinates on both curves, the closure of the orbit of a projectively parametrized point consists, fibre by fibre, of exactly the truncations of
+* If \(m=3\), every orbit is dense at every order. For \(p\ge5\) this occurs precisely when there is no compatible rational projective connection.
+* If \(3<m<\infty\), then \(m=q=p^e\). This \(e\) is the largest level of a compatible [Frobenius-projective structure](../pencils/triple_ramification_by_elementary_modifications_in_characteristic_two.md#the-construction-at-higher-frobenius-levels). In local projective coordinates centred at the points, the canonical orbit closures consist fibrewise of exactly the truncations of
 \[
- z\longmapsto\frac{A(z^q)+B(z^q)z}{C(z^q)+D(z^q)z}
+ z\longmapsto\frac{A(z^q)+B(z^q)z}{C(z^q)+D(z^q)z},
 \]
-in coordinates centred at the points, with unit denominator and determinant and zero constant term. Here \(A,B,C,D\) are formal power series in one variable. Other starting frames give right translates by changes of parameter. Thus beyond the two free initial coefficients a new coefficient is free precisely in degrees congruent to \(0,1,2\bmod q\). The first such degree is \(q\).
+with power series coefficients, unit denominator and determinant, and zero constant term. Thus beyond degree two the free degrees are precisely \(0,1,2\bmod q\).
+* If \(m=\infty\), the canonical groups at every order are the fractional linear jets fixing zero. Compatible structures then exist at every level. **This case cannot occur over \(\overline{\mathbf F}_p\)**.
 
-In particular for \(p\ge5\) a compatible projective connection on such a span must be dormant. In characteristic three the level-one condition is automatic and the first case permits just that level. No single span of this kind can preserve structures of unbounded level, even if the individual endpoints admit them. In the statement a projective structure means charts with invertible derivative and changes of coordinates fractional linear over local \(q\)-th powers. Compatibility uses this same condition between the two pulled-back systems on the actual source.
+A level-\(a\) structure, \(a\ge1\), consists of charts with invertible derivative whose changes are fractional linear over local \(p^a\)-th powers, including across every pulled-back pair. Two atlases define the same structure when their union is such an atlas. Such a structure exists exactly when \(p^a\le m\), and is unique when it exists. In characteristic three level one is automatic. For \(p\ge5\) any compatible projective connection here is dormant. Other orbit closures are right translates of the canonical ones.
 
 [Proof](../../Proofs/actions/the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md)

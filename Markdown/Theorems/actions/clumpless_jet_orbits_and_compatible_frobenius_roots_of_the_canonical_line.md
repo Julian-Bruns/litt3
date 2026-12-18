@@ -1,15 +1,69 @@
-# Clumpless jet orbits and compatible Frobenius roots of the canonical line
+# Canonical jet quotients and Frobenius roots
 
-Let \(X\leftarrow C\to Y\) be a [clumpless finite étale span](../../Definitions/correspondences.md) of smooth projective connected curves of genus at least two over an algebraically closed field of characteristic \(p>0\). Use [parametrized jets](jet_density_for_clumpless_etale_correspondences.md) with transport in both directions.
+Let \(B\) be a nonempty smooth curve of finite type over an algebraically closed field \(k\) of characteristic \(p>0\). Here \(B\) may be disconnected or nonproper. Let \(\mathcal R\) be any family of pairs of étale maps \(s,t:U\rightrightarrows B\). Transport in both directions, lifting through a chosen point of one leg and projecting along the other. Assume
 
-* Start with one formal parameter frame. At each order \(n\) its orbit closure \(Z_n\) is a smooth reduction of the two frame spaces to one closed subgroup \(H_n\) of the centred substitutions \(G_n\). All other orbit closures are right translates. After one formal change of the starting parameter all \(H_n\) contain the scalars. The projection \(H_n\to H_{n-1}\) is either an isomorphism or has the full additive kernel. In the latter case call degree \(n\) **free**. Over either curve each \(Z_n\) is locally a product with \(\mathbf G_m\) and one affine coordinate per free degree above one.
-* At order \(q-1\), \(q=p^a>1\), the same \(Z_{q-1}\) over the \(a\)-th twists is a reduction of the algebra frame torsor of \(F_*^a\mathcal O\). The group now includes **all** translations by constants of \(q\)-th power zero, in addition to \(H_{q-1}\).
-* In the scalar normalization let \(D\) be the first **positive** exponent occurring in \(f'(z)\) for \(f\) in the inverse limit of the \(H_n\). This exponent exists. It is \(p^h\), where \(h\) is the greatest integer for which the span has a compatible root
+**Every orbit of nonzero tangent vectors is Zariski dense in \(T_B^\times\).**
+
+Equivalently, every point orbit is dense in \(B\) and \(\omega=\Omega^1_{B/k}\) has infinite order in \(\operatorname{Pic}_{\mathcal R}(B)\). This is the group of isomorphism classes of line bundles with specified identifications \(s^*L\simeq t^*L\) along every pair. For \(\omega\) use the identifications from étaleness.
+
+Write \(P_n\) for the space of parametrizations \(e:\operatorname{Spec}k[z]/(z^{n+1})\to B\) with invertible linear term, based at \(e(0)\), also in families. Precomposition gives a right action of the centred substitutions \(G_n\). Use reduced orbit closures.
+
+## Canonical quotient
+
+For each \(n\ge1\) there is a **unique orbit closure \(Z_n\) stable under all scalars**. These form a compatible tower of Zariski locally trivial reductions of \(P_n\) to smooth closed subgroups \(H_n\subset G_n\) containing the scalars. We have \(Z_1=P_1\). Each projection \(H_n\to H_{n-1}\), \(n>1\), is an isomorphism or has full additive kernel. In the second case call \(n\) **free**. Then \(H_n\) and \(Z_n\) are the full inverse images of \(H_{n-1}\) and \(Z_{n-1}\). Write \(\mathcal F\) for the set of free degrees.
+
+Put \(\mathcal J_n=\{2,\ldots,n\}\setminus\mathcal F\). The multiplier and the free coefficients give \(H_n\simeq\mathbf G_m\times\mathbf A^{|\mathcal F\cap[2,n]|}\) as varieties. There is a global isomorphism over \(B\)
 \[
- F^{h*}L\simeq\omega.
+ Z_n\times\mathbf A^{\mathcal J_n}\longrightarrow P_n,\qquad
+ (e,r)\longmapsto e\circ\left(z+\sum_{j\in \mathcal J_n}r_jz^j\right).
 \]
-Here the lines are on the twists, with a specified identification on the twisted source compatible with the displayed isomorphisms. Such a root at each allowable level is unique up to unique isomorphism. In particular \(D\) divides both canonical degrees. All derivatives belong to \(k[[z^D]]\).
+Transport fixes \(r\). The fibres at fixed \(r\) are exactly the orbit closures, all right translates of \(Z_n\). The coordinates \(R_j(e,r)=r_j\) are compatible with truncation and
+\[
+ \Gamma(P_n,\mathcal O)^{\mathcal R}=k[R_j:j\in \mathcal J_n],
+ \qquad \operatorname{wt}(R_j)=j-1
+\]
+under right scaling. Every transport-invariant rational map from \(P_n\) to a separated variety factors rationally through \(r\). One formal change of any starting parameter puts all its truncations in this tower.
 
-In odd characteristic \(h>0\) precisely when there is a compatible rational affine connection. In characteristic two \(h\ge1\) always. These results also hold for a finite connected diagram without finite point orbits.
+For a closed subgroup \(J\subset G_n\) containing the scalars, a compatible reduction to \(J\) exists precisely when \(H_n\subset J\). It is then unique, obtained by extension from \(Z_n\).
+
+## Moving centres
+
+Over any test ring, if \(b\) is nilpotent and \((z+b)^{\ell+1}=0\bmod z^{i+1}\), then \(e\in Z_\ell\) gives \(e(z+b)\in Z_i\).
+
+Let \(q=p^a>1\) and \(F^a:B\to B^{(a)}\) be relative Frobenius. The same \(Z_{q-1}\) over the twist reduces the algebra frame torsor of \(F^a_*\mathcal O_B\) to the group scheme
+\[
+ K_q=\{b+f(z): b^q=0,\ f\in H_{q-1}\}.
+\]
+In bundles associated to either reduction, compatible subbundles correspond to subspaces stable under the whole group scheme.
+
+## Frobenius height
+
+Put \(h=\sup\{a\ge0:[\omega]\in p^a\operatorname{Pic}_{\mathcal R}(B)\}\) and \(H_\infty=\varprojlim H_n(k)\). With \(\min\varnothing=p^\infty=\infty\),
+\[
+ D:=\min\{m>0:[z^m]f'\ne0\text{ for some }f\in H_\infty\}=p^h.
+\]
+If \(h<\infty\), every derivative lies in \(k[[z^D]]\). Otherwise all derivatives are constant. For every integer \(d\) and \(a\ge0\), there is a compatible line \(L\) on \(B^{(a)}\) with a compatible isomorphism
+\[
+ (F^a)^*L\simeq\omega^{\otimes d}
+ \qquad\text{if and only if}\qquad a\le h+v_p(d),
+\]
+where \(v_p(0)=\infty\). Such a root with its isomorphism is unique up to unique isomorphism. In particular \(\operatorname{Pic}_{\mathcal R}(B)\) has no \(p\)-primary torsion. A compatible rational affine connection exists exactly when \(h>0\), and is then regular and unique. In characteristic two \(h\ge1\).
+
+## Free degrees and ranks
+
+If \(n\) is free and \(2\le i<n\) with \(\binom ni\ne0\bmod p\), then \(i\) is free. If \(i,j\) are free and \(p\nmid i-j\), then \(i+j-1\) is free.
+
+In odd characteristic the following formula recovers the height from the dimension jumps.
+\[
+ p^h=\min\{n-1:n\ge2,\ p\nmid n,\ \dim Z_n>\dim Z_{n-1}\}.
+\]
+More generally, for \(1<D<\infty\), degree \(D\) is free. Except when \(p=D=2\) and \(H_3\) consists of the fractional linear third jets fixing zero, degree \(D+1\) and every positive multiple of \(D\) are free as well. In these nonexceptional cases the smallest nonzero compatible subbundle of \(F^a_*(\omega^{\otimes d})\) has rank
+\[
+ p^{\max(0,a-h-v_p(d))}.
+\]
+
+## Projective spans
+
+The hypothesis holds for any [clumpless finite étale span](../../Definitions/correspondences.md) \(X\leftarrow C\to Y\) of smooth projective connected curves. Take \(B=X\sqcup Y\) and the given pair from \(C\). In particular the root comparison is on \(C^{(a)}\). More generally it holds for a finite connected diagram of finite étale spans with no finite point orbit and at least one projective vertex of genus different from one. In these cases \(h<\infty\) and \(D\mid 2g(V)-2\) at every projective vertex \(V\).
 
 [Proof](../../Proofs/actions/clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md)

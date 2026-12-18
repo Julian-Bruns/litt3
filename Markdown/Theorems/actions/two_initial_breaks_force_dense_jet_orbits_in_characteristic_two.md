@@ -6,7 +6,13 @@ Take a connected collection of finite étale spans of hyperbolic curves over \(\
 \]
 Then there is no finite point orbit and **every orbit of parametrized jets is Zariski dense at every order**.
 
-More generally, in characteristic two density through order three implies density at all orders for a clumpless collection. If one endpoint has even genus, the only possible obstruction in the clumpless case is a compatible reduction to fractional linear third jets.
+More generally, for any family in characteristic two satisfying the [tangent-orbit hypothesis](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md), density at order three implies density at all orders. With \(h\) the compatible Frobenius height of the canonical line, the following are equivalent.
+
+* Every orbit of parametrized jets is dense at every order.
+* Degree three is free.
+* \(h=1\) and there is no compatible reduction to fractional linear third jets.
+
+When \(h=1\), the exceptional reduction, if it exists, is unique and amounts to a compatible system of projective charts over fourth powers. In the clumpless projective case an even-genus vertex forces \(h=1\).
 
 ## Transfer
 
