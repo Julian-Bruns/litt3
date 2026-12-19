@@ -13,6 +13,6 @@ In particular \(dU\) has only double zeros. Write \(D=\tfrac12\operatorname{div}
 \]
 vanishes exactly when one can achieve the full test at fixed \(dU\). This remains true even if further étale levels are allowed, with \(dU\) pulled back exactly.
 
-Achieving \(C^2=A^5\) throughout \(D\) gives the [ordinary genus-two target](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md) after a last étale step of degree dividing twelve. The construction below makes no assertion of vanishing of the class.
+Achieving \(C^2=A^5\) throughout \(D\) gives the [ordinary genus-two target](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md) after a last étale step of degree dividing twelve, with [exact degree](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md#exact-degree-before-changing-the-source) three at two-rank zero. The construction below makes no assertion of vanishing of the class.
 
 [Proof](../../Proofs/involutions/eliminating_the_quadratic_term_at_all_critical_points_in_characteristic_two.md)

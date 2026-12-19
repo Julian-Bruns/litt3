@@ -32,10 +32,20 @@ Let \(\epsilon=1\) for the linear group and \(-1\) for the unitary group, writin
 \[
                   \Phi_t E\simeq E^\epsilon\otimes T
 \]
-for an \(n\)-torsion line \(T\). In the chosen basis the matrices \(\Phi_t\rho(h)\) equal the corresponding matrices of \(\rho^\epsilon(h)\) times scalars giving this character. Thus \(T=1\) gives image exactly \(C\). For \(L=1\), applying \(V\) to this relation and comparing with \(\sigma^r\) gives \(V(T)=\sigma^r T\), by absence of scalar self-twists. Hence \(T^q=\sigma^{r+1}T\), proving the first assertion.
+for an \(n\)-torsion line \(T\). In the chosen basis the matrices \(\Phi_t\rho(h)\) equal the corresponding matrices of \(\rho^\epsilon(h)\) times scalars giving this character. Thus \(T=1\) gives image exactly \(C\). Applying \(V\) and using the twisted equation in the two orders gives, by absence of scalar self-twists,
+\[
+                 V(T)(\sigma^rT)^{-1}=L^{t-\epsilon}.
+\]
+Indeed the other line factors on the two sides are \(L^\epsilon\) and \(L^t\). This gives the divisibility in \(D_r\). When \(L=1\) it gives \(T^q=\sigma^{r+1}T\), so the coprimality and the prescribed choice of \(r\) kill \(T\).
+
+If \(\sigma\) fixes all \(n\)-torsion and \(q\equiv1\bmod n\), then \(V\) too acts trivially there. The divisibility is now a congruence modulo the actual order of \(L\). For any odd prime \(b>p\), take a prime \(n\) dividing \(1+p+\cdots+p^{b-1}\). It cannot divide \(p-1\), since then it would divide \(b\). Thus \(p\) has order \(b\) modulo \(n\), so \(n>b\) and no power of \(p\) is \(-1\) modulo \(n\). The commutator assertion follows from perfectness of \(C\) and abelianity of the quotient of the image by \(C\), which embeds in the roots of unity via the character defining \(T\).
 
 If \(d\) preserves the projective kernel, it induces an automorphism of \(\Gamma\), determined by its restriction to \(S=\Gamma'\) by the trivial projective centralizer. By [Steinberg's automorphism theorem](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/16023F257E0F21D57873B1450E9F15E4/S0008414X00010245a.pdf/automorphisms-of-finite-linear-groups.pdf) that restriction is induced by conjugation, a field power, and possibly inverse transpose. These operations on the ambient projective group then give the automorphism on all of \(\Gamma\), again by the centralizer. Lifting to determinant-one matrices gives
 \[
                    d^*E\simeq (\Phi_{p^a}E)^{\pm1}\otimes B
 \]
-for an \(n\)-torsion \(B\). Under the second set of hypotheses \(V(B)=B=\sigma^r B\). Apply \(V\) to this isomorphism, using that \(d\) is defined over \(\mathbf F_q\). Cancelling via absence of scalar self-twists gives \(d^*L=L^{\pm p^a}\), as claimed.
+for an \(n\)-torsion \(B\). Applying \(V\) to this isomorphism and using that \(d\) is defined over \(\mathbf F_q\), cancellation gives
+\[
+              d^*L=L^{\pm p^a} V(B)(\sigma^r B)^{-1}.
+\]
+This is the asserted restriction on the class, and on \(L\) itself under the stated triviality hypotheses.

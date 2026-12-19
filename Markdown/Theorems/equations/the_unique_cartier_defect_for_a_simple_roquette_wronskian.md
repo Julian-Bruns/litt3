@@ -21,7 +21,7 @@ The condition for the Roquette test is exactly
 \[
            B_w|_{\mathcal V_w}=0,\qquad B_w|_{\mathcal V}\ne0.
 \]
-Equivalently \(w^2\) kills \(F^{e*}B_w\) but \(F^{e*}B_w\ne0\). Success gives a connected finite étale cover of \(X\) of degree dividing \(q(q^2-1)\) mapping étale to \(R_q:y^2=x^q-x\), with Weierstrass set over \(D\). Conversely every étale map to \(R_q\) supplies such \(L,w\). For fixed data the test is preserved and reflected by étale pullback.
+Equivalently \(w^2\) kills \(F^{e*}B_w\) but \(F^{e*}B_w\ne0\). Success gives a connected finite étale cover of \(X\) of degree dividing \(q(q^2-1)\) mapping étale to \(R_q:y^2=x^q-x\), with Weierstrass set over \(D\). For \(q\equiv3\bmod4\) the degree divides \(q(q^2-1)/2\). The [least degree for this marking](prescribed_projective_line_fibres_by_two_reciprocal_principal_parts.md#the-degree-for-the-given-marking) is the projective orbit degree times a divisor-class order of one or two. Conversely every étale map to \(R_q\) supplies such \(L,w\). For fixed data the test is preserved and reflected by étale pullback.
 
 ## Prime \(q=p\)
 

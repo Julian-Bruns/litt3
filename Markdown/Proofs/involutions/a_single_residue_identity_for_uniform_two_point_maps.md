@@ -22,7 +22,7 @@ The left class cannot vanish since \((M/S)^q(D)=K^{-1}S^{-1}\) is negative. Pull
 
 ## Recovering the two-point maps
 
-In characteristic two the jets are precisely those of the [quadratic differential test](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md) since \(c_P=\lambda_P^5\) and the parameter in that test is \(\lambda_P^2\). The associated two-point map is \(U^3/(dU)^2\).
+In characteristic two the jets are precisely those of the [quadratic differential test](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md) since \(c_P=\lambda_P^5\) and the parameter in that test is \(\lambda_P^2\). The associated two-point map is \(U^3/(dU)^2\). For the [least realizing degree](../../Theorems/involutions/one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md#exact-degree-before-changing-the-source) the class \(R\) is thus the sum of the parts \(1/(\lambda_P^2z)\).
 
 In the odd rows put \(\alpha,\beta\) as in the [two-point construction](../pencils/two_point_maps_with_uniform_indices_on_every_etale_tower.md). Thus
 \[
