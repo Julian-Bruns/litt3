@@ -51,9 +51,9 @@ If \(G=P\rtimes Q\) as above, let \(T\to X\) be the Galois closure and \(W=T/P\)
 \]
 The sums count repeated stabilizers with multiplicity. When \(f\) is étale, for any finite \(\mathbf F_p\)-local system \(\mathcal L\) on \(X\) the same orbit sum holds for the two functions on \(f^*\mathcal L\), using the pullbacks of \(\mathcal L\) to \(W/Q_s\). In particular, pullback under \(p\)-group monodromy multiplies both functions by the degree on **every** coefficient system.
 
-## Consequences in characteristic five
+## Consequences for zero \(p\)-rank against ordinary targets
 
-- Every connected degree-five finite étale cover of **any genus-two curve of \(5\)-rank zero** has \(5\)-rank at most two. The same source admits no finite étale map to any ordinary curve of genus at least two. This includes every degree-five Bolza cover and applies to arbitrary geometric monodromy.
-- Let \(X\) have genus two and \(5\)-rank zero, and let \(Y\) be ordinary of any genus at least two. If the monodromy groups of a common span are \(P_X\rtimes Q_X\) and \(P_Y\rtimes Q_Y\) as above, their complement orders satisfy \(2/|Q_X|+1/|Q_Y|\le1\). If the two degrees are powers of five, the span is also excluded for complement orders \((3,3)\) and \((4,2)\). These exclusions have no degree bound.
+- For any prime \(p\ge3\), every connected degree-\(p\) finite étale cover of **any genus-two curve of \(p\)-rank zero** has \(p\)-rank at most \(p-3\) (so at most \(2\) in characteristic five, and \(0\) in characteristic three). For \(p\in\{3,5\}\) the same source admits no finite étale map to any ordinary curve of genus at least two. This includes every degree-five Bolza cover and applies to arbitrary geometric monodromy.
+- In every characteristic \(p\), let \(X\) have genus two and \(p\)-rank zero, and let \(Y\) be ordinary of any genus at least two. If the monodromy groups of a common span are \(P_X\rtimes Q_X\) and \(P_Y\rtimes Q_Y\) as above, their complement orders satisfy \(2/|Q_X|+1/|Q_Y|\le1\). If the two degrees are powers of \(p\) (more generally if \(|Q_X|\nmid\deg f\) or \(|Q_Y|\nmid\deg h\)), the span is also excluded for the two equality pairs \((3,3)\) and \((4,2)\). These exclusions have no degree bound.
 
 [Proof](../../Proofs/jacobians/permutation_factors_bound_p_rank_on_etale_spans.md)

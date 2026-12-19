@@ -1,6 +1,6 @@
 # Every differential is a sum of six cubic pencil outputs on an étale level
 
-Let \(X\) be smooth projective connected of genus at least two and \(\eta\) any regular differential. On some connected finite étale \(V\to X\) one has
+Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic five, and \(\eta\) any regular differential. On some connected solvable Galois finite étale \(V\to X\) one has
 \[
  \eta^5=\sum_{i=1}^{6} T(\alpha_i,\beta_i;\alpha_i)
 \]

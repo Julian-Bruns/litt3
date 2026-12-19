@@ -34,7 +34,7 @@ In characteristic five each [degree-ten Bolza self-span](one_weierstrass_fibre_o
 \[
  [A_6]-3[C_2]-2[C_3]-[C_5]\in\Lambda(B).
 \]
-Together with the [degree-fifty coordinate](#independent-coordinates) this gives a split quotient \(\Lambda(B)\twoheadrightarrow\mathbf Z^2\). The proof uses a finite point count over \(\mathbf F_{5^8}\).
+Together with the [degree-fifty coordinate](#independent-coordinates) this gives a split quotient \(\Lambda(B)\twoheadrightarrow\mathbf Z^2\). The proof embeds the degree-ten cover into the splitting field of an explicit degree-six polynomial.
 
 [Proof](../../Proofs/bolza/alternating_reverse_monodromy_of_roquette_self_covers.md#degree-ten)
 

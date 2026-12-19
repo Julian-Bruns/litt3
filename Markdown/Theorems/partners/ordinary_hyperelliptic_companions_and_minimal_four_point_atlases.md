@@ -1,6 +1,6 @@
 # Ordinary hyperelliptic companions and minimal four-point atlases
 
-Work over an algebraic closure of \(\mathbf F_p\), \(p\ge5\). Fix four distinct points on a rational line and give them equal prime-to-\(p\) order \(m\ge3\). If the sum of the base-\(p\) digits of \(m\) is at least three (in particular for **every odd** prime-to-\(p\) exponent \(m\ge3\)), every hyperelliptic degree-\(m\) scheme atlas is one of the cyclic Kummer curves obtained by giving one pair of marks exponent \(+1\) and the other pair exponent \(-1\). This exhausts arbitrary separating degree-\(m\) pencils with the four prescribed totally ramified fibres on a hyperelliptic curve of genus \(m-1\). No monodromy hypothesis is required.
+Work over an algebraic closure of \(\mathbf F_p\), \(p\ge3\). Fix four distinct points on a rational line and give them equal prime-to-\(p\) order \(m\ge3\). If the sum of the base-\(p\) digits of \(m\) is at least three (in particular for **every odd** prime-to-\(p\) exponent \(m\ge3\)), every hyperelliptic degree-\(m\) scheme atlas is one of the cyclic Kummer curves obtained by giving one pair of marks exponent \(+1\) and the other pair exponent \(-1\). This exhausts arbitrary separating degree-\(m\) pencils with the four prescribed totally ramified fibres on a hyperelliptic curve of genus \(m-1\). No monodromy hypothesis is required.
 
 In characteristic five, for **every** \(m\ge3\) prime to five the two curves
 \[

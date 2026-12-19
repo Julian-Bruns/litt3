@@ -12,12 +12,12 @@ If \(H\) is primitive on the natural letters, its order is at most \(4^s\) by Pr
 
 ## Application to the two kinds of span
 
-In the normalized atlas, the Galois case would give \(ka_Q\mid|\operatorname{Aut}(R_Q)|\). In characteristic five, the defect \(a_Q=(Q-3)/2>1\) is coprime to \(2Q(Q^2-1)=|\operatorname{Aut}(R_Q)|\). Thus the total atlas is non-Galois. The [intermediate subdegree bound](short_suborbits_detect_roquette_fields.md) makes each off-diagonal subdegree at least \(Q/(18d)\), which is a fixed positive fraction of \(N\le K_0a_Q/d\). This excludes the non-natural actions above.
+In the normalized atlas, the Galois case would give \(ka_Q\mid|\operatorname{Aut}(R_Q)|\). In characteristic five, the defect \(a_Q=(Q-3)/2>1\) is coprime to \(2Q(Q^2-1)=|\operatorname{Aut}(R_Q)|\). Thus the total atlas is non-Galois. The [intermediate subdegree bound](short_suborbits_detect_roquette_fields.md) makes each off-diagonal subdegree at least \(Q/(10d)\), which is a fixed positive fraction of \(N\le K_0a_Q/d\). This excludes the non-natural actions above.
 
-On the minimum span, \(A\nmid B|\operatorname{Aut}(R_Q)|\) by coprimality. The primitive subdegree bound makes each off-diagonal subdegree at least \(Q/(18B)\). Since \(m\le n/2\), this is at least \(\sqrt Q/9\) and hence bounded below by a fixed positive multiple of \(\sqrt A\). All non-natural actions except the two-subset case have a smaller subdegree for sufficiently large \(n\). The two-subset case would give \(s(s-1)=Q-3\). For \(x=5^{n/2}\) the relation reads
+On the minimum span, \(A\nmid B|\operatorname{Aut}(R_Q)|\) by coprimality. The primitive subdegree bound makes each off-diagonal subdegree at least \(Q/(10B)\). Since \(m\le n/2\), this is at least \(\sqrt Q/5\) and hence bounded below by a fixed positive multiple of \(\sqrt A\). All non-natural actions except the two-subset case have a smaller subdegree for sufficiently large \(n\). The two-subset case would give \(s(s-1)=Q-3\). For \(x=5^{n/2}\) the relation reads
 \[
 (2x-(2s-1))(2x+(2s-1))=11 .
 \]
-It has no solution for large \(x\). The only surviving alternating-socle action is natural. Both arguments retain the two finite étale legs in each application of the subdegree bound.
+Since \(11\) is prime, its only positive integer solution has \(x=3\), impossible for a power of five. The only surviving alternating-socle action is natural. Both arguments retain the two finite étale legs in each application of the subdegree bound.
 
 [Statement](../../Theorems/monodromy/alternating_socles_force_natural_roquette_monodromy.md)
