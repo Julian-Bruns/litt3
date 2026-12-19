@@ -11,6 +11,6 @@ Consequently it has only simple poles there if and only if the seven lifts come 
 
 In the Klein case the extension of \(\mathcal O\) by \(T^2\) of class \(\delta\) first becomes unstable after exactly two Frobenius pullbacks. Its destabilizing line then projects onto \(\mathcal O(-D)\). The missing lift is determined just by the normalized seventh differential \(H=\prod_{0\ne h\in V}h\), and conversely it determines \(H\).
 
-In particular the [coreless genus-two span with seven matched points](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md) lifts to \(W_2\). The [clumpless span](a_clumpless_finite_etale_correspondence_in_characteristic_two.md) on the same curve has no such lift.
+In particular the [coreless genus-two span with seven matched points](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md) has a unique marked lift to \(W_2\) and zero tangent. The [clumpless span](a_clumpless_finite_etale_correspondence_in_characteristic_two.md) on the same curve has no such lift.
 
 [Proof](../../Proofs/involutions/the_missing_lift_and_the_klein_quartic_via_two_frobenius_pullbacks.md)

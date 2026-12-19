@@ -1,38 +1,23 @@
-# Completed-local data determine an effective orbifold with an etale atlas
+# Recognizing an effective orbifold from completed fields
 
-Let k be algebraically closed and B a smooth projective connected curve.
-Let S_1,S_2 be smooth proper effective connected DM curves with identified
-coarse curve B, each admitting a finite etale atlas by a smooth projective
-scheme curve. For b in B, an atlas completion above b is a finite Galois
-extension L_(i,b)/k((t_b)); its fixed-base isomorphism class is independent
-of the atlas and the chosen point over b.
+Let \(X_i\to B\) be a nonempty finite family of finite separating maps of smooth projective connected curves over an algebraically closed field. The following are equivalent.
 
-The stacks S_1,S_2 are isomorphic over B IF AND ONLY IF
+1. The maps are the coarse maps of representable finite étale atlases of one smooth proper effective orbifold \(\mathcal S\) over \(B\).
+2. At every \(b\in B\) the completed extensions at all points above \(b\) are Galois and isomorphic over the **same** completed field of \(B\).
+3. The joint Galois closure over \(B\) is étale over every \(X_i\).
+4. On every component of the normalized pullback of all the maps, every projection is étale. For a single map use its normalized self-product in this test.
 
-    L_(1,b) is isomorphic to L_(2,b) over k((t_b)) for every b.
+For two maps, in particular, it suffices to check a single connected source when the generic tensor product is a field. In the one-map test both projections from **all** components are required. The orbifold is unique up to isomorphism over \(B\). Two effective orbifolds admitting such atlases agree over \(B\) exactly when their completed fields agree.
 
-When these conditions hold, every component of the normalization of
-X_1 x_B X_2, for any two finite etale scheme atlases X_i -> S_i, is a
-common finite etale cover of X_1,X_2. All maps and completions are actual;
-the statement does not infer local normality from ramification indices.
+## Hermitian quotients
 
-Consequently, fix odd p, t>p+1 and a prime-to-p integer m>=2. Among such
-orbifolds with coarse P^1, one wild branch of the filtration in
-`hermitian_local_normality` with tame complement t, and one tame branch
-of order m, there is AT MOST ONE isomorphism class over k. Existence is
-not asserted. The single wild scalar can be aligned by a global scaling
-of P^1 fixing the two branch points.
+On a coarse line with two marks, one tame of given order and one with the [Hermitian filtration](hermitian_local_normality.md) and fixed complement order \(t\nmid p-1\), there is at most one such orbifold up to a change of coarse coordinate.
 
-In characteristic five the two large genus-nine signatures
-give exactly the quotient stacks [H/PSU_3(5)] and [H/PGU_3(5)], where
-H is the Hermitian genus-ten curve. Every curve atlas of either stack
-therefore has a common finite etale cover with
+In characteristic five, for \((t,m)=(8,7),(24,21)\), with \(m\) the tame order, the orbifolds are respectively
+\[
+ [H/\operatorname{PSU}_3(5)]\longrightarrow [H/\operatorname{PGU}_3(5)],
+ \qquad H:\ y^5+y=x^6 .
+\]
+The arrow is finite étale of degree three. Bolza is an atlas of degrees \(14000,42000\) respectively. Every curve atlas of either has an actual common finite étale cover with Bolza.
 
-    Q: y^2=x^5-x,                 F: X^4+Y^4+Z^4=0.
-
-Here H -> Q is itself etale of degree nine. Q and the ordinary Fermat
-quartic F have a genus-five common etale cover of degrees four and two.
-Q is superspecial. Thus these two large quotient cases belong to ONE
-known common-cover class, and ordinarity alone cannot exclude that class.
-
-[Proof](../../Proofs/towers/completed_local_orbifold_rigidity.md).
+[Proof](../../Proofs/towers/completed_local_orbifold_rigidity.md)

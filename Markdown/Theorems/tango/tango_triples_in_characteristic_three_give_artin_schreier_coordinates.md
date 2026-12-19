@@ -4,15 +4,17 @@
 
 Work over an algebraically closed field of characteristic three on smooth connected projective hyperbolic curves. Use the [exact-class triple construction](tango_pairs_and_five_term_relations_in_characteristic_three.md#every-triple-and-the-first-dependence) with remainder zero. For the cubic test write \(t\) for the triple coordinate and \(f=t^3-t\).
 
-Let \(3\nmid(g(X)-1)\). A connected finite étale **cubic** \(Y\to X\) can carry a Tango class only if \(X\) has positive 3-rank. More precisely such a cubic exists if and only if the following data exist.
+A connected finite étale **cubic** \(Y\to X\) with a Tango class not descending to \(X\) exists exactly for the following data.
 
-* Use \(X'=X\) or a connected étale double \(X'\to X\). Take a separating \(f\in k(X')\), anti-invariant under the involution in the double case.
-* The Artin–Schreier cover \(t^3-t=f\) is connected and étale over \(X'\), \(df/f\) is regular, and on \(X'\)
-\[
- \operatorname{div}(df)\equiv (f)_\infty/3\pmod3 .
-\]
+* Take \(X'=X\) or a connected étale double \(X'\to X\). Take a separating \(f\in k(X')\), anti-invariant under the involution in the double case.
+* The Artin–Schreier cover \(t^3-t=f\) is connected and étale over \(X'\). The form \(h=df/f\) is regular and
+  \[
+                 \operatorname{div}h\equiv (f)_\infty/3\pmod3 .
+  \]
 
-The two choices give cyclic and non-Galois cubics respectively. Moreover if **any** finite étale level over \(X\) carries a Tango class, some intermediate level of a Galois refinement admits a cyclic cubic with a moving Tango class. The intermediate degree is unrestricted. If \(X\) has 3-rank at most one, no level with 3-group monodromy carries a Tango class.
+The choices give cyclic and non-Galois cubics respectively. The trace \(h\) descends to \(X\), so \(X\) has positive three-rank. **The cyclic character over \(X'\) annihilates \(h\)** under Serre duality, using the Artin–Schreier inclusion in \(H^1(X',\mathcal O)\). In particular \(X'\) has three-rank at least two. If \(X\) itself has no Tango class, the connectedness test is automatic.
+
+A Tango class of orbit size divisible by three on any Galois level yields a moving triple on an intermediate cyclic cubic, allowing a new base in the tower. If \(X\) has three-rank at most one, every Tango class on a level with three-group monodromy descends to \(X\). When \(3\nmid(g(X)-1)\), all orbit sizes are divisible by three and no such level has a Tango class.
 
 These tests apply to the \(X\)-leg of any common finite étale cover with a Tango curve. They do not supply a second leg.
 
@@ -32,12 +34,6 @@ For the given \(h\), the complete list of possibilities is as follows.
  \big(F_4+F_6(\alpha-\beta)^2\big)^2=-F_6 .
 \]
 
-Here \(h\) is the regular logarithmic form produced by the triple construction. The proof constructs the covers. In the cyclic case [six classes and two distinct triple zeros follow automatically](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#cyclic-cubics-over-genus-two).
-
-For \(i^2=-1\) the curves
-\[
- X_-:\ y^2=x^6+x^2+1,\qquad X_+:\ y^2=x^6+x^3+x^2-i x
-\]
-both have 3-rank one. No étale cubic over \(X_-\) carries a Tango class. A non-Galois étale cubic \(T\to X_+\) does. Thus any actual common étale source over \(X_-\) and \(T\) has respective degrees \(3e,e\) with \(e\ge2\) and cannot have 3-group monodromy over \(X_-\).
+These tests identify the actual covers up to isomorphism over \(X\). In the cyclic case the base is ordinary and the character line is the annihilator of \(h\) on the Cartier-fixed space. Thus the number of cyclic cubics carrying a class is the number of **lines** of \(h\)'s passing the test. Each such cubic has [six classes](six_tango_classes_on_a_quadric_and_a_cubic_in_characteristic_three.md#cyclic-cubics-over-genus-two). For each quadratic resolvent at most one non-Galois cubic exists. Count that resolvent once if any \(h\) passes.
 
 [Proof](../../Proofs/tango/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#genus-two)

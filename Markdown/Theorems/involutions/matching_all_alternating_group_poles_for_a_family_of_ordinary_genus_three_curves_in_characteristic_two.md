@@ -13,11 +13,15 @@ It is ordinary of genus three. The map \(J\) is Galois of group \(S_4\), branche
  \end{array}
 \]
 
-The same common-cover class contains the ordinary genus-two curve
+For each \(c\in\mathbf F_4^\times\) the ordinary genus-two curve
 \[
-                  X_{a,a,1}:\quad y^2+y=t+\frac a t+\frac a{t+1}.
+ X_{ac,ac,1}:\quad y^2+y=t+\frac{ac}{t}+\frac{ac}{t+1}
 \]
-A single genus-five source gives étale maps of degrees two and four to \(B_a\) and \(X_{a,a,1}\), respectively.
+has the **same completed fields** by the degree-twelve map
+\[
+                    s=(t^2+t)/(ac),\qquad J=s^3+s .
+\]
+A single genus-three curve maps étale of degree two to all three. A genus-five source maps étale to \(B_a\) and to all three genus-two curves in degrees two and four respectively.
 
 ## Construction on every tower
 
@@ -31,7 +35,7 @@ At each jump-one zero in a parameter \(t\) write \(J=A t^2+D t^3+\cdots\). The l
 \[
                          c=A^3/D^2 .
 \]
-A common finite étale source for \(X,B_a\), or equivalently for \(X,X_{a,a,1}\), exists **if and only if** such a \(J\) exists on some level with all jumps one and all \(c=1\). In the sufficient direction a final étale step of degree dividing 24 for \(B_a\) or 48 for \(X_{a,a,1}\) suffices.
+A common finite étale source for \(X,B_a\), or equivalently for \(X\) and any of these genus-two curves, exists **if and only if** such a \(J\) exists on some level with all jumps one and all local coefficients equal to one. Equivalently, the single Artin–Schreier equation \(v^2+v=1/J\) must be everywhere unramified on that level. In the sufficient direction a final étale step of degree dividing \(24\) for \(B_a\) or \(12\) for any specified genus-two curve suffices.
 
 In fact, take any nonzero regular Cartier-fixed \(h\) with double zeros on a reduced divisor \(G\) and higher zeros on a reduced divisor \(H\), with \(4\deg G>\deg H\). One can use \(dJ/J=h\) after étale pullback. The poles are exactly \(G\). The higher zeros of \(h\) give zeros of \(J\) of jump \(1+\operatorname{ord} h\). The other \(6\deg G-\deg H\) zeros have jump one. On any further prescribed set disjoint from \(G+H\) of size \(s\) with
 \[

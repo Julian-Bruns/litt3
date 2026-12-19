@@ -3,11 +3,11 @@
 Put \(X=R_Q\), \(Y=R_q\), and choose Weierstrass origins \(w_X,w_Y\). Write \(D_x\) for the pushed-forward fibre of the degree-\(a_q\) leg over \(x\in X\). The [minimal-span Abel calculation](../../Theorems/monodromy/minimal_hyperelliptic_spans_factor_through_abel_images.md) gives
 \[
 [D_x-a_q w_Y]=\beta([x-w_X])+z_Y,\qquad
-2z_Y=\varepsilon_Y,\qquad a_Q\varepsilon_Y=0
+2z_Y=\varepsilon_Y,\qquad (a_Q/e_X)\varepsilon_Y=0
 \]
 where \(\beta:JX\to JY\) is the mixed norm and \(z_Y=[D_{w_X}-a_q w_Y]\). The generic divisor \(D_x\) is uniquely determined by its class. Thus the joint curve in \(X\times Y\) and its normalization with both maps are determined by \(\beta,z_Y\).
 
-The \(\mathbf F_{Q^2}\)-Frobenius is \([Q]\) on both Jacobians, since each Roquette model attains its lower Weil bound over the square of its defining field and \(m\mid n\). In particular \(\beta\) is defined over \(\mathbf F_{Q^2}\). Indeed its conjugate by Frobenius agrees with it after composition with the surjective endomorphism \([Q]\). A power of this Frobenius fixes the span exactly when it fixes \(z_Y\). In one direction \(z_Y\) comes from an invariant fibre class. In the other direction the generic divisor is unique, so the joint curve descends and its normalization gives the span. For \(z_Y\) of order dividing \(2a_Q\), fixing it is equivalent to fixing \(2z_Y\), since \(Q^s-1\) is even and \(a_Q\) is odd.
+The [Roquette scalar Frobenius](totally_split_levels_have_unit_frobenius_traces.md#the-two-twists) over \(\mathbf F_{Q^2}\) is \([Q]\) on both Jacobians, since each Roquette model attains its lower Weil bound over the square of its defining field and \(m\mid n\). In particular \(\beta\) is defined over \(\mathbf F_{Q^2}\). A power of this Frobenius fixes the span exactly when it fixes \(z_Y\). In one direction \(z_Y\) comes from an invariant fibre class. In the other direction the generic divisor is unique, so the joint curve descends and its normalization gives the span. For \(z_Y\) of order dividing \(2a_Q\), fixing it is equivalent to fixing \(2z_Y\), since \(Q^s-1\) is even and \(a_Q\) is odd.
 
 Consequently \(s=\operatorname{ord}_{d_q}(Q)\). Interchanging the endpoints yields \(s=\operatorname{ord}_{d_Q}(Q)\) as well. Reduce \(Q\) modulo \(a_Q\) to get \(3\), and reduce \(Q=q^N\) modulo \(a_q\) to get \(3^N\). This proves the claimed order formula. Since \(\gcd(a_Q,Q-1)=1\), the least degree is one exactly when \(\varepsilon_Y=0\). The minimal-span result identifies this with a lift of the two involutions.
 

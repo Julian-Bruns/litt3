@@ -1,13 +1,21 @@
-# Proof using uniqueness on each pairwise étale compositum
+# The stabilizer of the Roquette field
 
-Write \(K=k(R_Q)\), \(L=k(W)\), \(F=k(E)\), and let \(F_0=F^P\). Fix a separable closure \(\Omega\) of \(F_0\) containing these fields. Every \(\gamma\in \operatorname{Gal}(\Omega/F_0)\) preserves \(F\) since \(F/F_0\) is Galois. Both \(L\) and \(\gamma(L)\) are étale over \(F\). Their compositum is therefore finite étale over \(L\) and \(\gamma(L)\), of degree at most \(d\) over either. It contains two embedded Roquette fields \(K,\gamma(K)\), and has degree at most \(Dd\) over each. The [uniqueness bound for low-degree étale levels](../../Theorems/monodromy/low_degree_etale_levels_bound_the_number_of_roquette_fields.md) gives \(\gamma(K)=K\).
+[Statement](../../Theorems/monodromy/pairwise_composita_bound_intermediate_monodromy.md). Write \(K=k(R_Q),\ L=k(W),\ F=k(T),\ E=k(Y)\). In the Galois closure \(\Omega\) of \(L/E\) write \(G,J,H\) for the groups fixing \(E,F,L\), respectively. Let \(S\le G\) be the setwise stabilizer of \(K\), so \(H\subseteq S\).
 
-Thus the action on \(K\) has finite image in \(\operatorname{Aut}(R_Q)\). Its fixed field \(K\cap F_0\) is nonconstant because the action has finite image. Let \(N=\operatorname{Gal}(\Omega/KF_0)\) be the action kernel, and write \(P_N\) for its image in \(P\). The quotient \(P/P_N\) is a quotient of \(\operatorname{Gal}(\Omega/F_0)/N\), so its order divides \(|\operatorname{Aut}(R_Q)|\). On the other hand
+## From a suborbit to a field equality
+
+For \(g\in G\) the subdegree of \(gJ\) at \(J\) is
 \[
-|P_N|=[KF:KF_0]\mid [L:K]=D.
+              t=[J:J\cap gJg^{-1}]=[F\,gF:F].
 \]
-Multiplying the two divisibilities proves the result.
+The field \(L\,gL\) has degree at most \(dt\) over \(L\), first adjoining \(gF\) and then \(gL\). Its smooth projective model is the component of \(W\times_Y W\) for the two sheets. Both projections are finite étale of equal degree, also for representable atlases since the generic inertia is trivial. The two maps to the Roquette curve therefore have degree at most \(Ddt\). If \(t\) is short, [field recovery](low_degree_etale_levels_bound_the_number_of_roquette_fields.md) gives \(gK=K\).
 
-For an effective orbicurve, each conjugate generic extension \(\gamma(L)/F\) comes from an étale atlas pulled back by the automorphism of the orbicurve. Its pairwise compositum with \(L\) is the field of a connected component of the fibre product of the two atlases. Both projections from this component are still finite étale over schemes, so the same uniqueness and group argument applies.
+In particular a single short off-diagonal orbit puts \(J\) and an element outside \(J\) in \(S\), since one is then short too. Primitivity makes \(J\) maximal, so \(S=G\). If every orbit is short this is immediate.
 
-For the intermediate step, take a connected component \(W'\) of \(W\times_{E_0}E\). It has a finite étale leg to \(R_Q\) through \(W\), of degree \(D'\le sD\) dividing \(sD\) by Galois base change. The leg to \(E\) is finite étale of degree at most \(d_0\). Under either uniqueness hypothesis with bound \(sDd_0\), the divisibility with \(P=\operatorname{Gal}(E/Y)\) would force \(\ell\mid D'\,|\operatorname{Aut}(R_Q)|\), a contradiction.
+## Degrees
+
+Once \(S=G\), the image on \(K\) has fixed field \(K\cap E\), which is nonconstant since the image is finite. For the kernel \(N\) one has \(\Omega^N=KE\), whence
+\[
+                 dn=[G:N][L:KE].
+\]
+The first factor divides \(|\operatorname{Aut}(R_Q)|\), the second divides \(D\). In characteristic five this automorphism order is \(2Q(Q^2-1)\), coprime to \((Q-3)/2\). For a scheme target use \(dn(g(Y)-1)=D(Q-3)/2\). For a Galois intermediate step \(J\) is normal and for any intermediate step its image is the stabilizer of order \(s\), proving the two applications.

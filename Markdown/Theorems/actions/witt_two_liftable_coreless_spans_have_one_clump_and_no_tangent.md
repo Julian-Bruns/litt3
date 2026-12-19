@@ -1,24 +1,32 @@
-# A coreless étale span lifting to the second Witt vectors has one clump and no tangent
+# Deciding second-Witt lifts of coreless étale spans
 
-Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be a coreless finite étale span of smooth connected projective hyperbolic curves over \(k=\overline{\mathbf F}_p\), \(p\ge3\). Suppose the entire span lifts to \(W_2(k)\). There is a unique nonempty finite matched set \(S_C=f^{-1}S_X=h^{-1}S_Y\), and an integer \(m\ge1\) such that at either endpoint \(Z\)
+Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be a coreless finite étale span of smooth connected projective hyperbolic curves over \(k=\overline{\mathbf F}_p\). We test a marked lift of **both maps on the same source** to \(W_2(k)\).
 
+## The matched divisor
+
+A lift requires a nonempty finite matched set \(S_C=f^{-1}S_X=h^{-1}S_Y\), necessarily unique. For \(q=p^m\), \(m\ge1\), the same \(n\) must work on both endpoints \(Z\), with
 \[
- |S_Z|=(p^m-1)(g(Z)-1),\qquad
- \mathcal O_Z(2S_Z)\simeq\omega_Z^{\,p^m-1}.
+ (n+1)S_Z\sim(q-1)K_Z,\qquad
+ \begin{cases}
+ n=1 & q\ge4,\\
+ n=1\text{ or }2 & q=3,\\
+ n=2j-1,\ j\ge1 & q=2.
+ \end{cases}
 \]
+The ratio \(|S_Z|/(g(Z)-1)\) fixes \(q,n\). For \(n=1\) it is \(q-1\). Take a rational section \(\alpha_Z\) of \(\omega_Z^{1-q}\) with divisor \(-(n+1)S_Z\). The two pullbacks agree up to a constant.
 
-In characteristic three there is one further possible numerical case, \(m=1\) with \(3S_Z\sim 2K_Z\) and \(|S_Z|=4(g(Z)-1)/3\). Here and below the first displayed formula is replaced by this alternative in that case.
+## The remaining test
 
-The marked diagram has zero first-order deformation space. At each Witt length at which a lifting exists, the lifting is unique up to unique marked isomorphism.
+Given these data the following tests are necessary and sufficient. Use either endpoint.
+
+* For \(m>1\), take the simple principal parts of \(T_Z^q\) whose derivatives in horizontal frames have the double-pole coefficients of \(\alpha_Z\). Write \(\beta_Z\in H^1(T_Z^q)\) for their boundary. A lift exists exactly when
+\[
+                   \beta_Z\notin F^{m*}H^1(T_Z).
+\]
+* For \(m=1\), the twisted Cartier operator sends \(\alpha_Z\) to a constant in \(T_Z\otimes\omega_Z=\mathcal O_Z\). This constant must be nonzero. That suffices unless \(q=2,\ j>1\). In this last case also require the group of returns at one mark on \(n\)-jets to have odd order. A return follows the étale identifications of the completed discs around a closed path in the matched set.
+
+Except for \(q=2,\ j>1\), **exactly one** of a second-Witt lift and a nonzero marked tangent exists once the divisor conditions hold. In the lift case every Witt length has at most one lift up to unique marked isomorphism. In the exceptional lift case, let \(d\) be the order of the return group on \(n\)-jets. It divides \(2j+1\), and the tangent dimension is the number of multiples of \(d\) in \([2,j]\).
 
 On a clumpless span **in every characteristic** the completed marked deformation ring over \(W(k)\) is \(k\). In particular Bolza and \(R_{125}\) have a common étale cover exactly if they have one with this absolute completed deformation ring. If they do, infinitely many distinct jointly minimal spans have this property. This uses a change of source via the clumpless Bolza construction. It imposes no lifting hypothesis on the initially given source.
-
-### Endpoint criterion for a specified span
-
-Conversely let \(S_X,S_Y\) be nonempty reduced divisors with equal inverse images on the given source, and suppose \(2S_Z\sim(q-1)K_Z\) on both endpoints for the same \(q=p^m\), \(m\ge1\). On each endpoint take a rational section of \(\omega_Z^{1-q}\) of divisor \(-2S_Z\). Its double-pole coefficients determine simple principal parts in \(T_Z^q\) by inverse differentiation of the leading term in horizontal frames. Their cohomological boundary spans a line \(P_Z\subset H^1(T_Z^q)\). For a coreless span, existence of a second-Witt lift is equivalent to existence of such matched divisors and exponent with the following endpoint test on both sides:
-\[
- P_Z\ \cap\ F^{(m-1)*}\bigl(\delta_{Z,0}+F^*H^1(T_Z)\bigr)\ne\varnothing.
-\]
-Here \(\delta_{Z,0}\) is the local Frobenius lifting class for any one smooth second-Witt lift of the endpoint. The test only uses the two maps to verify equality of the inverse images. In the additional characteristic-three case take the tensor of divisor \(-3S_Z\) and use both pole coefficients of orders three and two to recover principal parts of orders two and one.
 
 [Proof](../../Proofs/actions/witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)

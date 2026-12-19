@@ -35,6 +35,10 @@ For a cored span \(X\xleftarrow{f}C\xrightarrow{h}Y\) in characteristic \(p>0\),
 \]
 In particular when both endpoints have \(p\)-rank zero, no full inertia group has a cyclic quotient of order \(p\). This restriction need not apply to a smaller common subfield.
 
+## Stabilizers of curve fields
+
+The **setwise stabilizer of any finitely generated nonconstant \(k\)-subfield** of \(M\) is compact open. The field need not be an endpoint or even separating. Equivalently, a subgroup of \(G\) has compact closure if and only if it preserves such a field.
+
 ## Translates
 
 For the family \(sK\) with \(s\) in any subgroup \(P\le G\), the criterion is also equivalent to each of the following.

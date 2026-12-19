@@ -4,16 +4,13 @@
 
 ## A pencil of descents
 
-Fix a nowhere zero \(s\) of \(V\) and put \(E=V\theta^{-1}\), of trivial determinant. Use the [projective descent construction](projective_frobenius_descent_of_every_even_degree_rank_two_bundle_in_characteristic_two.md). It gives a projective connection \(\nabla_0\) represented in determinant-one frames by matrices with zero diagonal and locally exact off-diagonal entries. Vary it by adding \(t A_s\), \(t\in k\). In a frame of \(E\) and a frame of \(\theta\) squaring to \(dz\), with \(s=(a,c)\) in these frames, take
+Fix a nowhere zero \(s\) of \(V\) and put \(E=V\theta^{-1}\), of trivial determinant. By the [torsor of projective descents](projective_frobenius_descent_of_every_even_degree_rank_two_bundle_in_characteristic_two.md), a normalized projective connection \(\nabla_0\) on \(E\) can be varied in the direction \(s\in H^0(E\theta)\). In local determinant-one frames, with the frame of \(\theta\) squaring to \(dz\) and \(s=(a,c)\), this gives
 \[
-             A_s=\begin{pmatrix}0&a^2\\c^2&0\end{pmatrix}dz .
+ \nabla_t=\nabla_0+t\begin{pmatrix}0&a^2\\ c^2&0\end{pmatrix}dz,\qquad
+ E\simeq F^*R_t\otimes(\det R_t)^{-1},\qquad
+ \deg R_t\equiv h^0(V)\pmod2 .
 \]
-Modulo scalars this is intrinsic by the transformation rule for trace-zero matrices. Its entries are locally exact. Thus each \(\nabla_t\) gives
-\[
-       E\simeq F^*R_t\otimes(\det R_t)^{-1},\qquad
-       \deg R_t\equiv h^0(V)\pmod2 ,
-\]
-and is the canonical horizontal projective structure in this description. Use also the induced projective connection on \(V\).
+Here \(t\) ranges over \(k\), reparametrizing by squares if needed. Use the same projective connections on \(V\).
 
 By the [rank-two subline bound](../sections/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md), or directly Mukai–Sakai, \(R_t\) has a saturated line \(B_t\) of degree at least \((\deg R_t-g)/2\). The corresponding horizontal subline of \(V\) has degree
 \[

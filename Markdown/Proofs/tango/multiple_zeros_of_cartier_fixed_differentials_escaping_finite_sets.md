@@ -4,7 +4,7 @@
 
 ## The full value
 
-Use the [characteristic-three rotation construction](../actions/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md#two-rotations) based at \(H_1\). Its returns can be made from spans with monodromy of order \(2^i3^j\) on both sides. Indeed the self-products of a degree-five map have the diagonal component, leaving total degree four over either leg. Each component therefore has monodromy contained in \(S_4\). The other moves are isomorphisms or cyclic cubic legs. This collection has no finite point orbit and has an infinite-order return by the [two-rotation test and its commutator](../../Theorems/actions/uniformly_small_fibre_intersections_from_one_infinite_return.md).
+Use the [characteristic-three rotation construction](../actions/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md#two-rotations) based at \(H_1\). Both leg monodromies have orders supported on \(\{2,3\}\). This collection has no finite point orbit and has an infinite-order return by the [two-rotation test and its commutator](../../Theorems/actions/uniformly_small_fibre_intersections_from_one_infinite_return.md).
 
 On the [explicit étale cubic](../actions/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md#an-étale-cubic-over-the-genus-two-curve) of \(H_1\), write
 \[

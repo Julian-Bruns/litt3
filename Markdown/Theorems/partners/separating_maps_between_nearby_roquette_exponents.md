@@ -1,11 +1,18 @@
-# Separating maps between nearby Roquette exponents
+# A Frobenius matrix test for separating Roquette maps
 
-Over \(\overline{\mathbf F}_5\), let \(Q=5^n,\ q=5^m,\ n>m\ge2\), and put \(L=Q/q\). For a separating map \(R_Q\to R_q\), write \(u\) for the pulled-back hyperelliptic coordinate of \(R_q\). There are polynomials \(a,b,c,d\) with no common factor and \(ad-bc\ne0\) such that
+Work over an algebraically closed field of characteristic \(p\ge5\). Write \(Q=p^n,\ q=p^m\) with \(n>m\ge1\), and \(L=Q/q\). For existence and the trace case see the [exponent criterion](power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md).
+
+The abscissae of separating maps \(R_Q\to R_q\) are exactly the rational functions given by polynomials \(a,b,c,d\) with no common factor, \(\Delta=ad-bc\ne0\), satisfying both tests
 \[
-u=\frac{c+x^L d}{a+x^L b}
-  =\frac{c^q+xd^q}{a^q+xb^q},\qquad
-\max(\deg a,\deg b,\deg c,\deg d)\le\left\lfloor\frac{L}{q-3}\right\rfloor .
+ u=\frac{c+x^L d}{a+x^L b}
+   =\frac{c^q+xd^q}{a^q+xb^q},\qquad
+ \Delta(a+x^L b)(a^q+xb^q)\ \text{is a square}.
 \]
-Its degree lies between \(L-2\lfloor L/(q-3)\rfloor\) and \(L+\lfloor L/(q-3)\rfloor\). If \(m<n<3m\) and \(n\ne2m\), no such map exists. If \(n=2m\), every separating map is the degree-\(q\) trace map \((x,y)\mapsto(x^q+x,y)\) up to automorphisms of the source and target.
+Each gives two maps, differing by hyperelliptic inversion. Put \(t=\max(\deg a,\deg b,\deg c,\deg d)\). The degree \(e\) of either map satisfies
+\[
+              (q-2)t+1\le e\le L+t,\qquad
+               t\le\left\lfloor\frac{L-1}{q-3}\right\rfloor .
+\]
+In particular at \(Q=125,q=5\) this gives \(e\le37\).
 
-[Proof using the Cartier plane and Hermitian pencils](../../Proofs/partners/separating_maps_between_nearby_roquette_exponents.md)
+[Proof](../../Proofs/partners/separating_maps_between_nearby_roquette_exponents.md)

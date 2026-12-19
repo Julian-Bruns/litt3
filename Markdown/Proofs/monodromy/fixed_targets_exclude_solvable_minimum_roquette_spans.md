@@ -1,6 +1,6 @@
 # Proof using bounded arithmetic descent and Frobenius eigenvalues
 
-Write \(Q=5^n,\ X=R_Q\), and \(\pi:W\to X,\ h:W\to Y\). Assume \(A\) is coprime to \(b\), which holds for prime \(A>b\). The two embedded endpoint fields generate \(k(W)\), since the index of their compositum divides both degrees. For a generic \(y\in Y\), the effective divisor \(D_y=\pi_*h^*[y]\) has degree \(A=g(X)-1\), with distinct hyperelliptic abscissae. Indeed adjoining the \(X\)-abscissa to \(k(Y)\) leaves at most a quadratic extension to \(k(W)\), and \(A=[k(W):k(Y)]\) is odd. Evaluation on the hyperelliptic canonical system and Riemann–Roch now give \(h^0(\mathcal O_X(D_y))=1\). Consequently the generic fibre and the whole joint curve are recovered from the map \(y\mapsto[D_y]\).
+Write \(Q=5^n,\ X=R_Q\), and \(\pi:W\to X,\ h:W\to Y\). Assume \(A\) is coprime to \(b\), which holds for prime \(A>b\). By [one-sided Abel reconstruction](minimal_hyperelliptic_spans_factor_through_abel_images.md), the class map \(y\mapsto[D_y]\), \(D_y=\pi_*h^*[y]\), recovers the joint curve and both maps. Only \(X\) needs to be hyperelliptic.
 
 ## A field bound uniform in \(n\)
 

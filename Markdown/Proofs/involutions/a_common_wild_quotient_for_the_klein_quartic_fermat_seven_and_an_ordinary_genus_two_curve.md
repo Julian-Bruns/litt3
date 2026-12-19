@@ -24,15 +24,14 @@ At \(J=\infty\) the difference \(R-J\) is regular. A cube root of \(R\) thus dif
 
 ## The common source
 
-On the genus-five compositum of the previous theorem write \(L=r^4+r=z+1/z=t^2+t\), with \(r,t\) its coordinates for \(C_1,H\). Then
+The [three genus-two maps](matching_all_alternating_group_poles_for_a_family_of_ordinary_genus_three_curves_in_characteristic_two.md) respect \(J\), so all three have the stated formula for \(R\) and the same completed fields as \(B\). For \(c=1\), on that common genus-five source write \(L=r^4+r=z+1/z=t^2+t\), with \(r,t\) its coordinates for \(C_1,H\). Then
 \[
               I=(L+1)^3/L^2,\qquad J=L^3+L,\qquad
               \frac{(I+1)^7}{I^4}
                 =\frac{(L^3+L+1)^7}{L^6(L+1)^{12}}
                 =\frac{(J+1)^7}{J^6}.
 \]
-It follows that \(H\) has exactly the same completed fields over \(R\), since both legs from this source are étale.
 
 On \(B\) quotient by any subgroup of order seven. It has three fixed points, so the quotient has genus zero and the three indices are seven. Use this new line with the branch points at \(0,1,\infty\). The full abelian seventh-root cover of the three marks is Fermat seven, obtained by adjoining seventh roots of the parameter and its translate by one. Every cyclic degree-seven cover branched only there is a subfield by Kummer theory, since the line has trivial degree-zero Picard group. In particular Fermat maps to \(B,C_7\) by étale maps of degree seven. Its degree-seven map to \(B\) and the genus-five double over \(B\) have connected fibre product by coprimality. This is the claimed simultaneous source. Over \(R\) the map from \(C_7\) uses the same line as the order-seven quotient of \(B\).
 
-For clarity, matching the completed fields over \(R\) gives an atlas of \([B/\mathrm{GL}_3(\mathbf F_2)]\). The normalization of the base change by the Galois cover \(B\) is a torsor over the curve in question, with equivariant étale map to \(B\). This also proves sufficiency of the first tower test. For the second normalize with \(C_7\) instead, using uniqueness of tame completed extensions of index seven. Conversely a common finite étale source with \(B\) gives both maps by composition.
+For the first tower test apply the [completed-field criterion](../towers/completed_local_orbifold_rigidity.md) to the proposed level and \(B\). For the second, normalize with \(C_7\) instead, using uniqueness of tame completed extensions of index seven. Conversely a common finite étale source with \(B\) gives both maps by composition.

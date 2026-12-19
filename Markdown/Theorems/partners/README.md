@@ -29,8 +29,8 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Cartier block lengths on Roquette curves and their quotients](cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md)
 - [Ramification costs for shared spaces of differentials](wronskian_residues_force_ramification_for_shared_differential_spaces.md)
 - [Degree bounds from shared Cartier spaces](degree_gap_from_shared_cartier_spaces_on_roquette_covers.md)
-- [Power maps between Roquette curves and the equation for maps to Bolza](power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md)
-- [Separating maps at adjacent Roquette exponents are trace maps](separating_maps_between_nearby_roquette_exponents.md)
+- [When one Roquette curve maps to another](power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md)
+- [A Frobenius matrix test for separating Roquette maps](separating_maps_between_nearby_roquette_exponents.md)
 
 ## Moving points and preserving covers
 
