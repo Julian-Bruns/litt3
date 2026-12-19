@@ -9,7 +9,9 @@ Write \(F^*M\) for absolute Frobenius pullback, equivalently relative pullback o
   c=\left[0\to F^*E^\vee\to H\to F^*E\to0\right]\in H^1(F^*S).
 \]
 
-**The test.** If \(E\) is strongly semistable, a polarized lift over some smooth \(W_2(k)\)-lift of \(X\) exists exactly when the conjugate extension class \(c\) maps to zero in \(H^1(F^*N)\). In that case the marked base and family lifts are unique.
+**The test.** Suppose \(H^0(F^*N\otimes\omega_X)=0\). Then a polarized lift over some smooth \(W_2(k)\)-lift of \(X\) exists exactly when the conjugate extension class \(c\) maps to zero in \(H^1(F^*N)\). In that case the marked base and family lifts are unique.
+
+The vanishing holds for strongly semistable \(E\), or if \(p\nmid r\) and \(\mu_{\min}(F^*E)>g-1\). Under either slope hypothesis, or whenever \(N=0\) or \(\mu_{\max}(N)<0\), liftability with varying base is unchanged by passing to **any** connected finite étale cover of \(X\), and a lift, if it exists, is unique.
 
 **The formula without semistability.** For a fixed lift \(\widetilde X\) let \(\alpha\in H^1(S)\) be the obstruction to lifting the family and \(\delta\in H^1(F^*T_X)\) the Deligne–Illusie class. Then
 \[

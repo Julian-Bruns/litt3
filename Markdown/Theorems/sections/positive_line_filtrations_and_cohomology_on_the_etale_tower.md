@@ -23,6 +23,14 @@ Write \(\eta_1(E)\ge\cdots\ge\eta_r(E)\) for its jumps with rank multiplicities,
 * \(\eta_r\) is the supremum of normalized degrees of lines \(L\) on levels where \(E\otimes L^{-1}\) is globally generated. Equivalently one can ask for \(H^1_\infty(E\otimes L^{-1})=0\).
 * \(P_{>0}E=0\) exactly when \(H^0_\infty(E)\) has finite dimension. In that case the sections span a trivial subbundle on some level, and their dimension is at most \(r\).
 
+All intermediate jumps admit the following description on the **original curve**. Take subbundles \(A\subseteq E\) and bundle quotients \(E\twoheadrightarrow Q\). Then
+\[
+  \eta_i(E)=
+  \max_{\operatorname{rk} A\ge i}\eta_{\operatorname{rk} A}(A)
+  =\min_{\operatorname{rk} Q>r-i}\eta_1(Q).
+\]
+Both extrema are attained by terms or quotients of the filtration. This does not require the extremal line degrees on the tower to be attained.
+
 ## Persistent cohomology
 
 Put \(M=E/P_{>0}E\), \(h=\dim H^0_\infty(M)\). Then \(H^1_\infty(E)=H^1_\infty(M)\) and

@@ -4,7 +4,7 @@ Let \(Y\) be any smooth projective connected curve over an algebraically closed 
 \[
                          f^*\omega_Y(S)\simeq\omega_X.
 \]
-One may take **every index over \(S\) equal to \(p\)**. Away from \(S\) the map is étale. For \(g_Y\ge1\) degree at most \(p(p-1)\) suffices. For the line degree at most \(p^2(p-1)\) suffices.
+One may take **every index over \(S\) equal to \(p\)**. Away from \(S\) the map is étale. Write \(s=\deg S>0\) and \(m=p-1\). When \(m\mid s\), **degree \(p\) suffices in every genus** and is minimal. Otherwise degree \(pm/\gcd(m,s)\) suffices in positive genus and \(p^2m/\gcd(m,s-2)\) on the line. For \(S=0\) take the identity.
 
 In particular any generating collection of logarithmic forms on \(Y\) becomes a generating collection of regular forms, preserving Cartier fixedness. This constructs a source. It does not guarantee that the source lies on a prescribed étale tower.
 

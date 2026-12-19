@@ -35,7 +35,7 @@ The classes with \(1\le r\le2g-1\) span \(H^1(X,\mathcal O_X)\) by duality or \(
 
 ## One cover generating all positive lines
 
-The following argument works over every algebraically closed field of positive characteristic. First make the genus \(h\) prime to \(p\) if necessary. For this take a cyclic étale cover of degree \(p\), first obtaining positive \(p\)-rank if needed by a large prime étale cover with ordinary Prym as above. After the degree-\(p\) step the genus is one modulo \(p\). Call the resulting curve \(C\), allowing \(C=X\).
+Work on a connected finite étale level \(C\) of genus \(h\) prime to \(2p\). The next subsection constructs such a level with the required prime avoidance.
 
 Embed \(C\) by an Abel map \(i\) into its Jacobian \(J\) and take a symmetric theta line \(H\). The standard Abel–Jacobi identities give \(\deg i^*H=h\) and \(i^*:\operatorname{Pic}^0 J\to\operatorname{Pic}^0 C\) an isomorphism. Choose a line \(A\) of degree one with \(A^h=i^*H\), possible by divisibility. Take a connected component \(W\) of the pullback of \([h]:J\to J\), with maps \(\pi:W\to C,\ j:W\to J\). It is finite étale over \(C\). Since \([h]^*H=H^{h^2}\), the line
 \[
@@ -43,11 +43,24 @@ Embed \(C\) by an Abel map \(i\) into its Jacobian \(J\) and take a symmetric th
 \]
 has order dividing \(h\). Kill it by one fixed cyclic étale cover. Every positive line on \(C\) can be written \(A^d\otimes i^*P\) with \(d>0,\ P\in\operatorname{Pic}^0 J\). Its pullback is now pulled back from \(H^{hd}\otimes[h]^*P\) on \(J\). This is generated because it is a translate of a theta power of exponent at least two. This proves uniform generation, also for all positive lines pulled up from \(X\).
 
+**Lifting symmetries.** The two Jacobian steps together are Galois over any base over which \(C\) is Galois. Indeed write \(T=\pi^*A\otimes j^*H^{-h}\). Each automorphism \(s\) of \(C\) lifts to \(W\) by the induced group automorphism on \(J\) followed by a translation lifting the change of Abel base point under \([h]\). Adjust by \(J[h]\) to preserve the chosen component. This also accounts for all deck translations of \(W/C\).
+
+Write \(f\) for a lift, \(u\) for the group automorphism of \(J\) and \(a\) for the translating point, so
+\[
+ jf=(t_a u)j,\qquad is=(t_{ha} u)i.
+\]
+Put \(R=(t_a u)^*H\otimes H^{-1}\in\operatorname{Pic}^0 J\). Since \(u\) preserves the principal polarization and \(H\) is symmetric, \(u^*H\otimes H^{-1}\) has order dividing two. As \(h\) is odd, the theorem of the square gives
+\[
+ R^h=(t_{ha}u)^*H\otimes H^{-1},\qquad
+ (i^*R)^h=(s^*A\otimes A^{-1})^h .
+\]
+Now \(\pi^*\) kills all \(h\)-torsion in \(\operatorname{Pic}^0 C\) since \(i\pi=[h]j\). Hence \(\pi^*(s^*A\otimes A^{-1})=j^*R^h\), exactly \(f^*T=T\) in the Picard group. Thus \(f\) lifts through the cyclic cover trivializing \(T\) of its exact order, since a scalar discrepancy in the power trivialization has a root in \(k\). This proves the Galois assertion.
+
 Follow this fixed cover by the one for all nonzero effective divisors on its source. This kills the first cohomology maps simultaneously for all positive lines. For interpolation apply this to \(L(-Z)\) and use the restriction sequence.
 
 ## Avoiding prescribed quotients
 
-Fix a finite set \(S\) of primes including \(p\). We can make the uniform cover Galois and solvable with abelianization of order prime to \(S\). We describe the construction also when starting at a Galois intermediate level \(Y\to X\) with this property, in order to allow iteration. All additional covers are closed under conjugation over \(X\). An abelian step of order prime to \(S\) adds at most one to the derived length and preserves the property, since the relative Galois group embeds in a product of the conjugate groups.
+Enlarge \(S\) to contain \(2\) and \(p\). We can make the uniform cover Galois and solvable with abelianization of order prime to \(S\). We describe the construction also when starting at a Galois intermediate level \(Y\to X\) with this property, in order to allow iteration. All additional covers are closed under conjugation over \(X\). An abelian step of order prime to \(S\) adds at most one to the derived length and preserves the property, since the relative Galois group embeds in a product of the conjugate groups.
 
 Two other steps can be taken together. Start over \(Y\) with a large cyclic prime cover \(U\) of degree \(\ell\notin S\) with ordinary Prym. Then use an abelian cover of \(U\) on whose group the norm \(1+\sigma+\cdots+\sigma^{\ell-1}\) of the cyclic action vanishes. The cover is to be stable under this action and the group has order supported in \(S\). The Verschiebung cover above satisfies this condition. Indeed the Abel map into the dual Prym is equivariant up to translations, which lift under Verschiebung. The kernel action comes from the dual Prym on which the norm is zero. The same holds for the subgroup on one connected component, since a lift can be adjusted by translation to preserve the component.
 

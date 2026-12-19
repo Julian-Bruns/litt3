@@ -35,6 +35,13 @@ The squared distance is itself a metric on embedded maximal étale fields. The g
 
 **Two curves share a finite étale cover exactly when their vectors are in the same orbit.** For fixed embeddings equality of vectors gives the two actual étale maps on the smooth curve of \(FG\). Closeness of orbits alone gives no such implication.
 
+In particular, for fields \(F_i\) at the vertices of any finite rooted tree with edges directed away from vertex zero,
+\[
+  h\left(\prod_i F_i\right)-h(F_0)
+     \le\sum_{i\to j}\big(h(F_i F_j)-h(F_i)\big).
+\]
+Thus a chain of separable comparisons controls the different on one actual common source, the smooth curve of the compositum.
+
 For a finite family \(F_i\) and a nonempty proper subset \(S\) of its indices, let \(B\) be the compositum outside \(S\). Then
 \[
            \sum_{J\subseteq S}(-1)^{|J|+1}

@@ -17,7 +17,7 @@ One has \(0\le\epsilon\le r-1\). For \(t<T\) the dimension increases by between 
 \]
 Whenever \(e_t\ge0\), \(I_t\) is nonempty. If \(\dim I_t=e_t\), it is a local complete intersection purely of this dimension and \(\dim W_t=\min\{g,e_t\}\).
 
-In particular, for **every rank-two bundle** and \(t\le T\),
+The image has a direct application to [generation from a theta component](generation_of_stable_rank_two_bundles_by_cyclic_etale_covers.md). In particular, for **every rank-two bundle** and \(t\le T\),
 \[
  \boxed{\dim I_t=\max\{T-t+\epsilon,d-2t-b\},\qquad
  \dim W_t=\min\{g,\max\{T-t+\nu,d-2t-b\}\}.}

@@ -1,10 +1,12 @@
-# Sharp orbifold atlas bound for every genus-two curve in characteristic five
+# A sharp orbifold bound for genus two and coprime genus defects
 
-Version 2, 19 November 2026. Over \(k=\overline{\mathbf F}_5\), let \(X\) be any smooth projective connected curve of genus two. If \(X\to\mathcal S\) is a representable finite étale atlas of a smooth proper connected effective Deligne–Mumford curve, then
+Over an algebraically closed field of characteristic five let \(\mathcal S\) be a smooth proper connected effective orbifold curve. Suppose that a positive integer \(n\) satisfies
 \[
-\deg(X/\mathcal S)\le 42000.
+ n\deg\omega_{\mathcal S}=2,\qquad e\mid n\quad\text{for every inertia order }e.
 \]
-The bound is attained by the genus-two quotient of the Hermitian sextic by its free group of order nine. Every nonidentity wild inertia element has lower break at most six in the completed atlas disc. Six is attained.
+Then **\(n\le42000\)** and every nonidentity wild inertia element has lower break at most six. Both bounds are attained.
+
+For a representable finite étale atlas of genus two, \(n\) is its degree. More generally, suppose \(X_i\to\mathcal S\) are such atlases with \(a_i=g(X_i)-1>0\) and \(\gcd_i a_i=1\). Their degrees are \(n a_i\) for a single integer \(n\) satisfying these conditions. No genus-two atlas is required.
 
 For rational coarse curve and tame inertia, there are twenty-four numerical signatures. Listing the marked orders with the degree \(n\), they are
 \[

@@ -4,19 +4,23 @@
 \[
   \theta_G q^*=(\operatorname{Lie}(q^\vee)\otimes1)\theta_H .
 \]
-Thus \(\operatorname{Lie}(q^\vee)\) is surjective, impossible if its kernel contains the Lie algebra of a nonzero multiplicative \(p\)-group. The same proof works after étale base change and restriction to an open. A nonzero torsion section would generate a nonzero constant subgroup on some open. For the second assertion, trivialize the dual of the \(p\)-torsion of a proposed multiplicative subgroup on a finite étale cover. Its Lie algebra would embed a trivial bundle of positive rank in the pullback of \(E^\vee\), semistable of negative slope.
+Thus \(\operatorname{Lie}(q^\vee)\) is surjective, impossible if its kernel contains the Lie algebra of a nonzero multiplicative \(p\)-group. The same proof works after étale base change and restriction to an open. A nonzero torsion section would generate a nonzero constant subgroup on some open.
+
+For the slope, the de Rham bundle has degree zero. Indeed the graded pieces of its conjugate filtration are the Frobenius pullbacks of the two Hodge graded pieces in reverse order, so its degree equals \(p\) times itself. Kodaira–Spencer identifies the second Hodge piece with \(E\otimes T_X\), giving the slope. To exclude a multiplicative subgroup, trivialize the dual of the \(p\)-torsion of a proposed multiplicative subgroup on a finite étale cover. Its Lie algebra would embed a trivial bundle of positive rank in the pullback of \(E^\vee\), whose maximal slope stays negative by étale descent of the Harder–Narasimhan filtration.
 
 ## The two ordinary factors
 
-For any homomorphism the Kodaira–Spencer square identifies pullback on the Hodge bundles with the Lie map of the dual tensored by \(\omega_X\). Over the geometric generic point the two sides detect respectively the multiplicative and étale maps modulo \(p\). Indeed the ordinary \(p\)-torsion there splits into these two factors, with no cross maps, and the Lie functor is faithful on products of \(\mu_p\). If either map is zero the homomorphism kills the whole \(p\)-torsion there, hence everywhere by flatness. It therefore factors through multiplication by \(p\) on the source.
+For any homomorphism the Kodaira–Spencer square identifies pullback on the Hodge bundles with the Lie map of the dual tensored by \(\omega_X\). Over the geometric generic point the two sides detect respectively the multiplicative and étale maps modulo \(p\). Indeed the ordinary \(p\)-torsion there splits into these two factors, with no cross maps, and the Lie functor is faithful on products of \(\mu_p\). If either map is zero the homomorphism kills the whole \(p\)-torsion there, hence everywhere by flatness. It therefore factors through multiplication by \(p\) on the source. Iterating gives the assertion modulo \(p^n\), since multiplication by \(p\) maps each ordinary factor of level \(n\) onto its factor of level \(n-1\).
 
 In bases of the multiplicative groups the maps on invariant differentials are matrices over \(\mathbf F_p\). Their linear independence persists over the geometric generic field. This gives the bound, using completeness and separatedness of the Hom group of \(p\)-divisible groups for the \(p\)-adic filtration. In the stable case the identity spans, and the only rational scalars integral as abelian endomorphisms are integers.
+
+Now suppose both Hodge bundles are stable. Divide a nonzero homomorphism by the largest possible power of \(p\), which exists since a map killing every \(G[p^n]\) is zero. Its Hodge map is nonzero and hence an isomorphism by stability and the common slope. Kodaira–Spencer makes the other graded map invertible too. On every geometric fibre the map on Dieudonné modules modulo \(p\) is thus an isomorphism, so the groups are isomorphic by Nakayama and fibrewise testing on each finite flat truncation.
 
 ## Height two
 
 The polarization identifies the Kodaira–Spencer isomorphism with \(L^2\simeq\omega_X\). In the de Rham bundle the conjugate line \(F^*L^\vee\) is horizontal and the quotient is \(F^*L\), writing \(F\) for Frobenius. The Hasse map \(L\to F^*L\) is projection to this quotient. Where the lines coincide its derivative is exactly the second fundamental form of \(L\), namely Kodaira–Spencer. Hence the map is nonzero with simple zeros, of the stated total degree.
 
-Divide a nonzero homomorphism by the largest possible power of \(p\). Such a power exists since a map killing every \(G[p^n]\) is zero. The preceding argument then gives nonzero maps on the Hodge lines for the homomorphism and its polarized dual. Both line maps are therefore isomorphisms by equal degrees. By functoriality of the Hasse map the two groups are ordinary at the same points. On every geometric fibre the kernel on \(p\)-torsion has zero Lie algebra, hence is étale. On an ordinary fibre the maps are invertible on both factors, and on a supersingular fibre there is no nontrivial étale subgroup. Thus the map on \(p\)-torsion is an isomorphism everywhere, which suffices.
+Both Hodge lines are stable, so the preceding result proves the isogeny assertion.
 
 ## Lifting the pair
 

@@ -32,16 +32,16 @@ Indeed \(H\) is an étale quotient of the [\(2g\)-generated curve group](https:/
 
 The group \(G\) itself crosses the threshold since \(q\ge d/C^2\). Choose \(J'\) of least order with \(|J'|_p\ge d/L\). For any minimal normal subgroup \(A\) of \(J'\) write \(J=J'/A\). The preceding bounds apply to \(J\). By minimality \(p\mid |A|\).
 
-If \(A\) is abelian, it is a simple \(\mathbf F_p[J]\)-module and \(|A|\le p^F\). Otherwise \(A=S_0^v\) for a nonabelian simple group \(S_0\) with \(p\mid |S_0|\). Suppose \(|S_0|\le M\). For \(v\le5\) this gives \(|A|\le M^5\).
+If \(A\) is abelian, it is a simple \(\mathbf F_p[J]\)-module and \(|A|\le p^F\). Otherwise \(A=S_0^v\) for a nonabelian simple group \(S_0\) with \(p\mid |S_0|\). Suppose \(|S_0|\le M\). For \(v=1\) this gives \(|A|\le M\).
 
-For \(v\ge6\), take the kernel of projection onto six factors of \(A\) and its inverse image \(K\) under \(G\to J'\). The group \(S_0^6\) acts faithfully on \(D/K\) since \(K\) is normal in the preimage of \(A\). Choose a prime \(\ell\ne p\) dividing \(|S_0|\). Neither a projective line nor an elliptic curve admits a faithful action of \((\mathbf Z/\ell)^6\). On a line the centralizer of an element of order \(\ell\) preserves the pair of its fixed points, with the pointwise stabilizer cyclic in a finite group. On an elliptic curve the translations contribute rank at most two and the origin stabilizer has order at most 24. Hence \(g_{D/K}\ge2\) and
+For \(v\ge2\), take in \(G\) the inverse image \(K\) of the kernel of projection of \(A\) onto two factors. Then \(S_0^2\) acts faithfully on \(D/K\). This curve has genus at least two. On the line one simple factor would centralize a nonidentity element of the other, hence preserve its set of one or two fixed points. That stabilizer is solvable. On an elliptic curve the translations are abelian and the origin stabilizer has order at most 24, again impossible. Consequently
 \[
             2\le 2g_{D/K}-2\le B[G:K]/d
-               = B|J|\,|S_0|^6/d .
+               = B|J|\,|S_0|^2/d .
 \]
 Thus in all the bounded cases
 \[
-             d/|J|\le D_0:=L(p^F+M^5)+B M^6
+             d/|J|\le D_0:=L(p^F+M)+B M^2
 \]
 using \(M\ge1\). This estimate does not need a bound on the number of copies in a chief factor.
 
@@ -52,12 +52,11 @@ For \(N=\ker(G\to J)\) put \(H_0=H\cap N\). We have
              [H:H_0]\le R,\qquad
              [N:H_0]= d[H:H_0]/|J|\le t:=D_0 R .
 \]
-So \(N\) has at most \(k=1+R(2g-1)+t\) generators, using Schreier on \(H_0\) and adding coset representatives. All \(G\)-conjugates of \(H_0\) are subgroups of \(N\) of index at most \(t\), and their intersection is trivial since \(H\) is a point stabilizer in a faithful action. Thus the homomorphisms \(N\to S_t\) separate elements, using coset actions and padding by fixed letters. There are at most \((t!)^k\) of them. Consequently
+So \(N\) has at most \(k=1+R(2g-1)+t\) generators, using Schreier on \(H_0\) and adding coset representatives. All \(G\)-conjugates of \(H_0\) have the same index at most \(t\) in \(N\). There are at most \((t!)^k\) of them, by labeling the cosets with the subgroup first and counting homomorphisms to the symmetric group. Now \(N_G(H_0)/H_0\) acts faithfully on \(D/H_0\), an étale cover of \(X\) of degree at most \(R\). Hence
 \[
-        |N|\le (t!)^{(t!)^k},\quad |H|\le R|N|,\quad
-        d\le |G|\le 81\bigl(1+(g-1)|H|\bigr)^4
+ d\le [G:H_0]\le (t!)^k\,81\bigl(1+(g-1)R\bigr)^4
 \]
-by [Stichtenoth’s bound, including the Hermitian exception](https://arxiv.org/pdf/1804.03398#page=1). In the exceptional genus \(g_D=u(u-1)/2\), \(u\ge3\), the order of \(\operatorname{PGU}(3,u)\) is less than \(u^8\le81g_D^4\). This proves the claim about every minimal normal subgroup and gives an effective bound when the indicated simple groups have bounded order.
+by [Stichtenoth’s bound, including the Hermitian exception](https://arxiv.org/pdf/1804.03398#page=1). In the exceptional genus \(h=u(u-1)/2\), \(u\ge3\), the order of \(\operatorname{PGU}(3,u)\) is less than \(u^8\le81h^4\). This proves the claim about every minimal normal subgroup and gives an effective bound when the indicated simple groups have bounded order.
 
 For uniqueness, two distinct minimal normal subgroups have trivial intersection. Modding out one would embed the other into a small quotient \(J\), which has an abelian normal subgroup of index at most \(F\). A nonabelian simple factor of order greater than \(F\) cannot embed there.
 

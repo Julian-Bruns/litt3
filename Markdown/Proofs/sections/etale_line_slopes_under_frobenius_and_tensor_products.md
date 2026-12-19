@@ -4,19 +4,17 @@
 
 ## Comparing the two filtrations
 
-One has
-\[
-                H_{>t+b}E\subseteq P_{>t}E\subseteq H_{>t}E .
-\]
-For the first inclusion twist down on a level by a line of normalized degree rational and just above \(t\). The minimum slope stays strictly above \(b\) in normalized units. Use [separable pullback of slopes](slopes_and_subbundles_of_frobenius_algebra_representations_are_universal.md#separable-descent-facts) and the [strict quotient bound](a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md). For the second, every line above \(t\) maps to zero in the quotient by \(H_{>t}\) on every level. This proves the ordinary slope inequalities.
-
-## Counting jumps
+Every line of degree above \(t\) maps to zero on every level in the quotient by \(H_{>t}\), by [separable pullback of slopes](slopes_and_subbundles_of_frobenius_algebra_representations_are_universal.md#separable-descent-facts). Hence \(P_{>t}E\subseteq H_{>t}E\).
 
 For any bundle \(A\) of rank \(s>0\) the [line-map dimension bound](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md) on large étale levels gives
 \[
                    \deg A\le s\eta_1(A)+(s-1)b .
 \]
-Indeed on a level of degree \(n\) one can take line degree at least the floor of \(n(\deg A-(s-1)b)/s\). For \(s=1\) use the line itself. Apply this inequality to each successive quotient at a jump \(\lambda\). This quotient has no line above \(\lambda\) on any level because its inverse image would enlarge \(P_{>\lambda}\). Summing gives the upper bound. The lower bound follows from the ordinary slope inequalities. Lines and \(F_*^a\mathcal O\) give the extremes.
+Indeed on a level of degree \(n\) one can take line degree at least the floor of \(n(\deg A-(s-1)b)/s\). For \(s=1\) use the line itself. Now let \(H\) be the Harder–Narasimhan part of slopes at least \(\mu_i(E)\), of rank \(a\ge i\). Its image in any quotient \(Q\) of rank \(>r-i\) is nonzero, of slope at least \(\mu_i(E)\) and rank at most \(a\). Applying the inequality to that image bounds \(\eta_1(Q)\) below by \(\mu_i(E)-(1-1/a)b\). Minimize over \(Q\) using the jump formula.
+
+## Counting jumps
+
+Apply the same inequality to each successive quotient at a jump \(\lambda\). This quotient has no line above \(\lambda\) on any level because its inverse image would enlarge \(P_{>\lambda}\). Summing gives the upper bound. The lower bound follows from the ordinary slope inequalities. Lines and \(F_*^a\mathcal O\) give the extremes.
 
 Under the strict inequality in the statement, \(db<2b\). If a nonzero proper bundle quotient had last jump at most \(T\), divide out its part strictly above \(T\) to obtain a nonzero quotient \(D\) with \(\eta_1(D)\le T\). Its nonzero kernel in \(E\) also has first jump at most \(T\). Applying the bound separately to these two bundles contradicts strictness.
 
@@ -38,7 +36,7 @@ Apply the direct image formula to \(U K^{1-q}\). Its direct image is entirely ab
  F_*^a(U K^{1-q})\longrightarrow E\otimes F_*^a K^{1-q}
                                    \longrightarrow E
 \]
-lands in \(P_{>t}E\). The last arrow uses iterated Cartier on \(F_*^a K\) tensored with \(K^{-1}\). Generically this is the nonzero functional extracting the coefficient of order \(q-1\) in the power basis of a separating parameter. For any nonzero functional \(\ell\) on a field extension the pairing \((u,v)\mapsto\ell(uv)\) is nondegenerate. Applying the arrow to all scalar multiples of vectors of \(U\), then projecting modulo \(P_{>t}E\), proves the claimed inclusion generically and hence everywhere by saturation.
+lands in \(P_{>t}E\). The last arrow is the duality trace, equivalently iterated Cartier on \(F_*^a K\) tensored with \(K^{-1}\). By finite duality, the composite corresponds to the inclusion \(U\hookrightarrow F^{a*}E\), since the relative dualizing line of \(F^a\) is \(K^{1-q}\). Factoring the composite through \(P_{>t}E\) therefore gives the required factorization after pullback.
 
 Taking ranks gives the pullback bounds. Applied successively they give monotonicity and boundedness of the normalized jumps. The comparison with ordinary slopes identifies their limits.
 

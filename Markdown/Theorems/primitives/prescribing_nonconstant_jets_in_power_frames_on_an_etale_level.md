@@ -8,10 +8,10 @@ Then in the induced frames of \(U^P\) one can prescribe **all coefficients of or
 
 ## Separate bounds by valuation
 
-More generally write \(P=p^a\). For each \(0\le i<a\) one may take all orders \(p^i j<P\) with \(1\le j\le n_i<P/p^i\) prime to \(p\), allowing \(n_i=0\). It suffices that
+More generally write \(P=p^a\). For each \(0\le i<a\) one may take all orders \(p^i j<P\) with \(1\le j\le n_i<P/p^i\) prime to \(p\), allowing \(n_i=0\). Put \(b=g-1\) and \(d_i=\deg(U^{P/p^{i+1}})\). It suffices that
 \[
        (n_i-\lfloor n_i/p\rfloor)\deg D
-             <g-1+\deg(U^{P/p^{i+1}}) \qquad(0\le i<a).
+             < b+\min\{(p-1)d_i,\ d_i+(p-2)b/p\}\qquad(0\le i<a).
 \]
 The kernel in \(F^a_*U^P\) of the specified nonconstant coefficient functionals admits a filtration by positive lines after finite étale pullback.
 

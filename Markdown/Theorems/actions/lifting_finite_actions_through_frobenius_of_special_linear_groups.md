@@ -21,7 +21,10 @@ In particular suppose \(A=L[a]\) for a smooth group \(L\), the kernel of its \(a
 Write \(\lambda_X\) for the [exact extension threshold](../sections/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md). Fix \(n\ge2\) satisfying
 \[
  w_n b<\lambda_X,\qquad
- w_2=1,\quad w_3=3/2,\quad w_n=2-2/(n(n-1))\quad(n\ge4).
+ w_n=\begin{cases}
+ 2-1/(n-1),&2\le n\le5,\\
+ 2-2/((n-2)(n-3)),&n\ge6.
+ \end{cases}
 \]
 This allows rank two in every characteristic, rank three in characteristic three and every rank when \(\lambda_X=2b\), in particular in characteristic two.
 

@@ -30,7 +30,7 @@ The frame trivializes the canonical line on the disc of length \(q\) by \(dz\), 
 \]
 On each connected component above the original span, the two line bundles are identified up to choice of isomorphism. Indeed an entry of the gluing matrix gives a nonzero map between lines of the same degree. Rescale that identification to respect the \(N\)-th powers, after which the matrix on multiplicity spaces is constant by properness. There are only finitely many such components and their matrices and inverses generate a finite group over \(k\), since all entries lie in one finite field.
 
-Take a starting frame upstairs. Paths downstairs all lift using the full pullback diagram, so the projected orbit is dense in each endpoint reduction. The upstairs orbit is dense on each level as well. The pulled-back reduction is irreducible by the local product description and finite over the original one, so a proper closed subset cannot dominate it. The Grassmannian map has finite image on this orbit by the constant matrix description. It must be constant on each level.
+Each orbit is dense in the pulled-back reduction by [compatibility with the full pullback](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#canonical-quotient). The Grassmannian map has finite image on this orbit by the constant matrix description. It must be constant on each level.
 
 Consequently its value is invariant under \(K_q\), including all translations with nilpotent constant term of \(q\)-th power zero. Indeed the equality to a constant holds as morphisms from a smooth frame space. Substitution \(z\mapsto f(z)\) acts on coefficients by
 \[

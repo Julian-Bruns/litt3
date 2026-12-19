@@ -2,10 +2,12 @@
 
 [Statement](../../Theorems/towers/genus_two_orbifold_bound_characteristic_five.md).
 
-Write \(n=\deg(X/\mathcal S)\), \(B\) for the coarse space, and \(e_i,\delta_i\) for the full inertia order and different at its stacky points. The local étale chart of a stacky point pulls back to copies of a strictly henselian disc. Since \(X\) is a scheme, the inertia acts freely on those copies. The coarse map is separable of degree \(n\), with \(n/e_i\) points of identical completed extension over that point. Riemann–Hurwitz gives
+Write \(B\) for the coarse curve and \(e_i,\delta_i\) for inertia orders and different exponents. The canonical degree formula gives
 \[
-2=n\left(2g(B)-2+\sum_i\delta_i/e_i\right).
+             2=n\left(2g(B)-2+\sum_i\delta_i/e_i\right).
 \]
+Indeed in a local disc chart the pullback of a coarse differential acquires the different and the central point has weight \(1/e_i\). For atlases with coprime genus defects the degrees are \(a_i(2/\deg\omega_{\mathcal S})\). Each is divisible by every inertia order since inertia acts freely on the sheets. Taking a Bézout combination proves the two numerical hypotheses.
+
 If \(g(B)\ge2\) this gives \(n=1\). If \(g(B)=1\), some stacky point contributes at least \(1/2\), so \(n\le4\). Assume \(B=\mathbf P^1\).
 
 ## The tame numerical list
@@ -18,31 +20,50 @@ gives the eight signatures with four or more marks and the sixteen triangles in 
 
 ## The wild numerical list
 
-At a wild point put \(Q=|I_1|\), \(m=e/Q\), and \(\epsilon=\sum_{j\ge1}(|I_j|-1)\). Then \(\delta=e-1+\epsilon\), \(4\mid\epsilon\), and \(m\mid\epsilon\) by the [tame-character and Swan lemma](../../Theorems/towers/ramification_constraints.md). In particular \(\delta-e\ge3\). If two wild points existed, put them at zero and infinity. The nonzero pullback of \(dz/z\) would be holomorphic and have a zero of order at least three above either point, whereas a genus-two canonical divisor has degree two. Hence there is exactly one wild point in the remaining cases.
+At a wild point put \(Q=|I_1|\), \(m=e/Q\), and \(\epsilon=\sum_{j\ge1}(|I_j|-1)\). Then \(\delta=e-1+\epsilon\), \(4\mid\epsilon\), and \(m\mid\epsilon\) by the [tame-character and Swan lemma](../../Theorems/towers/ramification_constraints.md). In particular \(\delta-e\ge3\). Two wild values would contribute at least \(2n+6\) after multiplication by \(n\). One wild and two tame values already contribute at least \(2n+3\). Both exceed \(2n+2\).
 
-### One branch point
+## A single calculation for one or two marks
 
-Let \(r=n/e\). The genus equation gives \(2=r(\delta-2e)\), so \(r=1\) or \(2\). Write \(s=2/r\). We have \(\epsilon=mQ+s+1\). Thus \(m\mid s+1\) and \(m+s+1\equiv0\pmod4\), using \(Q\equiv1\pmod4\).
-
-If \(r=1\), these two restrictions force \(m=1\) and \(\epsilon=Q+3\). Let \(b\) denote the first positive lower break. First-break Swan divisibility gives \(5\mid\epsilon-b(Q-1)\), so \(b\equiv2\pmod5\). The initial \(b\) levels contribute \(b(Q-1)\le\epsilon\). Hence \(2(Q-1)\le Q+3\) and \(Q=5\). If \(r=2\), the restrictions instead give \(m=2,\ \epsilon=2Q+2\) and \(b\equiv3\pmod5\). Now \(3(Q-1)\le2Q+2\) gives \(Q=5\) again. The two degree and inertia pairs follow.
-
-### At least one additional tame branch point
-
-If \(\delta/e\ge2\), a tame point contributes at least \(1/2\), so \(n\le4\), contrary to \(5\mid n\). Assume \(1<\delta/e<2\). Three or more tame points give \(n<4\), also impossible. Two tame points with orders other than \((2,2)\) contribute at least \(1/2+2/3\), so \(n<12\). Then \(n=5\) or \(10\), whose only possible nontrivial prime-to-five divisor is two. For \((2,2)\) the equation reads \(2=(n/e)(\epsilon-1)\), impossible since \(\epsilon-1\ge3\).
-
-It remains to consider one tame point. For weak wild inertia the [weak two-point bound](weak_two_point_orbifolds_power_of_two_euler.md) with \(2g-2=2\) gives \(Q\le7\), hence \(Q=5\). In its degree formula \(D\mid2,\ c\mid4,\ a=(5c+D)/3\le7,\ ct\le4\). Thus \(n=(2/D)aQct\le280\).
-
-For nonweak inertia take any connected degree-eight cyclic étale cover \(U\to X\), using an order-eight line bundle on \(X\). Its genus is nine. The composite \(U\to\mathcal S\) has the same local signature and degree \(8n\). Apply the [two-point nonweak signature calculation, §§2–5](two_point_nonweak_orbifold_local_reduction.md). Its hypotheses in these sections are precisely a genus-nine étale atlas, a rational coarse curve with the two specified points, and nonweak wild inertia. The finite rows in (6), (11) and the \(Q=5\) subcase of (12) have degree at most 336000. In the only remaining family (12)–(13) the wild fiber of the genus-nine atlas has exactly \(da=2\) points. The wild fiber of \(U\) has eight times as many geometric points as the wild fiber of \(X\), excluding that family. This proves \(8n\le336000\). Neither this calculation nor the one-point argument assumes an ordinary atlas.
-
-The same rows leave \(Q=5\) or exactly the two signatures of order-\(125\) wild subgroup, with \(I_2=\cdots=I_6\) of order five. For \(Q=5\) let \(e=5t\) and let \(m\ge2\) now denote the order at the tame point. The tame action on the single nontrivial graded wild quotient gives \(t\mid4b\), and the cyclic break \(b\) is prime to five. By the rows above and weak ramification, \(b\in\{1,2,3,4,6\}\). With \(r=n/(5t)\), Hurwitz gives
+Write \(e=QT\), with \(5\nmid T\), and let \(m\) be the other tame order or one if absent. Put \(x=n/e,\ y=n/m\). Then
 \[
-(4b-1)r-2=5tr/m .
+             xQT=ym,\qquad x(\epsilon-1)-y=2 .
 \]
-Therefore \(m\le5t/(4b-3)\) and \(r=2m/(m(4b-1)-5t)\). For each such \(b\) and divisor \(t\mid4b\), keep the \(m\) prime to five in this range for which \(r\) is a positive integer and \(m\mid5tr\). This gives the twelve two-point cyclic signatures in the statement.
+Divide by \(d=\gcd(x,y)\mid2\), writing \(D=2/d\). Since \(Q\mid y\), write \(x=da,\ y=dQc\). Coprimality gives \(T=ct,\ m=at\). Using \(T\mid\epsilon\) gives
+\[
+ \epsilon=cL,\quad t\mid L,\quad
+ h=(a+D)/c\in\mathbf Z_{>0},\qquad aL=Q+h .
+\]
+In particular \(\epsilon=1+(Qc+D)/a\le 3(Q+1)\).
+
+**Suppose \(Q>5\).** If \(\epsilon=Q-1\), put \(j=a-c\). Then \(Qj=2a+D\), so \(j>0\) and \(c\mid j+D\). Hence \((Q-2)j=2c+D\le2j+3D\), impossible for \(Q\ge25\).
+
+Thus \(\epsilon\ge Q+3\) and \(Q(c-a)\ge2a-D\ge0\). Equality \(c=a\) forces \(a=c=1,\ D=2,\ \epsilon=Q+3\). The first break \(b\) would be one by \(b(Q-1)\le\epsilon\), contrary to \(5\mid\epsilon+b\). Hence \(c>a\), and \(c\mid a+D\) gives \(c=a+D\). Now \(aL=Q+1\equiv2\bmod4\) and \(4\mid cL\). Since \(a,c\) are coprime, \(a\) is odd, \(c\) even and \(D=1\). If \(a=1\) then \(\epsilon=2(Q+1)\) forces \(b\le2\) while \(b\equiv3\bmod5\). For \(a\ge3\) the same inequality gives \(b=1\).
+
+Write \(5^s=[I_1:I_2]\), \(H=5^{\lceil s/2\rceil}\) and \(\kappa=H^2/5^s\in\{1,5\}\). Tame action and Swan divisibility give
+\[
+ c\mid 5^s-1,\qquad H\mid 2c-1
+\]
+since \(a(\epsilon+1)=cQ+2c-1\). Write \(2c=Hj+1\), so \(j\equiv3\bmod4\). Then
+\[
+ v=\frac{\kappa j^2-1}{c}=\frac{2(\kappa j^2-1)}{Hj+1}
+\]
+is a positive integer since \(H^2\equiv\kappa\bmod c\) and \(Hj\equiv-1\bmod c\). It is less than four since \(j<2H/\kappa\). Reducing modulo \(j\) gives \(j\mid v+2\), forcing \(j=3,v=1\). Thus \(H=6\kappa-1\). Only \(H=5\) is a power of five, so \(s=2, c=8,a=7\).
+
+The next break is at least six by the break congruence. Therefore
+\[
+ (Q+15)/7=\epsilon-(Q-1)\ge5(Q/25-1),
+\]
+so \(Q\le125\). Since \(7\mid Q+1\), we get \(Q=125\) and equality. This fixes the filtration. The conditions \(8t\mid24\) and \(t\mid18\) give \(t=1,3\).
+
+**Suppose \(Q=5\).** Now \(\epsilon=4b\le18\). For \(b=1,2,3,4\) and \(T\mid4b\), take the integers \(1\le m\le5T/(4b-3)\) prime to five. Keep exactly those with
+\[
+ x=\frac{2m}{m(4b-1)-5T}\in\mathbf Z_{>0},\qquad m\mid 5Tx.
+\]
+These bounds and tests are the two starting equations with \(x\ge1\). They give respectively four, six, four and zero rows with \(n=5Tx\).
 
 ## Attainment and the cored consequences
 
-The [free order-nine action on the Hermitian sextic](../../Theorems/towers/hermitian_genus_two_test.md) gives a genus-two curve \(X=H/A\), where \(A\subset\operatorname{PSU}_3(5)\subset\operatorname{PGU}_3(5)\). As \(|\operatorname{PGU}_3(5)|=5^3(5^3+1)(5^2-1)=378000\), the representable étale atlas \(H/A\to[H/\operatorname{PGU}_3(5)]\) has degree 42000.
+The [Hermitian sextic quotient](../../Theorems/towers/hermitian_genus_two_test.md) realizes degree \(42000\) on Bolza.
 
 The largest lower break in the census is six. Lower numbering on an actual subgroup is obtained by intersection, giving the bound on individual elements. On the Hermitian curve in affine coordinates \(v^5+v=u^6\), translation \(v\mapsto v+c\) for nonzero \(c^5+c=0\) lies in the projective unitary group. At infinity \(u/v\) is a uniformizer, with \(v_\infty(u)=-5,\ v_\infty(v)=-6\). The change in this uniformizer has valuation seven, giving break six.
 

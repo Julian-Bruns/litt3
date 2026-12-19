@@ -7,7 +7,7 @@ Let \(X/k\) be a smooth projective connected curve of genus at least two over an
       \deg Q>(\operatorname{rk} Q-1)(g_{T_i}-1)
                      \qquad(0\ne Q\text{ a quotient bundle of }E).
 \]
-On \(T_i'\) the pullback of \(E\) is globally generated and the pullback map on \(H^1\) vanishes. For a finite subscheme \(L\subset T_i\), if \(E(-L)\) satisfies the bound, all prescribed jets on \(L\) lift simultaneously on every sheet of \(T_i'\). The degree of \(X'/X\) may be required to be divisible by any fixed integer. The base change need not be Galois.
+On \(T_i'\) the pullback of \(E\) is globally generated and the pullback map on \(H^1\) vanishes. For a finite subscheme \(L\subset T_i\), if \(E(-L)\) satisfies the bound, all prescribed jets on \(L\) lift simultaneously on every sheet of \(T_i'\). Moreover fix \(n\ge1\). On that same final base, prescribe **independent** jets over the whole inverse image of any length-\(n\) subscheme of \(X'\), with different data on different sheets of \(T_i'/X'\). In particular this covers every subscheme of length at most \(n\) on \(T_i'\). The degree of \(X'/X\) may be required to be divisible by any fixed integer. The base change need not be Galois.
 
 ## The exact line filtration survives all these requirements
 

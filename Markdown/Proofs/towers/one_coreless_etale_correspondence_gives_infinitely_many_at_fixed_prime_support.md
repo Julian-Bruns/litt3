@@ -22,7 +22,9 @@ If \(A\) is compact, consider the action on \(A/U\). Modulo its kernel this is t
 \]
 Since \([U:U\cap V]\le[A:V]\) and conversely with \(U,V\) exchanged, this bounds both degrees. Only finitely many images have those bounds.
 
-This gives the promised test. Start with the normalization of the joint image and alternately take Galois closures over the endpoints. All steps are étale. In the compact case they stay in \(M^N\), of degree over the core at most \([A:U]![A:V]!\) by the two vertex actions. Exceeding that bound over an endpoint excludes a core. Stabilizing over both proves a core since the two deck groups then act on one hyperbolic curve with finite automorphism group. A bounded increasing chain stabilizes.
+The coarse core has genus at most \(\min(g_X,g_Y)\) by separability. Riemann–Roch supplies a nonconstant function on it with pole divisor of degree at most one more than its genus. Pulling back gives the two asserted degree bounds.
+
+One may also test without searching for functions. Start with the normalization of the joint image and alternately take Galois closures over the endpoints. All steps are étale. In the compact case they stay in \(M^N\), of degree over the core at most \([A:U]![A:V]!\) by the two vertex actions. Exceeding that bound over an endpoint excludes a core. Stabilizing over both proves a core since the two deck groups then act on one hyperbolic curve with finite automorphism group. A bounded increasing chain stabilizes.
 
 If \(A\) is noncompact it contains infinitely many double cosets, each compact. Every \(UaV\) occurs on a path from \(U\) to \(aV\). Translate the original normalized diagram along each edge. Intersecting the vertex stabilizers gives a common field level with matching maps at shared vertices. Its field is the compositum of the edge fields, so it realizes a component of the alternating product. One can start instead with the original source by taking a component above it. The outer joint image gives \(UaV\). Both monodromy orders still use only \(S\) since \(N\) fixes all vertices. By the compact case only finitely many images have a core.
 
@@ -30,7 +32,7 @@ If \(A\) is noncompact it contains infinitely many double cosets, each compact. 
 
 For arbitrary compactly generated \(A\) containing \(U,V\), join the base vertex of \(A/(U\cap V)\) to its images by a compact symmetric generating set and translate the edges. This connected graph has finite valence by compactness. With \(N\) its kernel, the same ball argument bounds the primes in finite quotients of \((U\cap V)/N\) by the valence. Passing to \(U/N,V/N\) adds only the primes in their finite indices over that subgroup. Thus a single finite prime set works throughout \(U\backslash A/V\).
 
-For compact \(U\le K\le A\), the kernel of \(K\) on \(K/U\) contains \(N\). The atlas bound again bounds \([K:U]\). These kernels have bounded index in the finitely generated group \(U\), so only finitely many occur. Each has compact normalizer since its fixed curve has finite automorphism group. The normalizer modulo that kernel is finite, proving the assertion for \(K\).
+For compact \(U\le K\le A\), the kernel of \(K\) on \(K/U\) contains \(N\). The atlas bound again bounds \([K:U]\). Now apply the [count of overgroups by self-images](cored_orbifold_bridge.md#counting-diagrams).
 
 ## Ascending chains
 
@@ -51,4 +53,4 @@ For compact \(H\), the subgroup \(W=\bigcap_{h\in H}hUh^{-1}\) is open since \(H
 
 If \(G\) is compact, double cosets are open so there are finitely many. The [common quotient construction](cored_orbifold_bridge.md#common-quotients) for all endpoint fields gives the orbifold. Any finite étale map lifts to an identification of maximal étale fields. In \(M\) this changes the chosen embeddings by elements of \(G\), so the maps to the quotient agree up to isomorphism.
 
-If \(G\) is noncompact, it contains a noncompact compactly generated open subgroup. Otherwise start at \(U\) and repeatedly adjoin one element outside the previous compact open, contradicting stabilization. Adjoin the two compact deck groups of any requested pair. This group still has infinitely many double cosets, all on one finite prime set and only finitely many with a core. Both degrees grow by bounded-degree finiteness.
+If \(G\) is noncompact, it contains a noncompact compactly generated open subgroup. Otherwise start at \(U\) and repeatedly adjoin one element outside the previous compact open, contradicting stabilization. Adjoin the compact deck groups \(U_i\) of all requested endpoints. Use the same graph argument with the intersection of all the \(U_i\), giving one kernel \(N\) and one prime set. Choose \(a_i\) successively in this noncompact group. For each earlier \(a_j\) exclude those \(a_i\) with \(a_j^{-1}a_i\) in a double coset \(U_j a U_i\) having a core or either degree too small. Only finitely many compact sets are excluded. The field fixed by \(\bigcap_i a_iU_i a_i^{-1}\) supplies one connected source with all the maps. Since this intersection contains \(N\), each leg still has monodromy supported on the chosen primes.

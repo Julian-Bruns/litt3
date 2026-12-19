@@ -6,9 +6,13 @@ Write \(B=F_*\mathcal O/\mathcal O\), semistable of slope \(b=g-1\) by the [diag
 
 At index \(i\) put \(A=U^{P/p^{i+1}}\). The required coefficients of orders \(j\le n_i\) prime to \(p\) specify a quotient of \(B\otimes A\) via \(F_*A^p\). Locally the module has coordinates given by the powers \(z,\ldots,z^{p-1}\) over the series in \(z^p\), and we truncate each of these coordinates at the prescribed length. The quotient has length
 \[
-                l_i=(n_i-\lfloor n_i/p\rfloor)\deg D<b+\deg A .
+                l_i=(n_i-\lfloor n_i/p\rfloor)\deg D .
 \]
-Let \(E_i\) be its kernel. A rank-\(r\) quotient bundle of \(E_i\) has degree at least \(r(b+\deg A)-l_i>(r-1)b\). Indeed saturate the kernel of this latter quotient inside \(B\otimes A\) and use semistability on the resulting quotient. The given rank-\(r\) bundle injects in it with colength at most the length lost in \(E_i\).
+Let \(E_i\) be its kernel. A rank-\(r\) quotient bundle of \(E_i\) injects with colength at most \(l_i\) into a quotient of \(B\otimes A\), by saturating the kernel there. By the diagonal estimate its degree exceeds \((r-1)b\) provided
+\[
+                        l_i<b+r d_i+r(p-1-r)b/p .
+\]
+The right side is concave in \(r\), so testing \(1,p-1\) suffices. This gives the stated minimum.
 
 Filter the full kernel in \(F^a_*U^P\) by intersecting with the successive subbundles of \(p^i\)-th powers, \(0\le i\le a\). Its graded pieces are \(F^{a-i-1}_*E_i\) for \(i<a\) and \(U\) at the end. Indeed after removing the \(p^i\)-th power we keep just the terms with exponent prime to \(p\). Locally any such list in \(E_i\) lifts, by setting terms with divisible exponent to zero. This also shows that the map onto all the specified coefficients is locally surjective.
 

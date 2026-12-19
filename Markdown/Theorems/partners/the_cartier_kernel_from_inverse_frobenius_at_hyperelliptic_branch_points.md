@@ -19,6 +19,12 @@ Equivalently, \(\phi(t)=t^{1/p}\) at **more than \(g+ms\)** branch points. The e
 \]
 In particular \(a(H)=m(r+1)\), including ordinarity at \(r=-1\). The formula for the numerator is homogeneous of degree \(g-1\) using binary forms of degree \(r\) for the \(c_i\) and the monomial basis of degree \(m-1\) for the last factor. It therefore applies with branch points at infinity as well.
 
+When \(r\ge0\), the fixed divisor of the kernel is the pullback of \(mA+(m+1)D\) from the line. After subtracting it, the possible orders at a point of local degree \(e\in\{1,2\}\) over the line are exactly
+\[
+              e(pj+i),\qquad 0\le j\le r,\quad 0\le i<m .
+\]
+In particular the [branch recognition test](cartier_zero_orders_recognize_roquette_branch_points.md) works even with missing and extra marks.
+
 For \(q=p^j,\ s=q/p,\ \phi=t^s\), the comparison set is \(\mathbf P^1(\mathbf F_q)\). Removing any nonempty even subset of at most \(s+1\) points gives the indicated range, and every exact differential on the remaining double vanishes to order at least \(m\) over every removed point. This applies independently of whether the removed points define an ordinary double.
 
 ## Higher powers for a polynomial

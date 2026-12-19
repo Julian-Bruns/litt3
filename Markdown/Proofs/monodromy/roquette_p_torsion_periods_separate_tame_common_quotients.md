@@ -1,10 +1,8 @@
 # Complementation of the cyclic Dieudonné words
 
-Write \(d=p^j+1\). A projective transformation carries the hyperelliptic branch set \(\mathbf P^1(\mathbf F_{p^j})\) to \(\mu_d\), so the curve is geometrically \(Y^2=X^d-1\). Completing the square identifies this with a model \(u^d=t(1-t)\) after scaling. By [Pries–Ulmer, Theorem 6.1 and §3.2](https://nyjm.albany.edu/j/2021/27-27v.pdf), the cyclic words for its \(p\)-torsion come from multiplication by \(p\) on \(\mathbf Z/d\setminus\{0,d/2\}\). The two letters correspond to the residues in the two open halves of the interval from \(0\) to \(d\).
+By [complementation of the Dieudonné words](../partners/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md#complementation-of-the-dieudonné-words), every dimension is \(2^{1+v_2(j)}\) times a divisor of the odd part of \(j\). This gives both assertions on dimensions.
 
-Since \(p^j=-1\bmod d\), shifting a word by \(j\) interchanges the letters everywhere. Its primitive period \(s\) divides \(2j\), and \(s\) does not divide \(j\). Thus \(v_2(s)=1+v_2(j)\). An orbit word that repeats a primitive word contributes copies of the corresponding indecomposable, of dimension \(s\), by the cyclic-word classification. When \(j\) is a power of two, the only such \(s\) is \(2j\).
-
-For a finite separating map \(X\to D\) of degree prime to \(p\), norm after pullback on Jacobians is multiplication by the degree. Hence \(JD[p]\) is a direct summand of \(JX[p]\). Distinct valuations give disjoint lists of indecomposable types, so a common such \(D\) has genus zero. For an actual cored span take the [common effective orbicurve](../../Theorems/towers/cored_orbifold_bridge.md) and its coarse curve \(D\). In the tame case its canonical degree is \(p\)-integral, since all its inertia orders are prime to \(p\). In characteristic five the canonical degree \(5^j-3\) of each endpoint is a unit at five. The atlas degree formula then forces the two maps to \(D\) to have degrees prime to five.
+For a finite separating map \(X\to D\) of degree prime to \(p\), norm after pullback on Jacobians is multiplication by the degree. Hence \(JD[p]\) is a direct summand of \(JX[p]\). Distinct valuations give disjoint lists of indecomposable types, so a common such \(D\) has genus zero. For an actual cored span take the [common effective orbicurve](../../Theorems/towers/cored_orbifold_bridge.md) and its coarse curve \(D\). In the tame case its canonical degree is \(p\)-integral, since all its inertia orders are prime to \(p\). For \(p\ge5\) the canonical degree \(p^j-3\) of each endpoint is a unit at \(p\). The atlas degree formula then forces both degrees over \(D\) to be prime to \(p\).
 
 ## Mixed norms over a prime-to-characteristic Galois refinement
 
@@ -12,8 +10,14 @@ Let \(G=\langle A,B\rangle\) be the finite group acting on \(W\), where \(A,B\) 
 
 By semisimplicity, each simple algebra block of \(\mathbf F_p[G]\) is a matrix algebra over a finite field. In a block supporting a nonzero part of \(M\), matrix units split that part into isomorphic Dieudonné summands. The image of any nonzero idempotent of the block is a nonempty sum of copies of that summand, by conjugating the idempotent to a diagonal one in the matrix algebra. Thus \(e_A,e_B\) cannot both be nonzero in a block supporting \(M\), since their images have disjoint indecomposable types.
 
-The central block idempotents lift to \(\mathbf Z_p[G]\). The center reduces onto the center modulo \(p\) by the class-sum basis, and the central idempotents lift uniquely in the complete center. In a block where either average vanishes modulo \(p\), that idempotent vanishes after lifting, by iterating the idempotent identity in the \(p\)-adically separated algebra. A block which does not support \(M\) acts by zero on the integral Dieudonné module of \(JW[p^\infty]\), since its projected summand has zero reduction. It follows that \(e_A g e_B\) acts by zero on \(JW[p^\infty]\) for every \(g\in G\). This gives zero mixed norm on Jacobians, since a homomorphism vanishing on all \(p^r\)-torsion is divisible by all \(p^r\) in the finitely generated group of homomorphisms. For the original source the norm on \(W\) is its mixed norm multiplied by the refinement degree, so vanishing descends.
+One can pass directly to Jacobians. Put \(R=\mathbf Z_{(p)}[G]\), \(U=e_A R e_B\). Then
+\[
+                            U=U R U.
+\]
+Indeed this holds modulo \(p\) by the matrix blocks, since a nonzero rectangular block is spanned by products through itself. Reduction of \(U\) is exact since \(x\mapsto e_A x e_B\) is a projection. Apply Nakayama to \(U/URU\).
 
-By the [pencil from a zero mixed norm](../../Theorems/towers/hom_disjoint_correspondence_gonality.md), an original leg of degree \(e\) over \(R_{p^n}\) gives a basepoint-free pencil of degree \(e\) on \(R_{p^m}\). For \(e\le g(R_{p^m})\) it factors through the hyperelliptic pencil. Otherwise the two maps would jointly generate the function field, giving \(g(R_{p^m})\le e-1\) by Castelnuovo–Severi. A factored pencil has even degree.
+The image of \(U\) in \(\operatorname{End}(JW)_{(p)}\) kills \(JW[p]\), hence is divisible by \(p\) there by factoring through \([p]\). The product identity doubles this divisibility exponent at each step. The endomorphism group is finitely generated, so the image is zero. Undo the two averages by the norm and pullback identities to get zero mixed norm for every translate. On passing down from \(W\) one cancels the refinement degree by torsion-freeness.
+
+Apply the [free lift from the mixed norm](../../Theorems/towers/hom_disjoint_correspondence_gonality.md) for the final assertion.
 
 [Statement](../../Theorems/monodromy/roquette_p_torsion_periods_separate_tame_common_quotients.md)

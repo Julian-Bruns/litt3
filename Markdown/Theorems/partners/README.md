@@ -4,7 +4,7 @@
 
 We construct common finite étale covers of hyperelliptic curves with different p-ranks. We explain how to construct the maps, recognize their branch data, and move marked fibres. These constructions supply the examples used to test general obstructions elsewhere in the collection.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md).
+The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md).
 
 ## Partners from shared branch data
 
@@ -27,16 +27,16 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Computing the Cartier kernel from the hyperelliptic branch set](the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md)
 - [Recognizing branch points from Cartier zero orders](cartier_zero_orders_recognize_roquette_branch_points.md)
 - [Cartier block lengths on Roquette curves and their quotients](cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md)
-- [Degree bounds from shared Cartier spaces](degree_gap_from_shared_cartier_spaces_on_roquette_covers.md)
 - [Ramification costs for shared spaces of differentials](wronskian_residues_force_ramification_for_shared_differential_spaces.md)
+- [Degree bounds from shared Cartier spaces](degree_gap_from_shared_cartier_spaces_on_roquette_covers.md)
 - [Power maps between Roquette curves and the equation for maps to Bolza](power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md)
 - [Separating maps at adjacent Roquette exponents are trace maps](separating_maps_between_nearby_roquette_exponents.md)
 
 ## Moving points and preserving covers
 
 - [Moving one exceptional orbit lets common covers avoid finite sets](displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md)
-- [Every pair in the Bolza class has a correspondence without a clump](clumpless_correspondences_throughout_the_bolza_common_cover_class.md)
 - [Bolza is the residue level at two and three for discriminant six](bolza_is_the_residue_level_at_two_and_three_for_discriminant_six.md)
+- [Every pair in the Bolza class has a correspondence without a clump](clumpless_correspondences_throughout_the_bolza_common_cover_class.md)
 - [Finite-dimensional invariant spaces of sections force cores or clumps](locally_finite_section_growth_on_coreless_towers.md)
 - [Prescribed Frobenius spectra on cyclic covers of Bolza](prescribed_frobenius_spectra_on_cyclic_bolza_levels.md)
 - [Preserving monodromy of independent pencils with bounded index loss](disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index.md)

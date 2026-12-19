@@ -30,7 +30,9 @@ By the local colength formula the difference \((q-1)R_f-\lambda_f\) is the total
 \[
               c_q\le p_a(\Gamma)-g_C .
 \]
-Indeed at a singularity the completed ring embeds in the direct sum of its branch rings inside the completed normalization. Subtract the fibre classes with the same bidegree from \(\Gamma\). The result is orthogonal to an ample sum of fibres, so Hodge index gives \(\Gamma^2\le2d_Xd_Y\). Adjunction gives \(p_a(\Gamma)\le1+d_Xd_Y+a_X+a_Y\). Subtract \(g_C=1+a_X+R_f\) for the asserted bound. This proves both the single-level and the asymptotic tests.
+Indeed at a singularity the completed ring embeds in the direct sum of its branch rings inside the completed normalization. Subtract the fibre classes with the same bidegree from \(\Gamma\). The result is orthogonal to an ample sum of fibres, so Hodge index gives \(\Gamma^2\le2d_Xd_Y\). Adjunction gives \(p_a(\Gamma)\le1+d_Xd_Y+a_X+a_Y\). Subtract \(g_C=1+a_X+R_f\) for the asserted bound.
+
+A branch ring of colength \(\delta\) already contains \(t^{2\delta}k[[t]]\). Indeed its set of orders has \(\delta\) gaps by the order filtration. For a gap \(m\), at least one of \(i,m-i\) is missing for each \(0\le i\le m\), so \(m<2\delta\). Successively cancel leading terms and use completeness. Hence \(q\ge2(d_Xd_Y+a_Y-R_f)\) puts \(t^q\) in every branch ring. This proves both the single-level and the asymptotic tests.
 
 ## Minimization
 

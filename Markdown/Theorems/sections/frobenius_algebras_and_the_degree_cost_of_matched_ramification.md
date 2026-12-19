@@ -21,7 +21,7 @@ These lengths multiply by the degree of any finite separable source refinement. 
              0\le c_q\le d_Xd_Y+a_Y-R_f .
 \end{gathered}
 \]
-Here \(c_q\) increases weakly, eventually equalling the sum over individual branches of the colengths of \(k[[x(t),y(t)]]\) in \(k[[t]]\), for endpoint parameters \(x,y\). Consequently \(\lambda_f(q)/(q-1)\to R_f\), computing the [directed ramification mass](the_ramification_measure_and_a_hilbert_space_of_etale_fields.md) after division by the field scale. The analogous assertions hold on interchanging the legs.
+Here \(c_q\) increases weakly, eventually equalling the sum over individual branches of the colengths of \(k[[x(t),y(t)]]\) in \(k[[t]]\), for endpoint parameters \(x,y\). This stabilization holds as soon as \(q\ge2(d_Xd_Y+a_Y-R_f)\). Consequently \(\lambda_f(q)/(q-1)\to R_f\), computing the [directed ramification mass](the_ramification_measure_and_a_hilbert_space_of_etale_fields.md) after division by the field scale. The analogous assertions hold on interchanging the legs.
 
 Thus for a **fixed** pair, even \(\Delta_f(q)=o(q)\) along an unbounded sequence forces the first map on the joint normalization to be étale. At a single level \(q\), \(q>d_Xd_Y+a_Y+\lambda_f(q)\) suffices for this conclusion.
 
@@ -50,7 +50,7 @@ Among pairs attaining \(R_*\), \(S_*\) is the smallest eventual value of
 \]
 This nonnegative integer includes the intersections between distinct branches of the joint image. The primary cost \(R_*\) counts **absolute** different degrees divided by two.
 
-Consequently a common étale cover exists exactly when \(b_q<q\) for some \(q\), equivalently when the costs stay bounded. Then they eventually equal the least \(d_Xd_Y+a_X\) for genuine étale spans. Otherwise \(b_q\ge q\) at every level. The same dichotomy holds if one restricts the minimization to exact matches. Thus degrees \(o(\sqrt q)\) for matches along an unbounded sequence would suffice. [Every finite level is attainable](matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md), but [known polynomial degree bounds](../pencils/cubic_degree_bound_for_frobenius_matching_via_projective_structures.md) fall short. There is no uniform stabilization threshold in the argument.
+Consequently a common étale cover exists exactly when \(b_q<q\) for some \(q\), equivalently when the costs stay bounded. Then they eventually equal the least \(d_Xd_Y+a_X\) for genuine étale spans. Otherwise \(b_q\ge q\) at every level. The same dichotomy holds if one restricts the minimization to exact matches. Thus degrees \(o(\sqrt q)\) for matches along an unbounded sequence would suffice. [Every finite level is attainable](matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md), but [known polynomial degree bounds](../pencils/cubic_degree_bound_for_frobenius_matching_via_projective_structures.md) fall short. The fixed-pair threshold does not bound the degrees of an optimal pair.
 
 [Proof](../../Proofs/sections/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md)
 

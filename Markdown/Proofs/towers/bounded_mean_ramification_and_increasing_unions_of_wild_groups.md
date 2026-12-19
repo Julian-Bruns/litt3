@@ -16,4 +16,6 @@ For the affine formula, \(DK\) is integral. At a break \(b\le h\), put \(p^s=[P_
 \[
               p^{\lceil s/2\rceil}\mid D(K+b)
 \]
-because \(p^s\mid |P_n|\). The right side is strictly positive. Use the last break through \(h\), or the trivial quotient if there is none. Boundedness along the indicated subsequence suffices by monotonicity of the jet images.
+because \(p^s\mid |P_n|\). The right side is nonzero unless \(K=-b\). Use the last break through \(h\), or the trivial quotient if there is none. For the trivial quotient use \(D(K+1)\ne0\) in the nonexceptional case. Boundedness along the indicated subsequence suffices by monotonicity.
+
+If some fixed jet image is unbounded, take the least such break \(b\), using quotients by \(L_{b+1}\). The divisibility forces \(K=-b\). By minimality \(L_b\) has finite index. Any *fixed* later break would contradict the divisibility, as its quotient maps onto the unbounded jet image. If some element had a later break, that same break would persist on all larger levels. Thus \(L_{b+1}=1\). The coefficient of \(z^{b+1}\) embeds \(L_b\) in the additive group of the residue field and is unchanged by conjugation by a series tangent to the identity.

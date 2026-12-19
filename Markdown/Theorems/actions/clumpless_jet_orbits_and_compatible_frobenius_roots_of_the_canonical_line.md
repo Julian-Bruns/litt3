@@ -34,7 +34,9 @@ Let \(q=p^a>1\) and \(F^a:B\to B^{(a)}\) be relative Frobenius. The same \(Z_{q-
 \[
  K_q=\{b+f(z): b^q=0,\ f\in H_{q-1}\}.
 \]
-In bundles associated to either reduction, compatible subbundles correspond to subspaces stable under the whole group scheme.
+For either reduction, compatible subbundles and morphisms of associated bundles correspond exactly to subspaces and linear maps invariant under the **whole group scheme**.
+
+All these orbit closures commute with finite étale surjective changes of the vertices when one keeps **all components** of every pulled-back pair. The canonical reductions pull back and the groups, free degrees and height are unchanged.
 
 ## Frobenius height
 
@@ -57,7 +59,7 @@ In odd characteristic the following formula recovers the height from the dimensi
 \[
  p^h=\min\{n-1:n\ge2,\ p\nmid n,\ \dim Z_n>\dim Z_{n-1}\}.
 \]
-More generally, for \(1<D<\infty\), degree \(D\) is free. Except when \(p=D=2\) and \(H_3\) consists of the fractional linear third jets fixing zero, degree \(D+1\) and every positive multiple of \(D\) are free as well. In these nonexceptional cases the smallest nonzero compatible subbundle of \(F^a_*(\omega^{\otimes d})\) has rank
+More generally, for \(1<D<\infty\), degree \(D\) is free. Except when \(p=D=2\) and \(H_3\) consists of the fractional linear third jets fixing zero, degree \(D+1\) and every positive multiple of \(D\) are free as well. In every case the smallest nonzero compatible subbundle of \(F^a_*(\omega^{\otimes d})\), \(a>0\), is given in the algebra frames by the monomial space spanned by \(f'(z)^d\bmod z^{p^a}\) for \(f\in H_{p^a-1}(k)\). When \(1<D<\infty\) and \(D+1\) is free, the smallest nonzero compatible subbundle of \(F^a_*(\omega^{\otimes d})\) has rank
 \[
  p^{\max(0,a-h-v_p(d))}.
 \]

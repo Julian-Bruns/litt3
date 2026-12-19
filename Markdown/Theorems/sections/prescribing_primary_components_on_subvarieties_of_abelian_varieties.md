@@ -4,7 +4,9 @@ Let \(A\) be an abelian variety over \(\overline{\mathbf F}_p\) and \(Z\subset A
 
 For a prescribed \(S\)-primary point \(t\), the points of \(Z\) with \(x_S=t\) are **Zariski dense** if the image of \(t\) in \(A/B\) equals the \(S\)-part of the constant image of \(Z\). Otherwise there are none.
 
-Two useful consequences when \(B=A\) are as follows.
+**Choosing points in one cyclic group.** If \(Z\) contains a point \(t_0\) of order prime to \(S\), one can meet any finite list of nonempty opens of \(Z\) by points in a single cyclic group of order prime to \(S\) containing \(t_0\). Each open may be chosen after the preceding points. The differences from \(t_0\) may be taken of pairwise coprime orders prime to the order of \(t_0\).
+
+When \(B=A\) there are two further consequences.
 
 * Given \(y\in A\) and a positive integer \(m\), there is a dense set of \(x\in Z\) with \([M]x=y\) for a whole arithmetic progression of integers \(M\equiv1\bmod m\) prime to \(S\). The progression may depend on \(x\).
 * For any finite list of nonempty open subsets of \(Z\) one can choose one point in each, with orders prime to \(S\) and pairwise coprime. They generate a cyclic group.

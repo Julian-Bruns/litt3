@@ -31,24 +31,20 @@ First bound \(A\). Suppose \(A>4B+24\). If \(U=1\), then \(A\mid q+H\). If \(U\g
 \]
 So \(b=1,\ U\mid Q-1\), and multiplying the first-break divisibility by \(A\) gives \(R\mid 2A+H\), since \(R\mid q\).
 
-Write \(2A+H=jR\), \(Q=R^2/p^\nu\) with \(\nu=0\) or \(1\). Then \(j<2R\), and
+Write \(2A+H=jR\), \(Q=R^2/p^\nu\) with \(\nu=0\) or \(1\). Then \(jR<2U\le 2(Q-1)\) and
 \[
-       jR+H=2U\mid 2(R^2-p^\nu),\qquad
-       jR+H\mid 2(H^2-p^\nu j^2)
+ jR+H=2U\mid 2(R^2-p^\nu),\qquad
+ v=\frac{2(p^\nu j^2-H^2)}{jR+H}\in\mathbf Z
 \]
-by multiplying by \(j^2\). A positive right-hand side gives \(R\le2B^2\). In the negative case put
-\[
-        v=\frac{2(p^\nu j^2-H^2)}{jR+H}.
-\]
-It is a positive integer less than \(4p\). Reduction modulo \(j\) gives \(j\mid vH+2H^2\), hence \(j\le4pB+2B^2,\ R<2pj\).
+by multiplying the divisibility by \(j^2\). Thus \(-2H<v<2p^\nu j/R<4\). Reducing modulo \(j\) gives \(j\mid H(v+2H)\), a positive integer at most \(B(3+2B)\). If \(v\ne0\) we get \(R\le2\max\{pj,B^2\}\).
 
-In the zero case \(\nu=0,\ j=H\), so \(2A=H(R-1)\) and \(R-1\mid 2(q+1)\). For \(R=p^i\), reduce \(q=p^k\) modulo \(R-1\) to \(p^{k\bmod i}\le R/p\). If \(R>9\) twice this residue plus two is smaller than \(R-1\), except possibly for \(p=2\) and residue \(R/2\), giving \(R+2\), also impossible.
+If \(v=0\), then \(\nu=0,\ j=H\), so \(2A=H(R-1)\) and \(R-1\mid 2(q+1)\). Write \(R=p^i,\ q=p^k\). Set \(u=\gcd(i,k)\). Modulo \(M=(R-1)/\gcd(2,R-1)\) the unit \(p\) satisfies \(p^i=1,\ p^k=-1\), so \(p^u=\pm1\) by Bézout. If \(u=i\), then \(M\mid2\). Otherwise \(R-1\le 2(p^u+1)\le 2(\sqrt R+1)\). Either way \(R\le9\).
 
 ## Constants and the differential
 
 Set
 \[
- R_*=10+2B^2+2p(4pB+2B^2),\qquad A_*=4B+24+R_*^2 .
+ R_*=\max\{9,2pB(3+2B)\},\qquad A_*=4B+24+R_*^2 .
 \]
 This gives \(A\le A_*\), since in the large case \(A<U<Q\le R^2\). Always \(U\le A+H\), so \(b\le\epsilon/(q-1)\le b_*=3(1+B)\). The local divisibility after multiplication by \(A\) gives \(R\mid (b+1)A+H\). Thus \(Q\le Q_*=((b_*+1)A_*+B)^2\) and \(T\le b_*Q_*\), \(m\le T A_*\). One can take
 \[

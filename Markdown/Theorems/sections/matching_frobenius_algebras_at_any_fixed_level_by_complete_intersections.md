@@ -21,7 +21,7 @@ Write \(S=\prod X_i^{(e)}\), and \(E_i\) for the pullback to \(S\) of \((F_{X_i}
 \[
  U=\prod_{i=2}^r\operatorname{Isom}_{\rm alg}(E_i,E_1)
 \]
-is smooth over the ground field, integral of dimension \(1+(r-1)q\), and has a normal projective compactification with boundary of codimension at least two. After finite purely inseparable base change and reduction the compactification comes from a join of curves and a weighted projective space. A general complete intersection curve avoids the boundary. We cut **on the original space** to keep the maps separable.
+is smooth over the ground field, integral of dimension \(1+(r-1)q\), and has a normal projective compactification with boundary of codimension at least two. After finite purely inseparable base change and reduction the compactification comes from a join of curves and a weighted projective space. A general complete intersection curve avoids the boundary. We cut **on the original space** to keep the maps separable. The curve \(C^{(e)}\subset U\) can be required to pass through any finite list of distinct points of \(U\), with arbitrary finite jets of smooth branches transverse to the projections there, while retaining all conclusions above.
 
 For two factors let \(\rho:U\to X_1^{(e)}\). Its relative tangent bundle is
 \[

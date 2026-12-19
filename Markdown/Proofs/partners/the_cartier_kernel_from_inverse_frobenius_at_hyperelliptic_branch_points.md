@@ -22,7 +22,7 @@ For \(r\ge-1\) the quotient has no sections. Write \(\phi=U/W\) in coprime homog
 \[
         D(t)(W(t)T-U(t))^m\sum_{i=0}^{m-1} c_i(t)T^i .
 \]
-Taking \(p\)-th powers of the coefficients and substituting \(T=t\) yields the factor \(D^p(tW^p-U^p)^m\). Since \(tW^p-U^p\) cuts out \(S\), division by \(f^m\) gives \(A^m D^{p-m}\) up to scalar, as claimed. Finally for a subset obtained by removing \(h\) points from \(\mathbf P^1(\mathbf F_q)\), one has \(r=(s-1-h)/2\).
+Taking \(p\)-th powers of the coefficients and substituting \(T=t\) yields the factor \(D^p(tW^p-U^p)^m\). Since \(tW^p-U^p\) cuts out \(S\), division by \(f^m\) gives \(A^m D^{p-m}\) up to scalar, as claimed. To read orders, move the point below to zero and keep infinity off the marks. The factor \(dt/y\) is a unit differential there. Once the common factor is removed the monomials \(t^{pj+i}\) form a basis, with distinct orders \(e(pj+i)\) starting at zero. This also proves the fixed divisor assertion. Finally for a subset obtained by removing \(h\) points from \(\mathbf P^1(\mathbf F_q)\), one has \(r=(s-1-h)/2\).
 
 ## Reading successive digits
 
