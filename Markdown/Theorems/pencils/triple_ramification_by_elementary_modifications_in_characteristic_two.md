@@ -6,7 +6,7 @@ Let \(C\) be a smooth projective connected curve of genus \(g\) over an algebrai
 \[
  d\equiv a(C)+g-1\pmod 2 .
 \]
-The parity condition is [necessary in every degree](parity_of_the_a_number_under_tame_maps_in_characteristic_two.md). In the existence assertion all ramification points can be made to have distinct images. The monodromy is then the full alternating group.
+The parity condition is [necessary in every degree](parity_of_the_a_number_under_tame_maps_in_characteristic_two.md). In the existence assertion all ramification points can be made to have distinct images. The monodromy is then the full alternating group. Without prescribed points, \(d\ge21g+29\) suffices.
 
 More generally prescribe finitely many distinct source points, their images, and an odd positive index \(m_P\) at each. All remaining ramification can be made triple, with distinct images avoiding any given finite set and the prescribed images. We can use any sufficiently large degree satisfying
 \[
@@ -27,6 +27,13 @@ Let \(k\) be algebraically closed, \(q=p^e\ge3\), \(K=k(C)\). Take a separating 
  2d+2g-2=(q-2)n+\sum_P(m_P-1).
 \]
 Here \(E\) is the rank-two bundle on \(C^{(e)}\) in \(K^q+K^q f\) given by local frames \(b,bt\) for uniformizers \(t\). Its degree modulo two depends only on the orbit and is zero for odd \(q\).
+
+Without prescribed points one may take **every admissible \(n\ge22g+28\)**. In this range the monodromy is \(S_d\) for odd \(q\) and \(A_d\) for even \(q\). With prescribed points the construction even allows arbitrary finite jets of the local expressions
+\[
+              M_P(t^q)\cdot t^{m_P},\qquad
+              M_P\in\operatorname{GL}_2(k[[t^q]]),
+\]
+using fractional linear action and a local uniformizer \(t\) in the orbit. An [explicit sufficient size](../../Proofs/pencils/triple_ramification_by_elementary_modifications_in_characteristic_two.md#an-effective-starting-degree) depends only on these orders, the jet lengths, \(g\) and \(q\).
 
 Consequently, given two curves with such structures at the same level, one can match the orbits on a single smooth connected source with **disjoint** ramification divisors, all indices \(1,q-1\). This uses the same rational function on the source in both pulled-back orbits. It does not give [matching Frobenius algebras](../sections/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md), which would force equality of the differents.
 

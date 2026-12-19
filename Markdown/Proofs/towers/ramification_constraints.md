@@ -4,7 +4,7 @@
 
 Use Serre's lower groups \(G_i\), break function \(i_G\), and graded
 maps \(\theta_i\). The standard inputs are in
-[Serre, *Local Fields*, IV§1 Proposition4; IV§2 Propositions 7, 9, 10, 11;
+[Serre, *Local Fields*, IV§1 Proposition4; IV§2 Propositions 7, 9, 10;
 VI§2 Theorem1′ and Proposition2, Corollary1′](https://www.sas.rochester.edu/mth/sites/doug-ravenel/otherpapers/Serre-Local.pdf#page=68).
 These chapters assume a separable residue extension, so they apply to
 the totally ramified extension \(k((z))/k((z))^G\).
@@ -34,8 +34,7 @@ Serre IV§2 Proposition9 gives
 \(\theta_i(s\tau s^{-1})=\theta_0(s)^i\theta_i(\tau)\).
 For a tame generator \(s\), the image of \(\theta_{b_i}\) is therefore
 a vector space over \(\mathbf F_p(\theta_0(s)^{b_i})\). This gives
-\(t\mid b_i(p^{r_i}-1)\). Proposition11 gives the common residue of
-the positive breaks. It is nonzero here: the last ramification group
+\(t\mid b_i(p^{r_i}-1)\). The break differences above are multiples of \(p\). The common residue is nonzero since the last ramification group
 has an order-\(p\) element, whose break is prime to \(p\) by
 Artin–Schreier reduction over the perfect residue field.
 

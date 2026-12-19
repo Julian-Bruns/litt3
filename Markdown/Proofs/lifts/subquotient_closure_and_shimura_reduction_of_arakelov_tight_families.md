@@ -2,7 +2,7 @@
 
 [Statement](../../Theorems/lifts/subquotient_closure_and_shimura_reduction_of_arakelov_tight_families.md). In an exact sequence of abelian schemes the Hodge bundles and the Lie bundles of the duals give two contravariant short exact sequences. Kodaira–Spencer maps the first sequence to the second tensored by \(\omega_X\). If the middle map is invertible, the last is surjective, hence invertible by equal ranks. The first is then invertible too.
 
-For the degree, \(\det\omega_C=\det\omega_{C^\vee}\) canonically. Indeed the top direct image of the normalized Poincaré line bundle on \(C\times_X C^\vee\) along the projection to \(C^\vee\) is the pushforward from zero of \((\det\omega_C)^{-1}\), with other direct images zero by the relative Fourier–Mukai formula and duality. Pushing down to \(X\) in the opposite order gives the same expression for the dual. Take degrees in Kodaira–Spencer.
+In positive characteristic the degree follows from the [two filtrations on de Rham cohomology](nonexistence_of_etale_p_subgroups_unique_wk_lifting_at_rank_one_and_mixed_fiber_bounds.md). In characteristic zero the Gauss–Manin connection gives degree zero for de Rham cohomology, with the same conclusion by Kodaira–Spencer.
 
 ## Extending the projector
 

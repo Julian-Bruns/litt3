@@ -4,18 +4,13 @@ Let \(W\) be a component of degree \(n\) over \(L\). Its projection to \(V_i\) h
 
 For the explicit formula let \(M/L\) be the one Galois closure of these prescribed algebras over the common base, \(G\) its group, and write \(\Omega=G/H\) for a product orbit. Cosets describe the conjugates of one component \(W=M^H\). At \(Q\) choose a place of \(M\) with inertia \(I_0\), lower groups \(I_r\). The normalized different of \(M/L\) contributes \(\sum_r(|I_r|-1)/|I_0|\). Subtract the normalized different of \(M/W\) by transitivity. Its local groups at the conjugate sheets are \(I_r\cap G_\omega\); averaging over places of \(M\) gives \(\sum_r\sum_{\omega\in\Omega}(|I_r\cap G_\omega|-1)/(|I_0||\Omega|)\). Indeed the places are \(G/I_0\), so averaging the conjugate stabilizer intersection over \(G\) counts each place equally. The difference is the asserted orbit formula since \(\sum_\omega|I_r\cap G_\omega|=|I_r|\#(I_r\backslash\Omega)\).
 
+For a sheet tuple the local field of the component is the compositum of the chosen completed fields and the completion of \(L\). Indeed the tuple specifies the embeddings of the factors, and completion gives precisely their local compositum. The tuples run over all points above \(Q\), up to inertia. An extension of these fields is unramified exactly when it is trivial because the residue field is algebraically closed. This proves the zero-cost test.
+
 Components really can have different costs. In characteristic zero the cubic \(t=x^3-3x\) has geometric group \(S_3\), since it is transitive and has simple branch points. Pull back two copies along the identity of the \(t\)-line. The diagonal is a zero-cost lift on both legs. The off-diagonal component is the splitting field, a double cover of each cubic source ramified at its simple sheets over the two finite branch values. The local uniformity hypothesis below explains when *every* component is minimizing.
 
 ## One uniform tame atlas
 
-At a point over \(P\) the completed local field for the atlas is the unique tame extension of degree \(m\) of the completed base field. Over the completed field of \(C\), the normalized pullback has ramification index \(m/d\): a local parameter of the base has valuation \(e\), and its unit factor has an \(m\)-th root by Hensel’s lemma. The opposite index is \(e/d\). The different exponent of \(u\) is \(m/d-1\). Computing the different of the composite to \(T\) in both orders gives
-\[
- \delta(v)= (m/d)\delta_P(h)+(m/d-1)-(e/d)(m-1)
-          =(m/d)w_P+e/d-1.
-\]
-These values are constant on the points over \(P\) in any chosen component, whose number is \((\deg u)d/m\). Multiplication and summation give both formulas. All summands are nonnegative. With \(m\mid e\), the second sum is \(\sum_P(w_P+e/m-1)\); Hurwitz identifies this with the difference of the two sides of the degree equality. Pulling back along an étale refinement of \(C\) repeats the contribution at each \(P\) once per sheet. If a common span exists, compose its étale leg to \(V\) with \(V\to T\). Conversely vanishing of both differents makes the two projections from the chosen component étale, and composition with \(C\to Y\) gives the required second endpoint.
-
-The [weighted degree criterion and its disjoint-branch example](../../Theorems/towers/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md) give the extension to a marked source. [Statement](../../Theorems/partners/minimum_ramification_on_both_legs_of_a_fixed_correspondence.md).
+Apply the [local index and different formula](../../Theorems/towers/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md) with trivial source weights. Over \(P\) there are \((\deg u)d/m\) points, each with different exponents \(m/d-1\) and \((m/d)w_P+e/d-1\). This gives both sums. The vanishing tests follow term by term, and an étale base change repeats each contribution once per sheet. The same weighted criterion gives the assertion about an unspecified source over \(Y\).
 
 ## Simultaneous lifts
 
@@ -23,6 +18,6 @@ At \(Q\) the pulled-back atlases have the unique tame local extensions of degree
 
 ## Uniform wild extensions
 
-Because each \(J_i\) is normal over its completed base, its image in the chosen separable closure of \(K_Q\) is independent of the prolongation. On every component of the normalized simultaneous pullback the local field is therefore the same compositum \(F_Q\). The residue field is algebraically closed. Over \(Q\) there are \(\deg(\rho)/[F_Q:K_Q]\) points on that component, and the local different on leg \(i\) is \(\delta(F_Q/J_i)\). This proves the formula for the entire list. Any further simultaneous lift factors through one component, so the same transitivity argument gives the common excess. With algebraically closed residue field zero different forces equality of completed fields. For tame fields the compositum degree over \(K_Q\) is \(b_Q\), recovering the elementary index formula.
+By normality the embedded completed fields now do not depend on the tuple, so the same local test applies on every component. Its field is \(F_Q\) locally, giving \(\deg(\rho)/[F_Q:K_Q]\) points above \(Q\), each with different exponent \(\delta(F_Q/J_i)\) on leg \(i\). Summing proves the wild formula.
 
 For instance on a common base disc \(K=k((t))\) take the two Artin–Schreier classes \(1/t,\ c/t\) with \(c\notin\mathbf F_p\). Every nonzero prime-field combination has a simple pole, so the classes span two independent lines. Both cyclic extensions have break one and the same different exponent \(2(p-1)\). Their compositum has degree \(p^2\) over \(K\) and is ramified over each, ruling out étale legs on the prescribed base identification. The distinction is the embedded extension itself. [Recognizing local normality from finite jets](../towers/finite_jet_local_normality.md).

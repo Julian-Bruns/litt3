@@ -22,7 +22,7 @@ This constructs a Radon measure on each \(G_F\setminus\{1\}\) by compatibility o
 
 Summing the coset formula off the identity in a finite Galois quotient gives the degree of the different divided by \(2s(M)\), by the local different formula (equivalently, differentiate the uniformizer polynomial). Hurwitz gives \(h(M)-h(F)\). For \(K/F\) finite separable use a Galois closure \(M/F\) and subtract the formula for \(M/K\). Taking \(K=FG\) proves the stated formula. Since the set difference is open, it has mass zero precisely when it misses the support. This is equivalent to \(FG/F\) being étale, hence to \(G\subset F^{\rm ur}\). In this case every finite unramified extension of \(G\) pulls to one of \(FG\) by étale base change, so \(G^{\rm ur}\subset F^{\rm ur}\).
 
-The formula for \(v_{FG}\) is the identity for indicators of an intersection. The squared distance is the measure of the symmetric difference, also the \(L^1\) distance. For the alternating sum use inclusion-exclusion on the finite-measure sets \(G_B\setminus G_{F_i}\). It measures their intersection.
+The formula for \(v_{FG}\) is the identity for indicators of an intersection. The squared distance is the measure of the symmetric difference, also the \(L^1\) distance. An automorphism fixing the root and moving some field must fix a parent field and move a child field. The union bound gives the tree inequality. For the alternating sum use inclusion-exclusion on the finite-measure sets \(G_B\setminus G_{F_i}\). It measures their intersection.
 
 ## Changing the embeddings
 

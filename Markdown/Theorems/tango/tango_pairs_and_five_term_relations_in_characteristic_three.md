@@ -22,7 +22,7 @@ For **any** disjoint reduced \(A,B\) with \(\deg A\equiv\deg B\bmod3\), writing 
                      \quad(A+B\ne0),\qquad
  \sum_D t_D(t_D-1)=3^{f_X}-1 .
 \]
-The sums use reduced effective \(D\) and have finite support. In the first sum only \(\deg D\le 2g_X-2+\deg(A+B)\) can contribute. In particular two distinct classes with the same remainder give a regular fixed form with precisely that remainder. On a hyperelliptic curve each \(t_R\le2\), and equality forces \(R\) invariant under the involution.
+The sums use reduced effective \(D\) and have finite support. In the first sum only \(\deg D\le 2g_X-2+\deg(A+B)\) can contribute. In particular two distinct classes with the same remainder give a regular fixed form with precisely that remainder. Thus \(t_R(t_R-1)\le3^{f_X}-1\). At three-rank two, if three classes share a remainder, precisely one other remainder occurs twice and all the rest occur at most once. On a hyperelliptic curve each \(t_R\le2\), and equality forces \(R\) invariant under the involution.
 
 ## Every triple and the first dependence
 
@@ -41,6 +41,8 @@ The three classes belong to one \(\mathcal T_R\) precisely when the trace is reg
 
 **Generating differences.** For five in a single configuration, differences generating the canonical line require \(R=0\). Such a five-term dependence with generating differences exists exactly when three independent regular Cartier-fixed forms generate the canonical line and satisfy a smooth conic equation over \(\mathbf F_3\). Equivalently there is a map \(t\) étale off the four rational values with different equal to index over them. It has degree \(g_X-1\).
 
-There are curves with this last property. A positive answer to the common-cover problem in characteristic three thus requires such five classes on some étale level of every tower.
+At three-rank three, five classes with a common remainder automatically satisfy a five-term relation after relabeling, and there cannot be a sixth with that remainder.
+
+The smallest genus admitting the generating configuration is **four**, realized by a degree-three map to the line. A positive answer to the common-cover problem in characteristic three thus requires such five classes on some étale level of every tower.
 
 [Proof](../../Proofs/tango/tango_pairs_and_five_term_relations_in_characteristic_three.md)

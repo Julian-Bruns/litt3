@@ -26,6 +26,8 @@ Let \(f:X\to\widehat P\) for an abelian variety \(P\) of dimension \(h\) and let
  \Phi_P\bigl(\mathbf L\!\bigwedge^c E\bigr)
              \simeq (-1)^* R\sigma_{c*} B^{(c)}[c-h].
 \]
-The exterior power is the [two-term construction](polynomial_functors_preserve_the_sum_bound_on_fourier_mukai_support.md). At \(c=0\) use the origin as the sum. This computes the [exceptional locus on abelian covers](the_exact_exceptional_locus_for_sections_on_an_abelian_cover.md).
+Here the derived exterior power means the displayed divided-power complex shifted by \([c]\), using a presentation of \(E[-1]\). Take the origin as the sum at \(c=0\).
+
+In particular, under a general degree-zero twist the exterior power has **no positive hypercohomology**. If the sum map is not dominant, all degrees vanish off the negative of its image. This always applies when \(c<h\). This computes the [exceptional locus on abelian covers](the_exact_exceptional_locus_for_sections_on_an_abelian_cover.md).
 
 [Proof](../../Proofs/sections/cohomology_of_symmetric_products_with_vector_bundle_coefficients.md)

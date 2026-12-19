@@ -28,6 +28,16 @@ For the first identity differentiate \(\Phi_i\) of a lifted Hodge section by hor
 
 ## Detecting vanishing
 
-For strongly semistable \(E\) its slope is \(g-1\) by \(\theta\). Tensor products of strongly semistable bundles on a curve are strongly semistable. Hence \(S\) and its equal-slope quotient \(N\) are strongly semistable of slope \(2-2g\) when nonzero. Thus \(H^0(S)=H^0(N)=0\), giving uniqueness by the deformation sequence.
+If \(H^0(N)=0\), then \(H^0(S)=0\) since \(T_X\) has negative degree. The deformation sequence now gives uniqueness of both lifts. The test's vanishing implies \(H^0(N)=0\) by pulling a section back and multiplying by a nonzero differential.
 
-For \(M=N\) in this case, or \(M=T_X\) unconditionally, \(H^0(F^*M\otimes\omega_X)=0\). A splitting of a Frobenius-pulled-back extension of \(\mathcal O\) by \(M\) therefore has zero derivative in the canonical connection. It descends by Cartier descent, proving injectivity on \(H^1(M)\). Apply this to \(\bar\alpha\). Finally \(\operatorname{tr}\theta(v)=rv\), so tracing the change of base and the formula for \(c\) proves both trace assertions.
+For \(M=N\) under this vanishing, or \(M=T_X\) unconditionally, \(H^0(F^*M\otimes\omega_X)=0\). A splitting of a Frobenius-pulled-back extension of \(\mathcal O\) by \(M\) therefore has zero derivative in the canonical connection. It descends by Cartier descent, proving injectivity on \(H^1(M)\). Apply this to \(\bar\alpha\). Finally \(\operatorname{tr}\theta(v)=rv\), so tracing the change of base and the formula for \(c\) proves both trace assertions.
+
+For strongly semistable \(E\) of slope \(g-1\), the tensor theorem for strongly semistable bundles gives \(S\) and its equal-slope quotient \(N\) strongly semistable of slope \(2-2g\) when nonzero. This gives the vanishing. If \(p\nmid r\), normalized trace splits off \(T_X\), so a section in the test gives a homomorphism
+\[
+                  F^*E\longrightarrow (F^*E)^\vee\otimes\omega_X.
+\]
+It is zero by the stated minimum slope bound. The same argument applies after every finite étale pullback, since Harder–Narasimhan filtrations pull back by Galois descent.
+
+## Étale descent
+
+The class \(\bar\alpha\) pulls back under finite étale maps, by lifting the map over a chosen base lift and pulling back the local summands. For \(\mu_{\max}(N)<0\) no pullback of \(N\) to a connected finite étale cover has a section, since the maximal slope piece on a Galois closure descends. A splitting of the extension representing \(\bar\alpha\) on such a closure is unique, hence invariant and descends. This proves the assertion even when the lift upstairs was allowed to choose its own base. The same proof works whenever \(N\) has no sections on any such cover.

@@ -1,10 +1,22 @@
 # Wronskians and marked fibres in every characteristic at least five
 
-For \(b=(p-1)/2\), the [hyperelliptic interpolation formula](../../Theorems/partners/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) gives the basis \(x^i\eta_q,\ i=0,\ldots,b-1,\ \eta_q=dx/y\), over the \(p\)-th powers for the rational span of the global kernel. Use the even-degree model for an arbitrary rational function, with infinity off the marks. After a separating pullback \(x\) remains a separating parameter, so the basis remains independent.
+By the [hyperelliptic interpolation formula](../../Theorems/partners/the_cartier_kernel_from_inverse_frobenius_at_hyperelliptic_branch_points.md) the two rational spans have dimension \(b=(p-1)/2\). They have power bases in the two hyperelliptic coordinates, with the fixed divisor factors absorbed in the generators. Use coordinates finite at the points in question, since inversion just rescales the power span. At an endpoint the order residues plus one are
+\[
+                  \sigma(x)\{1,\ldots,b\}.
+\]
+Indeed away from mismatches they are \(1,\ldots,b\) or \(1,3,\ldots,p-2\), the latter equal to \(-2\{1,\ldots,b\}\). A missing mark shifts the ordinary progression by \(b\), an extra branch mark shifts the odd progression by \(2(b+1)\equiv1\). These give labels \(-1,2\), respectively. The multiplier is unique since the sum of \(1,\ldots,b\) is nonzero modulo \(p\).
 
-Put \(c=\binom b2,\ k=b+c\). The Wronskian of the displayed basis is a nonzero constant times \(\eta_q^b(dx)^c\), by the triangular determinant on the monomials in \(x\). In the even-degree model this has order \(c\) at every mark, zero at other finite points, and \(b(q-3)/2-2c=b(q-p)/2\) above infinity. The last order is divisible by \(p\). In characteristic five this says that the Wronskian of any rational basis has the reduced Weierstrass divisor modulo five.
+Tame pullback multiplies these shifted residues by the index. At a wild point apply the [power-basis residue formula](wronskian_residues_force_ramification_for_shared_differential_spaces.md). The generator has order \(\delta_h\bmod p\) and the step is \(1+\delta_h+e_h(e_x-1)\equiv1+\delta_h\) by transitivity of the different. This gives the signed rule.
 
-Use the [Wronskian residue and different bound](wronskian_residues_force_ramification_for_shared_differential_spaces.md). The source has \(j(q+1)\) old marked points. At any other point above a target mark a tame index must solve \(e(c+k)\equiv k\bmod p\). Since \(c+k=b^2\), the least positive solution is \(e=b\): indeed \(k/b^2=(b+1)/(2b)\equiv b\bmod p\). The different therefore costs at least \(w\big((r+1)\deg h-j(q+1)\big)\). Hurwitz gives the claimed degree inequality. On a direct map use functoriality of Cartier and equality of dimensions to see that containment always holds.
+Put \(c_f=c(f(P)),\ c_h=c(h(P))\). In the tame case \(e_h c_f\equiv c_h\bmod p\), so \(e_h c_f\ge c_h\). Hence
+\[
+ \delta_h\ge e_h(1-1/c_h)-(1-1/c_f).
+\]
+This holds also for wild points since \(\delta_h\ge e_h\). Sum and use Hurwitz for the weighted inequality.
+
+There are \(j(q+1)\) points over the source marks. Outside these, a tame index over a target mark satisfies \(2e_h\equiv\pm1\), hence \(e_h\ge b\). By the same cost estimate the different has degree at least \(w((r+1)\deg h-j(q+1))\). Hurwitz gives the claimed inequality. For a direct map use functoriality of Cartier and equality of dimensions.
+
+For the additional Wronskian assertion on a full set, use the even-degree model with infinity off the marks. A basis over \(p\)-th powers is \(x^i\eta_q,\ 0\le i<b,\ \eta_q=dx/y\). Its Wronskian is a nonzero constant times \(\eta_q^b(dx)^c\) with \(c=\binom b2\). This has order \(c\) at each mark, zero at other finite points, and \(b(q-p)/2\) above infinity, divisible by \(p\).
 
 ## A transverse space on the first double cover
 

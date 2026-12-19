@@ -8,7 +8,7 @@ Use the [canonical reduction and algebra frames](clumpless_jet_orbits_and_compat
 \[
  P(z)\longmapsto P(f(z))f'(z)^{b/N}.
 \]
-The span in the statement is the smallest \(K_{p^m}\)-stable space containing \(1\). Indeed any substitution factors as a translation after a centred substitution. The translation acts first on pullback and fixes \(1\), and the centred group is smooth, so its points suffice. This also proves descent of the subspace despite the scalar ambiguity. By [scaling and infinitesimal translation](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#roots-and-the-first-derivative-coefficient) it is spanned by monomials and contained in every nonzero stable subspace.
+The [minimal derivative span](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#roots-and-the-first-derivative-coefficient) is monomial and is contained in every nonzero stable subspace, even with this scalar ambiguity. Thus it descends canonically.
 
 The diagonal ideal filtration after Frobenius pullback has precisely the graded lines \(L\omega^i,\ i\in I\), by the calculation in frames centred at each point. Higher weights are subbundles. Thus this is the Harder–Narasimhan filtration. It persists under further Frobenius pullback and its lowest index is zero. This proves both slope formulas. Changing the root \(L\) costs only a cyclic étale cover. The reduction is independent of every frame choice by the [canonical quotient](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#canonical-quotient).
 

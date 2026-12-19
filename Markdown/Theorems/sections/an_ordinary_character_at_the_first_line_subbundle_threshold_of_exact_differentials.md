@@ -23,6 +23,6 @@ miss \(W_s(B_1)\). This is a finite test on \(J_X/P\). If it passes, \(z\) can b
 \]
 For \(P=J_X\) the hypothesis is precisely that \(B_1\) has no line subbundle of degree at least \(g/(p-1)\).
 
-Under the same hypothesis, a single connected finite étale cover gives a filtration by positive lines for every rank-two bundle \(E\) of degree at least \(g-1\) with all quotient lines positive. Consequently one cover suffices for global generation, vanishing of the pullback maps on \(H^1\), and interpolation for every \(E(-Z)\) satisfying these bounds.
+Under the same hypothesis, a single connected solvable Galois étale cover gives a filtration by positive lines for every rank-two bundle \(E\) of degree at least \(g-1\) with all quotient lines positive. Consequently one cover suffices for global generation, vanishing of the pullback maps on \(H^1\), and interpolation for every \(E(-Z)\) satisfying these bounds, including independent interpolation of bounded length upstairs.
 
 [Proof](../../Proofs/sections/an_ordinary_character_at_the_first_line_subbundle_threshold_of_exact_differentials.md)

@@ -14,6 +14,6 @@ Equivalently the spans of \(1,x_i\) over \(q\)-th powers define a subbundle \(\m
                       0\longrightarrow\mathcal O\longrightarrow
                       \mathcal P\longrightarrow A\longrightarrow0 .
 \]
-For any positive line \(U\) and \(t\in H^0(AU)\), after further étale pullback one can find \(w\in H^0(U^q)\) with coefficients \(w_i=s_i^q+t_i^q x_i\) in the corresponding frames. For \(t\ne0\) one may arrange disjoint zero divisors of \(w,t\), and then \(w\) has only simple zeros.
+For any positive line \(U\) and \(t\in H^0(AU)\), after further étale pullback one can find \(w\in H^0(U^q)\) with coefficients \(w_i=s_i^q+t_i^q x_i\) in the corresponding frames. A single cover works for all \(U,t\) on the coordinate level. For any fixed \(n\), on that same final cover one can prescribe the free coefficients \(s_i\) on any subscheme of length at most \(n\), in one chosen chart per support point. If \(t\ne0\) and the prescriptions avoid common zeros with \(t\), one may arrange disjoint zero divisors of \(w,t\), and then \(w\) has only simple zeros. Both covers can be taken Galois with solvable group over the curve carrying \(A\).
 
 [Proof](../../Proofs/primitives/affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md)

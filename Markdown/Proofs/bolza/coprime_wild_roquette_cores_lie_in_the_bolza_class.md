@@ -1,14 +1,14 @@
 # Models for the normalized wild signatures
 
-Use the [coprime genus-defect theorem](../../Theorems/monodromy/coprime_roquette_defects_bound_cored_span_degrees.md). The common orbicurve is rational with one wild mark and at most one other mark, which is tame. Write \(e\) for the full wild inertia order, \(N\) for the tame order with \(N=1\) if absent, \(k\) for the normalized degree, and \(b\) for the lower break when the wild group is cyclic of order five. Its proof reduces to the numerical genus-two equations on the normalized fibre counts. In the weak branch \(Q=5\), the equations \(2=3x-y\), \(5cx=Ny\) with \(c\mid4\) give the four corresponding entries in the [genus-two list](../../Theorems/towers/genus_two_orbifold_bound_characteristic_five.md). The nonweak rows of the normalized proof give the other entries of that list, with the cyclic one-mark break-two entry already excluded.
+Use the [coprime genus-defect theorem](../../Theorems/monodromy/coprime_roquette_defects_bound_cored_span_degrees.md). The common orbicurve is rational with one wild mark and at most one other mark, which is tame. Write \(e\) for the full wild inertia order, \(N\) for the tame order with \(N=1\) if absent, \(k\) for the normalized degree, and \(b\) for the lower break when the wild group is cyclic of order five. Use the [genus-two list](../../Theorems/towers/genus_two_orbifold_bound_characteristic_five.md) with the three full-core exclusions from the coprime theorem. The exclusions apply before reduction. An auxiliary orbifold cover need not be the full core of the two given endpoint fields.
 
 For \(e=5c\), the degree-\(r\) Kummer map \(t=s^r\), with \(r=\gcd(c,N)\), gives a finite étale representable orbifold cover with local orders \(5c/r,N/r\). Indeed the completed fields at zero and infinity are the corresponding tame subextensions. The lower break \(b\) is unchanged because the wild subgroup is unchanged. For the cyclic order-five group, the resulting signatures are as follows.
 
 | \(b\) | Original \((e,N;k)\) | Reduced \((e,N;k)\) |
 |---|---|---|
-| 1 | \((5,2;20),(10,4;40),(20,8;80)\) | \((5,2;20)\) |
+| 1 | \((10,4;40),(20,8;80)\) | \((5,2;20)\) |
 | 1 | \((20,7;280)\) | \((20,7;280)\) |
-| 2 | \((10,2;10),(20,4;20),(40,8;40)\) | \((5,1;5)\) |
+| 2 | \((20,4;20),(40,8;40)\) | \((5,1;5)\) |
 | 2 | \((20,3;120),(40,6;240)\) | \((20,3;120)\) |
 | 3 | \((10,1;20),(20,2;40),(30,3;60),(60,6;120)\) | \((10,1;20)\) |
 

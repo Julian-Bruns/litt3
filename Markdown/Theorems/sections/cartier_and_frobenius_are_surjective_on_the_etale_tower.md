@@ -23,7 +23,7 @@ It can have solvable group with abelianization of order prime to any finite list
  H^0(X,\omega_X\otimes F^*E)&\ \xrightarrow{C^a}\ H^0(X^{(a)},\omega_{X^{(a)}}\otimes E)
  \end{split}
 \]
-lift after pullback. The Cartier lifts allow compatible prescribed jets on the \(q\)-fold thickening of a divisor of degree \(d\) on the base, on every sheet.
+lift after pullback. The Cartier lifts allow compatible prescribed jets on the \(q\)-fold thickening of a divisor of degree \(d\) on the base, on every sheet. **On the same Galois cover** one can also prescribe compatible jets independently above any divisor of bounded length upstairs. More precisely, for any fixed bound \(n\) one can prescribe on the Frobenius inverse image of \(D'+Z\), where \(D'\) is the pullback of that base divisor and \(Z\) has length at most \(n\). The data over \(D'\) must come from the base. Compatibility means that applying Cartier gives the restriction of the form to be lifted.
 
 If \(E\) is nonzero and \(F^*E\) is semistable of slope zero, the spaces of sections of both bundles can be made arbitrarily large under the same disjointness condition. At finitely many distinct points of the pointed inverse limit one can prescribe arbitrary compatible finite jets of Cartier lifts on some level.
 

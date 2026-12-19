@@ -8,7 +8,7 @@ An inclusion \(G\hookrightarrow F_*L\) sends every nonzero \(M\to G\) to a nonze
 
 Thus \(T\le\ell/q\) with \(\epsilon=0\) at equality. Otherwise use \(\epsilon\le1\). Apply the [rank-two dimension formula](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md), observing \(d-b-T-\epsilon\le T\) by \(e_T\le\epsilon\).
 
-In the first-jet case the Wronskian gives an isomorphism \(F^*\det G\simeq L^2 K_C\), since the transition entries from \(G\) are killed by differentiation. Factoring out the common zero of a line map contributes a multiple of \(q\) to the adjoint order. The primitive pair contributes zero or one by first-jet independence. Substituting for \(\ell\) proves the range, using integrality of \(t\). If \(t=\ell/q\) and \(I_t\ne\varnothing\), the maximal lines are isolated with \(d-2T=2b/q\). The weighted inequality is the counting part of the same formula.
+In the first-jet case the Wronskian gives an isomorphism \(F^*\det G\simeq L^2 K_C\), since the transition entries from \(G\) are killed by differentiation. Factoring out the common zero of a line map contributes a multiple of \(q\) to the adjoint order. The primitive pair contributes zero or one by first-jet independence. Substituting for \(\ell\) proves the range, using integrality of \(t\). If \(t=\ell/q\) and \(I_t\ne\varnothing\), the maximal lines are isolated with \(d-2T=2b/q\). The subline bound \(T=d/2-b/q\) gives stability, so the weighted inequality applies.
 
 ## Prescribing the remainder
 

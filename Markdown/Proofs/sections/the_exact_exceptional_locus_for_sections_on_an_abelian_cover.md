@@ -15,7 +15,11 @@ Here \(R\) is the Raynaud bundle of the cover. The first equality is Riemann–R
                         R\sigma_{c*} B^{(c)}[c-h].
 \]
 
-Suppose the fibre is finite. The map is finite near this fibre by properness. At each point upstairs, pull back \(h\) regular parameters at \(y_z\). The required group is Koszul homology in degree \(h-c\) on the resulting functions with coefficients in a free module of rank \(m^c\). In the regular local ring of dimension \(c\) take \(c\) general linear combinations of the functions forming a system of parameters, and complete the combinations to an invertible matrix. This is possible by successively avoiding the minimal primes of positive dimension since the common zero is isolated. The \(c\) parameters form a regular sequence. Modulo them the top remaining Koszul homology is the annihilator of the remaining functions. Its length is the length of the quotient by these functions by duality in the Artin Gorenstein complete intersection. This gives the formula including nonreduced fibres.
+Dualize before taking the fibre. By duality for the proper map \(\sigma_c\) between smooth varieties the shift cancels the relative dimension. Trivializing the canonical line of \(\widehat P\), the resulting perfect complex is
+\[
+                  R\sigma_{c*}\big((B^{(c)})^\vee\otimes\omega_{X^{(c)}}\big).
+\]
+Derived fibres commute with duality of perfect complexes, so degree zero has the same dimension as before. Near a finite fibre the map is finite by properness. The complex is then a sheaf in degree zero and its zeroth derived-fibre cohomology is its ordinary fibre. This has dimension \(m^c\) times the scheme length, including at a nonreduced fibre.
 
 The map is generically finite onto its image. Successive sums of the image curve grow by one in dimension until they fill \(\widehat P\), since the differences generate \(\widehat P\). Use the origin at \(c=0\). The general fibre length is therefore the degree onto the image. Since \(z\mapsto y_z\) is a translated étale isogeny, the general-fibre lower bound extends to its whole inverse image of the sum by semicontinuity. For the full Jacobian the fibres are complete linear systems. A unique member gives a reduced point, and on the smooth part of theta the linear system has just one member by the determinant presentation of theta.
 

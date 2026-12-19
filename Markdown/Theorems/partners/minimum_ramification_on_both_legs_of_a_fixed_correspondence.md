@@ -1,6 +1,6 @@
 # Least simultaneous ramification of lifts of a prescribed correspondence
 
-Version 4. Fix finite separating maps \(v_i:L\to T_i\) on the **same** smooth connected projective curve and finite separating covers \(a_i:V_i\to T_i\), for any finite nonempty list over an algebraically closed field. The covers can have arbitrary wild, nonuniform or non-Galois ramification. Form the normalized simultaneous pullback over \(L\). Write \(\chi(X)=2g(X)-2,\ k_i=\deg v_i/\deg a_i\), and let
+Version 5. Fix finite separating maps \(v_i:L\to T_i\) on the **same** smooth connected projective curve and finite separating covers \(a_i:V_i\to T_i\), for any finite nonempty list over an algebraically closed field. The covers can have arbitrary wild, nonuniform or non-Galois ramification. Form the normalized simultaneous pullback over \(L\). Write \(\chi(X)=2g(X)-2,\ k_i=\deg v_i/\deg a_i\), and let
 \[
  b=\min_{W}\frac{\deg\operatorname{Diff}(W/L)}{\deg(W/L)}
 \]
@@ -16,7 +16,7 @@ over its connected components. Among all actual connected simultaneous lifts \(\
  \sum_{Q,r\ge0}\frac{|I_{Q,r}|}{|I_{Q,0}|}
  \left(1-\frac{\#(I_{Q,r}\backslash\Omega)}{|\Omega|}\right)
 \]
-over those orbits. Only finitely many terms are nonzero. Tame inertia requires only cycle counts. The global orbit keeps local sheet choices on the same component.
+over those orbits. Only finitely many terms are nonzero. Tame inertia requires only cycle counts. For a zero-cost test on the target legs one need not compute the breaks. Choose one global orbit \(\Omega\). At every \(Q\), for each sheet tuple in that orbit, compare the embedded completed fields of the \(V_i\) in the chosen local closure. All legs can be étale on this component precisely when, for **every** such tuple, the fields coincide and contain the completed field of \(L\).
 
 **Divisible fibres and the orbifold canonical degree.** Let \(V\to T\) be a finite separable map of smooth projective connected curves over an algebraically closed field. Assume all points above each \(t\) have the same tame index \(m_t\), including \(m_t=1\) at unmarked points. Given any finite separable \(h:C\to T\), choose **any one connected component** \(W\) of the normalized fibre product. Write \(u:W\to C,\ v:W\to V\). At \(P\in C\) put \(e=e_P(h),\,m=m_{h(P)},\,d=\gcd(e,m)\), and \(w_P=\delta_P(h)-e+1\) for the wild excess of the different. Then
 \[

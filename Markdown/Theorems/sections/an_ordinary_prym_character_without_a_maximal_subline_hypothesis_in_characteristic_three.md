@@ -14,7 +14,7 @@ There is one connected finite étale \(u:Y\to X\) and an [ordinary character](li
 \]
 One may take \(u\) of two-power degree and \(T\) of order dividing \(4\ell\) for any sufficiently large prime \(\ell\). The threshold \(2b/3\) for \(\rho=1/3\) cannot be lowered on a curve carrying a Tango class.
 
-* **One finite étale cover of \(X\)** makes every rank-two bundle with a degree-zero subline and degree strictly above \((3-\rho)b/4\) contain a positive line. If all line quotients are positive, one also obtains global generation and zero pullback on first cohomology, simultaneously.
+* **One connected solvable Galois étale cover of \(X\)** makes every rank-two bundle with a degree-zero subline and degree strictly above \((3-\rho)b/4\) contain a positive line. If all line quotients are positive, one also obtains global generation and zero pullback on first cohomology, simultaneously. The same cover can be chosen to separate jets of any fixed bounded length upstairs.
 * With \(B_X=F_*\mathcal O_X/\mathcal O_X\) for absolute Frobenius, every saturated subline \(N\subset B_X\) of degree \(t<(5+\rho)b/8\) can be strictly improved in normalized degree after finite étale pullback. Thus an [exact-form defect](../tango/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md) on \(X\) strictly above \((1-3\rho)/8\) cannot minimize the defect on the tower.
 
 In particular, on **every** tower some \(B_1\) has a subline of degree strictly greater than \((g-1)/2\) at that level.

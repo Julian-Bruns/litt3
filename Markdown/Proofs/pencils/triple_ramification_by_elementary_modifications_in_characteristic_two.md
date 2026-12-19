@@ -24,11 +24,11 @@ Suppose two sections have nonzero determinant with only simple zeros, all on the
 
 Include an extra prescribed unramified point if the list is empty. At each prescribed \(P\), replace the local frame by \(b,bt^{m_P}\) if \(m_P\equiv1\pmod q\), and by \(bt,bt^{m_P+1}\) if \(m_P\equiv-1\pmod q\). Call the resulting bundle \(E'\). These are bases of the rational space. Their determinants in the original frames have valuations \(\lfloor(m_P+1)/q\rfloor\) on \(B\).
 
-Fix an effective divisor \(T\) on \(B\) supported at exactly these points, with \(qT_P>m_P\). In a sufficiently high line twist \(F\) of \(E'\) choose two sections
+Fix an effective divisor \(T\) on \(B\) supported at exactly these points, with \(qT_P\) greater than \(m_P\) and every jet order requested there. In a sufficiently high line twist \(F\) of \(E'\) choose two sections
 \[
  i:\mathcal O_B^2\longrightarrow F
 \]
-whose matrix in the new frames modulo \(T\) is a prescribed constant invertible matrix at each point. This makes the quotient a constant projective transformation of \(t^{m_P}\) through order \(m_P\). Choose the transformation to give the desired image.
+whose matrix in the new frames modulo \(T\) is prescribed and invertible at each point. After removing the common factor the row of local functions is \((1,t^{m_P})\) times this matrix through the requested order, giving precisely the indicated jets. A constant matrix suffices to prescribe just the image.
 
 Elsewhere take the sections general, with simple determinant divisor \(S\) on the good open. At every point of \(S\) require the image line to differ from the specified line \(A(0)=0\). Also require the first row of the two columns and its \(u\)-derivative to be independent there. The projective first rows at the different points of \(S\) must be distinct and avoid the finite forbidden set, including the prescribed images. These conditions follow from independent first jets at two other points for high twists. At one variable point a repeated determinant zero, both values in the specified line, or a determinant zero with any indicated first-row failure imposes at least two conditions. Two determinant zeros with proportional nonzero first rows impose three. Use also \(H^1(F)=0\).
 
@@ -37,6 +37,21 @@ At \(P\in S\) the image lattice is given by \(B_1(0)=c_P A(0)\). We replace this
  h=h^1(B,\mathcal O_B(-T)),\qquad N\ge4h+1 .
 \]
 Take all centres distinct on the good open away from \(T\). At the \(Q_j\) require the same distinctness and avoidance of projective first rows among all centres. This is a nonempty open condition since the ratio of the initial columns as functions on \(C\) is nonconstant by the local test off \(S,T\). Further open conditions will be imposed below. Work in \(F(D)\) for \(D=S+\sum Q_j\). In the local frames the initial columns have acquired a factor \(u\) at every centre.
+
+## An effective starting degree
+
+Write \(a=\sum_P\lfloor(m_P+1)/q\rfloor\). Choose for \(|S|=\deg F\) the least integer of parity \(\deg E-a\) strictly greater than
+\[
+              4g+2\deg T+4+a+2|g-1|/q .
+\]
+Then every \(n\equiv |S|\bmod2\) with \(n\ge3|S|+8h+2\) works in the construction below.
+
+Indeed evaluation of the local frames \(b,bt\) gives a line quotient \(L\) of the Frobenius pullback of \(E\). In the frame the quotient is \((1,t)\), and differentiation identifies its kernel with \(L\otimes\omega_C\) since \(dt\) is a local basis. Thus \(\deg L=q\deg E/2-(g-1)\). Any line quotient of \(E\) pulls back to one of degree at least the smaller of these two line degrees. Hence
+\[
+ \mu_{\min}(E)\ge\deg E/2-|g-1|/q,\qquad
+ \mu_{\min}(F)\ge(|S|-a)/2-|g-1|/q .
+\]
+For the second inequality \(E'\subset E\) contains \(E\) twisted down by the length-\(a\) modification divisor, and the final line twist raises the slope by its degree. Our choice gives \(\mu_{\min}(F)>2g-2+\deg T+4\). By duality this suffices for all the interpolation and vanishing above, including the two simultaneous first jets. With no prescriptions use one unramified point and \(\deg T=1\), so \(a=0,\ h=g\) and \(3|S|+8h+2\le22g+28\).
 
 ## Two local families
 
@@ -118,7 +133,11 @@ Finally the existence over the extension gives existence over \(k\). Pairs of se
 
 The number of new points of index \(q-1\) is \(3|S|+2N\), with \(N\) arbitrary sufficiently large and \(S\) fixed. Its parity is \(\deg E'\equiv\deg E-\sum_P\lfloor(m_P+1)/q\rfloor\). Riemann–Hurwitz gives the claimed degree formula. Taking no prescribed ramification shows \(\deg E\) even for odd \(q\). For \(q=4\), the [bundle calculation](parity_of_the_a_number_under_tame_maps_in_characteristic_two.md) gives \(\deg E\equiv a(C)\), and \(\lfloor(m+1)/4\rfloor\equiv(m^2-1)/8\bmod2\) for odd \(m\). If \(8\mid q\), pull \(E\) back to the second twist, multiplying its degree by the even number \(q/4\). It still has frames \(b,bt\) in the space over fourth powers, whose dimension stays two since \(f\) is separating. The same bundle calculation forces \(a(C)\) even.
 
-For \(q=4\) without prescribed ramification, all inertia generators are single 3-cycles. Their conjugates generate the monodromy since the line has no nontrivial étale cover. A transitive group generated by 3-cycles is alternating. Indeed their supports form a connected hypergraph. Starting with one triple, adjoining a triple meeting the existing alternating set in two points gives the alternating group on the enlarged set by conjugation. If it meets in one point, conjugate it to replace that point by another old point. The two new cycles generate the alternating group on those four points, reducing to the two-point case.
+With no prescribed ramification write \(k_0=q-1\). All inertia generators are single \(k_0\)-cycles. Their conjugates generate the monodromy since the line has no nontrivial étale cover. Suppose there is a proper system of blocks of size \(c>1\). Some inertia generator moves blocks, and its single cycle consists of whole blocks, so \(c<k_0\). No other such cycle can then be internal to one block. Thus the degree-\(c\) map to the intermediate curve has index \(c\) at each of the \(n\) ramified points, by taking the ratio of cycle lengths. Hurwitz gives
+\[
+             2g-2\ge-2c+n(c-1),\qquad n\le2+2g/(c-1).
+\]
+This contradicts \(n\ge22g+28\). The action is primitive and \(d-k_0\ge3\) by the degree formula. Now [Jones's cycle theorem](https://arxiv.org/pdf/1209.5169#page=1) gives \(A_d\) in the monodromy. The signs of the generators give the assertion. For \(q=4\) we have \(n=d+g-1\), giving the stated degree threshold.
 
 ## Matching two orbits
 

@@ -13,7 +13,13 @@ Fix \(q\) and a rank bound. On **one** connected finite étale \(u:Y\to X\), eve
 
 * If \(\lambda_X=2b\), in particular in characteristic two, there is no further restriction.
 * In every characteristic it suffices that the semistable factors of the Harder–Narasimhan filtration have rank at most two. If \(\lambda_X>3b/2\), in particular in characteristic three, rank at most three suffices.
-* More generally for factors of rank at most \(r\ge2\) it suffices that \(2(1-1/(r(r-1)))b<\lambda_X\).
+* More generally for factors of rank at most \(r\ge2\) it suffices that \(w_r b<\lambda_X\) with the [flag width](line_flags_with_bounded_degrees_on_finite_etale_covers.md)
+\[
+ w_r=\begin{cases}
+  2-1/(r-1),&2\le r\le5,\\
+  2-2/((r-2)(r-3)),&r\ge6.
+ \end{cases}
+\]
 
 The filtration by these factors descends too. One can prescribe the determinant root \((\det V)^q\simeq u^*\det E\) when chosen in advance, allowing further étale pullback.
 
@@ -36,6 +42,13 @@ The threshold for lifting **all** extension classes is exact. For any line \(N\)
                F^a:H^1_\infty(N)\longrightarrow H^1_\infty(N^q)
 \]
 is onto precisely when \(-q\deg N<\lambda_X\). Otherwise the cokernel has infinite dimension.
+
+More generally one can test extensions of two **bundles** \(V,U\), with a prescribed splitting on \(Z\). Put \(N=\operatorname{Hom}(V,U)(-Z)\). All extensions of \(F^{a*}V\) by \(F^{a*}U\) with splitting on \(qZ\), on every étale level, descend after further étale pullback if and only if
+\[
+       (F_*^a\mathcal O/\mathcal O)\otimes N
+                  \quad\text{has positive last jump}.
+\]
+If this fails, the cokernel on extension classes in the limit is infinite-dimensional. It suffices that the last jump of \(N\) be greater than \(-\lambda_X/q\).
 
 ## Rank two
 

@@ -8,6 +8,8 @@ Over **any** such field the chain stabilizes if for infinitely many \(n\)
 \[
                      \epsilon_n=c|P_n|+K
 \]
-for a fixed rational \(c\) and a fixed \(K\ge0\). One may allow finitely many choices of \((c,K)\). In this case, clearing denominators by \(D\), every jet quotient through lower index \(h\) on those levels has order at most \(D^2(K+h)^2\) for \(h\ge1\).
+for fixed rational \(c,K\) with \(K\) not a negative integer. One may allow finitely many choices of \((c,K)\). In this case, clearing denominators by \(D\), every jet quotient through lower index \(h\) on those levels has order at most \(D^2\max\{(K+1)^2,(K+h)^2\}\) for \(h\ge1\).
+
+In fact if a chain with one fixed affine formula on infinitely many levels does **not** stabilize, then \(K=-b\) for a positive integer \(b\). Eventually \(b\) is the last break, and the union has a central elementary abelian subgroup of finite index given by the \(b\)-th lower group.
 
 [Proof](../../Proofs/towers/bounded_mean_ramification_and_increasing_unions_of_wild_groups.md) · [Ascending chains on étale towers](one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md#the-whole-common-cover-class)

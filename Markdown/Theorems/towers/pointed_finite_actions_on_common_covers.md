@@ -1,10 +1,10 @@
 # Finite local actions transferred through an unmarked étale span
 
-Let \(X\gets C\to Y\) be an actual finite étale span of smooth projective connected hyperbolic curves over an algebraically closed field. Suppose a finite group \(P\subset\operatorname{Aut}(Y)\) fixes \(y\in Y(k)\). There is a further smooth projective étale cover \(D\to C\) on which \(P\) acts faithfully fixing a point \(d\) above \(y\), with the original local action under the completion isomorphism. The action is compatible with \(D\to Y\). Write \(K=k(X)\subset k(D)\) using the actual first leg.
+Let \(X\gets C\to Y\) be an actual finite étale span of smooth projective connected hyperbolic curves over an algebraically closed field. Suppose a finite group \(P\subset\operatorname{Aut}(Y)\) fixes \(y\in Y(k)\). For any \(c\in C\) over \(y\) there is a further connected smooth projective étale cover \(D\to C\) of degree at most \((\deg(C/Y))^{|P|-1}\) on which \(P\) acts faithfully fixing a point \(d\) above \(c\), with the original local action under the completion isomorphism. The action is compatible with \(D\to Y\). Write \(K=k(X)\subset k(D)\) using the actual first leg.
 
 * If \(\bigcap_{s\in P}sK\ne k\), there is an effective orbifold atlas of \(X\) whose inertia at some point contains this full local action of \(P\), with its ramification filtration.
 * For any nonidentity \(s\in P\), the joint image of the maps \(D\to X\) and \(D\xrightarrow{s}D\to X\) normalizes to an actual non-diagonal étale self-correspondence of \(X\). At the image of \(d\) its pointed branch has germ conjugate to \(s\).
-* If \(X\) has genus two in characteristic five and \(s\) has order five with lower jump \(b\), the degree of this minimal self-correspondence over each copy of \(X\) is at least \((b+1)/4\). It is coreless whenever \(b+1>168000\). Already \(b>6\) forces \(\bigcap_{j=0}^4s^jK=k\).
+* If \(X\) has genus two in characteristic five and \(s\) has order five with lower jump \(b\), the degree of this minimal self-correspondence over each copy of \(X\) is at least \((b+1)/4\). It is coreless whenever \(b+1>84000\). Already \(b>6\) forces \(\bigcap_{j=0}^4s^jK=k\).
 
 [Proof](../../Proofs/towers/pointed_finite_actions_on_common_covers.md).
 

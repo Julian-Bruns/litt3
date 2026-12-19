@@ -8,11 +8,11 @@ In a realization write the forms as \(t_i h\). The map to \(Y\) is separable. Ot
 
 Write \(z=dt/h\) and expand \(z^{p-1}=\sum_{l=0}^{p-1} t^l a_l^p\) over the \(p\)-th powers on the source. Since \(h=z^{-p}z^{p-1}dt\), Cartier gives \(a_{p-1-j}=T(t^j)\) for the indicated \(j\). Thus \(z^{p-1}=B\). At a point above \(y\) with index \(e\) and different \(d\), the minimum order of the pulled back system is \(d-e w_y\). It must vanish.
 
-If \(p\nmid e\), then \(d=e-1\) and the denominator of \(w_y\) gives \(e\mid p-1\). Otherwise \(d\ge e\), so \(w_y\ge1\). To see equality, first pass only to the normalization \(Y'\) of \(Y\) in \(L(z)\), with index \(m\mid p-1\) at the point in question. The same Cartier calculation in reverse makes every \(t_i\,dt/z\) fixed there. A Cartier-fixed rational differential has at most simple poles by the local Cartier formula. Thus \(m-1-mw_y\ge-1\), proving the claim. This argument also shows the weights are intrinsic, since \(B=(dt/h)^{p-1}\) on this cyclic cover, where the reconstruction works whenever \(T\) exists.
+## The intermediate curve
 
-## Sufficiency
+Conversely suppose \(T\) exists and adjoin \(z^{p-1}=B\), giving \(Y'\). The calculation in reverse makes all \(t_i\,dt/z\) Cartier fixed. Above \(y\) the tame index \(m\) is exactly the denominator of \(w_y\) by the Kummer equation. Their minimum order is \(m-1-mw_y\). It is at least \(-1\), since a Cartier-fixed rational form has at most simple poles. A positive minimum can never be removed by separable pullback. Thus the only possibilities for a realization are \(0,-1\), exactly the stated weights. The weights are intrinsic since the construction recovers the fixed system up to a prime-field scalar.
 
-On \(Y'\) the tame index is exactly the denominator of \(w_y\), by the Kummer equation. Thus at weights below one the forms generate the regular canonical line, and at weight one their minimum order is \(-1\). They generate \(\omega_{Y'}(S)\) for the reduced divisor \(S\) over weight one. This line has positive degree since the ratios are nonconstant. Apply [realization of a logarithmic canonical line](realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md) to obtain \(X\). All forms stay Cartier fixed by separable naturality. For any prescribed map with \(d=e w_y\) the divisor orders of \(B\) upstairs are multiples of \(p-1\). Adjoining the root is étale and the same calculation of minimum orders proves generation. In the absence of weight one, transitivity of differents forces the map from every realization to \(Y'\) to be étale.
+For these weights the forms generate \(\omega_{Y'}(S)\). Its degree is positive by the nonconstant ratios. On any further curve the forms generate the canonical line precisely when differentiation identifies the pullback of this logarithmic line with that line. Such maps exist by [logarithmic realization](realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md). For any prescribed \(f\) with \(d=e w_y\), the orders of \(f^*B\) are multiples of \(p-1\). Thus adjoining its root is étale, and the same minimum-order formula proves generation.
 
 ## Prime-field rational normal curve
 
@@ -20,4 +20,4 @@ Its normalization is a genus-zero curve over a finite field, hence has a rationa
 \[
               B=\sum_{j=0}^{p-1} t^{p-1+(p-1)j}=(t^p-t)^{p-1}.
 \]
-This gives the displayed system up to a prime-field scalar. Directly its poles on the line are precisely the rational points, all simple in the generating system, and the minimum order elsewhere is zero. This proves both directions.
+This gives the displayed system up to a prime-field scalar. Directly its poles on the line are precisely the rational points, all simple in the generating system, and the minimum order elsewhere is zero. Every index over a pole must be wild, giving \(p\mid\deg t\). The log canonical degree on the line is \(p-1\). For \(p=2,3\) use \(p-1\mid p+1\) in the realization bound. Otherwise use \(\gcd(p-1,(p+1)-2)=p-1\).

@@ -1,36 +1,7 @@
 # The moving fibre divisors
 
-## The degree-e trace family
+The effective divisors \(D_m=h_*r^*[m]\) vary algebraically in \(\operatorname{Sym}^e X\), by flatness of \(r\) and functoriality of symmetric powers. Their classes agree because \([D_m-D_{m_0}]=h_*r^*[m-m_0]=0\). For any finite set \(S\) of points of \(X\), choosing \(m\) outside \(r(h^{-1}S)\) avoids all of \(S\). In particular two members have disjoint support and span a basepoint-free pencil of degree \(e\).
 
-Finite maps between smooth curves are flat. Their fibre divisors,
-including ramified multiplicities, therefore give an algebraic family
-$r^*[m]$ of effective degree-e divisors on C. The finite map h induces
-a morphism of symmetric powers, so $D_m=h_*r^*[m]$ is an algebraic
-family of effective degree-e divisors on X.
+If the whole family spans a pencil, identify its parameter line with the target of \(x\) by sending a member to its fibre value. Then \(m\mapsto D_m\) gives \(f\), and incidence gives \(xh=fr\). Degrees give \(\deg f=\deg h\). For \(e=2,3\) and \(g(X)\ge2\), Riemann–Roch or Clifford gives at most two sections of the line bundle, so this applies.
 
-For a fixed $m_0\in M(k)$ the Picard class of $D_m-D_{m_0}$ is
-the value at $[m-m_0]$ of the homomorphism
-\[
-h_*r^*:J_M\longrightarrow J_X.
-\]
-This homomorphism vanishes by hypothesis. Hence all
-$D_m$ have one line-bundle class $L\in\operatorname{Pic}^e(X)$.
-They lie in the COMPLETE linear system $|L|$; equality of classes,
-not merely equality of divisor degree, is the essential input.
-
-This family is nonconstant. If all $D_m$ were one fixed divisor,
-its finite support would contain h(C), because every point of C is
-in one r-fibre. That contradicts nonconstancy of h.
-
-More strongly, the family has no common basepoint. For any $P\in X(k)$,
-the set $h^{-1}(P)$ is finite, as is its image under r. Choose m outside
-that image. Then $D_m$ does not contain P. Let V be the linear span
-of the sections of L representing the family, each defined up to scalar.
-The preceding argument makes V basepoint free and of dimension at least
-two. Choose one nonzero section $s_0\in V$. It has finitely many zeros.
-An infinite field permits choosing $s_1\in V$ nonzero at all those
-zeros, since basepoint freeness makes each forbidden condition a proper
-hyperplane. Thus $s_0,s_1$ have no common zero. They define an actual
-degree-e morphism $X\to\mathbf P^1$.
-
-If \(|L|\) is itself a pencil, the divisor-valued morphism defines \(f:M\to|L|\). Every \(h(P)\) lies in the divisor indexed by \(r(P)\), hence \(xh=fr\). Comparing degrees gives the formula. For the two low-degree cases, Riemann–Roch in the nonspecial case and Clifford's inequality in the special case give \(h^0(L)\le2\); basepoint freeness and variation give equality.
+Pass now to the normalization of the joint image. The mixed norm remains zero since it was multiplied by the degree of the discarded map, and homomorphisms of abelian varieties are torsion-free. Both projections remain étale. Write \(e'\le g(X)\) for its degree over \(M\). Every member of the new family belongs to a basepoint-free pencil of degree \(e'\), by pairing it with a disjoint member. Such a pencil factors through the hyperelliptic map, since otherwise the two maps generate the field and the bidegree \((2,e')\) gives genus at most \(e'-1\). Hence every fibre divisor is invariant under hyperelliptic inversion. Inversion on the first factor preserves the joint image and lifts to its normalization. It is a nonidentity deck transformation over \(M\), hence free. It pairs the sheets over each point of \(M\) and also over any fixed point of inversion on \(X\), proving both parities.

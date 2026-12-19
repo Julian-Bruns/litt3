@@ -42,11 +42,11 @@ For all vector bundles \(E\) and all real \(t\),
 \]
 In particular direct image divides the jumps by \(q\) and repeats them \(q\) times. For each \(i\),
 \[
- \mu_i(E)-b\le \eta_i(E)\le\mu_i(E),\qquad
+ \mu_i(E)-(1-1/r)b\le \eta_i(E)\le\mu_i(E),\qquad
  0\le \frac{\eta_i(F^{a*}E)}q-\eta_i(E)
                     \le 2b(1-1/q).
 \]
-The full sequence \(\eta_i(F^{a*}E)/q\) increases weakly to the limiting Frobenius slope \(\bar\mu_i(E)=\lim_a\mu_i(F^{a*}E)/q\).
+Here \(r=\operatorname{rk}E\), and in the first lower bound one may use just the rank of the Harder–Narasimhan part of slopes at least \(\mu_i(E)\). The full sequence \(\eta_i(F^{a*}E)/q\) increases weakly to the limiting Frobenius slope \(\bar\mu_i(E)=\lim_a\mu_i(F^{a*}E)/q\).
 
 ## Tensor products
 
