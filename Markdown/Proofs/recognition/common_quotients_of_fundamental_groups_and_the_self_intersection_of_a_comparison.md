@@ -12,9 +12,9 @@ Every character of \(U\) of finite order gives a character from \(Y_U\) agreeing
 
 ## Intersections and characters
 
-For a finite quotient \(G\) of order \(n\), the inverse image of \(W\) in \(X_G\times Y_G\) is the union of \(n\) distinct curves \(W_a=(a,1)W_G\), \(a\in G\). This follows over the generic point from the diagonal action on the two torsors. In particular \(W_1=W_G\) and the two deck actions permute the components by left and right multiplication. By projection,
+For a finite quotient \(G\) of order \(n\), the inverse image of \(W\) in \(X_G\times Y_G\) is the union of \(n\) distinct curves \(W_a=(a,1)W_G\), \(a\in G\). This follows over the generic point from the diagonal action on the two torsors. In particular \(W_1=W_G\) maps to \(W\) with degree \(n\) and the two deck actions permute the components by left and right multiplication. By the projection formula for \(X_G\times Y_G\to X\times Y\),
 \[
-                     \sum_{a\in G} W_1\cdot W_a=w .
+                     \sum_{a\in G} W_1\cdot W_a=n w .
 \]
 Adjunction and the plane curve normalization formula give \(w=2A+2\sum_i m_i\). The [intersection and trace formula](recovering_etale_maps_from_the_common_part_of_first_cohomology.md) gives \(w\le 2de\) and, by the same Künneth pairing on two classes,
 \[
@@ -34,11 +34,9 @@ Indeed off the identity these are the two ordered crossings, with unchanged loca
 
 ## Finite bounds
 
-The components have the same bidegree. Hodge index applied to \(W_1-W_a\), perpendicular to the sum of the two ruling classes, gives \(W_1\cdot W_a\ge x\), with equality exactly for numerical equivalence. Hence \(w\ge nx\ge2n^2 A\).
+The components have the same bidegree. Hodge index applied to \(W_1-W_a\), perpendicular to the sum of the two ruling classes, gives \(W_1\cdot W_a\ge x\), with equality exactly for numerical equivalence. Hence \(n w\ge n x\), so \(w\ge x\ge 2n A\). When \(A>0\), this gives \(n\le w/(2A)\) for every finite quotient and therefore \(\#Q\le w/(2A)\). (Taking a general ample curve on \((X_G\times X_G)/\Delta(G)\) for a connected étale cover \(X_G\to X\) of group \(G\) achieves \(\#Q\ge n=w/(2A)\).)
 
-We record why a strict inequality here has gap at least two. The difference of the two correspondences induces a homomorphism \(u:J_{X_G}\to J_{Y_G}\). Its squared Rosati norm divided by two is \(W_1\cdot W_a-x\), by the same intersection pairing. This is the [theta degree](../../Theorems/recognition/a_fixed_fibre_test_for_etale_maps_into_an_abel_jacobi_curve.md) on \(X_G\). It is at least \(\dim\operatorname{im}u\), since the nonzero eigenvalues of \(u^\dagger u\) are positive with product a positive integer and number \(2\dim\operatorname{im}u\). In image dimension one, the resulting map to an elliptic curve has degree at least two, and the restricted theta has positive integral degree.
-
-If \(x>0\) then \(x\ge2\) by adjunction. If \(x=0\) and \(w>0\), the subgroup of \(G\) preserving the numerical class of \(W_1\) is proper. At least \(n/2\) terms in the sum for \(w\) are then at least two. This proves both positive bounds for every finite quotient and therefore for \(Q\).
+Now suppose \(A=0\) and \(w>0\). If some branch element \(z_i\) is trivial in \(Q\), it is trivial in every finite quotient \(G\), giving \(x\ge 2n m_i\ge 2n\) and hence \(n\le w/2\) and \(\#Q\le w/2\). Otherwise every \(z_i\) is nontrivial in \(Q\). Choosing an open normal subgroup \(U_0\le Q\) avoiding all \(z_i\), no branch crossings survive on \(W_{U_0}\), so the lifted comparison on \(D_{U_0}\to X_{U_0},Y_{U_0}\) satisfies \(A_{U_0}=w_{U_0}=0\). By the square-zero classification below, \(U_0\) is abelian (making \(Q\) virtually abelian) and is infinite if and only if \(X_{U_0},Y_{U_0}\) share an elliptic common quotient. In particular, when \(k(X)\cap k(Y)=k\), constant intersection persists to \(U_0\), so \(Q\) is finite. (For an infinite example with \(A=0,w=8\), take hyperelliptic \(X,Y\to\mathbf P^1\) sharing the four branch points of an elliptic double \(E\to\mathbf P^1\) and disjoint elsewhere; \(W=X\times_{\mathbf P^1}Y\) has four nodes, \(A=0\), \(w=8\), and \(Q\) surjects onto \(D_{2m}\) for all \(m\) prime to the characteristic.)
 
 ## The boundary of square zero
 

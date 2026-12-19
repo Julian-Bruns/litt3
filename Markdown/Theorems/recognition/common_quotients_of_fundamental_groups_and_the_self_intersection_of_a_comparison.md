@@ -25,11 +25,11 @@ The following bounds hold without any assumption on the intersection field.
 
 | Condition | Conclusion |
 | --- | --- |
-| \(A>0\) | \(\#Q\le\sqrt{w/(2A)}\) |
-| \(A=0,\ w>0\) | \(\#Q\le w\) |
+| \(A>0\) | \(\#Q\le w/(2A)\) |
+| \(A=0,\ w>0\) | Either some branch element \(z_i\) is trivial in \(Q\) and \(\#Q\le w/2\), or \(Q\) is virtually abelian and infinite exactly when some simultaneous finite étale lift has an elliptic common quotient. |
 | \(A=w=0\) | \(Q\) is abelian. It is infinite exactly for an elliptic common quotient. Otherwise \(\#Q\le (de)^{\min(g_X,g_Y)}\). |
 
-In particular if there is no core and \(Q\) is infinite, then \(A<0\). For a [Frobenius match](../sections/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md) at \(q=p^a>1\) this forces
+In particular if there is no core and \(Q\) is infinite, then \(A<0\). (The bound \(w/(2A)\) for \(A>0\) is sharp, and \(A=0,\ w>0\) allows infinite virtually abelian \(Q\), e.g. from a rational orbifold quotient of Euler characteristic zero.) For a [Frobenius match](../sections/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md) at \(q=p^a>1\) this forces
 \[
       \frac{\deg\operatorname{Diff}(f)}{2d b_X}<\frac1q .
 \]
