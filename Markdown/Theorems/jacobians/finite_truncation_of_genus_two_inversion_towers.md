@@ -8,4 +8,6 @@ For each fixed \(X\) and \(0<\epsilon\le1/2\), there is a finite list of finite 
 
 More precisely, for each étale double \(W\to X\), let \(M\) be the least common multiple of the prime-to-five orders in the four restricted supports. One cover of degree at most \(8M^2 5^N\) over \(X\) suffices for that double, for any \(N\ge0\) such that \(8/\varphi(5^{N+1})<\epsilon\). In particular \(N=1\) works simultaneously for every supersingular target Jacobian.
 
+For **all** nonordinary targets of genus between two and \(h\), even with ordinary factors, a single finite list still captures all étale second legs. Set \(\epsilon=1/h,\ Q=\operatorname{lcm}(1,\ldots,4(h-1))\). Replace \(M\) by \(M Q_{5'}\) and \(N\) by \(N+v_5(Q)\). In particular all nonordinary genus-two targets use \(12M\) and \(N=1\).
+
 [Proof and exact certificate](../../Proofs/jacobians/finite_truncation_of_genus_two_inversion_towers.md)

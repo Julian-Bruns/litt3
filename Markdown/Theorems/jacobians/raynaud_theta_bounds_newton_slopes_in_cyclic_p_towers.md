@@ -7,11 +7,16 @@ Let \(X/k\) be a smooth projective connected hyperbolic curve over an algebraica
 \]
 Here the new Prym denotes the connected kernel of the Jacobian norm, up to isogeny. In particular the multiplicity of every fixed geometric simple isogeny class with a slope in \((0,1)\) stabilizes. Whenever the untwisted contact orders have a common bound, the slope bound is uniform over the tower directions with the same \(E_X\) as in the Cartier kernel formula.
 
-For a fixed smooth projective connected curve \(Y/k\) of genus at least two with nonordinary Jacobian, the existence of an étale map \(X_n\to Y\) at any stage implies one on a bounded stage of that tower. The bound is uniform over directions when \(E_X\) exists. It suffices that \(JY\) have a single nonordinary simple factor, even if its other factors are ordinary. The descended map remains étale and the descended source still maps étale to \(X\).
+For all smooth projective connected \(Y\) with **nonordinary Jacobian** and \(2\le g_Y\le h\), every étale map \(X_n\to Y\) descends to stage at most
+\[
+           m+\lfloor\log_p(4(h-1))\rfloor,\qquad
+           \varphi(p^{m+1})>he,\quad m\ge0 .
+\]
+This holds simultaneously even with ordinary factors. Use \(E_X\) for \(e\) for uniformity over directions. If every factor of \(JY\) is nonordinary, stage \(m\) suffices even for separating maps. Both legs stay étale for an actual span.
 
 ## Arbitrary finite abelian first legs
 
-Assume the [uniform bound \(E\) for all translates](raynaud_theta_controls_unramified_cyclic_p_towers.md) of its formal character directions. This holds for simple Jacobians and in genus two. For any connected finite abelian étale cover \(Z\to X\) with group \(G=G_p\times G_{p'}\), and any actual étale map \(Z\to Y\) to a fixed nonordinary hyperbolic curve \(Y\), there is an integer \(N=N(X,Y)\) such that the map descends to
+Assume the [uniform bound \(E\) for all translates](raynaud_theta_controls_unramified_cyclic_p_towers.md) of its formal character directions. This holds for simple Jacobians and in genus two. For any connected finite abelian étale cover \(Z\to X\) with group \(G=G_p\times G_{p'}\), and any actual étale map \(Z\to Y\) to any \(Y\) as above, one can take the same bound \(N=m+\lfloor\log_p(4(h-1))\rfloor\) with \(E\) replacing \(e\), so that the map descends to
 \[
  Z/\{g^{p^N}:g\in G_p\}.
 \]

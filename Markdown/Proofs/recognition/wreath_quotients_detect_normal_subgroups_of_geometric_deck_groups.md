@@ -20,7 +20,7 @@ Identify \(\chi\) with an \(n\)-torsion line \(L\) on \(Y\) by choosing a primit
 \[
                       \phi:K\to A,\qquad S\le\phi(K)
 \]
-of one of the two indicated types. No nonidentity \(d\in D\) preserves the kernel, since that would make \(d^*L\) a power of \(L\). The group \(A/S\) is cyclic of order dividing \(n\), by the determinant in the linear or unitary group.
+of one of the two indicated types. No nonidentity \(d\in D\) preserves the kernel, since that would make \(d^*L\) a power of \(L\). Since \(L\) has exact order \(n\), the congruence in the same theorem gives \(n\mid t-\epsilon\) and forces linear type when \(p\) has odd order modulo \(n\). Thus \(A/S\) is cyclic of order \(n\) by the determinant in the linear or unitary group.
 
 ## An alternative base of order prime to the characteristic
 
