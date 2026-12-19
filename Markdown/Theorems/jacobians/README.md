@@ -25,9 +25,11 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 
 - [Frobenius rank on translates and the components of Raynaud theta](frobenius_rank_on_abelian_translates_and_the_components_of_raynaud_theta.md)
 - [Cartier powers and block lengths on abelian $p$-towers](raynaud_theta_controls_unramified_cyclic_p_towers.md)
+- [Cartier kernels and Newton slopes over ordinary elliptic curves](double_pole_artin_schreier_elliptic_towers.md)
 - [Controlling Newton slopes and the $p$-part of the degree by theta orders](raynaud_theta_bounds_newton_slopes_in_cyclic_p_towers.md)
 - [When a finite part of an abelian tower suffices at fixed primes](fixed_prime_support_abelian_towers_truncate_for_nonordinary_targets.md)
 - [Descent from bounded multiplicities of isogeny factors](bounded_isogeny_multiplicities_force_curve_quotients_to_descend.md)
+- [Growth of Cartier kernels on Roquette towers](unbounded_cartier_growth_in_roquette_cover_classes.md)
 - [Uniform torsion cosets on subvarieties of bounded degree](uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 
 ## Auxiliary bounds for covers

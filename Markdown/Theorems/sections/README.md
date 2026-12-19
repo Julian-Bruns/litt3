@@ -32,6 +32,7 @@ A section with prescribed local values is often the missing ingredient in a map 
 ## Characters, theta divisors and sublines
 
 - [Lifting an ordinary character makes a degree-zero subline positive](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md)
+- [Fourier–Mukai support for polynomial functors](polynomial_functors_preserve_the_sum_bound_on_fourier_mukai_support.md)
 - [Cohomology of symmetric products with vector bundle coefficients](cohomology_of_symmetric_products_with_vector_bundle_coefficients.md)
 - [Testing sublines in every degree on one multiplication cover](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md)
 - [The exceptional locus for sections on an abelian cover](the_exact_exceptional_locus_for_sections_on_an_abelian_cover.md)

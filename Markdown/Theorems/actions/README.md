@@ -39,3 +39,4 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 - [First Frobenius instability bounds deformations of coreless diagrams](first_frobenius_instability_bounds_deformations_of_coreless_spans.md)
 - [The Cartier obstruction and descent of compatible classes](one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)
 - [Deciding second-Witt lifts of coreless étale spans](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
+- [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)

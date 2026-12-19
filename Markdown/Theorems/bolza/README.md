@@ -19,6 +19,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Wreath products from switching branch points](switching_branch_points_gives_full_wreath_monodromy.md)
 - [Measuring growth of wreath products under changes of base](iterated_wreath_sections_bound_directional_tower_growth.md)
 - [Exact degrees of iterated Bolza correspondences under branch switches](exact_joint_degrees_of_switched_bolza_returns.md) · computation
+- [Canonical norms bound the classes of common-cover images](canonical_norms_bound_product_divisor_classes.md)
 
 ## Translation and descent of coordinates
 

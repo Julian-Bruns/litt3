@@ -26,6 +26,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 ## Hasse divisors and differential equations
 
 - [A finite set containing the nonordinary points in every dimension](pure_superspecial_jump_arakelov_tight_collapse_and_finiteness.md)
+- [Spectral Cartier–Hasse equations recover étale covers of degree below $p$](spectral_cartier_hasse_curves_for_small_degree_etale_covers.md)
 - [Rank-one Cartier–Hasse solutions and nilpotent projective opers](explicit_bijection_between_simple_zero_cartier_hasse_solutions_and_nilpotent_pgl2_opers.md)
 - [Self-duality and slope bounds for Raynaud–Cartier bundles](weight_three_raynaud_cartier_duality_char_three_shimura_positivity_and_mochizuki_oper_bound.md)
 - [Crystalline uniqueness and the ordinarity test in characteristic three](crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md)

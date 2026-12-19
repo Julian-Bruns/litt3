@@ -34,5 +34,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Permutations of quaternionic factors and Frobenius discriminants](cyclic_permutation_of_quaternionic_factors_detects_frobenius_powers.md)
 - [Detecting quaternionic isogenies by collisions of Frobenius fields](ordinary_fibre_field_collisions_detect_quaternionic_isogenies.md)
 - [Independence of formal multiplicative coordinates by wild norms](wild_norms_detect_independence_of_formal_units.md)
+- [Supersingular divisors separate ordinary logarithmic differentials](hasse_divisors_separate_ordinary_logarithmic_differentials.md)
+- [Ordinary Serre–Tate fields and Frobenius-periodic coefficients](frobenius_periodic_coefficients_separate_ordinary_serre_tate_fields.md)
 - [Independent Frobenius fields force open joint Igusa monodromy](independent_frobenius_fields_force_open_igusa_monodromy.md)
 - [Common-source degree bounds from centres of Hecke trees](hecke_tree_centres_bound_common_source_degrees.md)
