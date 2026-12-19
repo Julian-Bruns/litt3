@@ -1,6 +1,6 @@
 # Proof by recovering the second coordinate from a trigonal pencil
 
-[Statement](../../Theorems/tango/trigonal_curves_with_six_generating_tango_classes_and_no_proper_hyperbolic_etale_quotient.md). Use \(E^3=G\), with \(G=zv^3-vz^3+(v^2-z^2)/2\). The [quadric test](all_generating_relations_of_length_six_by_curves_on_two_quadrics.md#images-missing-all-ten-points) gives the genus, parity and immersion of \(Y\to Q\), and the equation \(Az+C=BE\) on the lift.
+[Statement](../../Theorems/tango/trigonal_curves_with_six_generating_tango_classes_and_no_proper_hyperbolic_etale_quotient.md). Use \(E^3=G\), with \(G=zv^3-vz^3+(v^2-z^2)/2\). The [quadric test](../../Theorems/tango/all_generating_relations_of_length_six_by_curves_on_two_quadrics.md#images-missing-all-ten-points) gives the genus, parity and immersion of \(Y\to Q\), and the equation \(Az+C=BE\) on the lift.
 
 ## The branch divisor
 

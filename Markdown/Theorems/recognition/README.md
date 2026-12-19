@@ -28,8 +28,6 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Intersections of local fields from simultaneous jet conditions](a_rank_bound_for_simultaneous_agreement_in_local_fields.md)
 - [Computing the degree of the core from Taylor coefficients at one point](the_core_degree_from_ranks_of_compatible_jets_at_any_point.md)
 - [Recovering a pencil from two divisors](two_divisors_recover_a_separable_pencil_and_force_a_core_for_marked_roquette_covers.md)
-- [Character orders from coincidence divisors](coincidence_bounds_on_character_orders_of_actual_maps.md)
-- [Projective Abel traces recover separating correspondences of bounded degree](projective_abel_traces_recover_separating_correspondences.md)
 
 ## Relations among differentials and tensors
 
@@ -39,7 +37,6 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Comparing local orders of tensors on different curves in one disc](local_orders_for_tensor_spectral_points_on_curves.md)
 - [Simultaneous adelic comparison for tensors over function fields](simultaneous_adelic_comparison_for_tensors_over_function_fields.md)
 - [A degree bound for tensors on spaces of parameter changes](the_degree_bound_for_tensors_on_spaces_of_parameter_changes.md)
-- [When orthogonality survives passage to covers](orthogonal_curve_maps_after_etale_base_change.md)
 
 ## Normal subgroups and finite actions
 

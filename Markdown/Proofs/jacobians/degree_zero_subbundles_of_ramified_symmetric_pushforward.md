@@ -1,5 +1,0 @@
-# Evaluation on the ordered sheets
-
-Pull a degree-zero subbundle \(H\) back to the smooth normal closure \(W\). Evaluating functions on the sheets gives an injection into \(\mathcal O_W^n\), generically the usual splitting of the separable algebra. The saturation of the image has degree at least zero. Every subbundle of a trivial bundle has degree at most zero by the Plücker map to a Grassmannian. Thus the image is saturated and its Plücker map has degree zero against an ample line. It is constant, so its fibres form one fixed subspace \(V\subset k^n\).
-
-The subspace is \(S_n\)-invariant. At a point of \(W\) where inertia exchanges two sheets, the two evaluations agree on every regular function. Hence the corresponding coordinates agree on \(V\). Conjugation by \(S_n\) gives equality of every coordinate pair. Thus \(V\) is the diagonal line. Generically \(H\) is the unit line, and saturation identifies it with \(\mathcal O_C\): constants integral at a point of \(T\) are integral at its image on \(C\).

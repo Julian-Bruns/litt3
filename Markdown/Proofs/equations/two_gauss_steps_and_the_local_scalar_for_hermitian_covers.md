@@ -74,7 +74,7 @@ The leading coefficients of \(dv\) and \(f^q df\) give
 \[
          (Z/S)(P)^q=c^{-1}a^{-n/q}.
 \]
-Indeed \(-(q+1)/n=1\) in the field. The local equations of the two inputs both give \(A_P^{q-1}=(-1)^q c^{-q}a^{-n}\), by the monomial calculation or the cubic reduction above. This proves the formula. When the equations are monomial the [normalized fibre product](../primitives/one_branch_maps_with_monomial_local_equations_on_tango_towers.md#what-remains-for-a-common-cover) gives the two actual étale legs as soon as these classes agree.
+Indeed \(-(q+1)/n=1\) in the field. The local equations of the two inputs both give \(A_P^{q-1}=(-1)^q c^{-q}a^{-n}\), by the monomial calculation or the cubic reduction above. This proves the formula. When the equations are monomial the [normalized fibre product](../../Theorems/primitives/one_branch_maps_with_monomial_local_equations_on_tango_towers.md#what-remains-for-a-common-cover) gives the two actual étale legs as soon as these classes agree.
 
 Suppose further that the second step keeps the pencil. The orders along \(D\) imply \(Z=\lambda S+\mu T\) with \(\lambda\ne0\). Hence \(dv=(\lambda^q f^q+\mu^q)df\). In the monomial case the polar part of \(v\) is \(a^{(q+1)/q}z^{-(q+1)}+d z^{-1}\). The right side has no coefficient at order \(-2\) by the gap in \(f\). Thus \(d=0\) at every pole. Now the only polar term of \(u\) is \(-a^q c z^{-(q+1)}\). Its coefficient times \(-\lambda^q\) is the leading coefficient of \(v\). Consequently \(v+\lambda^q u\) is constant.
 

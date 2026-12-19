@@ -32,7 +32,6 @@ A section with prescribed local values is often the missing ingredient in a map 
 ## Characters, theta divisors and sublines
 
 - [Lifting an ordinary character makes a degree-zero subline positive](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md)
-- [Fourier–Mukai support for polynomial functors](polynomial_functors_preserve_the_sum_bound_on_fourier_mukai_support.md)
 - [Cohomology of symmetric products with vector bundle coefficients](cohomology_of_symmetric_products_with_vector_bundle_coefficients.md)
 - [Testing sublines in every degree on one multiplication cover](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md)
 - [The exceptional locus for sections on an abelian cover](the_exact_exceptional_locus_for_sections_on_an_abelian_cover.md)
@@ -49,4 +48,3 @@ A section with prescribed local values is often the missing ingredient in a map 
 - [A bound for special series away from low-genus double quotients](a_dimension_bound_for_special_series_away_from_low_genus_double_quotients.md)
 - [Consecutive jet ranks and pure pole multipliers](equal_successive_jet_ranks_and_pure_pole_multipliers.md)
 - [Bounding genus by the rank of a Cartier power](a_genus_bound_from_cartier_rank_and_the_generic_span_of_exact_forms.md)
-- [Independent deformations sharing two supports force extra ramification](intersection_of_supports_for_cohomology_classes_on_curves.md)

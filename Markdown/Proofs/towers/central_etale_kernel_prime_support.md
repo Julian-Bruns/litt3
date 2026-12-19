@@ -1,3 +1,0 @@
-# Descent of a cyclic quotient of coprime order
-
-If \(\ell\mid |J|\), the finite abelian group \(J\) has a cyclic quotient of order \(\ell\). Its kernel is normal in \(E\). Dividing it out gives a connected étale cyclic cover \(Z'\to H\) with central kernel \(C_\ell\). If \(\ell\nmid|V|\), Schur–Zassenhaus gives a complement, and centrality makes the new group the direct product \(C_\ell\times V\). Every stabilizer on \(Z'\) injects into \(V\), since the kernel acts freely. Its projection to \(C_\ell\) is trivial by coprimality. Thus all inertia acts trivially on the quotient by the complement, and \(Z'/V\to H/V\) is a connected étale cover of degree \(\ell\). Hurwitz rules it out on the projective line.

@@ -22,12 +22,10 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 - [A rank-two factor controls every liftable family](all_rank_w2_factorization_superspecial_collapse_and_odd_rank_char_three_exclusion.md)
 - [Isogenies and Witt lifts for a maximal Kodaira–Spencer map](nonexistence_of_etale_p_subgroups_unique_wk_lifting_at_rank_one_and_mixed_fiber_bounds.md)
 - [Cartier applied to the inverse Hasse map](matrix_cartier_hasse_identity_for_polarized_abelian_schemes.md)
-- [Cartier duality for a maximal Kodaira–Spencer map](raynaud_cartier_semistability_simple_hasse_nondegeneracy_and_shimura_lift_growth.md)
 
 ## Hasse divisors and differential equations
 
 - [A finite set containing the nonordinary points in every dimension](pure_superspecial_jump_arakelov_tight_collapse_and_finiteness.md)
-- [Spectral Cartier–Hasse equations recover étale covers of degree below $p$](spectral_cartier_hasse_curves_for_small_degree_etale_covers.md)
 - [Rank-one Cartier–Hasse solutions and nilpotent projective opers](explicit_bijection_between_simple_zero_cartier_hasse_solutions_and_nilpotent_pgl2_opers.md)
 - [Self-duality and slope bounds for Raynaud–Cartier bundles](weight_three_raynaud_cartier_duality_char_three_shimura_positivity_and_mochizuki_oper_bound.md)
 - [Crystalline uniqueness and the ordinarity test in characteristic three](crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md)
@@ -36,6 +34,4 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 
 - [Recognizing a quaternionic Shimura curve by an abelian scheme](subquotient_closure_and_shimura_reduction_of_arakelov_tight_families.md)
 - [Ordinary Serre–Tate coordinates detect quaternionic Hecke blocks](ordinary_tori_on_etale_towers_detect_quaternionic_hecke_blocks.md)
-- [Endomorphisms and multiplicities for standard SL₂ monodromy](endomorphism_bounds_trace_w2_lifts_and_weight_three_higgs_cohomology_for_arakelov_tight_families.md)
 - [Distinct Witt lifts from discriminants six and fourteen](characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
-- [Certifying finite searches and obstructions with leading powers](finite_algebra_completion_certificates.md)

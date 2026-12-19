@@ -9,11 +9,9 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## Bounding the quotient
 
 - [Excluding positive-genus tame cores using $p$-torsion periods](roquette_p_torsion_periods_separate_tame_common_quotients.md)
-- [Cyclic two-power covers obstruct tame rational Roquette cores](tame_rational_roquette_cores_obstructed_by_cyclic_two_power_covers.md)
 - [Bounding normalized degrees when the genus defects are coprime](coprime_roquette_defects_bound_cored_span_degrees.md)
 - [Reduction to a genus-four $A_5$ quotient with no $B_{25}$ atlas](one_mark_wild_roquette_cores_reduce_to_the_genus_four_a5_atlas.md)
 - [A two-polynomial criterion for a wild atlas with one mark](one_mark_wild_roquette_atlases_have_a_two_polynomial_criterion.md)
-- [Torsion periods restrict projective monodromy blocks](projective_monodromy_blocks_obey_roquette_periods.md)
 - [Testing permutation summands by ramification and torsion periods](permutation_summands_obey_roquette_periods.md)
 
 ## Small degrees and repeated fields
@@ -34,14 +32,8 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Factoring minimal hyperelliptic correspondences through Abel images](minimal_hyperelliptic_spans_factor_through_abel_images.md)
 - [Frobenius orders and fields of definition at minimal degrees](frobenius_orders_control_minimal_roquette_spans.md)
 - [A prime genus defect can exclude solvable monodromy at minimum degree](minimal_roquette_spans_force_nonsolvable_monodromy.md)
-- [Solvability at minimum degree for a fixed target](fixed_targets_exclude_solvable_minimum_roquette_spans.md)
-- [Nonsolvable monodromy from bounded arithmetic descent](bounded_descent_forces_nonsolvable_roquette_monodromy.md)
-- [Excluding solvable monodromy for degree-two correspondences](degree_two_roquette_spans_force_nonsolvable_monodromy.md)
-- [Frobenius transport on nearly rational orbits of elliptic quotients](elliptic_quotients_with_nearly_rational_prime_orbits.md)
 - [Solvable steps and normal subgroups of Roquette atlases](large_prime_steps_force_nonsolvable_roquette_monodromy.md)
-- [Nonsolvable monodromy for bounded normalized degree and large even exponents](bounded_roquette_atlases_force_nonsolvable_monodromy.md)
 - [Alternating or symmetric monodromy on prime steps](prime_roquette_genus_defects_force_alternating_prime_steps.md)
-- [Full monodromy at the two smallest tame degrees](smallest_tame_roquette_cores_force_full_monodromy.md)
 
 ## Primitive actions and wild fibres
 
@@ -50,9 +42,6 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Restrictions on large primitive actions of bounded Lie rank](bounded_lie_rank_limits_roquette_atlas_monodromy.md)
 - [Natural or projective monodromy on large steps over rational targets](large_roquette_steps_have_projective_or_natural_monodromy.md)
 - [Factoring component norms through small tame quotients](component_norms_factor_through_small_tame_atlases.md)
-- [Testing primitive actions with small tame signatures by inertia and five-rank](projective_inertia_excludes_small_tame_roquette_atlases.md)
-- [Descent of markings by three short fibres](small_tame_roquette_atlases_descend_by_short_fibres.md)
-- [Almost simple monodromy for signatures with large prime factors](rough_roquette_defects_force_almost_simple_small_atlases.md)
 - [Connectedness of normalized products from double transitivity](double_transitivity_forces_connected_roquette_products.md)
 - [Excluding projective monodromy by equivariant fibres](equivariant_fibres_exclude_projective_roquette_monodromy.md)
 - [Descent of the involution at the first large primitive step](one_mark_wild_symmetry_controls_every_large_step.md)

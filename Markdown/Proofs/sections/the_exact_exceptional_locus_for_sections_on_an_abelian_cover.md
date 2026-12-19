@@ -10,7 +10,7 @@ Use the [Koszul comparison](a_theta_test_for_rank_m_bundles_on_the_multiplicatio
        = h^1(X,B\otimes f^*z\otimes f^*R)
        = \dim\mathbf H^0(P,(\mathbf L\!\bigwedge^c E)\otimes y_z^{-1}).
 \]
-Here \(R\) is the Raynaud bundle of the cover. The first equality is Riemann–Roch. By [cohomology of symmetric products](cohomology_of_symmetric_products_with_vector_bundle_coefficients.md#the-transform-for-a-family-of-twists), the last group is degree zero of the derived fibre at \(y_z\) of
+Here \(R\) is the Raynaud bundle of the cover. The first equality is Riemann–Roch. By [cohomology of symmetric products](../../Theorems/sections/cohomology_of_symmetric_products_with_vector_bundle_coefficients.md#the-transform-for-a-family-of-twists), the last group is degree zero of the derived fibre at \(y_z\) of
 \[
                         R\sigma_{c*} B^{(c)}[c-h].
 \]

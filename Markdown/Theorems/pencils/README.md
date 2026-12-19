@@ -13,9 +13,6 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 - [Coprime maps with disjoint ramification and Jacobians as direct factors](coprime_maps_with_disjoint_ramification_from_one_etale_level.md)
 - [Reducing the problem to a ramified double of bounded branch size](a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md)
 - [Interpolating finite sets by Lattès maps](lattes_maps_interpolate_finite_sets_over_algebraic_closures_of_finite_fields.md)
-- [Divisor classes, supported roots and unramified Kummer extensions](marked_divisor_classes_classify_supported_roots_and_unramified_kummer_covers.md)
-- [A determinant obstruction to odd-degree equivariant pencils](odd_equivariant_norm_line_obstruction.md)
-- [Degree bounds after base change of a short Galois tower](primitive_source_small_galois_tower_bound.md)
 
 ## Making ramification small
 

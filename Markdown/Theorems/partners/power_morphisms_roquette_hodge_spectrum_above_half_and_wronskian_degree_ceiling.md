@@ -10,7 +10,6 @@ has degree \(Q/q\). For \(Q=q^2\) it gives **every** separating map up to automo
 \[
                  \frac{Q+1}{q+1}\le e\le\frac{Q-3}{q-3}.
 \]
-See the [Frobenius matrix test](separating_maps_between_nearby_roquette_exponents.md) for a sharper ceiling in characteristic at least five.
 
 ## A tame alternative
 

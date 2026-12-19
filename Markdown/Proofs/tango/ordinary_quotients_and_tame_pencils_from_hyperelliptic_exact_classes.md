@@ -14,7 +14,7 @@ Take a subset \(J\subset S\) of size \(2(l+2)\) containing \(M\) such that \(C:y
 \[
                         |M|-d(M)\le l+2,
 \]
-with \(d(\cdot)\) from the [ordinary partition theorem](ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md#nearest-ordinary-partition). Indeed put \(k=l+2\). The evaluation rows for polynomials of degree at most \(3(k-1)+1\) supported in degrees zero and one modulo three have rank
+with \(d(\cdot)\) from the [ordinary partition theorem](../../Theorems/tango/ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md#nearest-ordinary-partition). Indeed put \(k=l+2\). The evaluation rows for polynomials of degree at most \(3(k-1)+1\) supported in degrees zero and one modulo three have rank
 \[
                   \min(k,d(W))+\min(k,|W|-d(W))
 \]
@@ -43,4 +43,4 @@ The involution of \(C\) acts as minus one on \(H^1(C,\mathcal O)\), hence on all
 
 Form \(W\) by adjoining \(z^2=I\) on \(C\). The map to \(X\) uses \(zy\), giving the usual connected étale double from the split \(I,J\). Take \(Y=W\times_C U\). It is connected by coprimality. Its projection to \(W\) is étale. The deck translations and the simultaneous negation of \(z\) and lifted involution on \(U\) give the full group over \(X\). The map to \(U\) is branched exactly above \(I\), where \(t\) has simple ramification. This proves the index-four assertion. The formula for \(\beta\) shows both that \(dT\) has the prescribed class and that the simple pole divisor is pulled back from \(X\). Two doubles over \(U\) with this branch set have identical completed extensions at all points. A connected component of their normalized fibre product is étale over both. Composition gives the asserted common source.
 
-The marked values are one translation orbit for each point of \(C\) above \(I\). In the [coincidence count](critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md#counting-coincidences-at-a-triple-different) take \(u\) constant, the cube root of the repeated value. Its new residual degree is \(2mr-3j\), as claimed.
+The marked values are one translation orbit for each point of \(C\) above \(I\). In the [coincidence count](../../Theorems/tango/critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md#counting-coincidences-at-a-triple-different) take \(u\) constant, the cube root of the repeated value. Its new residual degree is \(2mr-3j\), as claimed.

@@ -8,7 +8,7 @@ Put \(b=g-1,\ a=\mu_{\max}(U)\ge0\). For the maximal slope piece \(U_0\subset U\
 \[
              2spa\le t(a+b)+(2s-t)(a-b)\le2sa .
 \]
-Thus \(a=0\), proving semistability. Apply [étale descent and uniqueness](conjugate_extension_class_detects_w2_liftability_of_arakelov_tight_families.md#etale-descent), also when starting with a lift on a cover, since semistability descends.
+Thus \(a=0\), proving semistability. Apply [étale descent and uniqueness](conjugate_extension_class_detects_w2_liftability_of_arakelov_tight_families.md#étale-descent), also when starting with a lift on a cover, since semistability descends.
 
 ## The maximal line
 

@@ -30,7 +30,7 @@ At every point of \(W_q\), \(u=\phi^5\) and \(u\in\mathbf P^1(\mathbf F_5)\), so
 
 ## Changing the Bolza leg
 
-Use the [cyclic étale triple](../../Theorems/primitives/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) \(Y:v^3=u^5-u\to R_5\) and its translates by \(\mathrm{PSL}_2(\mathbf F_5)\). All their canonical planes contain \(du/v\), an invariant differential which descends under every cyclic group in question. Together the planes span the full canonical series. Indeed a basis is
+Use the [cyclic étale triple](../primitives/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) \(Y:v^3=u^5-u\to R_5\) and its translates by \(\mathrm{PSL}_2(\mathbf F_5)\). All their canonical planes contain \(du/v\), an invariant differential which descends under every cyclic group in question. Together the planes span the full canonical series. Indeed a basis is
 \[
                  du/v,\quad du/v^2,\quad u\,du/v^2,\quad u^2\,du/v^2
 \]

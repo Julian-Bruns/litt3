@@ -30,7 +30,6 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Zero trace in degree four and collisions of sheets](a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md)
 - [Doubling any three weights on the Bolza line](doubling_three_weights_on_the_bolza_line_in_characteristic_five.md)
 - [Three elliptic classes on one genus-13 curve](cubic_maps_between_lines_with_double_marks_and_three_elliptic_classes.md)
-- [Small ramification makes a separating pencil unique in its Frobenius orbit](ramification_cost_of_a_frobenius_projectivity.md)
 
 ## Cartier pairings and powers
 
