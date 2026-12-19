@@ -1,9 +1,15 @@
-# Contact and ramification for a moving pair on a genus-two curve
+# Contact and ramification for a moving pair on a hyperelliptic curve
 
-Let \(X\) have genus two over an algebraically closed field of characteristic different from two. Identify \(S=\operatorname{Sym}^2X\) with the blow-up of \(JX\) at zero using a Weierstrass origin. Let a smooth projective connected \(R\) map to \(S\) with image meeting but not contained in the exceptional locus, or with image disjoint from it. Exclude the diagonal image. Write \(L\) for the degree of the pulled-back theta class and \(m\) for the degree of the pulled-back exceptional divisor. Let \(b\) count the points of odd contact with the diagonal.
+Let \(X\) be hyperelliptic of genus \(g\ge2\) in characteristic different from two. In \(S=\operatorname{Sym}^2 X\) let \(E\) be the pencil of hyperelliptic fibres and \(\Delta\) the diagonal. The Abel sum with a Weierstrass origin pulls the ideal of zero back to the ideal of \(E\). In genus two it identifies \(S\) with the blow-up of \(JX\) at zero.
 
-The normalized double \(W\to R\) ordering the pair is simply branched at exactly those \(b\) points. If connected, its two evaluation maps to \(X\) have degree \(L-m\) when nonconstant. If also separable, their common total different is
-\[
-4g(R)-4+b-2(L-m).
-\]
-The total diagonal contact is \(4L-6m\). In particular a connected ordering gives an étale double of \(R\) exactly when \(b=0\), and then either separating evaluation is étale exactly at \(L-m=2g(R)-2\). These tests allow a parameter curve mapping with arbitrary multiplicity to its image. [Proof](../../Proofs/monodromy/abelian_contact_and_different_of_ordered_genus_two_pairs.md).
+Let a smooth projective connected \(R\) map to \(S\), with image contained in neither \(E\) nor \(\Delta\). Write \(L\) for the degree of the pulled-back theta class, \(m\) for the pulled-back degree of \(E\) and \(b\) for the number of points of odd contact with \(\Delta\). Put \(d=(L-m)/(g-1)\).
+
+* The total diagonal contact is \(4d-2m\). The normalized double \(W\to R\) ordering the pair branches simply at the \(b\) odd contacts. At each of them the evaluations are unramified exactly when the contact is one.
+* If the ordering is connected, both evaluations \(W\to X\) have degree \(d\). One simple contact guarantees separability. For separating evaluations the common total different is
+  \[
+                 4g(R)-4+b-2(L-m).
+  \]
+
+In particular a connected ordering and a separating evaluation give a finite étale span exactly when \(b=0\) and \(L-m=2g(R)-2\). These tests permit arbitrary multiplicity of the parametrization.
+
+[Proof](../../Proofs/monodromy/abelian_contact_and_different_of_ordered_genus_two_pairs.md)

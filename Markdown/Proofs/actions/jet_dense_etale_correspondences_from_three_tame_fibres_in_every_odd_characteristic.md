@@ -8,6 +8,8 @@ where \(b\) is the hyperelliptic conjugate of \(a\). Fix \(u\in\mathbf F_q\setmi
 \[
               t_0=b_0=0,\qquad t_1=b_1=1 .
 \]
+For \(q\equiv1\bmod3\) take \(u\) a primitive sixth root, so \(u^2-u+1=0\) and \(r_0=r_1\). The chosen pair then lies off the diagonal.
+
 Take the component \(W\) of the normalized product over \(a\) through this pair. Both projections are étale by tame uniqueness, since the maps have the same three totally ramified fibres.
 
 ## Connectedness over the Fermat field
@@ -20,21 +22,25 @@ Let \(G\) be the joint monodromy on the two sheet sets. On their product \(G'\) 
 
 ## The two projections
 
-Let \(Z\) be this connected normalization after adjoining the roots. It is étale over \(W\) since the divisors under the roots are divisible by \(d\). Its deck group acts by independent scalings of the two roots. On \(Z\) all four \(d\)-th roots of \(b_i,1-b_i\) are available by the equations, with inverse scalings. Use the maps
+Let \(\widehat Z\) be this connected normalization after adjoining the roots. It is étale over \(W\) since the divisors under the roots are divisible by \(d\). Its deck group acts by independent scalings of the two roots. On \(\widehat Z\) all four \(d\)-th roots of \(b_i,1-b_i\) are available by the equations, with inverse scalings. Use the maps
 \[
            f:\ c_L^d=b_0(1-b_0),\qquad
            g:\ c_R^d=b_1/(1-b_1)^2 .
 \]
-For the right copy of \(C_d\) the line coordinate is \(b_1/(b_1-1)\), absorbing a constant in \(c_R\). Both maps are étale since each \(b_i\) on \(Z\) has only the three branch values with every index \(d\). The degree of \(W\) over the line is at most \(d^2\), so the two degrees from \(Z\) to \(C_d\) are at most \(d^3\).
+For the right copy of \(C_d\) the line coordinate is \(b_1/(b_1-1)\), absorbing a constant in \(c_R\). Under the deck group \(\mu_d^2\) the two coordinates have characters \((1,1),(1,-2)\) up to simultaneous inversion. Let \(Z\) be the quotient of \(\widehat Z\) by the common kernel, of order \(\gcd(d,3)\). Both maps descend. They are étale since each \(b_i\) on \(\widehat Z\) has only the three branch values with every index \(d\), and the quotient step is étale. The common degree is
+\[
+               [k(W):k(a)]\,d/\gcd(d,3).
+\]
+The first factor is at most \(d^2\), or \(d(d-1)\) off the diagonal for the repeated map.
 
 ## The two parameters
 
-At a point above the chosen pair use \(x=a-u\). Up to nonzero constants, parameters pulled back from the two endpoints are
+Working on \(\widehat Z\) above the chosen pair use \(x=a-u\). Up to nonzero constants, parameters pulled back from the two endpoints are
 \[
      z_0=b_0^{1/d}\sim t_0 a^{-1/d},\qquad
      z_1=(1-b_1)^{1/d}\sim (1-t_1)(1-a)^{-1/d}.
 \]
-These are parameters on the endpoint discs because the respective maps to the line have tame index \(d\). All deck translates project to the very same two endpoint points. On \(c_L,c_R\) the two deck characters, up to simultaneous inversion, are \((1,1),(1,-2)\). Thus the deck group can fix either endpoint coordinate while rotating the other by order \(d/\gcd(d,3)>2\). This also holds on the parameters, since the respective inertia actions are faithful. Going out along the edge and back using such a translate realizes each rotation in its own parameter on the initial disc.
+These are parameters on the endpoint discs because the respective maps to the line have tame index \(d\). All deck translates project to the very same two endpoint points. By the two characters above, the deck group can fix either endpoint coordinate while rotating the other by order \(d/\gcd(d,3)>2\). This also holds on the parameters, since the respective inertia actions are faithful. Going out along the edge and back using such a translate realizes each rotation in its own parameter on the initial disc. These paths project to \(Z\) with the same germs by étaleness.
 
 Write \(v=1-u\). Since \(q\ge5\),
 \[

@@ -10,7 +10,7 @@ By the [strict subline bound](../sections/an_ordinary_prym_character_without_a_m
 
 ## A primitive with exactly the prescribed poles
 
-Local regular primitives of \(\omega\) exist since polar terms of a primitive are \(p\)-th powers. Taking \(p\)-th roots of their differences gives a cocycle in \(\mathcal O(D)\). Kill its class by the [positive line theorem](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Corrections by \(p\)-th powers then give a rational primitive with poles bounded by \(pD\). After further étale pullback make \(\mathcal O(D)\) globally generated. Adding a general \(p\)-th power gives equality at all poles. Everywhere else \(df\) is a unit. Conversely a degree-\(p\) cyclic local extension of break \(r\) has different exponent \((p-1)(r+1)=2p+r\), giving the stated divisor of the derivative.
+At a cyclic pole of degree \(p\) and break \(r\) the different exponent is \((p-1)(r+1)\), so the differential has order \((p-1)(r+1)-2p\). Equality with \(r\) amounts to \((p-2)(r-1)=3\), giving exactly the two cases. At finite values unramifiedness means that the differential is a unit.
 
 ## Local calculation
 
@@ -40,6 +40,12 @@ Conversely fix the local class, so \(a\ne0\) and the \(b_i\) are given. In chara
 \[
  A^5=-a^{-2},\qquad B=0,\qquad C=-b_2/(aA),\qquad D_2=-b_1/(aA^2).
 \]
-These choices annihilate the displayed coefficients. They prescribe \(r\) coefficients per point of a correction by the \(p\)-th power of a section of \(\mathcal O(D)\). The divisor remaining after imposing them has positive degree by hypothesis. Thus on a further level the data lift on all sheets and the kernel line is generated, so we can avoid cancellation at every other pole.
+These choices annihilate the displayed coefficients. Only \(A\) is needed to fix \(a\) up to \(\mathbf F_p^\times\).
+
+## Imposing the data on one cover
+
+Local primitives with poles bounded by \(pD\) exist by removing polar \(p\)-th powers. Their differences are \(p\)-th powers of local sections of \(\mathcal O(D)\). The prescriptions above fix the first \(r\) coefficients of this correction at each fully prescribed point, or just the first at a leading prescription. They are locally soluble. Thus if \(Z\) records these lengths, the remaining primitives form a torsor under \(\mathcal O(D-Z)\) acting by addition of \(p\)-th powers. The degree is positive by hypothesis.
+
+Apply [uniform interpolation](../sections/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) with length \(rn+1\). This kills the torsor class, permits independent corrections at the extra poles upstairs and still allows the leading coefficient to vary at any other unprescribed point of the pulled-back \(D\). Avoid finitely many proper affine hyperplanes so all poles have order \(p\). In particular the empty prescription constructs the initial map.
 
 For the specified target the test is that the same expressions vanish with \(a=1\) and all \(b_i=0\) at every pole. Its necessity follows by pulling the target coordinate up an étale cover, and sufficiency by taking a component of the normalized fibre product. Both maps are étale by the equality of completed fields, using Galoisness. For \(p=3\) the projective quartic \(u^3 v-u v^3=f^4\) is Fermat over the algebraic closure. For instance substituting \(u=x+y,\ v=i(x-y)\) with \(i^2=-1\) gives a constant times \(x^4-y^4\).

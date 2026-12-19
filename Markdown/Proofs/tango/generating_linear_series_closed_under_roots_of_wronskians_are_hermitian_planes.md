@@ -19,7 +19,18 @@ Write \(n=\dim U\). For concurrent tangents, including a constant tangent line, 
 
 If \(n\ge3\), \(U'\) contains sections of generic orders zero and one by applying the Wronskian to orders \(0,1\) and \(1,q\). In particular \(U'\ne V\). It is closed, and \(V\cap U'\) again has codimension one with pairwise zero Wronskians. This proves the flag assertion by iteration, ending with a one-dimensional space whose Wronskians vanish.
 
-Otherwise the tangents are coplanar and nonconcurrent. The image lies in that plane by incidence, hence \(n=3\) by nondegeneracy. Nonconcurrence also gives \(U'=U\).
+Write this flag as \(U_n\supset\cdots\supset U_1=ka\). The two-space \(U_2\) is not contained in \(V\), since it has a nonzero bracket. Choose \(b\in U_2\) independent of \(a\), in \(V\) if \(a\notin V\), and rescale it so \(W(a,b)=a^q\). Put \(t=b/a\), so \(dt=a^{q-2}\). For \(2\le i\le n\), all Wronskians on \(U_i\) are spanned by pairing a single vector outside \(V\) against \(V\cap U_i\). Since ratios in \(V\) have zero derivative, we have
+\[
+ \begin{array}{lll}
+ a\in V: & W(v,b)=(v/a)a^q,& U_i/a=kt+(U_{i-1}/a)^{[q]},\\
+ a\notin V: & W(a,v)=(v/b)a^q,& U_i/a=k+t(U_{i-1}/a)^{[q]}
+ \end{array}
+\]
+for \(v\in V\cap U_i\). These recurrences give both lists, and the same differentiations prove their converses. The constant and the highest power give the fixed divisor by taking the minimum order at each point.
+
+## The full plane
+
+In the nonconcurrent case the tangents are coplanar and nonconcurrent. The image lies in that plane by incidence, hence \(n=3\) by nondegeneracy. Nonconcurrence also gives \(U'=U\).
 
 In plane coordinates the tangent coefficients are \(A x^{[q]}\) with \(A\) an invertible matrix, since otherwise the lines would be concurrent. Incidence gives \(x^{\mathsf t}A x^{[q]}=0\). All invertible matrices are congruent in this sense over \(k\). Indeed the action \(A\mapsto M^{\mathsf t}A M^{[q]}\) has surjective differential in \(M\) at the identity, so every orbit is open in the irreducible variety of invertible matrices. This gives the smooth Fermat curve. The map is separable since a Wronskian is nonzero. Its different \(R\) satisfies \(2D+R=qD\). Indeed the common divisor of the Wronskians is \(qD\) by full span. Removing the fixed divisor removes \(2D\), and the residual common divisor measures the differential of the map since the target plane series is immersive.
 

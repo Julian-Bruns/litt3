@@ -120,9 +120,11 @@ In \(lP_E=l^q Q+w^q R\) with \(Q,R\) quartics, the projective class of \(R\) is 
 \]
 Thus the hyperelliptic branch form recovers precisely the four branch points of \(E\) in the chosen translated coordinates, and in particular its geometric \(j\)-invariant.
 
-Conversely two elliptic curves with equal \(j\) admit a geometric isomorphism taking origin to origin. On the quotient lines it permutes the four rational branch points, so the induced projectivity is defined over \(\mathbf F_q\) by its action on three points. It thus respects the equation \(\pi(\Phi Q)=\pi(2Q)\) and the removal of the origin. This proves the equivalence. At most six parameters \(r\) give any one \(j\), by the six cross ratios of four points.
+Conversely two elliptic curves with equal \(j\) admit a geometric isomorphism taking origin to origin. On the quotient lines it permutes the four rational branch points, so the induced projectivity is defined over \(\mathbf F_q\) by its action on three points. It thus respects the equation \(\pi(\Phi Q)=\pi(2Q)\) and the removal of the origin. This proves the equivalence. The classes are the orbits of the six cross-ratio transformations on \(\mathbf F_q\setminus\{0,1\}\). Each of the three involutions has one fixed point, and each three-cycle fixes precisely the roots of \(r^2-r+1\). Averaging the fixed-point counts gives the formula, including in characteristic three.
 
 ## The two étale legs
+
+Take any connected component of the normalized product of the \(s\) maps over the line. All completions over each marked point are the unique tame degree-\(d\) extension, and they are trivial elsewhere, so every projection is étale. Their degrees agree by the common composite, and each is at most \(d^{s-1}\).
 
 In the distinct-orbit case the monodromy is primitive. Otherwise factor through a proper intermediate curve \(Z\) of degree \(e>1\) over the line. Both maps are totally ramified over the marks and unramified elsewhere. Thus \(Z\) has genus \((e-1)/2\ge1\). The hyperelliptic involution descends along \(X\to Z\). Indeed pushforward of the hyperelliptic pencil gives a moving family of linearly equivalent degree-two divisors. For genus at least two this is the hyperelliptic pencil, and for genus one the two points have constant sum. In either case \(\iota\) must preserve the ramification set of \(X\to Z\), contradicting the distinct orbits.
 

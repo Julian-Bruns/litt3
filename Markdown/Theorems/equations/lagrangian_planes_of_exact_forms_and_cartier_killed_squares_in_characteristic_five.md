@@ -32,7 +32,7 @@ Write \(d=\deg D\). The maximum of \(d\) on \(X\) belongs to \([b,6b/5]\). Given
 \[
             s\in H^0(\theta P^{-5}),\qquad C(s^2)=0
 \]
-with only simple zeros, avoiding any prescribed finite set pulled up from \(X\). In fact \(s\) comes from a globally generated totally isotropic plane in \((F_*\theta)P^{-1}\). The resulting Lagrangian in \(B\) has determinant \(\theta P\).
+with only simple zeros, avoiding any prescribed finite set pulled up from \(X\). In fact \(s\) comes from a globally generated totally isotropic plane in \((F_*\theta)P^{-1}\). The space of sections may separate any fixed number of distinct points of the final level. The resulting Lagrangian in \(B\) has determinant \(\theta P\).
 
 Thus the ratios \(d/b\) on a tower form a common-cover invariant containing every rational number strictly below its supremum. The supremum is in \([1,6/5]\). Attainment of \(6/5\) is exactly existence of a [Tango structure](../primitives/affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md) on the tower.
 

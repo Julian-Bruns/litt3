@@ -12,17 +12,18 @@ where \(W\) is a sum of degree-zero lines, and we may vary \(L\) arbitrarily in 
 
 First, any odd-rank orthogonal bundle can be connected to a sum \(H(A_1)\oplus\cdots\oplus H(A_m)\oplus\epsilon\) with all \(A_i\) lines and \(\epsilon^2\simeq\mathcal O\). In rank at least three use Tsen's theorem to get a rational isotropic line, then saturate. For such a subline \(A\), degenerate the filtration by \(A,A^\perp\) to its graded form \(H(A)\oplus(A^\perp/A)\). Explicitly use local adapted orthogonal frames and conjugate the transition matrices by diagonal blocks \(t,1,t^{-1}\), which kills the strictly upper blocks at zero. Iterate.
 
-We have \(m\ge2\). We may redistribute the degrees of any two \(A_i\) arbitrarily with their sum fixed, by taking hyperbolic bundles of a connected family of rank-two bundles. In fact any two rank-two bundles of the same degree can be connected by choosing a common very negative subline with locally free quotients, degenerating the extensions to split ones, and varying the quotient lines in their Picard variety. A general section of a sufficiently positive twist is nowhere zero, giving the required subline. We can also replace \(A_i\) by its dual. By setting one degree arbitrarily and reversing its sign we can therefore change the total by any even number. Arrange degrees
-\[
- -b,\quad j,\quad 0,\ldots,0,\qquad j\in\{0,1\}.
-\]
+We have \(m\ge2\). We may redistribute the degrees of any two \(A_i\) arbitrarily with their sum fixed, by taking hyperbolic bundles of a connected family of rank-two bundles. In fact any two rank-two bundles of the same degree can be connected by choosing a common very negative subline with locally free quotients, degenerating the extensions to split ones, and varying the quotient lines in their Picard variety. A general section of a sufficiently positive twist is nowhere zero, giving the required subline. Put all degrees except the first two equal to zero, with \(\deg A_1=-b\) and \(\deg A_2=d\) arbitrary.
 
-For \(j=0\) this suffices. For \(j=1\) use the three-dimensional form on trace-free endomorphisms with pairing \(\operatorname{tr}(uv)\). We have
+Absorb this remaining degree in the ternary summand via the trace form
 \[
  H(A_2)\oplus\epsilon \simeq
- \epsilon\otimes\operatorname{End}_0(\mathcal O\oplus(A_2\otimes\epsilon))
+ \epsilon\otimes\operatorname{End}_0(\mathcal O\oplus(A_2\otimes\epsilon)).
 \]
-up to constant changes of frame. Connect the rank-two bundle inside the right side to \(\pi_*S\) for a connected étale double \(\pi:T'\to T\) with involution \(\sigma\), taking \(S^2=\pi^*D\) for a line \(D\) of degree one. Such a root exists by divisibility, and \(\deg\pi_*S=1\). Now \(\operatorname{End}(\pi_*S)\) is the sum of \(\pi_*\mathcal O\) and \(\pi_*(S/\sigma^*S)\), by pulling back and using the projection formula. The latter ratio is of order dividing two and is invariant under \(\sigma\), so it descends to a degree-zero line. Indeed rescale an isomorphism with its translate to square to the identity. Both pushforwards split into degree-zero lines. The trace removes the scalar line in the diagonal part. This gives the required model.
+Indeed the two off-diagonal entries pair and the diagonal contributes the scalar line before twisting. Deform the inner rank-two bundle to \(\pi_*S\) for any connected étale double \(\pi:T'\to T\) with involution \(\sigma\), taking \(S^2=\pi^*D\) for \(\deg D=d\). Such a root exists by divisibility and \(\deg\pi_*S=d\). By projection formula
+\[
+             \operatorname{End}(\pi_*S)=\pi_*\mathcal O\oplus\pi_*(S/\sigma^*S).
+\]
+The ratio has order dividing two and hence is invariant under \(\sigma\). It descends by rescaling the isomorphism with its translate to square to the identity. Both pushforwards therefore split into degree-zero lines. Removing the scalar line from the first gives the required model.
 
 ## Persistence of the line
 
@@ -32,6 +33,8 @@ The stack of orthogonal bundles is smooth since the orthogonal group is smooth a
 
 ## Applying the bound
 
-On \(E=F_*\theta\) use the pairing \(C(st)\). It is perfect since locally the coefficient of \(z^{p-1}\) in the product modulo \(z^p\) pairs the basis \(1,z,\ldots,z^{p-1}\) perfectly, using a frame squaring to \(dz\). Take an isotropic line subbundle of nonnegative degree and subtract an effective divisor to get an isotropic subsheaf \(N^{-1}\) of degree zero. Adjunction gives \(s\) as claimed. An order congruent to \((p-1)/2\) would make the leading term of the square survive Cartier.
+On \(E=F_*\theta\) use the pairing \(C(st)\). It is perfect since locally the coefficient of \(z^{p-1}\) in the product modulo \(z^p\) pairs the basis \(1,z,\ldots,z^{p-1}\) perfectly, using a frame squaring to \(dz\). For \(p\ge5\) take an isotropic line subbundle of nonnegative degree and subtract an effective divisor to get an isotropic subsheaf \(N^{-1}\) of degree zero. Adjunction gives \(s\) as claimed. An order congruent to \((p-1)/2\) would make the leading term of the square survive Cartier.
+
+For \(p=3\) start with a saturated isotropic line \(M\subset F_*\theta\) by Tsen. The adjoint section in \(\theta F^*M^{-1}\) has orders zero or two, since saturation bounds them by two and Cartier excludes one. Thus \(b-3\deg M\) is even and \(A=M\tau^{-1}\) has even degree. Degeneration gives \(H(A)\oplus\epsilon\) in \(V\)'s component. By the same trace description, we may replace \(A\) by **any** \(L\) of even degree. Indeed deform the inner rank-two bundle to \(B\oplus(BL\epsilon)\) with \(2\deg B=\deg A-\deg L\). Take the largest even degree at most \(-b\). The persistence proof still applies since the general \(L^\vee\epsilon\) has degree at least \(b\). Twisting back gives degree at least zero or minus one as claimed.
 
 When the twist has order prime to \(p\), trivialize \(N\) on its cyclic étale cover, using the corresponding cover of \(X\). The Cartier equation in this trivialization gives an actual regular exact differential by the Cartier criterion. All degree-zero lines over the finite field closure are torsion and a Jacobian of \(p\)-rank zero has no nontrivial geometric \(p\)-torsion. For \(p=5,\ g\le3\) the divisor of \(s\) has degree at most two and cannot have multiplicity two.

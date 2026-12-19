@@ -8,8 +8,15 @@ Take \(A=E\) supersingular elliptic and use the right action of a copy of \(\mat
 
 The unitary tower representation is a Hilbert direct sum of irreducibles. Each \(\mathcal W_Z\) occurs with multiplicity one.
 
-For two Roquette endpoints, the irreducible subspaces either coincide or are orthogonal and inequivalent. Coincidence is equivalent to at least one nonzero mixed norm from a translate of one endpoint to the other, using the two projections from their field compositum. In the coincident case there is one irreducible representation with the two fixed dimensions and equal compact kernels for the two actions. In the orthogonal case every translated mixed norm vanishes. For \(B=R_5\) and \(R_{125}\), the fixed dimensions are \(4\) and \(124\), and \(H\) is noncompact, so both representations are infinite-dimensional.
+For two Roquette endpoints, the irreducible subspaces either coincide or are orthogonal and inequivalent. Coincidence is equivalent to at least one nonzero mixed norm from a translate of one endpoint to the other, using the two projections from their field compositum. In the coincident case there is one irreducible representation with the two fixed dimensions and equal compact kernels for the two actions. In the orthogonal case every translated mixed norm vanishes. For **any two different** Roquette parameters both representations are infinite-dimensional. For Bolza and \(R_{125}\) the fixed dimensions are \(4\) and \(124\).
 
-On the known positive span \(R_{25}\gets V_{25}\to B\), the two representations coincide. The mixed norm \(JR_{25}\to JB\) for the given two legs has surjective differential.
+In fact, for any two Roquette curves and any single span with nonzero mixed norm \(T:JY\to JX\), changing only the endpoint automorphisms gives
+\[
+  \operatorname{span}_{\mathbf Q}
+      \{\sigma^*T\tau^*:\sigma\in\operatorname{Aut}(X),\
+                              \tau\in\operatorname{Aut}(Y)\}
+       =\operatorname{Hom}^0(JY,JX).
+\]
+Thus one nonzero example spans the entire space on that same source. The [four Bolza fields on the positive double](../bolza/etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md) give such examples.
 
 [Proof](../../Proofs/towers/roquette_jacobians_define_irreducible_unitary_representations.md)

@@ -1,6 +1,6 @@
 # One Cartier defect on the joint trace kernel of a clumpless span
 
-Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be a clumpless finite étale span of smooth connected projective hyperbolic curves over \(\overline{\mathbf F}_p\), \(p\ge5\). For \(d\ge1\) let \(Q_d\) be the space of sections of \(\omega_C^{d+1}\) with trace zero under both \(f\) and \(h\). Tensoring the Cartier operator with \(\omega^d\) induces a semilinear map
+Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be a clumpless finite étale span of smooth connected projective hyperbolic curves over \(\overline{\mathbf F}_p\), in any characteristic. For \(d\ge1\) let \(Q_d\) be the space of sections of \(\omega_C^{d+1}\) with trace zero under both \(f\) and \(h\). Tensoring the Cartier operator with \(\omega^d\) induces a semilinear map
 
 \[
  Q_{pd}\longrightarrow Q_d .

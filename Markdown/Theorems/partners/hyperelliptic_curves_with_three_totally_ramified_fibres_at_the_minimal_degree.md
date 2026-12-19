@@ -29,9 +29,16 @@ For odd \(q\), let \(E/\mathbf F_q\) be **any elliptic curve with rational two-t
 \]
 There are \(q+3\) distinct points. The hyperelliptic doubles branched there give precisely the last row as unmarked curves. In particular **all of these curves for a fixed \(q\)** have common finite étale covers, with no isogeny hypothesis on the elliptic curves.
 
-For \(q\ge7\) two of these hyperelliptic curves are isomorphic **exactly when the elliptic curves have the same \(j\)-invariant**. Thus there are at least \(\lceil(q-2)/6\rceil\) isomorphism classes at this genus in one common-cover class, all different from \(C_{q+2}\). The invariant distinguishing the isomorphism classes is recovered from the binary branch form.
+For \(q\ge7\) two of these hyperelliptic curves are isomorphic **exactly when the elliptic curves have the same \(j\)-invariant**. The number of these isomorphism classes is exactly
+\[
+             \frac{q+1+2c}{6},\qquad
+             c=\#\{r\in\mathbf F_q:r^2-r+1=0\}.
+\]
+All are different from \(C_{q+2}\). The invariant distinguishing the isomorphism classes is recovered from the binary branch form.
 
 ## Actual common covers
+
+For any \(s\) of the listed triangle maps of the same degree, one smooth projective connected source covers all \(s\) curves étale with equal degrees at most \(d^{s-1}\).
 
 For every noncyclic entry the normalization of \(X\times_{\mathbf P^1}C_d\) is connected and finite étale of degree \(d\) over **each** endpoint. The map to \(X\) is cyclic. The same construction over the Fermat curve \(u^d+v^d=1\) gives degrees \(d^2\) over \(X\) and \(d\) over Fermat.
 

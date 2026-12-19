@@ -17,6 +17,10 @@ having the following property in both directions. For **every** jet \(u\) at **e
 \]
 is injective. The source may be taken jointly minimal. For \(X=Y=B\) one can use only words of Hecke correspondences at distinct primes outside any prescribed finite set, interspersed with Bolza automorphisms.
 
+More precisely, take any list of distinct primes \(\ell\ge7\) congruent to two or three modulo five. For one direction on Bolza, enlarge the nonzero output space to a finite-dimensional space stable under right changes of parameter. If its dimension is \(r\) and its determinant character on \(z\mapsto az+\cdots\) is \(a^w\), then **\(r-1+2w\) steps suffice**, using the primes in order with suitable endpoint automorphisms. Add the bounds for the two directions.
+
+On any curve of genus \(g\ge2\) a generically injective test on such a stable space has at most \((2g-2)w\) exceptional input points, with \(g\) the input genus. This holds for arbitrary finite étale spans.
+
 For instance, for any \(m\) we can arrange that every fibre projects to at least \(m\) distinct opposite points. We can also ensure that **no** nonzero \(m\)-canonical form on an endpoint vanishes on all the outputs from any single opposite point. In fact the frame spaces are quasi-affine, so every proper closed condition on an output jet can be escaped. One may even let the forbidden condition depend algebraically on the input jet, provided it is proper on each output space. For any fixed finite list of tests there is a single span handling all of them.
 
 This is a necessary condition for any curve to share an étale cover with Bolza. It makes use of an initial common source and does not supply that source for curves outside the known class.

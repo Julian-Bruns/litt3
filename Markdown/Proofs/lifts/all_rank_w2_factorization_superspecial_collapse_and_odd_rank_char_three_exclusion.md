@@ -4,23 +4,27 @@
 
 ## A single slope inequality
 
-Set \(b=g-1\) and \(a_n=\mu_{\max}(F^{n*}U)\ge0\). Choose the maximal slope piece \(W\) of \(F^{(n+1)*}U\), of rank \(s\). Inside \(F^{n*}H\) the bundle \(F^{n*}V\otimes W\) has degree \(2s a_{n+1}\). Its intersection with \(F^{n*}E\) has rank \(t\). If the family is generically ordinary then \(t\le s\), since the conjugate half \(F^{(n+1)*}L^{-1}\otimes W\) projects generically injectively to \(F^{n*}E^\vee\). Bound the intersection and image by the maximal slopes on the two sides of the Hodge sequence. Self-duality of \(U\) gives
+Put \(b=g-1,\ a=\mu_{\max}(U)\ge0\). For the maximal slope piece \(U_0\subset U\) of rank \(s\), the subbundle \(V\otimes F^*U_0\) is horizontal of degree \(2spa\). Write \(t\) for the rank of its intersection with \(E\). Kodaira–Spencer sends that intersection injectively into the image in \(E^\vee\) tensored with \(\omega_X\), so \(t\le2s-t\). Bounding the two degrees by maximal slopes and using self-duality of \(U\) gives
 \[
- 2s a_{n+1}\le t(a_n+p^n b)+(2s-t)(a_n-p^n b)\le 2s a_n .
+             2spa\le t(a+b)+(2s-t)(a-b)\le2sa .
 \]
-But \(a_{n+1}\ge p a_n\) by pullback. Thus all \(a_n=0\) in the generically ordinary case.
-
-Even without ordinarity take \(n=0\) and use the pullback of the maximal slope piece of \(U\) for \(W\). This time \(V\otimes W\) is horizontal. Kodaira–Spencer therefore sends its intersection with \(E\) injectively into its image in \(E^\vee\) tensored with \(\omega_X\), giving \(t\le 2s-t\). The same inequality with \(p a_0\) in place of \(a_1\) gives \(a_0=0\).
+Thus \(a=0\), proving semistability. Apply [étale descent and uniqueness](conjugate_extension_class_detects_w2_liftability_of_arakelov_tight_families.md#etale-descent), also when starting with a lift on a cover, since semistability descends.
 
 ## The maximal line
 
-We now have strong semistability under either hypothesis. The inclusion \(E\hookrightarrow V\otimes F^*U\) gives a nonzero map
-\[
-                      E\otimes (F^*U)^\vee\longrightarrow V .
-\]
-Its source is semistable of slope \(b>0\) by the tensor theorem for strongly semistable bundles. Its image has rank one since \(\deg V=0\). The saturation \(M\) has degree at least \(b\). It cannot be horizontal, as the only invariant line for the \(p\)-curvature is the negative kernel. Its second fundamental form \(M\to M^{-1}\otimes\omega_X\) therefore forces equality of degrees and is an isomorphism. Uniqueness follows from negativity of \(V/M\). The original inclusion now identifies \(E=M\otimes F^*U\) by ranks and degrees. Comparing the second fundamental forms with their pairings gives the stated isometry.
+Suppose \(V\) has a positive maximal line \(M\), of degree \(c\). The Hodge sequence gives \(\mu_{\max}(H)=b\), hence \(\mu_{\max}(F^*U)\le b-c\) by considering \(M\otimes F^*U\). Thus the projection of \(E\) into \(M^{-1}\otimes F^*U\) vanishes by slopes. Saturation and rank give \(E=M\otimes F^*U\), so \(c=b\). Its second fundamental form is induced by that of \(M\), which is therefore invertible. Comparing the pairings gives the stated isometry \(\Phi\). Iterating \(\Phi\) proves strong semistability.
 
 Projecting \(M\) to \(F^*L\) gives the Hasse factor \(h\). It is nonzero by degree. Where \(M\) meets the horizontal kernel its derivative is the invertible second fundamental form, proving simplicity and generic ordinarity. Changing \(L\) by a two-torsion line twists \(V\) and \(M\) by its Frobenius pullback, leaving the zeros unchanged.
+
+## The alternative
+
+Suppose \(V\) is semistable. Let \(W\) be the positive part of the Harder–Narasimhan filtration of \(F^*U\). The quotient by \(W\) has maximal slope at most zero. After étale pullback \(V\) has a [line flag](../../Theorems/sections/line_flags_with_bounded_degrees_on_finite_etale_covers.md) with both normalized degrees less than \(b\). Thus every map from \(E\) to \(V\otimes(F^*U/W)\) vanishes by slopes. We obtain
+\[
+                       E\subset V\otimes W .
+\]
+Self-duality gives \(2\operatorname{rk} W\le r\), so this is equality of saturated bundles. The slope of \(W\) is \(b\) and \(W\) is semistable, since a higher-slope subbundle would contradict semistability of \(E\) after tensoring it by \(V\). The negative quotient is its dual by orthogonality. Projecting the \(V\)-factor to \(F^*L\) gives the constant Hasse rank \(r/2\).
+
+The canonical connection preserves the symmetric form on \(F^*U\). Differentiating its restriction, zero on \(W\), makes the second fundamental form of \(W\) alternating under \(F^*U/W=W^\vee\). Tensoring this map with \(V\) gives Kodaira–Spencer, so the alternating form is perfect. Hence \(\operatorname{rk}W\) is even. This proves the alternative without claiming that it occurs.
 
 ## Finite frames
 

@@ -1,6 +1,6 @@
-# Proof by the symmetric square of the genus-two target
+# The two coincidence divisors
 
-Write \(\pi:W\to X\), \(h:W\to C\), and \(\sigma\) for the deck involution of \(\pi\). Riemann–Hurwitz gives \(d=2g(X)-2\), so \(d\equiv2\pmod4\).
+Write \(\pi:W\to X\), \(h:W\to C\), and \(\sigma\) for the deck involution of \(\pi\). By the [prime-degree mixed-norm bound](../towers/hom_disjoint_correspondence_gonality.md#prime-degree-over-a-hyperelliptic-endpoint), \(C\) has genus two. The moving fibre divisors of degree two on \(C\) therefore form its hyperelliptic pencil. Conversely this equivariance gives zero mixed norm. Riemann–Hurwitz gives \(d=2g(X)-2\equiv2\pmod4\).
 
 ## The two maps to the target Jacobian
 
@@ -25,15 +25,15 @@ Here \(\sigma^*h^*=-h^*\) gives the cancellation. Adding the corresponding Abel 
 \[
 j_C\circ h=A_S\circ\pi_S+A_T\circ\pi_T+\eta
 \]
-for a constant \(\eta\in JC[2]\). At a point over a branch value in \(S\), the differential of \(\pi_T\) vanishes and \(\pi_S\) is étale. The differential of \(j_C\circ h\) is nonzero, so \(A_S\) has nonzero differential at every Weierstrass point of \(Y_S\). In particular \(A_S\) is nonconstant. The same holds for \(T\).
+for a constant \(\eta\in JC[2]\). At a point over a branch value in \(S\), the differential of \(\pi_T\) vanishes and \(\pi_S\) is étale. Thus \(A_S\) has nonzero derivative at each Weierstrass point of \(Y_S\), with direction the Abel tangent of the corresponding point on \(C\). Likewise for \(T\).
 
 ## Contact order and divisibility
 
-The two evaluations defining \(b_U\) are distinct. Otherwise \(h\) factors through \(\pi_U\), which ramifies at the complementary nonempty subset. Their normalized ordering is therefore \(W\to Y_U\). Apply the [symmetric-square degree formula](abelian_contact_and_different_of_ordered_genus_two_pairs.md) to \(b_U\). The evaluation degree is the pulled-back theta degree minus the pulled-back exceptional degree for the blow-up \(C^{(2)}\to JC\). The composite \([2]\circ A_U\) is nonconstant and its theta degree is \(4\ell_U\). The exceptional degree measures contact with zero, hence equals \(M_U\) since \([2]\) is étale. Each Weierstrass point contributes one by the differential calculation. This proves \(d=4\ell_U-M_U\) and \(M_U\ge |U|\).
+The evaluations defining \(b_U\) are distinct since otherwise \(h\) would factor through the ramified map \(\pi_U\). Their normalized ordering is \(W\). Apply the [moving-pair formula](abelian_contact_and_different_of_ordered_genus_two_pairs.md). The Abel sum \([2]A_U\) has theta degree \(4\ell_U\) and contact \(M_U\) with zero since multiplication by two is étale. Thus \(4\ell_U=d+M_U\). Each Weierstrass point contributes one to \(M_U\) by the derivative calculation.
 
-The theta class is symmetric and has degree two on \(C\). Apply the theorem of the square to the sum and difference of \(A_S\circ\pi_S\) and \(A_T\circ\pi_T\), using the oddness of \(A_T\) and the maps \(h,h\circ\tau_T\). Translation by \(\eta\) preserves the numerical class. The degree on the two maps to \(\Theta\) sums to \(4d\), while the degrees on the two components occur with total \(4(\ell_S+\ell_T)\).
+Pulled to \(W\), the zero contact of \([2]A_S\) is the coincidence divisor of \(h,h\tau_S\), since \(h\tau_T=\iota_C h\tau_S\) and the Abel map embeds \(C\). For \(T\) use \(h,h\tau_T\). Their sum cuts out equality of the hyperelliptic coordinates of \(h,h\tau_S\), of degree \(4d\). This gives \(2M_S+2M_T=4d\) and hence the sum formula for the theta degrees.
 
-If \(\alpha_U\) had one-dimensional image, it would be an elliptic curve \(E_U\subset JC\). The nonconstant \(A_U\) would have some degree \(e\) onto \(E_U\). Contact with \(JC[2]\) would then have total degree \(4e\), since the ideal pulls back on \(E_U\) to the reduced divisor \(E_U[2]\). The formula \(d=4\ell_U-M_U\) would force \(4\mid d\). Since \(d\equiv2\pmod4\), both homomorphisms have image of dimension two.
+If the image of \(\alpha_U\) were elliptic, contact with \(JC[2]\) on it would be the reduced divisor of its four points of order dividing two. Thus \(4\mid M_U\), contradicting \(d\equiv2\pmod4\). The nonzero derivatives exclude zero image, so both images are surfaces. Now \(g(Y_U)=|U|/2-1\ge2\).
 
 ## The Roquette atlas
 

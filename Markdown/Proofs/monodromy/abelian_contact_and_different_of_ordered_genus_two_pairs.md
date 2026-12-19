@@ -1,5 +1,22 @@
-# Ordering a pair on a genus-two curve
+# Ordering a pair on a hyperelliptic curve
 
-Write \(j:X\to JX\) for the based Abel map and \(\iota\) for the hyperelliptic involution, so \(j\iota=-j\). The degree-two Abel map sends \(a+b\) to \(j(a)+j(b)\). A degree-two divisor has a unique effective representative except for the canonical pencil, by Riemann–Roch. The canonical pencil is an exceptional projective line. Its self-intersection is \(-1\): under \(X^2\to S\) its generic pullback is the graph of \(\iota\) with multiplicity one, of self-intersection \(2-2g=-2\). Thus the Abel map is the blow-up of the smooth Jacobian at zero. For a fixed \(P\in X\), the locus \(P+X\) is the strict transform of the smooth translate \(j(P)+\Theta\) through the origin and has numerical class \(\Theta-E\). The strict diagonal is the strict transform of \([2]\Theta\). This image is generically of degree one from \(X\): a repeated generic translate would stabilize the principal theta divisor by a nonzero point of \(JX[2]\), impossible for a principal polarization. It has numerical class \(4\Theta\) by the projection formula for multiplication by two. Its six branches at zero come from the six Weierstrass points. Multiplication by two is étale, so they are smooth with distinct tangents, the six values of the canonical map of \(X\). This gives \(4\Theta-6E\) on \(S\).
+Write \(j:X\to JX\) for the Abel embedding and \(\iota\) for hyperelliptic inversion. Let \(H\) be the incidence class \(P+X\) on \(S\).
 
-Normalize the pullback of \(X^2\to S\) along \(R\). Locally this tame double adjoins a square root of a diagonal equation. Its normalized branch indices therefore depend exactly on parity of contact; a globally unramified ordering can still be connected. On a connected ordering the deck involution interchanges evaluations. A general point \(P\) occurs in the unordered pair along the divisor pulled back from \(P+X\), of degree \(L-m\). Equivalently summing the two ordered evaluations gives twice this degree, also for an inseparable parameterization. Finally Hurwitz for the ordering gives \(2g(W)-2=4g(R)-4+b\); subtract \(2(L-m)\) for a separating evaluation to \(X\).
+## The two divisor identities
+
+On \(X^2\) the addition map is \(j(P)-j(\iota Q)\). Hence the ideal of zero pulls back to the graph of \(\iota\), which is precisely the pullback of \(E\). Faithful flatness gives the ideal assertion downstairs. In genus two Riemann–Roch gives unique effective representatives away from the canonical pencil. The induced map to the blow-up is an isomorphism since \(E^2=-1\) by pulling back to the graph, so \(E\) maps to the exceptional line with degree one.
+
+The theta class pulls back on \(S\) to \((g-1)H+E\). To see this, first use the difference \(j(P)-j(Q)\) on \(X^2\). Translate theta to the condition that \(D+P-Q\) be effective up to linear equivalence, for \(D\) general effective of degree \(g-1\). Both \(D\) and its residual canonical divisor \(D'\) are reduced and unique in their systems. For \(P\) outside \(D'\), the unique divisor of \(D+P\) gives the locus \(Q=P\) or \(Q\in D\). Interchanging \(P,Q\) and using \(D'\) gives the other fibres \(P\in D'\). These components occur once, since on either general fibre the theta equation is evaluation of the unique section of the nonspecial degree-\(g\) line at the varying point, by the restriction exact sequence. Replace \(Q\) by \(\iota Q\) to get the claimed numerical class.
+
+Let \(q:X^2\to S\) forget the order of the factors, and \(\Delta\subset S\) be the diagonal. The equation that the two hyperelliptic coordinates agree cuts out the ordinary diagonal plus the graph of \(\iota\), each once. Its class is twice the sum of the two fibre classes, that is, \(2q^*H\). Thus
+\[
+ q^*(\Delta+2E)\equiv4q^*H,\qquad
+ \Delta\equiv4H-2E .
+\]
+Here \(q\) ramifies simply on the diagonal, and finite pullback detects numerical equivalence.
+
+## Orders and degrees
+
+The ordering adjoins a square root of the diagonal equation. Normalization therefore branches exactly at odd contact. At contact \(c\) odd, take a parameter \(u\) upstairs negated by the involution. In a parameter on \(X\) the two evaluations are \(a(u),a(-u)\), and \(a(u)-a(-u)\) has order \(c\) since its square defines the diagonal downstairs. This proves the unramified test.
+
+On a connected ordering the two evaluations have equal degree by the involution. Their sum of degrees is twice the incidence degree \(d\), also for an inseparable parametrization. Hurwitz for the ordering gives \(2g(W)-2=4g(R)-4+b\). Subtract \((2g-2)d=2(L-m)\) for either separating evaluation.

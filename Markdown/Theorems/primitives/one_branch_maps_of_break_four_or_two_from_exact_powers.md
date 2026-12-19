@@ -4,7 +4,9 @@ Over an algebraically closed field of characteristic \(p\) take \((p,r)=(3,4)\) 
 
 A regular exact form \(\omega\) with \(\operatorname{div}\omega=rD\), \(D\) reduced, gives after finite étale pullback a map \(f\) to the line, unramified off infinity. Its pole divisor is \(pD\) with \(D\) pulled back, and \(df=\omega\). Every completed extension above infinity is cyclic of degree \(p\) and break \(r\). Conversely any such one-branch map gives such an exact form on its source.
 
-For a map obtained from \(\omega\), one may prescribe any cyclic completions of break \(r\) on **fewer than \(\deg D/r\)** chosen poles. This holds on all sheets of a further étale cover, keeping \(df\) and the pole divisor.
+These are the only pairs \((p,r)\) for which a cyclic pole of degree \(p\) and break \(r\) has differential order \(r\).
+
+One may prescribe arbitrary cyclic completions of break \(r\) on **fewer than \(\deg D/r\)** chosen poles, on all sheets. More generally one may fix only the leading Artin–Schreier coefficient at other poles, at a cost of one condition per pole instead of \(r\), provided the total cost is less than \(\deg D\). For any fixed \(n\), one connected solvable Galois étale cover of \(X\) works for every such input and permits independent choices of the full completions at up to \(n\) additional poles upstairs, even over the same base point.
 
 ## When is the input available?
 

@@ -18,6 +18,8 @@ The lower bounds for the factors of any filtration by numerically flat bundles w
 \]
 has rank at least \(\min(d,c-1)\). In particular the bound is \(d\) when the target twists never have sections.
 
+For **numerically flat \(N\)** the bound improves to \(d\) whenever \(d<g\), or when \(d=g\ge2\) and \(\phi\) has generic rank at least two. There is no flatness hypothesis on \(M\).
+
 **The rank-loss loci.** Put \(\mathcal B_e=F_*\mathcal O_X/\mathcal O_D\). For \(m>0\), every positive-dimensional abelian translate contained in
 \[
  \{L\in J:h^0(D,\mathcal B_e\otimes L)\ge m\}

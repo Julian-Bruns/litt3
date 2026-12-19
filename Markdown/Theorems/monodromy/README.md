@@ -4,7 +4,7 @@
 
 Assume the maps share a quotient. Its local indices constrain the degrees on both sides, sometimes leaving only a few possible signatures. We then follow a smallest step in a factorization of the cover. Fibre products, torsion periods and permutation groups restrict its monodromy. These restrictions concern diagrams with the stated hypotheses and leave the unrestricted common-cover question open.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Common covers of hyperelliptic curves](../partners/README.md).
+The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md).
 
 ## Bounding the quotient
 
@@ -18,7 +18,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 
 ## Small degrees and repeated fields
 
-- [Two required surface quotients from the Prym of a hyperelliptic double](odd_prym_degree_forces_two_surface_quotients.md)
+- [Two Jacobian quotients from an equivariant étale double](odd_prym_degree_forces_two_surface_quotients.md)
 - [What complete splitting forces on Frobenius traces](totally_split_levels_have_unit_frobenius_traces.md)
 - [When a low-degree quotient must be Galois](low_degree_positive_genus_roquette_quotients_are_galois.md)
 - [When a low-degree level contains a unique Roquette field](low_degree_etale_levels_bound_the_number_of_roquette_fields.md)
@@ -26,7 +26,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Pairwise composita and intermediate monodromy](pairwise_composita_bound_intermediate_monodromy.md)
 - [Detecting repeated fields by short suborbits](short_suborbits_detect_roquette_fields.md)
 - [When an alternating socle acts in its natural degree](alternating_socles_force_natural_roquette_monodromy.md)
-- [Computing ramification by contact with the diagonal in genus two](abelian_contact_and_different_of_ordered_genus_two_pairs.md)
+- [Ramification and contact for moving hyperelliptic pairs](abelian_contact_and_different_of_ordered_genus_two_pairs.md)
 - [Factoring a correspondence of degree two through its Abel image](abel_images_factor_degree_two_spans.md)
 
 ## Solvability and prime steps

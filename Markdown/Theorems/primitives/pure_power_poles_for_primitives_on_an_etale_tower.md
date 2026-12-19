@@ -34,7 +34,7 @@ If \(df\) is free, the arbitrary jet prescription is possible when
 \]
 One can then require separability, and even order of vanishing of \(df\) exactly \(q\,\mathrm{mult}(D)\) at every point over \(D\).
 
-At fixed \(X,q\) one cover suffices for all the indicated data. This works simultaneously on intermediate curves by [changing the base while preserving the original actions](../sections/changing_the_base_while_preserving_a_finite_etale_action.md).
+**Independent extra jets.** Fix any \(n\). At fixed \(X,q,n\) one cover suffices for all the indicated data. On that same final level, away from \(D,Z,R\) and the given poles, prescribe jets on \(qW\) for any subscheme \(W\) of length at most \(n\), independently even at different sheets of one point. If \(df\) is fixed these jets must again have the correct derivative. This works simultaneously on intermediate curves by [changing the base while preserving the original actions](../sections/changing_the_base_while_preserving_a_finite_etale_action.md).
 
 ## Fixed poles and one branch value
 
