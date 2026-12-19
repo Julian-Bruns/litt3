@@ -13,6 +13,8 @@ The set of these ratios is unchanged by finite étale covers. It contains every 
 
 Suppose \(A^2=\omega_X V^p\) for line bundles \(A,V\), with \(\deg A>\delta_X b_X\). On some connected finite étale cover, \(A\) has a basepoint-free pencil whose pairwise products are killed by Cartier in the \(p\)-power frames of \(V^p\). A general member has only simple zeros and avoids any prescribed finite set pulled back from \(X\).
 
+More precisely, for each fixed \(N\ge2\) one can choose on the final level a space of sections with all pairwise products Cartier-killed, prescribing the first \((p-3)/2\) Taylor coefficients independently at **any \(N\) distinct points**. For \(p\ge7\) this space embeds the curve. A general pencil in it has simple ramification with distinct branch values and full symmetric monodromy.
+
 Writing \(A=\theta P^{-p}\) for a theta characteristic gives the condition \(p\deg P<(1-\delta_X)b_X\). In particular any nonzero effective \(H\) can be used as \(P=\mathcal O(-H)\), giving an exact differential with poles \(2pH\) and only double zeros.
 
 ## Uniform zero orders

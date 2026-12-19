@@ -1,6 +1,6 @@
 # Proof using linear recovery, block counts and the simple socle
 
-The atlas has degree \(kA\) by the canonical degree. Suppose it factors through a nontrivial intermediate \(\mathcal T\), with first degree \(d\) and second degree \(e\). If \(d<Q/18\), the [linear Galois bound](../../Theorems/monodromy/low_degree_etale_levels_bound_the_number_of_roquette_fields.md) makes the first extension Galois. Since the Roquette automorphism order is coprime to \(A\), this gives \(d\mid k\). If \(d\ge Q/18\), then \(e\le18kA/Q<9k\). The prime-factor hypothesis gives \(e\mid k\).
+The atlas has degree \(kA\) by the canonical degree. Suppose it factors through a nontrivial intermediate \(\mathcal T\), with first degree \(d\) and second degree \(e\). If \(d<Q/10\), the [linear Galois bound](../../Theorems/monodromy/low_degree_etale_levels_bound_the_number_of_roquette_fields.md) makes the first extension Galois. Since the Roquette automorphism order is coprime to \(A\), this gives \(d\mid k\). If \(d\ge Q/10\), then \(e\le10kA/Q<5k\). The prime-factor hypothesis gives \(e\mid k\).
 
 In the second case the only proper intermediate has \(e=k,\ d=A\). The inertia of \(\mathcal T\) divides both \(A\) and \(k\), so it is a scheme. Its normalized canonical degree is two, so it has genus two. The actual étale map of degree \(A\), prime to five, would split a four-dimensional Dieudonné summand from the Roquette \(5\)-torsion. Its [primitive period](../../Theorems/monodromy/roquette_p_torsion_periods_separate_tame_common_quotients.md) is \(2^{v+1}\ge8\), a contradiction.
 

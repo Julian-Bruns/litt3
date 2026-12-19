@@ -10,16 +10,23 @@ On any one level a list \(Q^p\) is exactly the polar part of a primitive of \(\o
 
 Write \(D_i=F_*^i\mathcal O/\mathcal O\), with \(D_0=0\). When \(p^i\deg A<\lambda_X\), the bundle \(D_i(-A)\) for an effective divisor \(A\) admits a positive line filtration uniformly in \(A\). Use the [uniform step of the extension proof](../sections/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md#the-obstruction-and-its-uniform-vanishing). We can both generate this bundle and kill pullback on its first cohomology, also in the relative version.
 
-The desired regular class modulo \(q\)-th powers is a section of \(D_a(-D)\). Its restriction over \(Z\) is fixed by the jets. For a prescribed differential use
+Use one bundle of allowable changes. Put \(i=a-1\) if the derivative is fixed and \(i=a\) otherwise. With scalar multiplication through \(q\)-th powers take the sheaf of rational functions locally of the form
 \[
-        0\to D_{a-1}(-D)\to D_a(-D)
-                 \xrightarrow{d} F_*^{a-1} B_1(-D)\to0,
+          v^q+w^{p^{a-i}},\qquad v\in\mathcal O(R-Z),\quad
+                     w\in\mathcal O(-p^i(D+Z)).
 \]
-where \(B_1\) denotes the locally exact differentials with their Frobenius module structure. Exactness follows in a parameter by separating powers divisible by \(p\). The vanishing on \(qD\) places \(\omega\) in the last bundle. The obstruction to lifting with the chosen restriction is in \(H^1(D_{a-1}(-D-Z))\), killed on a uniform level under the first bound. This includes \(D=Z=0\), the original free-pole assertion.
+Call it \(E\). It fits into
+\[
+        0\longrightarrow\mathcal O(R-Z)\xrightarrow{q\text{-power}} E
+                       \longrightarrow D_i(-D-Z)\longrightarrow0.
+\]
+Indeed the overlap of the two summands consists of \(q\)-th powers from \(\mathcal O(-D-Z)\).
 
-For a free differential kill \(H^1(D_a(-D-Z))\) to lift the prescribed restrictions. Generate the same bundle on the new level. At each point off \(Z\) we can vary the coefficient of order \(q\,\mathrm{mult}(D)+1\) of a local representative independently of the fixed jets. A general choice makes this coefficient nonzero simultaneously at the finitely many points above \(D\), or at one auxiliary point if \(D=0\).
+The permitted functions, before imposing nonvanishing conditions, form a torsor under \(E\). At poles subtract the fixed polar part \(P^q\). At \(D\) the remaining function must agree with a \(q\)-th power through the specified order. At \(Z\) differences vanish on \(qZ\). When fixing the derivative these differences are \(p\)-th powers, giving exactly the indicated second summand. Local existence follows by taking a primitive and adjusting it by \(p\)-th powers. Indeed a regular derivative vanishing on \(qD\) leaves only \(p\)-divisible exponents through that order, and the same observation applies to jet discrepancies at \(Z\). In the free case one just lifts the prescribed coefficients.
 
-Finally choose regular local representatives of the lifted class and add the \(q\)-th powers of local representatives of \(P\). The desired \(f\) differs from these locally by \(q\)-th powers of sections of \(\mathcal O(R)\). The prescribed jets at \(qZ\) give compatible values of these corrections modulo \(Z\) before powering. The differences to be glued, after taking roots, form an obstruction in \(H^1(\mathcal O(R-Z))\). This is killed by the [positive-line theorem](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md), also [in the relative version](../../Theorems/sections/changing_the_base_while_preserving_a_finite_etale_action.md). Generate this same positive line and vary by a general section raised to the \(q\)-th power to ensure the leading-coefficient avoidance without disturbing the other data.
+The line in the sequence has positive degree. The quotient is zero or has the uniform positive flag above, so \(E\) itself has a positive flag on a fixed auxiliary cover. Use [uniform interpolation while preserving actions](../sections/changing_the_base_while_preserving_a_finite_etale_action.md#trace-and-independent-jets) to kill its \(H^1\) pullback and generate jets of length \(n+1\) there. This solves the torsor. At the extra points \(E|_W\) gives exactly the allowable changes modulo \(qW\). After fixing them, the extra unit of length still lets us vary any one fibre outside \(W\).
+
+At a point of \(R\) this varies the leading coefficient of \(v\). In the free case at a point of \(D\) it also varies the coefficient of order \(q\,\mathrm{mult}(D)+1\). Avoiding finitely many proper affine hyperplanes gives all the required nonvanishings, using one auxiliary point if \(D=0\). This includes \(D=Z=0\), the original free-pole assertion.
 
 ## The two further assertions
 

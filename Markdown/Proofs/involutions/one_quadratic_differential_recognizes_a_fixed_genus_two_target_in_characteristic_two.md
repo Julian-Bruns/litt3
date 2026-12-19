@@ -24,6 +24,6 @@ The reduced simple pole vanishes precisely when the first coefficient plus the s
 
 ## The two actual maps
 
-Under the prescribed jet condition \(A=v^2,\ B=0,\ C=v^5\), the normalization in the splitting field is connected finite étale of degree dividing six. The three forms there pass all three [genus-two coefficient tests](two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md) with coefficient one. That theorem supplies an étale step of degree at most two and the required map to \(H\).
+Under the prescribed jet condition \(A=v^2,\ B=0,\ C=v^5\), the normalization in the splitting field is connected finite étale of degree dividing six. The three forms there pass all three [genus-two coefficient tests](two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md) with coefficient one. Use the same theorem's evaluation functional for the remaining step. A realization of \(U\) must split the cubic by the converse below. All orderings of the roots permute \(0,1,\infty\), lifting to automorphisms of \(H\) since all three coefficients coincide. Thus the split or nonsplit answer on this cover is independent of the ordering, proving minimality.
 
 Conversely pull the three fixed forms back from \(H\) and denote two by \(\alpha,\beta\). Set \(U=\alpha^2+\alpha\beta+\beta^2\). Fixedness gives \(dU=\alpha\beta(\alpha+\beta)\), so these forms and their sum are exactly the roots. Their zero divisors are disjoint and have only double zeros. All marked coefficients are one, forcing the required jets by the calculation above.

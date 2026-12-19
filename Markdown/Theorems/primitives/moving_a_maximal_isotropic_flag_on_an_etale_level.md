@@ -15,6 +15,6 @@ For every \(\epsilon>0\) there is a connected finite étale level with another t
 \]
 Here and in the second formula bundles are pulled back to the indicated level. For any line \(P\) on \(X\) of degree below \(d_1\), one may also make \(V_m P^{-1}\) globally generated with a filtration by positive lines.
 
-This allows a fixed zero of every section of the initial plane under evaluation. In particular it applies to the evaluation of maximal isotropic systems in a Frobenius direct image.
+**Jets of theta sections.** For \(G=F_*\theta\), \(\theta^2=\omega_X\), use the Cartier pairing of products. In this case one can make \(F^*V_m\to J^{m-2}\theta\) surjective everywhere, where the target records Taylor coefficients of orders zero through \(m-2\). Thus the first \(m-1\) coefficients can be prescribed even at fibres where the original system vanished. In both assertions one can require the sections of \(V_m P^{-1}\) to interpolate on every subscheme of any fixed bounded length on the final level.
 
 [Proof](../../Proofs/primitives/moving_a_maximal_isotropic_flag_on_an_etale_level.md)

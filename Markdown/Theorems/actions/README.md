@@ -31,7 +31,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 - [A common cover of Fermat four and five with dense jet orbits in characteristic three](fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md)
 - [Unbounded rank of jet evaluation over one finite field](pointed_etale_words_of_unbounded_generic_jet_evaluation_rank.md)
 - [Uniformly small intersections of fibres](uniformly_small_fibre_intersections_from_one_infinite_return.md)
-- [Avoiding equations on every jet fibre in odd characteristic](uniform_avoidance_of_jet_equations_on_every_fibre_in_odd_characteristic.md)
+- [Avoiding equations on every jet fibre over one finite field](uniform_avoidance_of_jet_equations_on_every_fibre_in_odd_characteristic.md)
 - [Two initial breaks force dense jet orbits in characteristic two](two_initial_breaks_force_dense_jet_orbits_in_characteristic_two.md)
 
 ## Lifting a correspondence

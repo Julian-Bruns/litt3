@@ -1,6 +1,6 @@
 # Maps with one common Weierstrass fibre
 
-Version 11. Let \(q=p^a\), \(p\ge5\), and \(R_q:y^2=x^q-x\) over \(\overline{\mathbf F}_p\).
+Version 12. Let \(q=p^a\), \(p\ge5\), and \(R_q:y^2=x^q-x\) over \(\overline{\mathbf F}_p\).
 
 ## Counting maps with one fixed fibre on any source
 
@@ -12,15 +12,19 @@ Every nonzero word of \(\mathcal L_D\) has support of size at least \(\lceil |D|
 \]
 More precisely their directions are exactly the projective words in \(\mathcal L_D+k\mathbf1\) with all entries in \(\mu_{q-2}\) after scaling, with nonzero \(\mathbf1\)-component, for which the resulting ordinate \(Y\) has \(X^q-X=Y^2\) soluble in \(k(C)\). Each direction gives at most one embedded target field. For Bolza the bound is \(3^d\). On the explicit nonabelian source below the bound is sharp.
 
-## Residues and a common ordinate differential in degree prime to five
+## Residues and a common ordinate differential
 
-For every \(q\) the sum of the entries of any word in \(\mathcal L_D\) is zero. For Bolza, assume \(5\nmid |D|\). If two étale maps share \(D\), their pulled-back ordinate differentials have ratio in \(\mu_8\), so target scalings can make the differentials identical. With this normalization, the leading \(t^{-1}\) words of the fifth roots of the polar ordinate coefficients belong to \(\mu_3^D\subset\mathbf F_{25}^D\). For any two normalized words \(w,z\) one has
+For every \(q\) the sum of the entries of any word in \(\mathcal L_D\) is zero. If \(p\nmid |D|\), the [mixed residue formula](phase_moments_for_roquette_maps_with_a_common_pole_fibre.md) makes the ratio of ordinate differentials a member of \(\mu_{2q-2}\), so target scalings can make them identical. For any two different normalized maps up to target automorphism the relative phase word then uses the identity and at least two other phases. Every nonidentity phase occurs a multiple of \(p\) times. Thus the distance is at least \(\max(2p,\lceil |D|/2\rceil)\) and divisible by \(p\). If \(d\ge1\) the count improves to
+\[
+                        2(q-2)^{d-1}.
+\]
+In **all** degrees less than \(2p\), the common fibre determines the field uniquely. This uniform bound is attained at \(q=p\).
+
+For Bolza in degree prime to five, the leading \(t^{-1}\) words of the fifth roots of the polar ordinate coefficients belong to \(\mu_3^D\subset\mathbf F_{25}^D\). For any two normalized words \(w,z\) one has
 \[
 \sum_{P\in D} w_P z_P^5=|D|.
 \]
-After subtracting the reference word \(\mathbf1\), their \(\mathbf F_{25}\)-span is totally isotropic inside \(\mathbf1^\perp\) for the standard Hermitian form. At most one map modulo target automorphisms shares a prescribed normalized word. Distinct words of actual maps have Hamming distance at least \(\lceil |D|/2\rceil\) and divisible by five.
-
-For \(q=p\ge5\), two maps sharing the fibre and the ordinate differential cannot have a nonconstant relative phase word using just the identity and one other phase. For prime-to-five Bolza maps this means the relative word of two distinct maps uses all three phases, with each nonidentity phase occurring at least five times. Thus the fibre determines the map when \(|D|<11\) and \(5\nmid |D|\). When \(d=\dim L_D\ge1\), at most \(2\cdot3^{d-1}\) distinct Bolza maps in degree prime to five share the fibre.
+After subtracting the reference word \(\mathbf1\), their \(\mathbf F_{25}\)-span is totally isotropic inside \(\mathbf1^\perp\) for the standard Hermitian form. At most one map modulo target automorphisms shares a prescribed normalized word. Two distinct maps use all three relative phases, with at least five entries of each nonidentity phase.
 
 ## A fixed-point bound for involution-equivariant maps
 
@@ -30,7 +34,7 @@ Let the source have an involution \(\iota\) with \(r\) geometric fixed points. C
 
 Let a finite \(p\)-group \(U\) act faithfully on a smooth connected projective curve, preserving the divisor of a nonzero regular differential \(\omega\). At a fixed point \(P\), the order of \(\omega\) is congruent to the different exponent of the quotient by \(U\) modulo \(|U|\). If every nonidentity element has lower break \(b\) at \(P\), this says \(|U|\mid \operatorname{ord}_P(\omega)+b+1\).
 
-In particular, if \(U\ne1\) preserves the reduced infinity fibre of an étale map to \(R_q\), then every fixed point where \(U\) has pure lower break two belongs to that fibre and forces \(|U|\mid q\). On an affine refinement of \(R_{125}\), only the Bolza Weierstrass fibre through the full affine fixed point can have nontrivial translation stabilizer, and that stabilizer has at most order five.
+In particular, if \(U\ne1\) preserves the reduced infinity fibre of an étale map to \(R_q\), then every fixed point where \(U\) has pure lower break two belongs to that fibre and forces \(|U|\mid q\). On an étale level of \(R_{5^a}\) where all translations lift fixing one point, any Bolza Weierstrass fibre with nontrivial translation stabilizer contains that point and has stabilizer in the translations of order five.
 
 ## Abelian covers and a sharp nonabelian example
 
@@ -63,4 +67,4 @@ It is connected of genus \(13\). Put \(x=z+v^2-w/2\) and \(y=(w^5-w-v^{10})/(2v^
 \[
 (x,y),\qquad (x+w,y+v^5)
 \]
-are both finite étale of degree \(12\) to Bolza. They have the same reduced inverse infinity fibre, denoted \(D\), and the same pulled-back ordinate differential. They are inequivalent, and every finite étale Bolza map with inverse infinity fibre \(D\) is equivalent to one of these two. In the normalized phase words their relative counts are \(2,5,5\). The involution \(v\mapsto-v\) has ordinary quotient of genus four and fixes exactly \(D\). An exact finite calculation using the superspecial Hermitian space shows that these are **all** the étale Bolza maps on \(C\), up to target automorphisms.
+are both finite étale of degree \(12\) to Bolza. They have the same reduced inverse infinity fibre, denoted \(D\), and the same pulled-back ordinate differential. They are inequivalent, and every finite étale Bolza map with inverse infinity fibre \(D\) is equivalent to one of these two. In the normalized phase words their relative counts are \(2,5,5\). The involution \(v\mapsto-v\) has ordinary quotient of genus four and fixes exactly \(D\). The leading coefficient of the Wronskian equation shows that these are **all** the étale Bolza maps on \(C\), up to target automorphisms.

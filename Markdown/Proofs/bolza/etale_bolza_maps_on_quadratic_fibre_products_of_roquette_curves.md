@@ -88,6 +88,12 @@ It follows by \(z^2=1+G^4,\ b^5=-b\). The two forms have no common zero at finit
 
 Projection onto the invariant part over \(B\) sends each normalized pair to \((dx/y,x\,dx/y)\). Hence its plane determines the pair uniquely and recovers \(b\). The four planes are distinct. Conversely the normalization was by a Bolza automorphism and a common scalar with square one, absorbed by hyperelliptic inversion. This proves exhaustiveness, and multiplying by \(|\operatorname{Aut}(B)|=240\) counts the maps. None descends to \(B_{25}\) by the [degree gap](../partners/degree_gap_from_shared_cartier_spaces_on_roquette_covers.md) on that curve. Thus each generates the full quadratic extension with the larger endpoint field.
 
+The deck involution over \(B_{25}\) fixes \(x,w\) and negates \(y,z\). Thus the trace of the Bolza forms \(\alpha,\beta\) is
+\[
+                   -2bG\,dx/w,\qquad -2b x^5G\,dx/w .
+\]
+They are independent. This is the cotangent map of the mixed norm, proving surjectivity of its differential. Apply the [unitary dichotomy](../towers/roquette_jacobians_define_irreducible_unitary_representations.md) at the identity translate.
+
 The affine transformations \(x\mapsto d^2 x+c,\ w\mapsto d w\) with \(d^2\in\mathbf F_{25}^\times,\ c\in\mathbf F_{25}\) fix infinity on \(B_{25}\). There are 1,200. For \(c\ne0,\ d=1\), the leading term of the displacement in the parameter \(x^{12}/w\) has order three, since \(12\ne0\bmod5\) and \(1/x\) has order two. The [pointed transfer theorem](../towers/pointed_finite_actions_on_common_covers.md) gives the actual finite action on a Bolza level. The [genus-two atlas bound](../towers/genus_two_orbifold_bound_characteristic_five.md) forces constant total intersection for the translation plane.
 
 Finally \({\rm PGL}_2(\mathbf F_q)\) acts on the old branch line and lifts to \(B_q\). Its stabilizer of the standard subline is \({\rm PGL}_2(\mathbf F_5)\), by three-point determination. Different six-point sublines give different quadratic extensions over \(k(B_q)\): the only two line square classes yielding the same nontrivial quadratic extension after this quadratic base change differ by the full branch square class. Two six-point subsets here cannot be complementary. For \(q=125\) the orbit size is \(125(125^2-1)/120=16275\).

@@ -20,7 +20,7 @@ The parenthesized terms are fifth powers by [isotropy](../partners/wronskian_and
 
 Nonnegativity of \(\deg(K^3 D^{-5})\) gives \(d\le6b/5\). For the other bound use the [isotropic line theorem](../primitives/squares_killed_by_twisted_cartier_via_isotropic_line_subbundles.md) on \(F_*\theta\simeq (F_*K^3)\theta^{-1}\), where \(\theta^2=K\). A saturated isotropic line of nonnegative degree gives a plane with \(d\ge b\).
 
-Apply the [residual degree theorem](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) to the line \(N=D\theta^{-1}\) in \(F_*\theta\). Its degree is \(d-b\), so every specified \(P\) meets the strict bound there. The maximal isotropic bundle produced in that proof has rank two here. The general section in the theorem has simple zeros, hence gives a saturated line \(P\subset F_*\theta\). The first part now gives determinant \(\theta P\). In general the order formula there identifies
+Apply the [residual degree theorem](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) to the line \(N=D\theta^{-1}\) in \(F_*\theta\). Its degree is \(d-b\), so every specified \(P\) meets the strict bound there. The maximal isotropic bundle produced in that proof has rank two here, and the interpolation assertion gives independent values because \((p-3)/2=1\). The general section in the theorem has simple zeros, hence gives a saturated line \(P\subset F_*\theta\). The first part now gives determinant \(\theta P\). In general the order formula there identifies
 \[
                  \frac d b=\frac65-\frac{\deg R_\alpha}{5b}
 \]

@@ -15,7 +15,14 @@ where the second factor has its canonical connection. The first depends only on 
 \]
 with Deligne–Illusie class and everywhere rank-one nilpotent \(p\)-curvature.
 
-**Recovering the Hodge bundle.** The bundle \(E\) is always semistable. If the family is generically ordinary or \(E\) is strongly semistable, both conditions hold. There is a unique maximal line \(M\subset V\), of degree \(g-1\). Its second fundamental form identifies \(M^2\) with \(\omega_X\), so \((V,M)\) is a nilpotent \(\mathrm{SL}_2\)-oper. Then
+**Two possibilities.** The bundle \(E\) is always semistable. The marked lift is unique, and liftability is preserved and reflected by connected finite étale covers. Exactly one of the following holds.
+
+* \(V\) is unstable. The family is generically ordinary and \(E\) is strongly semistable.
+* \(V\) is semistable. Then \(4\mid r\), the Hasse map has rank \(r/2\) **at every point**, and \(F^*U\) has slopes \(g-1,1-g\) with equal multiplicity. For its positive subbundle \(W\) one has \(E=V\otimes W\). The second fundamental form gives a perfect alternating pairing \(W\otimes W\to\omega_X\).
+
+In particular the first case is forced if \(4\nmid r\), if \(F^*E\) is semistable, or if even one fibre has Hasse rank different from \(r/2\). The two possibilities depend only on the marked base lift.
+
+**Recovering the Hodge bundle in the first case.** There is a unique maximal line \(M\subset V\), of degree \(g-1\). Its second fundamental form identifies \(M^2\) with \(\omega_X\), so \((V,M)\) is a nilpotent \(\mathrm{SL}_2\)-oper. Then
 \[
  E=M\otimes F^*U,\qquad
  \eta=M\otimes L^{-1}\in\operatorname{Pic}(X)[2],\qquad
@@ -28,7 +35,7 @@ with \(\Phi\) an isometry. The Hasse map \(E\to F^*E\) is the product of \(\Phi\
 \]
 with simple zeros. Thus the nonordinary divisor with reduced structure depends only on the marked base lift. At every such point the Hasse map is zero and all elementary divisors have order one.
 
-**Finite monodromy.** The twist is trivial in odd rank. On a connected finite étale Galois cover \(U\) becomes constant as an orthogonal bundle and the filtered flat bundle becomes a sum of \(r\) copies of the rank-two one. In a suitable basis the deck group embeds in
+**Finite monodromy in the first case.** The twist is trivial in odd rank. On a connected finite étale Galois cover \(U\) becomes constant as an orthogonal bundle and the filtered flat bundle becomes a sum of \(r\) copies of the rank-two one. In a suitable basis the deck group embeds in
 \[
  \{A\in O(q)(\mathbf F_{p^2}): A^{(p)}=\pm A\}
 \]

@@ -9,7 +9,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## Constructing and iterating the known cover
 
 - [Which quadratic Roquette fibre products also cover Bolza?](etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md)
-- [Common Weierstrass fibres on abelian Roquette covers](one_weierstrass_fibre_on_abelian_roquette_covers.md) · computation
+- [Common Weierstrass fibres on abelian Roquette covers](one_weierstrass_fibre_on_abelian_roquette_covers.md)
 - [Alternating monodromy on the known cover of Bolza and $B_{25}$](alternating_monodromy_of_the_roquette_bolza_control.md) · computation
 - [Signed multiplicities of composition factors give a tower invariant](composition_factors_give_an_etale_commensurability_invariant.md)
 - [Alternating monodromy in the reverse direction on Roquette self-correspondences](alternating_reverse_monodromy_of_roquette_self_covers.md) · computation

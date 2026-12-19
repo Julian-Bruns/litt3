@@ -32,12 +32,16 @@ If \(H^0(N)=0\), then \(H^0(S)=0\) since \(T_X\) has negative degree. The deform
 
 For \(M=N\) under this vanishing, or \(M=T_X\) unconditionally, \(H^0(F^*M\otimes\omega_X)=0\). A splitting of a Frobenius-pulled-back extension of \(\mathcal O\) by \(M\) therefore has zero derivative in the canonical connection. It descends by Cartier descent, proving injectivity on \(H^1(M)\). Apply this to \(\bar\alpha\). Finally \(\operatorname{tr}\theta(v)=rv\), so tracing the change of base and the formula for \(c\) proves both trace assertions.
 
-For strongly semistable \(E\) of slope \(g-1\), the tensor theorem for strongly semistable bundles gives \(S\) and its equal-slope quotient \(N\) strongly semistable of slope \(2-2g\) when nonzero. This gives the vanishing. If \(p\nmid r\), normalized trace splits off \(T_X\), so a section in the test gives a homomorphism
+## The scalar line in an endomorphism bundle
+
+For any semistable bundle \(A\) and line \(J\) of degree at most \(-2(g-1)\),
 \[
-                  F^*E\longrightarrow (F^*E)^\vee\otimes\omega_X.
+                 H^0\big((\operatorname{End} A/\mathcal O)\otimes J\big)=0 .
 \]
-It is zero by the stated minimum slope bound. The same argument applies after every finite étale pullback, since Harder–Narasimhan filtrations pull back by Galois descent.
+Indeed \(H^0(\operatorname{End} A\otimes J)=0\) by slopes. A nonzero class of \(H^1(J)\) gives a nonsplit extension \(0\to J\to W\to\mathcal O\to0\). Every subline of \(W\) has negative degree, since one of nonnegative degree would split the extension. If \(W\) is unstable, both factors of its slope filtration are negative lines. If semistable of slope at most \(-(g-1)\), the [rank-two flag bound](../../Theorems/sections/line_flags_with_bounded_degrees_on_finite_etale_covers.md) gives a flag by negative lines on an étale level. Thus in this range \(\operatorname{Hom}(A,A\otimes W)=0\), by semistability after étale pullback. The extension cannot split on tensoring by \(A\), proving injectivity on \(H^1\) and the displayed vanishing.
+
+Via \(\theta\), \(N\) embeds in \((\operatorname{End} E/\mathcal O)\otimes T_X\). Apply the vanishing to \((A,J)=(E,T_X)\) and to \((F^*E,\omega_X^{1-p})\) when the respective bundles are semistable. This requires no division by the rank. When \(p\nmid r\), normalized trace splits off \(T_X\) and the alternative bounds follow by comparing the slopes in \(\operatorname{Hom}(E,E^\vee)\) or \(\operatorname{Hom}(F^*E,(F^*E)^\vee\otimes\omega_X)\).
 
 ## Étale descent
 
-The class \(\bar\alpha\) pulls back under finite étale maps, by lifting the map over a chosen base lift and pulling back the local summands. For \(\mu_{\max}(N)<0\) no pullback of \(N\) to a connected finite étale cover has a section, since the maximal slope piece on a Galois closure descends. A splitting of the extension representing \(\bar\alpha\) on such a closure is unique, hence invariant and descends. This proves the assertion even when the lift upstairs was allowed to choose its own base. The same proof works whenever \(N\) has no sections on any such cover.
+The class \(\bar\alpha\) pulls back under finite étale maps, by lifting the map over a chosen base lift and pulling back the local summands. For \(\mu_{\max}(N)<0\) no pullback of \(N\) to a connected finite étale cover has a section, since the maximal slope piece on a Galois closure descends. A splitting of the extension representing \(\bar\alpha\) on such a closure is unique, hence invariant and descends. This proves the assertion even when the lift upstairs was allowed to choose its own base. The same proof works whenever \(N\) has no sections on any such cover, in particular in both slope cases just proved.

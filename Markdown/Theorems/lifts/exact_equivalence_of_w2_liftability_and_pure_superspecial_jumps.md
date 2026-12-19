@@ -1,12 +1,12 @@
 # Lifting modulo \(p^2\) is detected by the nonordinary fibres
 
-Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of odd characteristic \(p\). Consider a generically ordinary, prime-to-\(p\) polarized abelian scheme of dimension \(r\), or a principally quasi-polarized \(p\)-divisible group of height \(2r\) and dimension \(r\). Assume the Kodaira–Spencer map \(\theta:E\to E^\vee\otimes\omega_X\) is invertible. Let \(B:E\to F^*E\) be the Hasse map.
+Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of odd characteristic \(p\). Consider a prime-to-\(p\) polarized abelian scheme of dimension \(r\), or a principally quasi-polarized \(p\)-divisible group of height \(2r\) and dimension \(r\). Assume the Kodaira–Spencer map \(\theta:E\to E^\vee\otimes\omega_X\) is invertible. Let \(B:E\to F^*E\) be the Hasse map. Exclude only the case \(4\mid r\) with \(B\) of constant rank \(r/2\).
 
 **The following are equivalent.**
 
 1. The polarized family lifts over some smooth marked \(W_2(k)\)-lift of \(X\).
 2. At every nonordinary point the whole map \(B\) vanishes on the fibre, equivalently the \(a\)-number is \(r\).
-3. The [matrix Cartier form](matrix_cartier_hasse_identity_for_polarized_abelian_schemes.md) satisfies
+3. The map \(B\) is generically invertible and the [matrix Cartier form](matrix_cartier_hasse_identity_for_polarized_abelian_schemes.md) satisfies
    \[
              (B^{-1})^\vee\theta B^{-1}=h^{-2}F^*\theta
    \]

@@ -4,7 +4,7 @@
 
 ## From whole-fibre vanishing to a scalar form
 
-Suppose \(B_x=0\) at each nonordinary point. There the Hodge and conjugate subbundles coincide on the fibre. Since the conjugate subbundle is horizontal, the derivative of \(B\) at \(x\) identifies with \(\theta_x\) in the induced frames. It is invertible. Consequently
+Suppose \(B_x=0\) at each nonordinary point. The map cannot vanish identically, since then the Hodge bundle would be horizontal, contradicting Kodaira–Spencer. Thus it is generically invertible. There the Hodge and conjugate subbundles coincide on the fibre. Since the conjugate subbundle is horizontal, the derivative of \(B\) at \(x\) identifies with \(\theta_x\) in the induced frames. It is invertible. Consequently
 \[
            E\simeq F^*E(-D),\qquad \deg D=(p-1)(g-1),
 \]

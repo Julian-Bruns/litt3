@@ -23,6 +23,15 @@ Require \(dw_i=\omega\ne0\). Then \(\operatorname{div}\omega=(m-1)D\). Let \(R(\
 * A solution gives a connected finite étale cover of \(X\) of degree dividing \(q(q^2-1)/d\) mapping finite étale to \(Y_d\). For the targets \(R_q\) at \(d=2\) or \(S\) in even characteristic the last step can be taken of degree **at most \(q(q-1)\)**.
 * Conversely each finite étale map from \(X\) to the indicated target gives a solution on \(X\).
 
+**Exact cost for the specified \(J\).** Let \(G=\mathrm{SL}_2(\mathbf F_q)/\mu_d\) and \(H\subset G\) be the geometric monodromy of the normalized \(Y_d\)-pullback to \(X\) over \(J\). The least connected étale degree needed to lift this \(J\) to \(Y_d\) is \(|H|\). For the smaller targets above, let \(T\subset G\) be the image of the nonsplit torus of order \(q+1\). The least degree for a lift to that target is
+\[
+             \min_{g\in G}[H:H\cap gTg^{-1}]
+              =\frac{|H|}{\max\{\operatorname{ord}(h):h\in H
+                  \text{ fixes a point of }\mathbf P^1(\mathbf F_{q^2})\setminus
+                         \mathbf P^1(\mathbf F_q)\}}.
+\]
+The identity is allowed. In particular a lift on \(X\) itself is equivalent to a common fixed point there for \(H\). Other choices of \(J\) can have different costs.
+
 Thus existence on **some** connected finite étale level over a given curve is equivalent to sharing a finite étale cover with the target. No common quotient of the original curves is assumed.
 
 ## Return of a rank-two bundle with a section

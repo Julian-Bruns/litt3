@@ -1,6 +1,6 @@
 # The Hasse–Witt kernel pairing detects polarized superspecial summands
 
-Version 4.
+Version 5.
 
 Let \(D\) be a polarized level-one Dieudonné module over an algebraically closed field of characteristic \(p\). Put \(L=\operatorname{im}V\), \(Q=D/L\), and \(A=\ker(V|_L)\). Let \(\Phi\) be the Frobenius on \(Q\) and \(\Psi:\ker\Phi\to A\) the isomorphism induced by \(F\). Form the pairing
 \[
@@ -22,7 +22,11 @@ To bound pullbacks, one may need all superspecial submodules, including ones wit
 \[
 (a,e)\in\mathcal R \quad\Longleftrightarrow\quad b(a,c)+b(c,e)^p=0\quad\text{for every }c\in A .
 \]
-Starting with \(U=A\), replace \(U\) by the intersection of the two projections of \(\mathcal R\cap(U\times U)\) until it stabilizes. The stabilized space is the largest Hodge space of a superspecial submodule of \(D\), and contains the Hodge image of every morphism from a superspecial module. It is functorial for automorphisms of the polarized module. Each step is linear algebra with Frobenius twists using the same kernel pairing. In particular every separating map to a curve with superspecial Jacobian pulls its canonical pencil into this space. The induced pairing on this space may be degenerate.
+Starting with \(U=A\), replace \(U\) by the intersection of the two projections of \(\mathcal R\cap(U\times U)\) until it stabilizes. The stabilized space is the largest Hodge space of a superspecial submodule of \(D\), and contains the Hodge image of every morphism from a superspecial module. It is functorial for automorphisms of the polarized module. Each step is linear algebra with Frobenius twists using the same kernel pairing. In particular every separating map to a curve with superspecial Jacobian pulls its canonical pencil into this space. The pairing on the stabilized space \(U\) may be degenerate, but its left and right radicals coincide. **Its rank is the maximum polarized superspecial Hodge dimension.** All orders of radical reduction give the same canonical space
+\[
+                        A_{\mathrm{red}}\simeq U/\operatorname{rad}(b|_U).
+\]
+In particular a single computation of \(U\) suffices for both tests.
 
 ## Finite Hermitian space of projected polarized images
 
@@ -30,4 +34,4 @@ Use the left-radical reduction above to define the nondegenerate subquotient \(A
 \[
 b_{\mathrm{red}}(a,c)=-b_{\mathrm{red}}(c,\tau(a))^p .
 \]
-On that form the pairing is skew-Hermitian. Polarization-preserving automorphisms act by its unitary group. A separating map of degree prime to \(p\) to a curve with superspecial Jacobian of dimension \(s\) gives a projected nondegenerate \(s\)-plane over \(\mathbf F_{p^2}\). There are at most \(|\mathrm U_r(p)|/(|\mathrm U_s(p)|\,|\mathrm U_{r-s}(p)|)\) such projected planes. For Bolza this is \(525\) at \(r=3\). Different canonical pencils may have the same projection.
+On that form the pairing is skew-Hermitian. Polarization-preserving automorphisms act by its unitary group. A separating map of degree prime to \(p\) to a curve with superspecial Jacobian of dimension \(s\) gives a projected nondegenerate \(s\)-plane over \(\mathbf F_{p^2}\). There are at most \(|\mathrm U_r(p)|/(|\mathrm U_s(p)|\,|\mathrm U_{r-s}(p)|)\) such projected planes. For Bolza this is \(525\) at \(r=3\). Different canonical pencils may have the same projection. For two maps to superspecial targets the Hodge rank of pullback along one followed by trace along the other is exactly the rank of the cross pairing of their projected images. In particular equal nondegenerate projected planes of full target dimension give a prime-to-\(p\) isogeny between the target Jacobians.

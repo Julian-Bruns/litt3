@@ -18,6 +18,6 @@ Indeed this holds modulo \(p\) by the matrix blocks, since a nonzero rectangular
 
 The image of \(U\) in \(\operatorname{End}(JW)_{(p)}\) kills \(JW[p]\), hence is divisible by \(p\) there by factoring through \([p]\). The product identity doubles this divisibility exponent at each step. The endomorphism group is finitely generated, so the image is zero. Undo the two averages by the norm and pullback identities to get zero mixed norm for every translate. On passing down from \(W\) one cancels the refinement degree by torsion-freeness.
 
-Apply the [free lift from the mixed norm](../../Theorems/towers/hom_disjoint_correspondence_gonality.md) for the final assertion.
+Apply the [free lift from the mixed norm](../../Theorems/towers/hom_disjoint_correspondence_gonality.md) for the parities and its prime-degree consequence for the genus bound.
 
 [Statement](../../Theorems/monodromy/roquette_p_torsion_periods_separate_tame_common_quotients.md)

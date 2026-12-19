@@ -14,6 +14,7 @@ Require \(dU\ne0\). At **every** zero of \(dU\), in a local parameter \(z\), req
 This condition is parameter independent.
 
 * A solution gives an actual finite étale map to \(H\) after a connected finite étale cover of \(X\) of degree dividing **12**.
+  More precisely, start on the connected splitting cover of the cubic below. The [sum of evaluations](two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md) for two roots decides if a further double is needed. This gives the least degree realizing this \(U\).
 * Conversely an étale map \(X\to H\) gives such a \(U\). Thus a hyperbolic \(Y\) shares a finite étale cover with \(H\) exactly when a solution occurs on some connected finite étale \(X\to Y\).
 
 More generally, suppose \(dU\) has only double zeros and \(U\) is a unit there. Write its local coefficient at such a zero as \(A+Bz^2+Cz^3+\cdots\). The cubic
