@@ -44,7 +44,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## Normal subgroups and finite actions
 
 - [Degrees of Frobenius pullback by splitting into blocks](separable_and_total_degrees_of_frobenius_pullback_at_split_bundles.md)
-- [Generic stability and the adjoint quotient on finitely many covers](generic_stability_of_the_adjoint_quotient_on_finitely_many_etale_levels.md)
+- [Generic adjoint stability and a dichotomy on arbitrary Galois covers](generic_stability_of_the_adjoint_quotient_on_finitely_many_etale_levels.md)
 - [Large linear and unitary quotients from twisted Frobenius periodicity](large_linear_and_unitary_quotients_from_twisted_frobenius_periodicity.md)
 - [Detecting normal subgroups with wreath products](wreath_quotients_detect_normal_subgroups_of_geometric_deck_groups.md)
 - [Every separating family of normal subgroups is cofinal](every_separating_family_of_normal_subgroups_is_cofinal.md)

@@ -19,7 +19,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 
 ## Making ramification small
 
-- [Arbitrarily small relative different with independent images in characteristics two, three and five](arbitrarily_small_relative_different_from_two_branch_values.md)
+- [Small relative different and independent images from two branch values](arbitrarily_small_relative_different_from_two_branch_values.md)
 - [One independent pole ensures connectedness on every level](one_independent_pole_for_two_point_maps_and_all_etale_pullbacks.md)
 - [Two branch values, uniform indices and explicit Galois models](two_point_maps_with_uniform_indices_on_every_etale_tower.md)
 - [Uniform leading terms for one-branch maps at small $p$-rank defect](uniform_leading_terms_for_one_branch_maps_at_small_p_rank_defect.md)

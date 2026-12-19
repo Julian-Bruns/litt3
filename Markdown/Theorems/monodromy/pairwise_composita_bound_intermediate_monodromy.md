@@ -6,7 +6,7 @@ Let \(Q\ge5\) be an odd prime power and take a connected finite étale span with
 \]
 The right vertices may also be effective orbicurves and the right maps representable finite étale. Use geometric monodromy on the \(n\) sheets of \(T/Y\). A subdegree is the size of an orbit of a sheet stabilizer.
 
-Call \(t\) short here when \(Q\ge4(Ddt)^2\), or when the characteristic is at least five and \(Q>10Ddt\). Suppose **all subdegrees are short**, or just **one off-diagonal subdegree is short in a primitive action**. Then
+Call \(t\) short here when \(Q\ge4(Ddt)^2\), or when the characteristic is at least five and \(Q>\max(8Ddt-5,10Ddt-13)\). Suppose **all subdegrees are short**, or just **one off-diagonal subdegree is short in a primitive action**. Then
 \[
        k(R_Q)\cap k(Y)\ne k,\qquad
        dn\mid D\,|\operatorname{Aut}(R_Q)|.

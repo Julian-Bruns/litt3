@@ -4,7 +4,7 @@ Over \(k=\overline{\mathbf F}_5\) let \(B:v^2=u^6+2\) be the Bolza curve. Its co
 \[
                   Z:\quad z^2=u^2+2u+3,\qquad v^2=u^6+2
 \]
-is an étale atlas of both effective quaternionic Shimura stacks of discriminants six and fourteen. The induced marked lifts of \(Z\) already differ over \(W_2(k)\), and stay distinct after every finite étale pullback.
+is an étale atlas of both effective quaternionic Shimura stacks of discriminants six and fourteen. This is the smallest possible degree over Bolza for such a simultaneous atlas. The induced marked lifts already descend to **different lifts of \(B\)** over \(W_2(k)\) and stay distinct after every finite étale pullback. With the indicated coordinates the supersingular sets on \(B\) for the two constructions are disjoint, each of size four.
 
 The discriminant-fourteen stack has coarse curve \(E_{14}:Y^2=w^4+w^2+2\) with both infinities marked of order two. Its degree-four atlas is
 \[

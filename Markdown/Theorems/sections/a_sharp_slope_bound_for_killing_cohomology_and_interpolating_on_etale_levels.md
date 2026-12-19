@@ -7,7 +7,9 @@ Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an alge
                  \deg Q>(\operatorname{rk}Q-1)(g-1).
   \]
   For semistable \(E\) it suffices to check \(E\).
-* \(E\) has a filtration with positive line bundle factors.
+* \(E\) has a filtration whose factors satisfy the first condition. This includes filtrations by positive lines.
+
+Each condition is preserved by finite Frobenius direct image, with the corresponding increase of rank. The first condition is also reflected by it.
 
 There is one connected finite étale cover \(v:V\to X\) on which all these bundles have the following properties.
 

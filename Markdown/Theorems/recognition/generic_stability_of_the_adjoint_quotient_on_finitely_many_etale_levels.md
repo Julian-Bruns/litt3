@@ -12,4 +12,14 @@ are stable. Here the subscript means the kernel of trace. The denominator is zer
 
 More generally fix finitely many representations of \(\mathrm{SL}_n\) with no proper nonzero subspace stable both under the diagonal torus and under the differentials of all root subgroups. The same holds for their associated bundles and any prescribed finite list of Frobenius pullbacks. The open set may depend on the list of covers and representations.
 
+## A dichotomy on arbitrary Galois covers
+
+Suppose \(E\) and \(\mathfrak{psl}(E)\) are stable on \(X\). If \(p=2,\ n\equiv2\bmod4\), also require stability of \(E\) on every connected étale double of \(X\). These are open conditions satisfied by a general \(E\).
+
+For every connected finite étale Galois cover \(f:Y\to X\), either \(f^*E\) is stable or
+\[
+                        f^*E=M^{\oplus n},\qquad M^n=\mathcal O_Y .
+\]
+Thus failure of stability on **any** connected finite étale cover trivializes the projective bundle on its Galois closure. In the second case the projective action of the Galois group on the fibre is irreducible and primitive, meaning it preserves no nontrivial direct sum decomposition even up to permutation.
+
 [Proof](../../Proofs/recognition/generic_stability_of_the_adjoint_quotient_on_finitely_many_etale_levels.md)

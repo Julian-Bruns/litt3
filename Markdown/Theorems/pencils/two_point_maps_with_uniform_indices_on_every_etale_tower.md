@@ -11,6 +11,8 @@ Suppose some power \(r=p^j\), \(1\le j\le a\), satisfies
 \]
 where \(\lambda_Y\) is \(p\) times the supremum of the smallest normalized line degree in a full flag of \(B_1=F_*\mathcal O/\mathcal O\) on an étale level. One always has \(\lambda_Y/b_Y\ge p/(p-1)\). This elementary bound suffices for every row below. See also the [exact descent threshold](../sections/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md).
 
+**Alternative for \(r=p\).** Keep the upper inequality when \(p<q\). In place of the lower one, it suffices to have a nonzero rational exact differential on an étale level whose orders are all \(0\) or \(-2\bmod p\), with fewer than \(2\alpha b/N\) of the second kind. Here \(p\) is odd and \(b\) is the genus minus one of that level. In particular a Tango structure suffices.
+
 On a connected finite étale level \(X\to Y\) there is a separable map \(J:X\to\mathbf P^1\) branched only over zero and infinity. With \(b=g_X-1\),
 
 * every zero has tame index \(\alpha\),
@@ -20,7 +22,7 @@ On a connected finite étale level \(X\to Y\) there is a separable map \(J:X\to\
                  T^\beta=J,\qquad u^q-u=c_P T,\qquad c_P\ne0 .
   \]
 
-It is classified by \(c_P\bmod\mu_\beta\mathbf F_q^\times\) and is Galois exactly when \(\beta\mid q-1\). On **any subset of fewer than \(2\beta b/N\) poles** one can prescribe arbitrary nonzero classes after a further finite étale cover, simultaneously on all sheets. The pole divisor pulls back unchanged. The zeros may move.
+It is classified by \(c_P\bmod\mu_\beta\mathbf F_q^\times\) and is Galois exactly when \(\beta\mid q-1\). On **any subset of fewer than \(2\beta b/N\) poles** one can prescribe arbitrary nonzero classes after a further finite étale cover, simultaneously on all sheets. The pole divisor pulls back unchanged. The zeros may move. On one fixed final level this leaves an irreducible family of arbitrarily large dimension. For \(\beta\mid q-1\) one can require the classes at **all remaining poles** to have representatives linearly independent over \(\mathbf F_q\) modulo any given finite-dimensional \(\mathbf F_q\)-subspace of the ground field.
 
 One can take \(J=U^\alpha/s^{q\beta}\) with \(s\) a section of \(A^{2\alpha}\), \(U\) a section of \(A^{2q\beta}\) and \(A^{2N}=K_X\). In compatible frames \(dU\) is a nonzero constant times \(s^{q-2}\), and \(U\) at each pole has constant term followed by a term of order \(q-1\).
 
@@ -38,6 +40,8 @@ Use \(r=q\) in the first five rows and \(r=p\) in the last three. The latter giv
 | 2 | \(\ge8\) | \(2q-1\) | \(q-1\) | \(q^2-4q+2\) |
 | 3 | \(\ge27\) | \(q+4\) | \(q-1\) | \(3q-8\) |
 | 5 | \(\ge125\) | \(q+2\) | \(q-1\) | \(q-4\) |
+
+For \(p\ge7\), the last row with the same bound on \(q\) works under the alternative above if at most \(2b\) orders are \(-2\bmod p\). In any row one can first divide \(\alpha,\beta,h,N\) by \(\gcd(\alpha,\beta)\) to obtain coprime indices without changing the inequalities or the proportion of poles available for interpolation.
 
 ## Uniformity criterion
 

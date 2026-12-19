@@ -14,25 +14,31 @@ This estimate holds **on every simultaneous étale pullback**. Replace the \(Y_i
 \]
 is **surjective**. Thus every simultaneous pullback of connected étale covers of the \(X_i\) stays connected. On the original \(Y_i\) the image is a product of open subgroups. Every component over arbitrary further étale levels still has open joint image.
 
+**Larger characteristics.** The same assertions hold for \(p\ge7\) provided each input has a connected finite étale level of genus \(b+1\) carrying a nonzero rational exact differential with all orders \(0\) or \(-2\bmod p\), at most \(2b\) of the latter. This includes every curve with a Tango structure on some level. The condition is only sufficient.
+
 ## Quantitative form
 
 For any shared parameters \(q,\alpha,\beta,N,h\) of the [two-point construction](two_point_maps_with_uniform_indices_on_every_etale_tower.md) with \(\beta\mid q-1\), one may take
 \[
         \epsilon=\frac{2s h}{N},\qquad e\le q^{s-1}.
 \]
-The independence assertion uses \(\gcd(\alpha,\beta)=1\). The following choices make the error tend to zero. For independence take in addition \(5\nmid q-1\) in characteristic three and \(3\nmid q-1\) in characteristic five. Here \(q\) runs through powers of the characteristic and \(\beta=q-1\).
+The independence assertion uses \(\gcd(\alpha,\beta)=1\). The following choices make the error tend to zero. Here \(q\) runs through powers of the characteristic. Start with \(\beta=q-1\), then divide \(\alpha,\beta,h,N\) by the common divisor of \(\alpha,\beta\) for independence. The bounds in the table are unchanged.
 
 | Characteristic | \(q\) | \(\alpha\) | Upper bound on \(\deg R/(2d_i b_{Y_i})\) |
 |---|---|---|---|
 | 2 | \(\ge8\) | \(2q-1\) | \(2sq/(q^2-4q+2)\) |
 | 3 | \(\ge27\) | \(q+4\) | \(10s/(3q-8)\) |
-| 5 | \(\ge125\) | \(q+2\) | \(6s/(q-4)\) |
+| \(\ge5\) under the stated hypotheses | \(\ge125\) | \(q+2\) | \(6s/(q-4)\) |
 
-In characteristic two, [matching the Frobenius algebras as well](../primitives/simultaneous_frobenius_matching_with_small_relative_different.md) gives the stronger bound \(2/(q-2)\) independent of \(s\). The two-point proof works by making almost all wild completions identical. It gives no general vanishing result in larger characteristics.
+In characteristic two, [matching the Frobenius algebras as well](../primitives/simultaneous_frobenius_matching_with_small_relative_different.md) gives the stronger bound \(2/(q-2)\) independent of \(s\). The two-point proof works by making almost all wild completions identical.
 
 ## One target chosen in advance
 
-For each row impose coprimality as above and \(j=\alpha-q\mid q-1\). For \(p=2,3,5\) take the exponent of \(q\) arbitrary, \(2\bmod 4\), or odd respectively, respecting the lower bounds. Take the [Galois model](two_point_maps_with_uniform_indices_on_every_etale_tower.md#uniformity-criterion) \(H\) of \(J=(x-1)^\alpha/x^q\), independently of the input curve \(Y\).
+Write \(\alpha_0\) for the value in the table and \(c=\gcd(\alpha_0,q-1)\). Take any indicated exponent of \(q\), even in characteristic three. The [Galois model](two_point_maps_with_uniform_indices_on_every_etale_tower.md#uniformity-criterion) \(H\) of
+\[
+                       J=(x^c-1)^{\alpha_0/c}/x^q
+\]
+is independent of the input curve \(Y\).
 
 There is an étale level \(X\to Y\) and a comparison \(X\xleftarrow{v} Z\xrightarrow{w}H\) as above, with \(\pi_1(Z)\to\pi_1(X)\times\pi_1(H)\) surjective and \(v\) Galois of degree **equal** to \(\deg(H/\mathbf P^1)\). It is ramified exactly over a set \(D\subset X\), with inertia the additive group of \(\mathbf F_q\) at each such point. Write \(q=p^a\). Then
 \[

@@ -1,6 +1,6 @@
 # Proof by the even orders at the branch points
 
-[Statement](../../Theorems/tango/branch_points_test_cartier_fixed_planes_on_a_hyperelliptic_curve.md). All regular differentials are anti-invariant under the hyperelliptic involution, so the ratio factors through \(x\) and ramifies at every branch point of \(x\). The [Wronskian identity](../../Theorems/tango/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md) shows that \(D_F\) vanishes wherever a branch point maps to \(\Sigma_F\). This quadratic differential is invariant under the involution, so its orders there are even. Indeed the involution is negation in a suitable parameter. Since \(2(2g-1)>4g-4\), the stated number forces \(D_F=0\). Conversely, with \(D_F=0\), the identity puts every zero of the Wronskian over \(\Sigma_F\).
+[Statement](../../Theorems/tango/branch_points_test_cartier_fixed_planes_on_a_hyperelliptic_curve.md). The ratio \(w/h\) factors through \(x\) by hyperelliptic inversion and ramifies at every branch point of \(x\). Each branch point mapping to \(\Sigma_F\) therefore counts twice by the [combined test](../../Theorems/tango/one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md#combining-tests-at-different-points). Since \(2(2g-1)>4g-4\), the map follows. Conversely an étale map puts all ramification of the ratio over \(\Sigma_F\).
 
 ## The matrix calculation
 

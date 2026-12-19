@@ -18,34 +18,18 @@ The six poles each have order ten, giving the quotient by degree. Elsewhere a st
 
 ## A necessary residue and the exclusion at exponent two
 
-Suppose \(R_q\to\mathcal D\) is an atlas, \(q=5^j\), and let \(f\) be the pulled-back \(t\). Its poles have order ten and their different exponent is twenty-one. Thus \(\omega=df\) is a regular exact differential whose zeros are simple and precisely the poles of \(f\).
+Let \(X\to\mathcal D\) be a connected scheme atlas, and \(f\) the pulled-back \(t\). At every pole one has \(f=T+T^{-5}\) with \(T\) of order two. Indeed take \(T=v^2\) in the completion at any point with \(v=0\) on \(Y\). The Galois completions over the mark are identical. Thus \(df=dT\) has simple zeros precisely at the poles of \(f\), and is everywhere regular. There are \(2g_X-2\) poles. The [reciprocal residue test](../../Theorems/primitives/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#a-residue-obstruction-on-the-given-level) with \(q=5,\ m=2\) gives the Cartier obstruction.
 
-At any of those poles the completed field is the specified wild extension. There is a local \(T\) of order two with \(f=T+T^{-5}\). Indeed on \(Y\) take \(T=v^2\) in the completion at any of the five points with \(v=0\). Their completed extensions are the same fixed-base Galois extension at the marked point. If \(s\) is a parameter at the pole, write \(T=c_2s^2+O(s^3)\) with \(c_2\ne0\). The fifth root \(h_P\) of the polar part of \(f\) is the polar part of \(T^{-1}\), and \(dT=df\). In particular
-\[
-\operatorname{Res}_P(h_P\,\omega)=2 .
-\]
-
-On \(R_q:y^2=x^q-x\) the [regular exact forms](../../Theorems/partners/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md) have coefficients \(L=A(x)^5+x B(x)^5\) in \(\omega=L\,dx/y\), with \(\deg A,\deg B\le(q-5)/10\). All regular forms are odd under hyperelliptic inversion and can only have even zero orders at Weierstrass points. Thus infinity is not a pole of \(f\). The polynomial primitive
-\[
-F=y\bigl(-2A^5+2x^q B^5+xB^5\bigr)
-\]
-is the primitive from the same formula. Write \(f-F=H^5\) in \(k(R_q)\). At finite poles \(H\) has polar part \(h_P\). At infinity its polar part is the negative fifth root of that of \(F\). Hence the residue theorem gives
-\[
-\operatorname{Res}_{\infty}(H\omega)=-2(q-3)\ne0.
-\]
-
-In the completed parameter \(s=x^{-1/2}\) at infinity, \(y=s^{-q}(1-s^{2q-2})^{1/2}\). For each monomial \(x^i\) of \(A\), the only negative exponent in its term of \(F\) is \(-q-10i\). For \(x^i\) of \(B\), the \(-q-10i-2\) terms cancel between \(2x^q\) and \(x\), leaving just \(-3q-10i\). The degree bounds ensure all subsequent powers are regular. A term of \(H\omega\) can therefore contribute to the residue only for
-\[
-i+k=2q/5-1\qquad\text{or}\qquad i+k=q/5-1,
-\]
-where \(x^k\) occurs in \(L\), hence \(k\equiv0,1\bmod5\). For \(q=25\), one has \(0\le i\le2\). Both required sums are \(4\bmod5\), whereas all possible sums have residues \(0,1,2,3\). This contradicts the nonzero residue. The [coprime genus-defect theorem](../../Theorems/monodromy/coprime_roquette_defects_bound_cored_span_degrees.md) gives the consequence for its one-mark wild case.
+For \(R_{25}\) the genus is twelve and the [Cartier ranks](../../Theorems/partners/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md) are \(12,6,0\). All blocks have length two. This excludes the atlas, giving the asserted consequence of the [coprime genus-defect theorem](../../Theorems/monodromy/coprime_roquette_defects_bound_cored_span_degrees.md).
 
 ## Connectivity of the \(A_5\) pullback
 
 The regular differentials of \(Y\) have basis \(dv,u\,dv,u^2\,dv,v\,dv\), by the pole orders three and five at infinity and \(\operatorname{div}(dv)=6[\infty]\). The relation \(u=u^5-v^3\) and the Cartier coefficient rule show all four are killed by Cartier. Thus \(JY\) is superspecial.
 
-For a connected component of the \(A_5\)-torsor pulled back to an even-exponent \(R_q\), let \(H\subseteq A_5\) be its monodromy group. The atlas then factors through \([Y/H]\), and \([A_5:H]\) divides \(20(q-3)/2\). This degree is prime to three, so a proper \(H\) is conjugate to \(C_3\), \(S_3\), or \(A_4\), the proper subgroups of \(A_5\) of order divisible by three. Each element of order three acts freely, while each involution fixes two points, by the six order-ten stabilizers and conjugacy of involutions. Thus the quotient by \(C_3\) has genus two and the other two have genus one by Hurwitz. All three groups have order prime to five, so these quotients have superspecial Jacobians.
+For a connected component of the \(A_5\)-torsor pulled back to \(X\) under the two connectivity hypotheses, let \(H\subseteq A_5\) be its monodromy group. The atlas then factors through \([Y/H]\), and \([A_5:H]\) divides \(20(g_X-1)\), the atlas degree by pole counting. This degree is prime to three, so a proper \(H\) is conjugate to \(C_3\), \(S_3\), or \(A_4\), the proper subgroups of \(A_5\) of order divisible by three. Each element of order three acts freely, while each involution fixes two points, by the six order-ten stabilizers and conjugacy of involutions. Thus the quotient by \(C_3\) has genus two and the other two have genus one by Hurwitz. All three groups have order prime to five, so these quotients have superspecial Jacobians.
 
-The degree from \(R_q\) to the corresponding coarse quotient is prime to five since the index of each proper \(H\) uses the single factor of five in \(20(q-3)/2\). Its positive-dimensional superspecial \(5\)-torsion would split into that of \(R_q\), contradicting the [even-exponent Dieudonné periods](../../Theorems/monodromy/roquette_p_torsion_periods_separate_tame_common_quotients.md). Hence \(H=A_5\). The connected pullback gives the two asserted étale maps of the stated degrees.
+The degree from \(X\) to the coarse quotient is prime to five since the index of each proper \(H\) uses the single factor of five in \(20(g_X-1)\). Pullback followed by norm is multiplication by this degree. Thus a positive-dimensional superspecial \(5\)-torsion group would split off \(JX[5]\), a contradiction. Hence \(H=A_5\).
+
+For \(X=R_{5^j}\) with \(j\) even, \((5^j-3)/2\) is prime to fifteen and the [even-exponent Dieudonné periods](../../Theorems/monodromy/roquette_p_torsion_periods_separate_tame_common_quotients.md) exclude the summand. In the resulting Cartesian square the two finite étale degrees are preserved by base change.
 
 [Statement](../../Theorems/monodromy/one_mark_wild_roquette_cores_reduce_to_the_genus_four_a5_atlas.md)

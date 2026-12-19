@@ -13,7 +13,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Wild inertia from the relative Galois group](wild_inertia_cohomology_of_a_relative_etale_field.md)
 - [Bolza inertia restricts local linear models](bolza_commensurator_obstructs_split_local_linear_groups.md)
 - [Restrictions on adic Lie quotients of towers without a clump](clumpless_etale_towers_have_no_nondiscrete_adic_lie_quotients.md)
-- [Excluding split type A using a pointed Hecke action](hecke_prime_excludes_split_local_models_of_clumpless_bolza_towers.md)
+- [Unbounded local Lie quotients at a single Hecke prime](hecke_prime_excludes_split_local_models_of_clumpless_bolza_towers.md)
 - [Hecke loops give infinite abelian rank at each point of the Bolza tower](ordinary_hecke_loops_give_infinite_pointed_abelian_rank.md)
 - [Bounds on local Lie rank and nonclosed Hecke contraction groups](etale_commensurators_bound_local_lie_rank_and_hecke_contractions.md)
 - [Recovering the deck group from a minimal permutation action](minimal_permutation_actions_recover_roquette_deck_groups.md)

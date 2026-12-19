@@ -1,7 +1,21 @@
-# Large prime steps force nonsolvable Roquette atlas monodromy
+# Solvable steps and normal subgroups of Roquette atlases
 
-Work in characteristic five with \(Q=5^j\). Let \(R_Q\to\mathcal S\) be a representable finite étale atlas of degree \(k a_Q\) with \(k\ge2\) and every inertia order dividing \(k\). Suppose an intermediate step has prime degree \(\ell\mid a_Q\) with \(\ell\nmid k\), and the degree from \(R_Q\) to the source of the step is \(d\). If \(Q>20kd\), the step and the full atlas both have nonsolvable geometric monodromy. This applies to normalized cored spans with wild as well as tame inertia.
+Let \(Q\) be a power of a prime \(p\ge5\), \(a_Q=(Q-3)/2\). Work over an algebraically closed field. Suppose a tower of representable finite étale maps of effective orbicurves contains
+\[
+ R_Q\xrightarrow{d}\mathcal T_1\xrightarrow{\ell}\mathcal T_0 ,
+\]
+where \(\ell\) is an odd prime dividing \(a_Q\) and every inertia order on \(\mathcal T_0\) divides \(k\), with \(\ell\nmid k\). The prime step and hence the composite have nonsolvable geometric monodromy if
+\[
+              Q>\max(16kd-5,20kd-13).
+\]
+In particular \(Q>20kd\) suffices. For a rational coarse curve of \(\mathcal T_0\) one may replace \(2k\) by \(k\) in the underlying subdegree bound, so \(Q>10kd\) suffices.
 
-In the power-of-two exponent family with \(4\mid j\), every larger normalized core atlas has nonsupersolvable monodromy. If its genus defect is squarefree and \(Q>20k^2\), the whole atlas has nonsolvable monodromy.
+**Every nontrivial odd-degree étale map from \(R_Q\) to a smooth curve has nonsolvable monodromy.** When \(Q\equiv1\bmod4\) this covers every nontrivial étale map to a curve.
 
-[Proof using affine prime-degree groups and pairwise étale composita](../../Proofs/monodromy/large_prime_steps_force_nonsolvable_roquette_monodromy.md)
+## Normalized atlases in characteristic five
+
+Let \(R_Q\to\mathcal S\) have degree \(ka_Q\), with every inertia order dividing \(k\). Then its monodromy has no nontrivial **solvable normal subgroup** of order prime to \(k\). For \(Q>5\) it cannot be supersolvable.
+
+Let \(P\) be the product of those primes outside \(k\) occurring exactly once in \(a_Q\). If \(P\ge10k^2\), the atlas has nonsolvable monodromy. In particular this holds for squarefree \(a_Q\) coprime to \(k\) when \(Q>20k^2\). These assertions apply to both tame and wild normalized cores.
+
+[Proof](../../Proofs/monodromy/large_prime_steps_force_nonsolvable_roquette_monodromy.md)
