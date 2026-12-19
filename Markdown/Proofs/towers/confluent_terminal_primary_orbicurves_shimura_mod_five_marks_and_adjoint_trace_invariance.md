@@ -11,7 +11,7 @@ For a descendant \(S\) of degree \(d\) from \(X\), its canonical degree is \((2g
 Indeed the cover of \(X\) is étale and the inertia orders over \(C\) are exactly \(e_x\).
 
 * A positive right side is at least \(1-2/\ell\) for odd \(\ell\) and at least \(1/4\) for \(\ell=2\). In coarse rank zero two marks are necessary, and two marks of order two give zero.
-* Equality to zero leaves no marks, or two of order two in characteristic two. In both cases the canonical degree is a positive integer, since a local quadratic different in characteristic two is even by the odd Artin–Schreier break.
+* Equality to zero leaves no marks (hence \(g(C)\ge2\) and canonical degree \(2g(C)-2\ge2\)), or two of order two in characteristic two (where each local quadratic different is even by the odd Artin–Schreier break, so the canonical degree is a positive integer).
 * If \(\gamma=0\), the Galois closure over \(X\) is trivial since otherwise it has an étale cyclic quotient of order \(\ell\). Thus \(X\to S\) itself is Galois.
 
 These are the stated bounds.
