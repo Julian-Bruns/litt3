@@ -1,18 +1,28 @@
-# Abel images factor degree-two spans
+# Factoring an étale span through the Abel image of a fibre
 
-Let \(X\xleftarrow{\pi}W\xrightarrow{h}C\) be a connected finite étale span over an algebraically closed field, with \(\deg\pi=2\), \(g(C)=2\), and deck involution \(\sigma\) over \(X\). Write \(d=\deg h\) and \(\beta=h_*\pi^*:JX\to JC\).
+Let \(X\xleftarrow{\pi}W\xrightarrow{h}C\) be a connected finite étale span of smooth projective curves over an algebraically closed field, of degrees \(r,d\), with \(g(C)\ge2\). Set \(B_x=h_*\pi^*[x]\) and \(\beta=h_*\pi^*:JX\to JC\).
 
-If \(h\sigma=h\), then \(h\) descends to an étale map \(X\to C\) of degree \(d/2\). If \(\beta=0\), then \(h\sigma=\iota_C h\). In the remaining case let \(T\) normalize the image of the Abel sum \(x\mapsto[h_*\pi^*x-2c_0]\) in \(JC\), using a Weierstrass origin \(c_0\) on \(C\). Put \(e=\deg(X\to T)\). There is a commutative square of double covers
+## The incidence construction
+
+Suppose the generic \(B_x\) is reduced and \(h^0(C,\mathcal O(B_x))=1\) generically. Let \(T\) normalize the image of \(x\mapsto[B_x]\) in \(\operatorname{Pic}^r(C)\). Put \(e=\deg(X\to T)\). Then
 \[
 \begin{array}{ccc}
-W &\longrightarrow&D\\
-\downarrow\pi&&\downarrow\\
-X&\longrightarrow&T ,
+ W &\xrightarrow{\ e\ }& D\\
+ \downarrow r&&\downarrow r\\
+ X&\xrightarrow{\ e\ }&T
 \end{array}
 \qquad D\xrightarrow{\,d/e\,} C
 \]
-with \(h\) the displayed composite through \(D\). The map \(W\to D\) is finite étale of degree \(e\), and \(D\to C\) is finite étale. In particular \(e\mid d\) and \(1\le g(T)\le 1+d/(2e)\). When \(\dim\operatorname{im}\beta=1\), the curve \(T\) is elliptic.
+is a normalized fibre square, with \(h\) the displayed composite through \(D\). Both \(W\to D\) and \(D\to C\) are finite étale. The maps \(X,D\to T\) are separating, and are coarse maps of étale atlases of one effective orbifold over \(T\). In particular all their completed extensions over each point are **Galois and identical over the base**. Every local degree divides \(\gcd(e,r)\), so for coprime \(d,r\) they too are étale. Moreover
+\[
+             1\le g(T)\le 1+\frac{d(g(C)-1)}{re}.
+\]
+The lower equality holds precisely when \(\dim\operatorname{im}\beta=1\).
 
-Now work in characteristic five with \(X=R_Q\), \(Q=5^j\), \(4\mid j\). The descended case and the rank-one mixed norm are impossible. If \(JC\) is nonsupersingular, the norm is zero and the [branch-subset obstruction](odd_prym_degree_forces_two_surface_quotients.md) applies. In the nonzero case \(JC\) is supersingular and \(g(T)\ge 2^{v_2(j)}\). If additionally \((Q-3)/2\) is prime, the only possible \(e\) are one and two. For \(e=2\), both \(X\to T\) and \(D\to T\) are double covers with the same two branch values.
+## Degree two
 
-[Proof by ordering the moving degree-two divisor](../../Proofs/monodromy/abel_images_factor_degree_two_spans.md)
+For \(r=2\), write \(\sigma\) for the deck involution. If \(h\sigma=h\), then \(h\) descends to an étale map \(X\to C\) of degree \(d/2\). If \(\beta=0\), then \(C\) is hyperelliptic and \(h\sigma=\iota_C h\). If \(X\) is also hyperelliptic this forces \(g(C)=2\). In all remaining cases the incidence construction applies.
+
+Now take \(r=g(C)=2\) in characteristic five with \(X=R_Q\), \(Q=5^j\), \(4\mid j\). The descended case and the rank-one mixed norm are impossible. If \(JC\) is nonsupersingular, the norm is zero and the [branch-subset obstruction](odd_prym_degree_forces_two_surface_quotients.md) applies. In the nonzero case \(JC\) is supersingular and \(g(T)\) is a positive multiple of \(2^{v_2(j)}\). In particular \(e=1,2\) or \(e>\sqrt Q/2\). If additionally \((Q-3)/2\) is prime, the only possible \(e\) are one and two. For \(e=2\), both \(X\to T\) and \(D\to T\) are double covers with the same two branch values. In that case \(W\to X\) is pulled back from a connected étale double of \(T\).
+
+[Proof by marking one point of the generic divisor](../../Proofs/monodromy/abel_images_factor_degree_two_spans.md)

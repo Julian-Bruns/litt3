@@ -1,6 +1,6 @@
 # Proof by the divided differential and the degree of a polar divisor
 
-[Statement](../../Theorems/involutions/cartier_fixed_forms_with_double_zeros_as_minimal_frobenius_lifting_classes.md). We recall the lifting calculation to check it in characteristic two. Smooth lifts exist since curves have no second tangent cohomology. They form a torsor under \(H^1(T)\). Local semilinear Frobenius lifts on a given lift differ, after division by two, by sections of \(T^2\). Their differences define \(\delta\), which changes by \(F^*v\) when the lift changes by \(v\in H^1(T)\). Indeed a change of gluing by \(1+2v\) changes the coordinate discrepancy by twice the square of the coefficient of \(v\), since derivations kill squares. This is the [local lifting calculation](../actions/witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md) without a core hypothesis.
+[Statement](../../Theorems/involutions/cartier_fixed_forms_with_double_zeros_as_minimal_frobenius_lifting_classes.md). By the [Frobenius torsor calculation](../actions/one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md#the-lifting-class), marked second-Witt lifts inject into \(H^1(T^2)\), with image the inverse image of the Cartier extension and translation law \(v\mapsto F^*v\).
 
 In a lifted coordinate \(z\) the map \(z\mapsto z^2+2u\) has divided differential \(z\,dz+du\) in the horizontal frame of \(T^2\). The divided differentials differ by differentiation of the discrepancy coefficients. Use
 \[

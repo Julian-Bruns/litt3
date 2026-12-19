@@ -4,7 +4,7 @@ Over an algebraically closed field of characteristic two the following curves sh
 
 | Curve | Model | Degree to the quotient |
 |---|---|---|
-| Ordinary genus two \(H\) | \(y^2+y=t+1/t+1/(t+1)\) | 84 |
+| Ordinary genus two \(H_c\), \(c^3=1\) | \(y^2+y=t+c/t+c/(t+1)\) | 84 |
 | Ordinary Klein quartic \(B\) | \((X^2+XY+Y^2)^2+Z^4+(X^2+XY+Y^2)Z^2+XY(X+Y)Z=0\) | 168 |
 | Genus three of two-rank zero \(C_7\) | \(u^7=t(t+1)\) | 168 |
 | Fermat seven | \(u^7+v^7=1\) | 1176 |
@@ -13,7 +13,7 @@ The quotient is \([B/\mathrm{GL}_3(\mathbf F_2)]\). Its coarse coordinate \(R\) 
 \[
                         T^3=R,\qquad w^4+w=T.
 \]
-On \(H\) use \(R=(I+1)^7/I^4\), \(I=(t^2+t+1)^3/(t^2+t)^2\). A single genus-29 source has étale maps of degrees \(28,14,14,2\) to the four curves in table order.
+On \(H_c\) take \(s=(t^2+t)/c,\ J=s^3+s,\ R=(J+1)^7/J^6\). For \(H=H_1\) this is also \(R=(I+1)^7/I^4\), \(I=(t^2+t+1)^3/(t^2+t)^2\). A single genus-29 source maps étale to each \(H_c\) in degree \(28\), to \(B,C_7\) in degree \(14\), and to Fermat seven in degree two.
 
 For **any** smooth projective connected hyperbolic \(Y\), sharing a cover with this class is equivalent to either requirement on some connected finite étale level over \(Y\).
 

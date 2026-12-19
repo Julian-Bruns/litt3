@@ -1,21 +1,32 @@
-# Proof by keeping all diagonal antecedents
+# Counting antecedents of a block sum
 
-[Statement](../../Theorems/recognition/separable_and_total_degrees_of_frobenius_pullback_at_split_bundles.md). Dominance alone also follows from [Cao–Su, Theorem 3.15 and Lemma 3.19](https://arxiv.org/pdf/2509.00444#page=9). We keep track of the fibres instead.
+[Statement](../../Theorems/recognition/separable_and_total_degrees_of_frobenius_pullback_at_split_bundles.md). We prove dominance and both inequalities by induction on rank. Rank one with fixed determinant is immediate. Take \(r\ge2\) blocks of smaller ranks.
 
-## The special fibre with identification
+## Framed fibres in the smaller ranks
 
 Use the smooth stacks of rank \(n\) bundles with a determinant trivialization. Relative pullback is representable, separated and locally of finite type. For one step its fibre over a family is the space of relative connections with zero \(p\)-curvature inducing the fixed connection on the determinant, by [Cartier descent in families](https://arxiv.org/pdf/2509.00444#page=4). This is a closed condition on the affine space of splittings of the relative jet sequence, represented locally on the base by linear equations and the \(p\)-curvature equations. Iterate for \(a\) steps.
 
-Put \(P=\ker(F^*:\operatorname{Pic}^0(X^{(a)})\to\operatorname{Pic}^0(X))\). This is the kernel of Verschiebung, of length \(q^g\) with \(q^\gamma\) geometric points. Choose a general sum \(D=\bigoplus L_i\) of degree-zero lines with product trivial on the twist. Require that the \(F^*L_i\) be distinct and, for **every** \(T\in P(k)\), that each off-diagonal \(L_iL_j^{-1}T\) avoid the theta locus of \(F_*\mathcal O_X/\mathcal O_{X^{(a)}}\). This locus is proper by [Raynaud's theorem](https://www.numdam.org/item/BSMF_1982__110__103_0/) for one step. For several steps use the successive pushforwards of the one-step bundles and dominance of pullbacks on the degree-zero Picard varieties. Each ratio varies dominantly as the lines vary with product fixed. Thus \(F^*\) on first cohomology of every indicated ratio is injective.
-
-Over \(F^*D\) take the points
+For blocks allow variable determinants of degree zero as well. Choose general stable targets \(D_i\) with \(\bigotimes_i\det D_i\simeq\mathcal O\). For each \(i\) the choices of a determinant \(M_i\) upstairs with \(F^*M_i\simeq\det D_i\) form a torsor under
 \[
-          D_T=\bigoplus_i L_i T_i,\qquad
-               T_i\in P(k),\quad\prod_i T_i=1,
+ P=\ker(F^*:\operatorname{Pic}^0(X^{(a)})\to\operatorname{Pic}^0(X)).
 \]
-with diagonal identifications of the pullbacks. These are distinct because the target summands are distinct. At each point the formal fibre equals the formal fibre for diagonal deformations alone.
+This Verschiebung kernel has length \(q^g\) and \(q^\gamma\) geometric points.
 
-Indeed induct over small extensions of local Artin rings. Lift the lines separately subject to their product by lifting the first \(n-1\). Compare this diagonal lift with the given deformation in first cohomology. After pullback the comparison is diagonal, since the prescribed lower-order identification is diagonal by vanishing of off-diagonal homomorphisms, and both bundles upstairs are sums of line deformations. Off-diagonal injectivity forces the comparison downstairs to be diagonal as well. This gives a splitting with the required determinant and the new identification is again diagonal. Choices of diagonal scalars of product one in the identification are absorbed by the identical scalars downstairs. The formal fibre therefore equals the completion of \(P^{n-1}\) at the chosen tuple. This gives the stated lengths.
+Over this torsor the framed antecedents of \(D_i\) are finite flat of rank \(d_{n_i}\), with \(s_{n_i}\) geometric points over each determinant. Indeed consider the map \(U\mapsto(F^*U,[\det U])\) to the bundle stack with a choice of determinant root in the Picard **scheme**. Its geometric fibres are the fixed-determinant fibres. The identification after pullback fixes the determinant identification uniquely, since the only automorphisms of a line are scalars. Twisting by an \(n_i\)-th root of \(M_i\) reduces them to the trivial-determinant problem. Only a geometric root is needed. By induction the map is generically finite of the asserted degrees. Shrink to its finite flat locus with constant geometric count. The projection forgetting the determinant root is finite, so a general \(D_i\) works for all roots simultaneously. Each block can vary freely subject to the single product condition, since another determinant can compensate.
+
+Imposing \(\bigotimes_i M_i\simeq\mathcal O\) leaves a torsor under \(P^{r-1}\), again with trivialization fixed by the framing. Thus blockwise antecedents have exactly the length and point count on the right sides of the claimed inequalities. For line blocks their scheme is just that torsor.
+
+## The blocks cannot mix formally
+
+For all the indicated antecedents \(U_i\), require for \(i\ne j\)
+\[
+ \operatorname{Hom}(D_i,D_j)=0,\qquad
+ H^1(U_i^\vee\otimes U_j)\longrightarrow H^1(D_i^\vee\otimes D_j)
+                 \ \text{injective}.
+\]
+These are general conditions. For the second it suffices to have no sections of \(U_i^\vee\otimes U_j\) tensored with \(F_*\mathcal O/\mathcal O\). This holds on a sum of general lines with trivial total product, since every cross ratio varies dominantly and this bundle has a proper theta locus by [Raynaud's theorem](https://www.numdam.org/item/BSMF_1982__110__103_0/) for one step. For several steps filter by successive pushforwards of the one-step bundles and use dominance on the Picard varieties. The same specialization separates all target lines. The stack of block tuples with trivialized determinant product is smooth and irreducible, by the smooth determinant maps with irreducible fixed-determinant fibres. Thus the good open is dense, and on the generically finite block map the bad locus cannot dominate. This justifies the conditions for every antecedent of a general tuple.
+
+At each such point the full formal fibre over \(\bigoplus D_i\) equals the blockwise one. Induct over small extensions of local Artin rings. Lift the blocks separately, keeping the total determinant fixed by smoothness. The difference from the given lift is a first cohomology class. Its off-diagonal components pull back to zero since the lower-order identification respects the blocks and the target deformation is constant. By injectivity these components already vanish. Thus the lift splits, and the framing remains diagonal since there are no off-diagonal homomorphisms on the target. The splitting respecting the framing is unique by faithful flatness of Frobenius. This proves the formal assertion, including isolation of the counted points.
 
 ## Passing to the geometric generic fibre
 

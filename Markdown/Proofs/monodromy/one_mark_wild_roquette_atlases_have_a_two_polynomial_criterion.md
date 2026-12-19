@@ -4,7 +4,7 @@ The [local model](../../Theorems/monodromy/one_mark_wild_roquette_cores_reduce_t
 
 The regular exact forms have coefficients \(L=A^5+xB^5\) in \(df=L\,dx/y\), with \(\deg A,\deg B\le r\), by the [Cartier formula](../../Theorems/partners/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md). Their orders at Weierstrass points are even, so \(df\) is nonzero at all such points. Nonvanishing at infinity gives \(\deg L=a\), which is equivalent to \(\deg B=r\). The finite zeros are simple and lie off the branch set, equivalent to \(\gcd(L,BG)=1\) since \(L'=B^5\).
 
-A polynomial primitive is
+The same formula gives the primitive
 \[
 F=y\big(-2A^5+(2x^Q+x)B^5\big).
 \]

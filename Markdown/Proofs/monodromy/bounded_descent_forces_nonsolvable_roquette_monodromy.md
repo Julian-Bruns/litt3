@@ -12,8 +12,8 @@ On the prime step the geometric group is \(C_\ell\rtimes H\) in the affine actio
 
 Put \(\lambda=2b+3\), from a finite set. For the Frobenius eigenvalues \(\alpha_i\) of \(Y'\) over \(\mathbf F_{5^{2u}}\), write \(m=c'/u\), so the point count is \(\prod_i(1-\alpha_i^{mn})\). The gcd with \(Q-\lambda\) is \(\exp(o(n))\). For any supersingular eigenvalue \(\alpha_i=5^u\) its contribution divides \(\lambda^{c'}-1\), a nonzero constant. Each remaining eigenvalue is multiplicatively independent of five. Apply the shifted \(S\)-unit gcd estimate to \((5^n,\alpha_i^{mn})\) and shifts \((\lambda,1)\). Each exceptional monomial equation meets that cyclic sequence only finitely often. Taking ideal norms and using the upper bound by the sum of the factorwise gcd valuations gives the asserted integer gcd, uniformly over the finite lists. [Corvaja and Zannier, Proposition 3](https://arxiv.org/abs/math/0311030)
 
-It follows that \(|H|=\exp(o(n))\). The geometric Galois closure of \(E_0\to Y'\) has degree \(|H|\) over \(E_0\), and its group has prime divisor \(\ell\), prime to \(|H|D\,|\operatorname{Aut}(R_Q)|\) because \(\ell\mid a_Q\) and \(\ell>D\). The [pairwise-compositum bound](pairwise_composita_bound_intermediate_monodromy.md) on the two actual legs \(R_Q\leftarrow W\to Y'\) requires
+It follows that \(|H|=\exp(o(n))\). Since \(\ell\mid a_Q\) and \(\ell>D\), the total degree over \(Y'\) cannot divide \(D|\operatorname{Aut}(R_Q)|\). Apply the [pairwise-compositum bound](pairwise_composita_bound_intermediate_monodromy.md) to \(R_Q\leftarrow W\to E_0\to Y'\), where the intermediate sheet stabilizer has order \(|H|\). It gives
 \[
-Q\le18|H|D\deg(W/E_0).
+                 Q\le10|H|D\deg(W/E_0).
 \]
 This contradicts the subexponential bound for sufficiently large \(n\).

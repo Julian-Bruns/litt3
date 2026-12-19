@@ -27,7 +27,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Detecting repeated fields by short suborbits](short_suborbits_detect_roquette_fields.md)
 - [When an alternating socle acts in its natural degree](alternating_socles_force_natural_roquette_monodromy.md)
 - [Ramification and contact for moving hyperelliptic pairs](abelian_contact_and_different_of_ordered_genus_two_pairs.md)
-- [Factoring a correspondence of degree two through its Abel image](abel_images_factor_degree_two_spans.md)
+- [Factoring an étale span through the Abel image of a fibre](abel_images_factor_degree_two_spans.md)
 
 ## Solvability and prime steps
 

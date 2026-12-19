@@ -8,7 +8,7 @@ Replace a curve by the union of the function fields of its finite étale covers.
 
 - [Counting distinct images by double cosets and detecting common quotients by compactness](cored_orbifold_bridge.md)
 - [One orbifold for the entire class, or infinitely many images for every pair](one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)
-- [Canonical rings and divisor classes on the common quotient](cored_ring_and_marking_spectrum.md)
+- [Recovering the common field from shared canonical tensors](cored_ring_and_marking_spectrum.md)
 - [Transferring a pointed group action through a common cover](pointed_finite_actions_on_common_covers.md)
 - [Every nontrivial finite group fixes a unique tower point](prime_power_groups_fix_one_point_on_etale_towers.md)
 - [Terminal Roquette orbifolds and maximal compact normalizers](full_roquette_orbifolds_are_terminal.md)
@@ -37,9 +37,9 @@ Replace a curve by the union of the function fields of its finite étale covers.
 - [Descent of invariant principal parts to elementary abelian subextensions](invariant_principal_parts_and_elementary_abelian_subextensions.md)
 - [Wild deck orders from the Cartier kernel](wild_deck_conductors_from_the_cartier_kernel.md)
 - [Testing local isomorphism and normality with finite jets](finite_jet_local_normality.md)
-- [Local extensions and a scalar distinguish Hermitian branch structures](hermitian_local_normality.md)
-- [Two differential generators reduce atlas recognition to local normality](unimodular_atlas_normality.md)
-- [Completed branch extensions determine the effective quotient orbifold](completed_local_orbifold_rigidity.md)
+- [Hermitian local actions and the fixed-base scalar](hermitian_local_normality.md)
+- [Recognizing an effective orbifold from completed fields](completed_local_orbifold_rigidity.md)
+- [Two differential generators for a wild atlas](unimodular_atlas_normality.md)
 
 ## Bounding and recognizing orbifolds
 

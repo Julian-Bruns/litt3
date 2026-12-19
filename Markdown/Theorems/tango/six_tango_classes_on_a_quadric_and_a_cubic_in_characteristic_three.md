@@ -38,7 +38,7 @@ Among the fifteen unordered pairs, **at least three** have a difference with two
 
 ## Cyclic cubics over genus two
 
-A connected étale cyclic cubic over a genus-two curve that carries even one Tango class on the source carries six. Such a cubic exists exactly for ordinary bases with **one or more critical values equal to \(-1\)**, i.e. \(u-v+w=1\) in [critical-value coordinates](four_critical_values_classify_genus_two_curves_in_characteristic_three.md). This is also the precise locus where a cyclic cubic attains the distinct maximum.
+A connected étale cyclic cubic over a genus-two curve that carries even one Tango class on the source carries six. Such a cubic exists exactly for ordinary bases with **one or more critical values equal to \(-1\)**, i.e. \(u-v+w=1\) in [critical-value coordinates](four_critical_values_classify_genus_two_curves_in_characteristic_three.md). The number of such cyclic covers up to isomorphism over the base equals the multiplicity of \(-1\) in the critical multiset. This is also the precise locus where a cyclic cubic attains the distinct maximum.
 
 ## Recognizing an étale leg
 

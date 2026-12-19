@@ -6,6 +6,8 @@ Equality of assigned fields partitions the sheets into blocks of imprimitivity. 
 
 In particular, for primitive monodromy and either a coreless span or \(N\nmid D|\operatorname{Aut}(R_Q)|\), every off-diagonal subdegree is at least \(Q/(10D)\). The permutation rank is at most \(1+10D(N-1)/Q\).
 
-There is an intermediate-atlas version. Let \(R_Q\xrightarrow{d}\mathcal T\xrightarrow{N}\mathcal S\) be representable finite étale maps of effective orbicurves. For the monodromy of \(\mathcal T\to\mathcal S\), every subdegree \(t\) with \(Q>10dt\) divides \(d\). If all its subdegrees satisfy that inequality, \(R_Q\to\mathcal S\) is Galois on coarse fields. Consequently, for bounded \(d\) and sufficiently large \(Q\), if the step is primitive and the total atlas is non-Galois, every off-diagonal subdegree is at least \(Q/(10d)\). When the total atlas degree is \(ka_Q\), its rank is then at most \(1+5k\).
+More generally let \(W\xrightarrow{d}\mathcal T\xrightarrow{n}Y\) factor the second leg. If the step of degree \(n\) is primitive and the single-block conclusion is excluded, every off-diagonal subdegree is at least \(Q/(10Dd)\).
 
-[Proof using pairwise fibre products and the primitive stabilizer bound](../../Proofs/monodromy/short_suborbits_detect_roquette_fields.md)
+For an intermediate atlas \(R_Q\xrightarrow{d}\mathcal T\xrightarrow{n}\mathcal S\), even without primitivity, a subdegree \(t\) satisfying \(Q>10dt\) or \(Q\ge4(dt)^2\) must divide \(d\). If all are short, the total atlas is Galois on coarse fields. If the step is primitive and the total atlas non-Galois, every off-diagonal subdegree is at least \(Q/(10d)\), **without any boundedness hypothesis on \(d\)**. For \(dn=ka_Q\) its rank is then strictly below \(1+5k\).
+
+[Proof using pairwise fibre products and maximality of the sheet stabilizer](../../Proofs/monodromy/short_suborbits_detect_roquette_fields.md)

@@ -68,3 +68,7 @@ The [Hermitian sextic quotient](../../Theorems/towers/hermitian_genus_two_test.m
 The largest lower break in the census is six. Lower numbering on an actual subgroup is obtained by intersection, giving the bound on individual elements. On the Hermitian curve in affine coordinates \(v^5+v=u^6\), translation \(v\mapsto v+c\) for nonzero \(c^5+c=0\) lies in the projective unitary group. At infinity \(u/v\) is a uniformizer, with \(v_\infty(u)=-5,\ v_\infty(v)=-6\). The change in this uniformizer has valuation seven, giving break six.
 
 Use the [cored-span bridge](../../Theorems/towers/cored_orbifold_bridge.md) only for a span with a core. It supplies a common effective orbifold. If the other endpoint \(T\) has genus \(h\), equality of the orbifold canonical degree gives \(\deg(T/\mathcal S)=(h-1)\deg(X/\mathcal S)\). With either endpoint fixed, apply [bounded-atlas partner finiteness](../../Theorems/towers/bounded_atlas_partner_finiteness.md) to the resulting uniform bound for its own atlas degree.
+
+## Detecting the full common field
+
+Two independent shared tensors give a nonconstant common ratio. Conversely take the full orbifold of a cored span. Its canonical degree is \(2/n\). If \(n\le14000\), the [recovery bound](cored_ring_and_marking_spectrum.md) applies since \(20999\cdot 2/n>2\). The only larger case has \(n=42000\) and orders \(3000,21\), both dividing \(21000\). Thus at weight \(21000\) no rounding occurs on the coarse line and the divisor has degree one. Its ratios generate that line.

@@ -18,7 +18,7 @@ If \(E_0\to C\) has solvable geometric monodromy, it is \(C_A\rtimes H\) in the 
 \]
 As in the [minimum-degree arithmetic argument](../../Theorems/monodromy/minimal_roquette_spans_force_nonsolvable_monodromy.md), the smallest prime of \(n-1=2^v-1\) is absent from \((A-1)/2\). It is absent from \(us\) by the hypothesis on \(u\). Hence \(b\le(n-1)/3\).
 
-Now apply the [pairwise-compositum bound](../../Theorems/monodromy/pairwise_composita_bound_intermediate_monodromy.md) with \(D=d_0=2,\ s_{\mathrm{cl}}=|H|\), and prime \(\ell=A\). The order \(A\) divides the intermediate geometric monodromy, and it is prime to \(2|H|\,|\operatorname{Aut}(R_Q)|\), since \(Q\equiv3\bmod A\) and \(|\operatorname{Aut}(R_Q)|=2Q(Q^2-1)\). The bound requires \(Q<4(4|H|)^2\), whereas
+Now apply the [pairwise-compositum bound](../../Theorems/monodromy/pairwise_composita_bound_intermediate_monodromy.md) with \(D=d=2,\ s=|H|\). The total degree \(2A\) cannot divide \(2|\operatorname{Aut}(R_Q)|\), since \(A>1\) is coprime to the automorphism order. The bound requires \(Q<4(4|H|)^2\), whereas
 \[
 4(4|H|)^2 < 16\cdot 5^{2b}\le Q
 \]

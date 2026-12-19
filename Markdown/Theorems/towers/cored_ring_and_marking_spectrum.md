@@ -1,6 +1,4 @@
-# Canonical rings and divisors on a cored quotient
-
-Version3,2026-09-24.
+# Recovering the common field from shared canonical tensors
 
 Over an algebraically closed field of arbitrary characteristic, let
 \(X\xleftarrow f Z\xrightarrow gY\) be an actual finite étale span of
@@ -26,6 +24,12 @@ dimension is \(g(B)\) if \(m=1\) and \(\pi\) is tame, and otherwise
  (2m-1)(g(B)-1)+\sum_i\lfloor m\delta_i/e_i\rfloor.
 \]
 
+## Recovering the core
+
+Write \(h=2g(X)-2\). If \((m-1)h>2n_X\), ratios of the shared tensors of weight \(m\) generate the **full** common field \(k(B)\) inside \(k(Z)\). In the tame case the single weight \(42\) always suffices. Conversely two independent shared tensors of any one weight certify a core, by taking their ratio.
+
+## Compatible markings
+
 All compatible reduced endpoint divisors \(f^*D_X=g^*D_Y\) are
 pullbacks of reduced divisors on \(\mathcal S\). Their degrees on \(X\)
 are exactly
@@ -40,11 +44,12 @@ In particular it cannot exist if
 
 If the shared degree-one space is zero, then \(B=\mathbf P^1\) and
 \(\sum_i\lfloor\delta_i/e_i\rfloor\le1\).
-For characteristic \(p\ge3\), put \(h=2g(X)-2\). Either the quotient
-is tame and \(n_X\le42h\), or it has one wild point with
-\(1<\delta/e<2\) and at least one tame point. Three or more tame
-points give \(n_X<2h\); two give \(n_X<6h\), except for tame orders
+Either the quotient
+is tame with \(n_X\le42h\), or it has one wild mark with
+\(1\le\delta/e<2\) and at least one tame mark. Three or more tame
+marks give \(n_X<2h\). Two give \(n_X<6h\), except for orders
 \((2,2)\), which require a positive divisor of \(h\) congruent to
-\(-1\pmod{p-1}\). For a jointly minimal span, \(\deg(Z/Y)\le n_X\).
+\(-1\pmod{p-1}\) in characteristic \(p\). For a jointly minimal span,
+\(\deg(Z/Y)\le n_X\).
 
-[Proof and literature](../../Proofs/towers/cored_ring_and_marking_spectrum.md).
+[Proof by orders of pullback](../../Proofs/towers/cored_ring_and_marking_spectrum.md).

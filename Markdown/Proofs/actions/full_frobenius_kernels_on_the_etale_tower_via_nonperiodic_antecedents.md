@@ -14,6 +14,10 @@ One antecedent \(P\) of \(E_e\) is étale trivializable, obtained by taking entr
 
 There are at most \(1\) or \(p^\gamma\) such lines according as \(p\nmid n\) or \(p\mid n\). Choose \(E_{e-1}\) outside this list.
 
+## Necessity for density
+
+On a dense open of stable \(E_0\) all iterates through \(E_e\) are stable and the final one has exactly \(s\) one-step antecedents, by dominance. Suppose \(E_0\) has the prescribed full connected image. Then \(E_e\) is étale trivializable and \(E_{e-1}\) has noncentral connected image \(G_{n,1}\). The étale antecedent \(P\) above and every \(P\otimes T\) with \(T^p=T^n=1\) are also antecedents with trivial determinant. They are distinct. A self-twist of \(P\) by such a line induces a scalar on the stable \(E_e\), so its projectivization is already the identity by faithful flatness. A fibrewise scalar isomorphism trivializes the twisting line. Thus there are \(1\) or \(p^\gamma\) scalar choices, and \(E_{e-1}\) is an additional choice. This proves necessity.
+
 ## The connected image
 
 Write \(H_i\) for the image of \(\Lambda_X\) on \(E_i\). Then \(H_e=1\) and \(H_{i+1}\) is the scheme image under matrix Frobenius. Each \(H_i\) is normalized by \(C\) in compatible bases, since on reduced groups the Frobenius images give exactly the group for \(E_e\), and the standard groups \(C\) are preserved by entrywise \(p\)-th powers.

@@ -6,13 +6,15 @@ Use the [triple coordinate and pair count](tango_pairs_and_five_term_relations_i
 
 ### Cubic descent
 
-Pull a class on \(Y\) up to the Galois closure \(D\) over \(X\), of group \(C_3\) or \(S_3\). Its orbit has size three, since size one would give a class on \(X\) contrary to \(3\nmid 2g(X)-2\). The triple therefore realizes the sheet action. The even subgroup fixes \(f=t^3-t\), and odd elements negate it. Its quotient gives \(X'\), and \(D\to X'\) is the indicated cyclic cubic. The form \(h\) descends to a nonzero regular logarithmic form on \(X\) since \(f^2\) is invariant and \(2\) invertible.
+Pull a class not descending to \(X\) from \(Y\) up to the Galois closure \(D\) over \(X\), of group \(C_3\) or \(S_3\). Its orbit has size three, by primeness of the degree and non-descent. The triple therefore realizes the sheet action. The even subgroup fixes \(f=t^3-t\), and odd elements negate it. Its quotient gives \(X'\), and \(D\to X'\) is the indicated cyclic cubic. The form \(h\) descends to a nonzero regular logarithmic form on \(X\) since \(f^2\) is invariant and \(2\) invertible.
 
-The poles of \(f\) downstairs have orders \(3r\) because the cover is étale. Since \(dt=-df\) and all finite zeros of \(t\) have triple orders, the divisor condition on \(t\,dt\) is exactly the displayed congruence for \(df\). Conversely in the double case lift its involution by \(t\mapsto-t\). This is free, and conjugates the translations by inversion. Quotienting by it gives a connected étale cubic over \(X\), carrying the invariant form \(t\,dt\). In the cyclic case use the Artin–Schreier cover itself.
+Regularity of \(h\) makes all orders of \(f\) divisible by three. Since \(dt=-df\), the class of \(t\,dt\) has remainder \(\operatorname{div}h\) modulo three away from poles and there one subtracts \((f)_\infty/3\). Conversely in the double case lift the involution by negating \(t\). This is free and conjugates translations by inversion. Its quotient gives a connected étale cubic over \(X\) carrying the invariant class of \(t\,dt\). For \(X'=X\) use the cyclic cubic itself. Translation moves the class in both cases. If the equation splits, choose a rational root on \(X'\), taking its anti-invariant part in the double case. The same calculation gives a Tango class already on \(X\).
+
+At a pole of order \(3s\), local roots \(t\) have pole order \(s\) and \(dt=-df\) gives \(\operatorname{ord}h\ge2s-1\). Their principal parts represent the cyclic character in \(H^1(X',\mathcal O)\) up to sign, since their cubes minus themselves are the principal parts of \(f\). Equivalently subtract the local roots in the Artin–Schreier equation to obtain the transition cocycle. The products \(th\) are regular, so the residues pairing this character with \(h\) vanish. Serre duality pairs the Frobenius-fixed and Cartier-fixed spaces perfectly over \(\mathbf F_3\), by adjointness and the stable and nilpotent decompositions. This gives the three-rank bound.
 
 ### Arbitrary degrees
 
-On a connected Galois refinement \(D\) choose a Sylow 3-subgroup \(P\). Its fixed-field curve has degree prime to three over \(X\), so the stabilizer \(H\) in \(P\) of a pulled-back Tango class is proper. Choose \(H'\) in its normalizer with \([H':H]=3\), by the normalizer condition for finite 3-groups. Then \(D/H\to D/H'\) gives the claimed moving triple. Its existence forces 3-rank at least two on \(D/H\). Indeed the three classes inject by \(\alpha\mapsto[\operatorname{div}(\alpha)/3]\) into a torsor under the geometric 3-torsion. Three elements on an affine line over \(\mathbf F_3\) would give \(h=0\) by the logarithmic difference description. For 3-group closure the Deuring–Shafarevich formula gives 3-rank at most one on every intermediate level if it is at most one on \(X\).
+Take the stabilizer of the class in the Galois group. Its index is the orbit size, so for index divisible by three the stabilizer \(H\) inside a Sylow three-subgroup is proper. By the normalizer condition it is normal of index three in some \(H'\) in that subgroup. Passing from the quotient by \(H'\) to the quotient by \(H\) gives the moving cyclic cubic. For a three-group closure this applies to any new class, but Deuring–Shafarevich keeps the three-rank at most one on intermediate levels when it starts there. Finally a class descends to its stabilizer quotient. Its genus defect is divisible by three by the divisor condition, and equals the orbit size times \(g(X)-1\).
 
 [Statement](../../Theorems/tango/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#triple-construction)
 
@@ -24,27 +26,24 @@ Use the [cubic criterion](#triple-construction) over \(X'=X\) or a connected ét
 
 ### Solving \(df=f h\)
 
-For \(X'=X\) we have \(f=P(x)+l y\), \(\deg P\le3\), from the affine coordinate ring and the pole bound on both eigenspaces. Equating coefficients gives
-\[
- P'=l,\qquad P=-l F'=l(x-F_4x^3-F_1),\qquad l\ne0.
-\]
+Put \(D=\operatorname{div}h\) on the current base \(X'\). The solutions with poles bounded by \(3D\) form a space of dimension \(g(X')-1\). Indeed write \(h=d\log u\) by Cartier. Then \(f=u v^3\) and \(v\) ranges over sections of \(\mathcal O(D+\operatorname{div}(u)/3)\), the canonical line twisted by nontrivial three-torsion. Apply Riemann–Roch. Thus the base solutions form a line and on an étale double the anti-invariant solutions also form a line.
 
-The fifteen branch pairs give all nontrivial doubles. Indeed differences of ramification points give distinct nonzero two-torsion classes indexed by unordered pairs. Equality for different pairs would give distinct linearly equivalent effective divisors of degree two, hence two hyperelliptic fibres, which forces the pairs to coincide. The classes exhaust the two-torsion by its order.
+For \(X'=X\) the line is generated by \(y-F'\), by direct differentiation. The fifteen differences of pairs of Weierstrass points give the fifteen doubles. They are distinct since any moving effective pair forms a hyperelliptic fibre.
 
 Translate the chosen pair to \(\pm a\), so \(a^2=(\alpha-\beta)^2\). Translation preserves \(F_4,F_5,F_2\) under our conditions. Write
 \[
  A=x^2-a^2,\qquad B=F/A=F_6x^4+B_2x^2+B_1x+B_0,\qquad
  B_2=F_4+a^2F_6,\quad B_0-a^2B_2=1 .
 \]
-The double has \(z^2=A,w^2=B,y=zw\) and involution negating both \(z,w\). The affine ring is smooth since the branch sets are disjoint and simple. Projection onto the two anti-invariant characters preserves the common pole bound at infinity, so \(f=P z+Q w\), \(\deg P\le2,\deg Q\le1\). The equations become
+The double has \(z^2=A,w^2=B,y=zw\) and involution negating both \(z,w\). The anti-invariant line is generated by
 \[
- Q=A P'-A'P,\qquad P=B Q'-B'Q .
+             (B_0-B_2x^2)z+x w .
 \]
-The cubic coefficient in the second forces \(Q=l x\), whence \(P=l(B_0-B_2x^2)\), \(l\ne0\). The first now holds by \(B_0-a^2B_2=1\).
+Indeed \(Pz+Qw\) solves the equation precisely for \(Q=A P'-A'P,\ P=B Q'-B'Q\), verified here by \(B_0-a^2B_2=1\).
 
 ### Étaleness and connectedness
 
-Put \(u=F_4\) in the cyclic case and \(u=B_2\) in the double case. For a point over infinity let \(R\) be the leading coefficient of \(y/x^3\), so \(R^2=F_6\). Put \(\epsilon=1\) in the cyclic case and let \(\epsilon\) be the limiting sign of \(z/x\) in the double case. At every such point the two formulas give
+Write \(f\) as the indicated generator times \(l\ne0\). Put \(u=F_4\) in the cyclic case and \(u=B_2\) in the double case. For a point over infinity let \(R\) be the leading coefficient of \(y/x^3\), so \(R^2=F_6\). Put \(\epsilon=1\) in the cyclic case and let \(\epsilon\) be the limiting sign of \(z/x\) in the double case. At every such point the two formulas give
 \[
  f/(\epsilon l)=(R-u)x^3+(1-u/R)x+O(1).
 \]
@@ -52,12 +51,6 @@ Indeed \(y=Rx^3-F_4x/R+O(1)\) and in the double case \(z=\epsilon(x+a^2/x+O(x^{-
 
 We need \(R\ne u\). Over the completed local field the polar part must be \(c^3 x^3-c x\), which also suffices since the residue field is algebraically closed. This requires \(l^2=-R^3/(R-u)^2\). The two signs of \(R\) give the same nonzero value exactly when \(u^2=-F_6\). Choose either square root for \(l\). The divisor congruence for \(df\) holds at the poles by the simple zeros of \(h\) and elsewhere by regularity of \(df/f\) and the absence of further zeros of \(h\).
 
-If a root \(t\) were already on \(X'\), it would have only simple poles over infinity. In the cyclic case it lies in the span of \(1,x\), impossible because of the term \(l y\). In the double case its anti-invariant part is still a root and lies in the span of \(z\), impossible because of \(l x w\). This proves connectedness. In the double case take the quotient by the lift negating \(t\) to obtain the desired cubic.
-
-### Examples
-
-Both sextics are squarefree by the derivative test. Cartier fixes \(dx/y\) and sends \(x\,dx/y\) to \(F_1^{1/3}dx/y\), so only \(h=\pm dx/y\) need be tested. Neither admits the cyclic case. For \(X_+\) take \(A=x^2-i\), \(B=x^4+i x^2+x\), so \(B_2=i\).
-
-For \(X_-\) the factorization is \((x^2-1)(x^4+x^2+2)\). For any root \(b\) of the quartic, \(b^2\in\mathbf F_9\) has norm \(-1\) to \(\mathbf F_3\), hence \(b^9=-b\). A difference whose fourth power is \(-1\) belongs to \(\mathbf F_9\). This excludes any pair involving a quartic root, and the difference of \(1,-1\) has fourth power one. Finally \(g(T)=4\). Pullback of its Tango class along a second étale leg, Riemann–Hurwitz and the 3-group exclusion in the cubic criterion give the last assertion.
+Connectedness follows since genus two excludes a Tango class. In the cyclic case \(F_4\ne0\), hence Cartier is invertible by the other column \(C(x\,dx/y)=(F_1^{1/3}+F_4^{1/3}x)dx/y\). Each successful line of traces therefore specifies exactly one line of cyclic characters by the annihilator rule, and distinct lines give distinct covers. In the double case the anti-invariant part of \(H^1(X',\mathcal O)\) has dimension \(3-2=1\), hence there is at most one anti-invariant cyclic character line. Its three lifted transpositions are conjugate, so it specifies at most one cubic up to isomorphism over \(X\).
 
 [Statement](../../Theorems/tango/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#genus-two)

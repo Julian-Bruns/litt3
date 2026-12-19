@@ -1,17 +1,23 @@
 # Pairwise composita bound intermediate monodromy
 
-Let \(R_Q\xleftarrow{\,D\,}W\xrightarrow{\,d\,}E\) be a connected finite étale span in characteristic five, and let \(P\) be a finite subgroup of \(\operatorname{Aut}(E)\). If \(Q>10Dd\) or \(Q\ge4(Dd)^2\), the embedded fields of \(R_Q\) and \(E/P\) in \(k(W)\) have nonconstant intersection. Also
+Let \(Q\ge5\) be an odd prime power and take a connected finite étale span with a factorization of its second leg
 \[
-|P|\ \mid\ D\,|\operatorname{Aut}(R_Q)|.
+ R_Q\xleftarrow{D} W\xrightarrow{d} T\xrightarrow{n}Y .
 \]
-When \(E\to E/P\) is étale, the same \(W\) is a cored common cover of \(R_Q\) and \(E/P\).
+The right vertices may also be effective orbicurves and the right maps representable finite étale. Use geometric monodromy on the \(n\) sheets of \(T/Y\). A subdegree is the size of an orbit of a sheet stabilizer.
 
-The argument also applies when \(E\) is an effective orbicurve and \(W\to E\) is a representable finite étale atlas. Here \(k(E)\) is its coarse function field and \(P\) acts faithfully on that field.
-
-For an actual span \(R_Q\leftarrow W\to Y\) with degree \(D\) over \(R_Q\), suppose the second leg factors through \(W\to E_0\to Y\) with \(\deg(W/E_0)=d_0\). Let \(E\to Y\) be the geometric Galois closure of \(E_0\to Y\), of degree \(s\) over \(E_0\). If its group contains an element of prime order \(\ell\nmid sD\,|\operatorname{Aut}(R_Q)|\), then
+Call \(t\) short here when \(Q\ge4(Ddt)^2\), or when the characteristic is at least five and \(Q>10Ddt\). Suppose **all subdegrees are short**, or just **one off-diagonal subdegree is short in a primitive action**. Then
 \[
-Q\le10sDd_0,\qquad Q<4(sDd_0)^2.
+       k(R_Q)\cap k(Y)\ne k,\qquad
+       dn\mid D\,|\operatorname{Aut}(R_Q)|.
 \]
-Both bounds use the closure of the intermediate leg \(E_0\to Y\).
+More precisely \(k(R_Q)\) is Galois over the intersection. When \(W=R_Q\), the total atlas is Galois on coarse fields. In characteristic five, for a scheme \(Y\) the divisibility forces \((Q-3)/2\mid g(Y)-1\).
 
-[Proof using uniqueness on each pairwise étale compositum](../../Proofs/monodromy/pairwise_composita_bound_intermediate_monodromy.md)
+* If a finite group \(P\) acts faithfully on \(T\), take \(Y=[T/P]\). All subdegrees are one, so shortness of one suffices and \(d|P|\mid D\,|\operatorname{Aut}(R_Q)|\). When the quotient map is étale between curves this gives a cored common cover on the same \(W\).
+* If the Galois closure of \(T/Y\) has degree \(s\) over \(T\), every subdegree is at most \(s\). Thus in characteristic five, for a coreless diagram or if \(dn\nmid D\,|\operatorname{Aut}(R_Q)|\),
+  \[
+                 Q\le10sDd,\qquad Q<4(sDd)^2 .
+  \]
+  This includes any prime dividing the intermediate monodromy order but not \(sD\,|\operatorname{Aut}(R_Q)|\).
+
+[Proof by the stabilizer of the Roquette field](../../Proofs/monodromy/pairwise_composita_bound_intermediate_monodromy.md)

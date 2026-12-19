@@ -16,6 +16,8 @@ Use absolute Frobenius pullback \(\Phi\). Let \(s\) be the separable degree of r
 \]
 Then already on \(X\) the stable bundles \(E\) of trivial determinant with image \(G_{n,e}\) on \(\Lambda_X\) are Zariski dense for every \(e\). For any finite quotient \(\Lambda_X\twoheadrightarrow B\) arising by restriction of finite monodromy on \(X\), they may be required to give a joint surjection onto \(B\times G_{n,e}\). The representation of \(\pi_1(X)\) giving \(\Phi^e E\) may simultaneously be required to contain an arbitrarily large linear or unitary group in the same dimension.
 
-The [degree bound](../recognition/separable_and_total_degrees_of_frobenius_pullback_at_split_bundles.md) gives the hypothesis whenever \(\gamma>0\) and \((n,p)\ne(2,2)\), or \(n\) is a sufficiently large prime. The fixed-curve assertion allows mixed monodromy. A further étale change removes its étale part.
+Conversely if the degree condition fails, for every fixed \(e\) the full-kernel locus above is **not dense**. Thus this condition is exact for density.
+
+It holds whenever \(\gamma>0\) and \((n,p)\ne(2,2)\), and for **every** \(n\) at least the first prime above \(g(p-1)\), by the [block degree bounds](../recognition/separable_and_total_degrees_of_frobenius_pullback_at_split_bundles.md). For \((n,p)=(2,2)\) it always fails by the [exact degree calculation](../pencils/projective_frobenius_descent_of_every_even_degree_rank_two_bundle_in_characteristic_two.md#exact-generic-degrees). The fixed-curve assertion allows mixed monodromy. A further étale change removes its étale part.
 
 [Proof](../../Proofs/actions/full_frobenius_kernels_on_the_etale_tower_via_nonperiodic_antecedents.md)

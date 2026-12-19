@@ -29,7 +29,7 @@ On \(R_q:y^2=x^q-x\) the [regular exact forms](../../Theorems/partners/power_mor
 \[
 F=y\bigl(-2A^5+2x^q B^5+xB^5\bigr)
 \]
-has \(dF=\omega\), by \(2y\,dy=-dx\). Write \(f-F=H^5\) in \(k(R_q)\). At finite poles \(H\) has polar part \(h_P\). At infinity its polar part is the negative fifth root of that of \(F\). Hence the residue theorem gives
+is the primitive from the same formula. Write \(f-F=H^5\) in \(k(R_q)\). At finite poles \(H\) has polar part \(h_P\). At infinity its polar part is the negative fifth root of that of \(F\). Hence the residue theorem gives
 \[
 \operatorname{Res}_{\infty}(H\omega)=-2(q-3)\ne0.
 \]

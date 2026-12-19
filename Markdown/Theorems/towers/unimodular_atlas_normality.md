@@ -1,38 +1,30 @@
-# A two-generator differential presentation and the exact local-normality gate
+# Two differential generators for a wild atlas
 
-Let k be algebraically closed of characteristic p>0 and C a smooth
-projective connected curve of genus g>=2. Choose integers E,m>=2 with
-p|E, p not dividing m, and m|(E+1). Put c=(E+1)/m and delta=E+c.
+Let \(C\) be smooth projective connected of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). Assume \(E,m\ge2,\ p\mid E,\ m\mid E+1\), and put \(c=(E+1)/m,\ \delta=E+c\).
 
-A representable finite etale atlas C -> S to an effective orbifold with
-coarse P^1, one wild branch of inertia E and different delta, and one
-tame branch of order m gives regular tensors U,V of weights m,E such that
+Consider a representable finite étale atlas from \(C\) to an effective orbifold on the line with two marks, wild of order \(E\) and different \(\delta\) at zero, tame of order \(m\) at infinity. Its canonical ring is polynomial in weights \(m,E\). The generators pull back to
+\[
+ U\in H^0(\omega_C^m),\qquad V\in H^0(\omega_C^E),\qquad
+                  \nabla V=-\delta U^c ,
+\]
+where \(\nabla\) is differentiation in Frobenius frames. Their zero divisors are reduced and disjoint. The coarse map \(\pi=U^E/V^m\) has degree \(mE(2g-2)\).
 
-    div(U)=D_0, div(V)=D_infinity,
-    D_0,D_infinity reduced and disjoint,
-    nabla V=-delta U^c.
+Conversely require only that \(U\) have simple zeros, \(V\) avoid them and the identity hold. Then \(\pi\) is separating with exactly the indicated branch values, indices and differents. It gives such an atlas exactly when the completions at the zeros of \(U\) are mutually isomorphic Galois fields over \(k((\pi))\).
 
-The connection is the canonical Frobenius connection on omega_C^E.
-The coarse map is pi=U^E/V^m. Its degree is mE(2g-2), and the two
-reduced fibers have respectively m(2g-2), E(2g-2) points. The canonical
-ring of S is polynomial on U,V in weights m,E.
+## Finding the second generator
 
-Conversely any such U,V define a separable map pi with ONLY two branch
-values, ramification index E and different delta at every point over
-zero, and tame index m at every point over infinity. This map is the
-coarse map of a representable finite etale atlas to some effective
-orbifold IF AND ONLY IF the completed extensions over zero are all
-Galois and isomorphic over the SAME base field k((pi)). The tame
-extensions over infinity are already mutually isomorphic Galois.
+If \(E>p\), a given \(U\) with simple zeros admits such \(V\) precisely when twisted Cartier kills \(U^c\). All solutions of the differential equation are
+\[
+                     V_0+\eta^p,\qquad \eta\in H^0(\omega_C^{E/p}),
+\]
+and a general one avoids the zeros of \(U\).
 
-The quotient criterion is not implied by the indices, different,
-connection identity, or polynomial section ring alone. It retains the
-missing local Galois condition instead of declaring numerical matches
-to be etale atlases.
+For \((p,E,m)=(5,1000,7)\) the remaining atlas test is finite on those zeros. Choose a length-\(30\) jet \(\eta_P\) at each. Require \(V_0+\eta_P^5\) to be a unit and the resulting \(\pi\) to pass the [Hermitian jet test](hermitian_local_normality.md) through degree \(1149\), with one common scalar invariant. The sole further condition on these choices is
+\[
+    \sum_{U(P)=0}\operatorname{Res}_P
+              \frac{\eta_P\tau}{U^{30}}=0
+           \qquad\text{for every }\tau\in H^0(\omega_C^{11}).
+\]
+If it holds the jets determine a unique \(\eta\).
 
-For the prospective first large genus-nine signature, (p,m,E)=(5,7,1000),
-one gets c=143, nabla V=2U^143, and deg(pi)=112000. This is an equivalence
-of geometric conditions, not existence of U,V with the local-normality
-property on the fixed curve.
-
-[Proof](../../Proofs/towers/unimodular_atlas_normality.md).
+[Proof](../../Proofs/towers/unimodular_atlas_normality.md)
