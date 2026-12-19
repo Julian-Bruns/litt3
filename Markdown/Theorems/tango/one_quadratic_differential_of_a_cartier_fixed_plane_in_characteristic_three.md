@@ -13,13 +13,13 @@ Assume the pencil has no base point. The following are equivalent.
 
 * \(J(V)=0\).
 * The [ramification fraction](#a-score-with-a-gap) for the six points of \(\mathbf F_9\setminus\mathbf F_3\) exceeds \(2/3\).
-* For **three of the four lines** in \(V\), take a generator \(a\) and any complementary \(b\in V\). At each zero of \(a\) require a simple zero and \(\operatorname{res}(b^2/a)\in\mathbf F_3\).
+* Among the four lines of \(V\), there are altogether **more than \(4g_X-4\)** simple zeros passing the following test. For a generator \(a\) of the line and any complementary \(b\in V\), require \(\operatorname{res}(b^2/a)\in\mathbf F_3\). In particular two complete lines and just one more passing zero suffice.
 * There is an étale map to the ordinary genus-two curve
 \[
         H:\quad z^2=(t^2+1)(t^4+1),\qquad
         \text{equivalently }\ t^3-t=x-1/x,
 \]
-pulling \(dt/z,t\,dt/z\) back to \(h,w\). In particular the fourth line passes too.
+pulling \(dt/z,t\,dt/z\) back to \(h,w\). In particular all four lines then pass at every zero.
 
 Thus \(Y\) shares a finite étale cover with \(H\) precisely when some connected finite étale level over \(Y\) admits a generating plane with \(J=0\). [Generating planes exist on every tower](../involutions/a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md). Vanishing remains a condition.
 
@@ -41,6 +41,18 @@ With an ordinary target choose a Cartier-fixed basis. The equation then takes th
  z^2=(t^2+1)(t^4+1)+(A+Bt+Ct^2)^3 .
 \]
 Here \(D_F=J(V)-Q(h,w)\) with \(Q=Ah^2+Bhw+Cw^2\). Testing the local residue condition just at the two lines \(h,w\) is equivalent to \(J=Bhw\) for some \(B\). For that form of \(Q\), squarefreeness amounts to \(B\ne\pm1\).
+
+## Combining tests at different points
+
+Put \(t=w/h\). At each finite value \(c\) one may count either kind of agreement.
+
+* Over a root \(c\) of \(F\), count a ramified point.
+* Elsewhere count a simple point if
+  \[
+               F(c)\operatorname{res}_P\!\left(\frac{h^2}{w-ch}\right)^2=1 .
+  \]
+
+At infinity exchange \(h,w\) and reverse the sextic. The combined count over **any** collection of fibres forces the map as soon as it exceeds \(4g_X-4\). On a hyperelliptic source, count every passing Weierstrass point twice. For \(J=0\) as the desired test, even one ramified point above \(\mathbf F_9\setminus\mathbf F_3\) suffices once the two residue lines \(h,w\) pass.
 
 ## A score with a gap
 

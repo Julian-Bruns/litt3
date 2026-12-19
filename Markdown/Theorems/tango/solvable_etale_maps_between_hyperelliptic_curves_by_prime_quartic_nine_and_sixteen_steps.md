@@ -8,6 +8,8 @@ Every intermediate curve is hyperelliptic. For **solvable geometric monodromy**,
 \]
 The following constructions give exactly these steps. Each is a map between lines with indices only one and two, branched inside \(S\). Normalize its pullback to \(X\). For the next step retain precisely the **unramified** preimages of \(S\) as the new branch set. One can compose arbitrarily many steps with changing degrees.
 
+More generally, an indecomposable step of degree prime to six whose monodromy has a nontrivial abelian normal subgroup necessarily has **prime degree** and is of the odd-prime type below. The complement need not be assumed solvable.
+
 ## Primes and quartics
 
 * **Two.** Branch at any two marks.

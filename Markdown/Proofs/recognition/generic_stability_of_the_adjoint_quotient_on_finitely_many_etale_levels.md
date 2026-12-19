@@ -29,3 +29,15 @@ Distinct roots give distinct blocks for a fixed source weight. Thus every root d
 The standard module satisfies the hypothesis. For the adjoint quotient a noncentral diagonal gives a root vector by bracketing. From \(e_{ab}\), bracketing with \(e_{ba}\) gives the diagonal difference. If \(n\ge3\), a third index gives all root spaces by bracketing first with that diagonal and then with matrix units. For \(n=2,\ p\ne2\) the diagonal gives both roots. In all these cases the roots and their brackets span the quotient. For \(n=p=2\) the two-dimensional quotient is the Frobenius twist of the standard module, by direct conjugation on the off-diagonal entries.
 
 For the additional twists use [dominance of relative Frobenius pullback](separable_and_total_degrees_of_frobenius_pullback_at_split_bundles.md) on rank \(n\) bundles of trivial determinant, iterated on the successive scalar twists. A general bundle therefore lands in each prescribed open set.
+
+## Galois pullback
+
+There are finitely many étale doubles by finite generation of the geometric fundamental group. Let \(G\) be the deck group of \(f\). The pullback \(f^*E\) is semistable by descent of the maximal destabilizing subbundle, then polystable by descent of its socle, the maximal polystable subbundle of slope zero. Indeed each is canonical and any proper socle would contradict stability on \(X\). Write
+\[
+             f^*E=\bigoplus_{j=1}^s F_j^{\oplus m_j}
+\]
+with distinct stable factors of degree zero. The isotypic summands are permuted transitively, again by descent.
+
+If \(s>1\), the \(s\) projections span a trivial subbundle of the endomorphism bundle. Its trace-zero part modulo scalars descends to a degree-zero subbundle of \(\mathfrak{psl}(E)\), necessarily proper since it misses off-diagonal blocks. Thus its rank must be zero. The blocks have common rank \(n/s\), so this happens only for two blocks of odd rank in characteristic two. In that case the block stabilizer defines a connected étale double on which a block descends, again impossible. This same argument excludes any permuted decomposition into constant subspaces when the pulled-back projective bundle is trivial. An invariant proper subspace likewise contradicts stability by descent.
+
+Hence \(f^*E=F^{\oplus m}\). The global endomorphisms form the constant matrix algebra of size \(m\). If \(1<m<n\), its trace-zero part modulo scalars again has nonzero proper image of degree zero in the pulled-back adjoint quotient, stable under \(G\). This contradicts stability downstairs. The two remaining multiplicities give the assertion by determinants. Projective descent uses constant matrices since \(Y\) is proper connected and the projective linear group is affine. Finally instability persists under further pullback.

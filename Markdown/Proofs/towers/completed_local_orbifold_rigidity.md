@@ -12,6 +12,10 @@ For condition 4, every choice of points and local embeddings occurs in the norma
 
 For uniqueness, take Galois scheme atlases \(Z_i\) for the two given orbifolds. With matching local fields their joint Galois closure \(W\) is étale over each. The kernel of \(G\to\operatorname{Gal}(Z_i/B)\) acts freely on \(W\) with quotient \(Z_i\), so both stacks are \([W/G]\).
 
+## Changing the coarse curve
+
+Necessity follows on composing a source atlas with the proposed cover. Conversely take a Galois scheme atlas \(Z\) for \(\mathcal S\), with group \(G\). A normalized component \(W\) over \(B'\) is Galois over \(B'\) with group \(H\subset G\), by base change. Each completed compositum with \(K_{b'}\) is just \(L_b\), by the embedding condition and normality. Thus \(W\to Z\) is étale. The equivariant map induces a representable finite étale map \([W/H]\to[Z/G]\), as one sees after base change to \(Z\), where it is a disjoint union of translates of \(W\to Z\). Apply uniqueness over \(B'\) to identify any prescribed source.
+
 ## Two Hermitian signatures
 
 Put the wild point at zero and the tame point at infinity. A scaling aligns the [one wild scalar](hermitian_local_normality.md). The tame completed extension is the unique one of its order, by extracting roots of units. This proves uniqueness.

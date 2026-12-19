@@ -25,9 +25,11 @@ Equivalently \(h,th,\ldots,t^s h\) are regular and generate the canonical line. 
  \mathcal C^r(t^i h)=B_i(t)h,\qquad
         0\le i\le q-1-\min_a\frac{q-1}{e_a}.
 \]
-The differentials with \(i>s\) may have poles. In characteristic two when all indices are three, also require \(t\) to be separating.
-
-Then \(t\) separates and every index above \(a\) is at most \(e_a\). Count precisely the points where equality holds, with weight \(e_a-1\). Write \(R\) for the weighted count divided by \(Nd\), the total different degree.
+The differentials with \(i>s\) may have poles. Then every index \(r_P\) above a mark \(a\) is at most \(e_a\). Count **all** the index excess above the marks, including partial matches. Put
+\[
+ R=\frac{1}{Nd}\sum_a\sum_{P\mapsto a}(r_P-1).
+\]
+Here \(Nd=2g_Y-2+2d\) is the different degree when \(t\) separates. Separation follows from the required segment except possibly in characteristic two with all indices three. No separation hypothesis is needed for the test.
 
 * Either
 \[
@@ -37,7 +39,15 @@ or all \(q\) identities hold and \(R=1\).
 * All \(q\) identities hold exactly for the pullbacks of \(x,dx/y\) under a finite étale map \(Y\to Z\), allowing a scalar in \(\mathbf F_q^\times\) on the differential.
 * The supremum over all such data on all connected finite étale levels over a given curve, taken as zero if empty, is a common-cover invariant. It exceeds the bound exactly in the class of \(Z\).
 
-More precisely, if \(i\) is the first failing index then the weighted count is at most \(\lfloor ((q-1)s+i)/q\rfloor d\). On hyperelliptic \(Y\) in odd characteristic one may round each weight **up to the next even integer** at a Weierstrass point in this last bound.
+## Stopping earlier
+
+If the first failing index is \(i\), then already
+\[
+ \sum_a\ \sum_{\substack{P\mapsto a\\r_P\le e_a}}
+        \left\lfloor\frac{i r_P}{q}\right\rfloor
+ \ \le\ \left\lfloor\frac{(q-1)s+i}{q}\right\rfloor d .
+\]
+On a hyperelliptic source in odd characteristic one may round each summand up to an even integer at Weierstrass points. Matching just through \(\max_a (q-1)/e_a\) enforces all the index bounds. From there one can rule out **every** later failure by testing the inequality at most twice, at the next index and at the first remaining increase of the right side.
 
 ## Hyperelliptic targets
 

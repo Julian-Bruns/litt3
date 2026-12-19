@@ -9,6 +9,10 @@ Let \(X_i\to B\) be a nonempty finite family of finite separating maps of smooth
 
 For two maps, in particular, it suffices to check a single connected source when the generic tensor product is a field. In the one-map test both projections from **all** components are required. The orbifold is unique up to isomorphism over \(B\). Two effective orbifolds admitting such atlases agree over \(B\) exactly when their completed fields agree.
 
+## Changing the coarse curve
+
+Fix such a target \(\mathcal S\) and denote its completed field at \(b\) by \(L_b/K_b\). A finite separating map \(B'\to B\) underlies a representable finite étale cover of \(\mathcal S\) exactly when at every \(b'\mapsto b\) the completed field \(K_{b'}\) embeds into \(L_b\) over \(K_b\). The source orbifold over \(B'\) is then determined. Its completed fields must be \(L_b/K_{b'}\). This last test decides the question also for a prescribed source orbifold with a scheme atlas.
+
 ## Hermitian quotients
 
 On a coarse line with two marks, one tame of given order and one with the [Hermitian filtration](hermitian_local_normality.md) and fixed complement order \(t\nmid p-1\), there is at most one such orbifold up to a change of coarse coordinate.

@@ -9,6 +9,13 @@ Use the quotient in
 \]
 Both lines before direct image have negative degree, so the boundary identifies \(H^0(Q)\) with \(V_D\). This includes any torsion of \(Q\). Differentiation gives a global regular form. If nonzero it has the claimed divisor by degree, and \(w_i\) has order \(m\) at the marks since \(p\nmid m\). The reciprocal data are independent of lifts by \(q\tau-2m=\tau\). With the displayed Frobenius convention \(R(c\alpha)=c^{-q}R(\alpha)\), so a nonzero proportionality can be normalized over the ground field. All constructions commute with étale pullback, which is [injective on first cohomology of negative lines](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md).
 
+Pair the image of \(R(\alpha)\) in \(H^1(\mathcal O_X)\) with \(\omega\). Up to the boundary sign this gives
+\[
+                \sum_{P\in D}\operatorname{Res}_P(dw_i/w_i)=m\deg D.
+\]
+For a solution \(F^eR(\alpha)=0\) in \(H^1(\mathcal O_X)\), so \(R(\alpha)\) annihilates the image of \(C^e\) by duality. Equivalently, if \(dJ=C^e\eta\) for regular \(\eta\), the \(q\)-th power of the displayed sum is
+\(\sum_{P\in D}\operatorname{Res}_P(J\eta)=0\), by the local form of \(J\) and the global residue theorem. Exactness kills \(dJ\) under \(C\). On a nilpotent block of length greater than \(e\) the entire kernel lies in the image of \(C^e\).
+
 For \(R=-\alpha\) take local lifts \(\ell_i\in\mathcal O(mD)\) of the reciprocal data modulo \(\mathcal O(-\tau D)\). Adjust by sections of the latter line so that \(\ell_j-\ell_i=-b_{ij}\), refining the cover if necessary. This adjustment is unique for fixed \(w_i\) by negativity. Then
 \[
                       J=w_i+\ell_i^q

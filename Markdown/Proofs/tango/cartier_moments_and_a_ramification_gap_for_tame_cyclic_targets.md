@@ -13,15 +13,11 @@ for rational differentials, with equality when the order is \(-1\) modulo \(q\).
 
 Fix a mark \(a\). Replace the powers \(t^i\) and \(x^i\) by powers of \(t-a\) and \(x-a\). In every initial segment this is a triangular change, using \(q\)-th roots on coefficients under Cartier. The first failing difference is unchanged. Set \(j_a=(q-1)/e_a\), inside the required initial segment since \(j_a\le(q-1)/2\). The shifted target moment of order \(j_a\) is nonzero at \(a\) because the differential upstairs has order \(q-1\). Thus at any point above \(a\) the index cannot exceed \(e_a\).
 
-For separation, let \(j=\min j_a\) and choose \(a\) attaining it. If \(t-a=v^p\), the shifted moments \(q/p\) steps apart differ by multiplication by \(v\). In the matched segment their ratios, when defined, are rational in \(t\), whereas \(v\notin k(t)\). The nonzero moment at \(j\) has such a partner at \(j-q/p\) if \(j\ge q/p\). If \(j<q/p\) and \(p\ge3\), then \(2j+q/p\le q-1\), so use \(j+q/p\). The latter inequality also holds for \(p=2\) if some index is at least five, since \(j\le(q-1)/5\) and \(q\ge8\). The remaining case assumes separation.
+For separation, let \(j=\min j_a\) and choose \(a\) attaining it. If \(t-a=v^p\), the shifted moments \(q/p\) steps apart differ by multiplication by \(v\). In the matched segment their ratios, when defined, are rational in \(t\), whereas \(v\notin k(t)\). The nonzero moment at \(j\) has such a partner at \(j-q/p\) if \(j\ge q/p\). If \(j<q/p\) and \(p\ge3\), then \(2j+q/p\le q-1\), so use \(j+q/p\). The latter inequality also holds for \(p=2\) if some index is at least five, since \(j\le(q-1)/5\) and \(q\ge8\). The remaining case need not be decided here. If all moments match then \(j\) and \(j+q/p\) are available even in this case, forcing separation.
 
 ## The gap
 
-Suppose \(i\) is the first failing index. At a counted point the order of the shifted moment on \(Y\) is at least
-\[
-           \lfloor i e_a/q\rfloor\ge e_a-1
-\]
-since \(i\ge q-j_a\). The shifted target polynomial vanishes at \(a\) by the same calculation, so gives order at least \(e_a\) on \(Y\). Consequently
+Suppose \(i\) is the first failing index. At a point above \(a\) of index \(r_P\le e_a\), the order of the shifted source moment is at least \(\lfloor i r_P/q\rfloor\). If this is positive then the shifted target moment also vanishes above \(a\), since \(\lfloor i e_a/q\rfloor\ge1\). Its polynomial factor therefore vanishes at \(a\), contributing order at least \(r_P\) upon substitution. Consequently
 \[
        E_i=\mathcal C^r(t^i h)-B_i(t)h
 \]
@@ -30,7 +26,7 @@ vanishes to order at least \(e_a-1\) there. At infinity the Cartier estimate giv
         \deg B_i\le \lfloor ((q-1)s+i)/q\rfloor
                      =s-\lfloor (s-i)/q\rfloor .
 \]
-Thus \(E_i/h\) has poles bounded by this degree bound times \(D\). It is nonzero, proving the count. The maximum over \(i\) occurs at \(q-1\). On hyperelliptic \(Y\) in odd characteristic, \(t=(th)/h\) is invariant under the involution and \(E_i/h\) is invariant by functoriality. Hence its orders at Weierstrass points are even.
+Thus \(E_i/h\) has poles bounded by this degree bound times \(D\). It is nonzero, proving the count. The left side increases weakly with \(i\) and the right side can jump only once for \(0\le i<q\). Under the longer matching hypothesis, \(q-i\le(q-1)/e_a\) at every mark, so \(\lfloor i r_P/q\rfloor=r_P-1\). Taking the right side at \(i=q-1\) gives the uniform bound. On hyperelliptic \(Y\) in odd characteristic, \(t=(th)/h\) is invariant under the involution and \(E_i/h\) is invariant by functoriality. Hence its orders at Weierstrass points are even.
 
 ## Reconstructing the other leg
 

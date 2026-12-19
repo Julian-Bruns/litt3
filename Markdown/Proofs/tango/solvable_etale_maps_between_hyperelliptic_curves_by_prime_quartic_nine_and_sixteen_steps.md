@@ -18,6 +18,8 @@ Indeed \(v\mapsto((h_i-1)v)_i\) embeds \(V\) in the sum of the images. It lands 
 
 ### Odd degree
 
+For degree prime to six the following argument also works if the primitive curve group merely has a nontrivial abelian normal subgroup. A minimal such normal subgroup is elementary abelian and regular. It is the unique minimal normal subgroup, since its permutation centralizer is itself. Hence it is characteristic and the group on the lines, containing the curve group normally with index at most two, also lies in its affine normalizer.
+
 Every involution fixes its affine midpoint, so \(f_i/n=\ell^{-c_i}\) for \(c_i=\operatorname{rk}(h_i-1)\ge1\). There are at least four terms, at most four for \(\ell\ge5\), and at most five for \(\ell=3\). Four forces \(h_i=-I\) throughout, hence degree prime. The group is dihedral and the quadratic quotient of the Galois closure branches at all four marks. Over it the closure is a cyclic étale isogeny. Conversely inversion on the isogeny gives the required line map. The choices are the cyclic étale degree-\(\ell\) covers of \(E\), counted by lines in \(H^1_{\rm et}(E,\mathbf F_\ell)\).
 
 For five terms one has \(\sum_i 3^{a-c_i}=3^a+4\). Reduction modulo three forces one or four exponents zero, and four would require another equal to \(a\). Of the other four terms at least three must be \(3^{a-1}\), since \(2\cdot3^{a-1}+2\cdot3^{a-2}<3^a+3\). Thus the ranks are \(a,1,1,1,a-1\). Cancel the scalar \(-I\) against the last factor. The four remaining reflections have product one and act irreducibly, since adjoining scalars does not affect invariant spaces. Equation (2) gives \(a=2\).

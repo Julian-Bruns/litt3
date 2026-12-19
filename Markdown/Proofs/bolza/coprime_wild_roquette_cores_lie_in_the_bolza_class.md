@@ -2,7 +2,7 @@
 
 Use the [coprime genus-defect theorem](../../Theorems/monodromy/coprime_roquette_defects_bound_cored_span_degrees.md). The common orbicurve is rational with one wild mark and at most one other mark, which is tame. Write \(e\) for the full wild inertia order, \(N\) for the tame order with \(N=1\) if absent, \(k\) for the normalized degree, and \(b\) for the lower break when the wild group is cyclic of order five. Use the [genus-two list](../../Theorems/towers/genus_two_orbifold_bound_characteristic_five.md) with the three full-core exclusions from the coprime theorem. The exclusions apply before reduction. An auxiliary orbifold cover need not be the full core of the two given endpoint fields.
 
-For \(e=5c\), the degree-\(r\) Kummer map \(t=s^r\), with \(r=\gcd(c,N)\), gives a finite étale representable orbifold cover with local orders \(5c/r,N/r\). Indeed the completed fields at zero and infinity are the corresponding tame subextensions. The lower break \(b\) is unchanged because the wild subgroup is unchanged. For the cyclic order-five group, the resulting signatures are as follows.
+For \(e=5c\), the degree-\(r\) Kummer map \(t=s^r\), with \(r=\gcd(c,N)\), gives a finite étale representable orbifold cover with local orders \(5c/r,N/r\). Indeed its completions at zero and infinity embed as the corresponding tame subextensions, so apply the [change of coarse curve criterion](../towers/completed_local_orbifold_rigidity.md#changing-the-coarse-curve). The lower break \(b\) is unchanged because the wild subgroup is unchanged. For the cyclic order-five group, the resulting signatures are as follows.
 
 | \(b\) | Original \((e,N;k)\) | Reduced \((e,N;k)\) |
 |---|---|---|

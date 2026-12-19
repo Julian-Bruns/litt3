@@ -4,7 +4,7 @@
 
 Assume the maps share a quotient. Its local indices constrain the degrees on both sides, sometimes leaving only a few possible signatures. We then follow a smallest step in a factorization of the cover. Fibre products, torsion periods and permutation groups restrict its monodromy. These restrictions concern diagrams with the stated hypotheses and leave the unrestricted common-cover question open.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md).
+The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Exact differentials and principal parts](../primitives/README.md), [Exact classes in characteristic three](../tango/README.md).
 
 ## Bounding the quotient
 
@@ -38,7 +38,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Nonsolvable monodromy from bounded arithmetic descent](bounded_descent_forces_nonsolvable_roquette_monodromy.md)
 - [Excluding solvable monodromy for degree-two correspondences](degree_two_roquette_spans_force_nonsolvable_monodromy.md)
 - [Frobenius transport on nearly rational orbits of elliptic quotients](elliptic_quotients_with_nearly_rational_prime_orbits.md)
-- [Nonsolvable monodromy on large prime steps](large_prime_steps_force_nonsolvable_roquette_monodromy.md)
+- [Solvable steps and normal subgroups of Roquette atlases](large_prime_steps_force_nonsolvable_roquette_monodromy.md)
 - [Nonsolvable monodromy for bounded normalized degree and large even exponents](bounded_roquette_atlases_force_nonsolvable_monodromy.md)
 - [Alternating or symmetric monodromy on prime steps](prime_roquette_genus_defects_force_alternating_prime_steps.md)
 - [Full monodromy at the two smallest tame degrees](smallest_tame_roquette_cores_force_full_monodromy.md)

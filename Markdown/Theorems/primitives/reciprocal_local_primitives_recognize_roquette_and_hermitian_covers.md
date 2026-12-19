@@ -34,6 +34,15 @@ The identity is allowed. In particular a lift on \(X\) itself is equivalent to a
 
 Thus existence on **some** connected finite étale level over a given curve is equivalent to sharing a finite étale cover with the target. No common quotient of the original curves is assumed.
 
+## A residue obstruction on the given level
+
+If \(p\nmid\deg D\), the class \(R(\alpha)\) is automatically nonzero, even in \(H^1(\mathcal O_X)\). Every solution then has
+\[
+             dJ\in\ker C\setminus\operatorname{im} C^e
+                \quad\text{on regular differentials},
+\]
+where \(C\) is Cartier. Thus a nilpotent Cartier block of length at most \(e\) is necessary. For \(q=p\) there must be a block of length one. This restriction can disappear on levels of degree divisible by \(p\).
+
 ## Return of a rank-two bundle with a section
 
 Take the extension
@@ -51,6 +60,6 @@ For \(d=2,\ q=p\ge5\), differentiation identifies \(V_D\) semilinearly with the 
 \[
                       R\ne0,\qquad F R=0\text{ in } H^1(\mathcal O(-mD)).
 \]
-In particular, for **Bolza** in characteristic five the input is just one regular exact form with simple zeros, available on [every étale tower](../sections/cartier_and_frobenius_are_surjective_on_the_etale_tower.md). The last degree is at most twenty. Here \(D\) pulls back a two-point fibre on Bolza, distinct from the [six-point marking by a cubic differential](../equations/one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md).
+When \(p\nmid\deg D\) only the vanishing test remains. In particular, for **Bolza** in characteristic five the input is just one regular exact form with simple zeros, available on [every étale tower](../sections/cartier_and_frobenius_are_surjective_on_the_etale_tower.md). The last degree is at most twenty. Here \(D\) pulls back a two-point fibre on Bolza, distinct from the [six-point marking by a cubic differential](../equations/one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md).
 
 [Proof](../../Proofs/primitives/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md)

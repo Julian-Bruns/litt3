@@ -6,11 +6,13 @@
 
 Put \(b=g-1\). The maximum of \(b\operatorname{rk}Q-\deg Q\) over quotients including zero is the sum of \(\operatorname{rk}(G)(b-\mu(G))\) for the Harder–Narasimhan factors \(G\) below slope \(b\). Take the quotient retaining those factors. The reverse bound follows by filtering any quotient by the images of the same filtration and using semistability. This maximum scales with the étale degree, since the filtration pulls back. Indeed on a Galois cover its uniqueness gives descent, and one can pass to a Galois closure.
 
+The maximum is unchanged by Frobenius direct image. Indeed the direct image of a semistable factor is semistable by [Sun’s theorem](https://arxiv.org/abs/math/0611360), applied to its stable factors of equal slope. Its rank is multiplied by \(p\) and its slope becomes \(b+(\mu-b)/p\) by Riemann–Roch. Thus the transformed filtration is still the Harder–Narasimhan filtration and every contribution is unchanged. Direct image is exact.
+
 For the first hypothesis the maximum is strictly less than \(b\). Take a cyclic étale cover \(X_1\to X\) of prime degree \(d>(n+1)r\) outside the avoided primes and \(p\). Fix a point \(x\) of \(X_1\). For any quotient \(Q\) of the pullback of \(E\), of rank \(s>0\),
 \[
  \deg Q-(s-1)(g_{X_1}-1)\ge d.
 \]
-The [Mukai–Sakai bound](https://projecteuclid.org/journals/arkiv-for-matematik/volume-43/issue-1/Mukai-Sakai-bound-for-equivariant-principal-bundles/10.1007/BF02383614.pdf#page=1) gives a line subbundle of \(Q\) of degree at least \((\deg Q-(s-1)g_{X_1})/s>n\). Iterate on the quotient. Under the second hypothesis the pulled-back line factors already have degree at least \(d\). In both cases twisting down by \(nx\) leaves a positive filtration.
+The [Mukai–Sakai bound](https://projecteuclid.org/journals/arkiv-for-matematik/volume-43/issue-1/Mukai-Sakai-bound-for-equivariant-principal-bundles/10.1007/BF02383614.pdf#page=1) gives a line subbundle of \(Q\) of degree at least \((\deg Q-(s-1)g_{X_1})/s>n\). Iterate on the quotient. Under the second hypothesis apply this on the very same cyclic cover to each factor of the given filtration, and concatenate. In both cases twisting down by \(nx\) leaves a positive filtration.
 
 ## Killing cohomology and generating sections
 

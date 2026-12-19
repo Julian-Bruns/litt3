@@ -15,6 +15,20 @@ More generally write \(P=p^a\). For each \(0\le i<a\) one may take all orders \(
 \]
 The kernel in \(F^a_*U^P\) of the specified nonconstant coefficient functionals admits a filtration by positive lines after finite étale pullback.
 
+## Unequal lengths at different points
+
+At each \(x\) of the support and for every \(0\le i<a,\ 1\le j<p\), one may instead prescribe the orders
+\[
+            p^i(j+pk),\qquad 0\le k<\nu_{x,i,j},
+\]
+even beyond \(P\). Let \(L_{i,r}\) be the sum over \(x\) of the \(r\) largest lengths \(\nu_{x,i,j}\) there. It suffices that
+\[
+          L_{i,r}<b+r d_i+r(p-1-r)b/p\qquad(1\le r<p).
+\]
+Also prescribe the coefficients of orders \(Pk,\ 0\le k<c_x\), whenever \(\sum_x c_x<\deg U\). These extra prescriptions include the values.
+
+For fixed \(P\), **one solvable Galois étale cover** works for all these data, all \(U\) and all choices of points and frames. It can be taken disjoint from any given finite étale Galois cover.
+
 The use of power frames matters. In particular this gives no interpolation of arbitrary values at all points of \(D\) when \(\deg D\ge\deg U\).
 
 [Proof](../../Proofs/primitives/prescribing_nonconstant_jets_in_power_frames_on_an_etale_level.md)
