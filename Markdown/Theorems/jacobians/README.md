@@ -32,6 +32,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Growth of Cartier kernels on Roquette towers](unbounded_cartier_growth_in_roquette_cover_classes.md)
 - [Wild different slopes, Cartier torsion, and forced Raynaud-theta inclusion](wild_different_slopes_and_cartier_torsion_on_pullbacks.md)
 - [Iterated Frobenius rank-loss loci and lower bounds on cohomology defects](iterated_frobenius_rank_loss_loci_and_cohomology_defect_bounds.md)
+- [Heisenberg finite étale covers inside the Raynaud theta divisor](heisenberg_finite_etale_covers_inside_the_raynaud_theta_divisor.md)
 - [Uniform torsion cosets on subvarieties of bounded degree](uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 
 ## Auxiliary bounds for covers
