@@ -14,4 +14,10 @@ On a full affine equivariant refinement, use a fixed point above the branch \(z\
 
 For \(q=125\), the excluded source has genus 123. The exclusion also applies to each quadratic level obtained from a projective \(\mathbf F_5\)-subline of \(\mathbf P^1(\mathbf F_{125})\) in the branch locus, giving 16,275 distinct quadratic extensions of the fixed genus-62 curve. Excluding these levels leaves the unrestricted unmarked pair open.
 
+**Consequence for even-exponent Hodge–Higgs spectra.** Since \(B\sim B_{25}\), the [Hodge–Higgs spectrum](../lifts/normalized_hodge_higgs_spectra_of_abelian_schemes.md) of \(B_{25}\) attains \(1\) (with all four extra conditions and strongly semistable Hodge bundle). Pulling back along the [tame power morphisms](../partners/power_morphisms_roquette_hodge_spectrum_above_half_and_wronskian_degree_ceiling.md) from \(B_{5^{2k}}\) (or its connected étale double \(t^2=x\) for even \(k\)) to \(B_{25}\) yields, for every even exponent \(a=2k\ge2\) with \(q=5^{2k}\),
+\[
+  \mathbf Q\cap\left(0,\,\frac{11(q-1)}{12(q-3)}\right]\ \subseteq\ \mathcal H(B_q),
+\]
+with all four extra conditions of [Hodge–Higgs spectra](../lifts/normalized_hodge_higgs_spectra_of_abelian_schemes.md) and strongly semistable Hodge bundle at the right endpoint (for instance \(286/311\in\mathcal H(B_{625})\), lifting the earlier bound \((q-1)/(2(q-3))\to1/2\) to \(11/12\)).
+
 [Proof](../../Proofs/bolza/etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md).
