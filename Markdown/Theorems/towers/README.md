@@ -39,5 +39,6 @@ Replace a curve by the union of the function fields of its finite étale covers.
 ## Bounding and recognizing orbifolds
 
 - [Bounding orbifold degrees and wild breaks for coprime genus defects](genus_two_orbifold_bound_characteristic_five.md)
+- [Tameness and Hurwitz bounds for effective orbifold atlases in large characteristic](tame_orbifold_hurwitz_bound_in_large_characteristic.md)
 - [Two exceptional forms of large two-branch covers in characteristic two](two_branch_genus_two_atlases_in_characteristic_two.md)
 - [The Hermitian sextic is an étale cover of Bolza](hermitian_genus_two_test.md)
