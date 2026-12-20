@@ -46,4 +46,20 @@ and satisfies \(d_{\mathrm{comm}}(X)=1\iff X\sim X^{(p)}\). Since \(X\) and \(X^
      simultaneously in all degrees.
    * For every degree bound \(D\ge1\), the locus \(\mathcal L_{\le D}\subset\mathcal M_g\) of curves admitting a coreless bi-étale span of degree at most \(D\) on both legs is constructible of dimension at most \(1\). Yet if \(X\sim X^{(p)}\) holds for all \(X\in U_g(\overline{\mathbf F}_p)\) (in particular, if universality holds in characteristic \(p\)), then the countable union \(\bigcup_{D\ge1}\mathcal L_{\le D}(\overline{\mathbf F}_p)\) must contain **every** point \([X]\in U_g(\overline{\mathbf F}_p)\) with \(d_0(X)\ge2\).
 
+## Unconditional function-field rigidity in every characteristic \(p\ge2\)
+
+5. **Exact \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) above the bielliptic threshold (all \(p\ge2, g\ge2\)).** Drop the hypothesis \(p>12(g-1)\): let \(p\ge2\) be **any** prime and \(g\ge2\) **any** genus. Let \(S/k\) be an irreducible variety of finite type carrying a smooth projective genus-\(g\) family \(\mathcal X\to S\) whose classifying map \(\mu:S\to\mathcal M_g\) has image of dimension \(d=\dim\mu(S)\ge2g-1\), and put \(K_0=\overline{k(S)}\).
+   * **Non-hyperelliptic generic fibre (\(g\ge3\), including \(\mathcal M_g\) and every family with \(d\ge2g\)):** \(X_{\bar\eta}\) admits **no** nontrivial representable finite étale effective orbifold atlas (tame or wild, of any degree), every connected finite étale Galois cover \(D\to X_{\bar\eta}\) satisfies \(\operatorname{Aut}_{K_0}(D)=\operatorname{Aut}_{K_0}(D/X_{\bar\eta})\),
+     \[
+       \operatorname{Aut}_{K_0}(M_{X_{\bar\eta}}) = \pi_1(X_{\bar\eta}),
+     \]
+     and a hyperbolic curve \(Y/K_0\) shares a common finite étale cover with \(X_{\bar\eta}\) if and only if \(Y\) is a finite étale cover of \(X_{\bar\eta}\).
+   * **Hyperelliptic generic fibre (\(\mu(S)\) dominating \(\mathcal H_g\) for any \(g\ge2\), including \(\mathcal M_2\) in every characteristic \(p\ge2\)):** the **only** representable finite étale effective orbifold atlases of \(X_{\bar\eta}\) are \(\mathrm{id}\) and \(X_{\bar\eta}\to[X_{\bar\eta}/\langle\iota\rangle]\), every connected finite étale Galois cover \(D\to X_{\bar\eta}\) satisfies \([\operatorname{Aut}_{K_0}(D):\operatorname{Aut}_{K_0}(D/X_{\bar\eta})]\le2\),
+     \[
+       \operatorname{Aut}_{K_0}(M_{X_{\bar\eta}}) = \pi_1^{\mathrm{orb}}\bigl([X_{\bar\eta}/\langle\iota\rangle]\bigr),
+       \qquad
+       \bigl[\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}}):\pi_1(X_{\bar\eta})\bigr] = 2,
+     \]
+     and \(X_{\bar\eta}\) is the **unique** genus-\(g\) curve in its common-cover class over \(K_0\) (including in characteristic two).
+
 [Proof](../../Proofs/actions/generic_orbifold_rigidity_and_frobenius_twist_dichotomy.md)
