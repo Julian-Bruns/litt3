@@ -4,7 +4,7 @@
 
 Bolza and the Roquette curve of exponent twenty-five have an explicit common étale cover. We use its two projections to study monodromy, composites and descent of coordinate functions. The same tests narrow the possible quotients at other exponents. They leave open whether the Roquette curve of exponent 125 has any common étale cover with Bolza.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Finite actions, jets and deformations](../actions/README.md), [Ramification and permutation groups](../monodromy/README.md), [Differential equations for a second map](../equations/README.md).
+The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Finite actions, jets and deformations](../actions/README.md), [Abelian schemes and Witt lifts](../lifts/README.md), [Ramification and permutation groups](../monodromy/README.md), [Differential equations for a second map](../equations/README.md).
 
 ## Constructing and iterating the known cover
 
