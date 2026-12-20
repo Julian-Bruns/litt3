@@ -50,6 +50,17 @@ The entire fibre product is connected, smooth and jointly minimal over its outer
 
 For \(R_q,\ q=p^a,\ p\ge5,\ a\ge2\), the [degree-\(2q\) returns](#alternating-monodromy) can be used in any order, with arbitrary changes of coordinates between steps, always with the Galois leg first. Here \(T=A_{2q}\) in its natural action. The same holds for the [degree-ten Bolza span](#degree-ten) with \(T=A_6\) on ten points. The resulting mixed norm is zero. At \(q=125\) this gives exact joint degrees \(250^m\) and genera \(1+61\cdot250^m\).
 
+## Higher-dimensional additive-polynomial families
+
+Let \(p\ge5\) and \(d\ge1\), and let \(\mathcal X_1\xleftarrow{\,f\,}\mathcal Z\xrightarrow{\,h\,}\mathcal X_2\) over \(\mathbf A^d_k\) (\(k=\overline{\mathbf F}_p\), \(q=p^{c+db}\), \(g=(q-1)/2\)) be the \(d\)-parameter [additive-polynomial coreless family](../partners/higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md), where \(X_{2,\alpha}=X_{1,T(\alpha)}\) for the finite-order diagonal scaling \(T(\alpha_j)=c_0^{1-p^{jb}}\alpha_j\) of order \(N\ge1\).
+
+* At **every** closed point \(\alpha\in\mathbf A^d(k)\) and over \(K_0=\overline{k(\alpha_1,\dots,\alpha_d)}\), the geometric monodromy group of the right leg \(h_\alpha:Z_\alpha\to X_{2,\alpha}\) is **identically \(A_{2q}\)** (while \(f_\alpha\) is Galois with solvable group \(\mathbf F_p^{c+db}\rtimes\{\pm1\}\)).
+* Composing \(N\) steps along the cycle \(T^N=\mathrm{id}\) produces a smooth, connected, jointly minimal self-span of \(X_{1,\alpha}\) of exact degree \((2q)^N\) on both sides, giving
+  \[
+    N v_q = N\bigl([A_{2q}]-[A_{2q-1}]-[C_2]-(c+db)[C_p]\bigr)\in\Lambda(X_{1,\alpha}).
+  \]
+* For every integer \(m\ge1\) prime to \(p\), the branched tame orbifold \((X_{1,\alpha},m[\infty_1])\) likewise has an element of \(\Lambda((X_{1,\alpha},m[\infty_1]))\) with \([A_{2q}]\)-coordinate equal to \(N\) (hence \(\Lambda\twoheadrightarrow\mathbf Z\)) both over \(K_0\) and at every closed point \(\alpha\in\mathbf A^d(k)\). In particular, \(\mathcal M_g(\overline{\mathbf F}_p)\) contains \(d\)-dimensional subvarieties every point of which has nontrivial signed composition-factor group \(\Lambda\twoheadrightarrow\mathbf Z\).
+
 ### A different initial endpoint
 
 Fix any other actual étale span \(Y\leftarrow Z\to X_0\). In the same maximal étale field take any infinite chain as above. Write \(Z_i\) for the smooth curve of \(k(Y)k(X_i)\), with \(d_i=[k(Z_i):k(Y)]\) and \(e_0=[k(Z_0):k(X_0)]\). Then
