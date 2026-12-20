@@ -9,6 +9,8 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## Partners from shared branch data
 
 - [Explicit common covers of ordinary and supersingular hyperelliptic curves](ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md)
+- [Minimal hyperelliptic four-point atlases of degree q+1](four_point_hyperelliptic_atlases_of_degree_q_plus_one.md)
+- [One-parameter families with coreless étale self-correspondences](one_parameter_families_with_coreless_etale_self_correspondences.md)
 - [Hyperelliptic curves with three totally ramified fibres at minimal degree](hyperelliptic_curves_with_three_totally_ramified_fibres_at_the_minimal_degree.md)
 - [Free tame abelian actions on smooth plane curves](free_tame_abelian_actions_on_smooth_plane_curves.md)
 - [One Bolza level has a uniform triple elliptic fibre](one_triple_elliptic_fibre_on_an_etale_bolza_level.md)
