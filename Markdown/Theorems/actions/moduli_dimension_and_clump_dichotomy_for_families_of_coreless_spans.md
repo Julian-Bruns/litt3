@@ -13,14 +13,14 @@ of hyperbolic curves of genera \(g_X,g_Y,g_Z\ge2\) whose geometric generic fibre
      d \ \le\
      \begin{cases}
        \max\!\left(1,\ 1+\left\lfloor\dfrac{\min(g_X,g_Y)-3}{p}\right\rfloor\right) & (p\ge3),\\[2ex]
-       \max\!\left(1,\ \left\lfloor\dfrac{\min(g_X,g_Y)+1}{2}\right\rfloor\right) & (p=2).
+       \max\!\left(1,\ \left\lfloor\dfrac{\min(g_X,g_Y)}{2}\right\rfloor\right) & (p=2).
      \end{cases}
    \]
-   In particular, \(d\le1\) whenever \(\min(g_X,g_Y)\le p+2\) in odd characteristic \(p\ge3\), and whenever \(\min(g_X,g_Y)=2\) in characteristic \(p=2\).
-2. **Bounded-degree coreless loci in \(\mathcal M_g\).** For every genus \(g\ge2\) and every degree bound \(D\ge1\), the locus of curves \(X\in\mathcal M_g(k)\) admitting a coreless bi-étale span \(X\leftarrow Z\to Y\) (to any hyperbolic curve \(Y/k\)) with \(\deg(Z/X)\le D\) and \(\deg(Z/Y)\le D\) is a constructible subset of \(\mathcal M_g\) of dimension at most \(\max(1,1+\lfloor(g-3)/p\rfloor)\) (for \(p\ge3\)) or \(\max(1,\lfloor(g+1)/2\rfloor)\) (for \(p=2\)).
-3. **Compactness of \(\operatorname{Aut}(M)\) over large-dimensional function fields.** Let \(S/k\) be an irreducible variety carrying a smooth projective curve \(\mathcal X\to S\) of genus \(g\ge2\) whose classifying map \(\mu:S\to\mathcal M_g\) has image of dimension \(d>\max(1,1+\lfloor(g-3)/p\rfloor)\) (for \(p\ge3\)) or \(d>\max(1,\lfloor(g+1)/2\rfloor)\) (for \(p=2\)). Then over \(K_0=\overline{k(S)}\), the geometric generic fibre \(X_{\bar\eta}\) admits **no** coreless bi-étale span to any smooth projective connected hyperbolic curve over \(K_0\); equivalently, every common finite étale cover with any curve over \(K_0\) has a core, and \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is **compact**. This applies in particular to:
+   In particular, \(d\le1\) whenever \(\min(g_X,g_Y)\le p+2\) in odd characteristic \(p\ge3\), and whenever \(\min(g_X,g_Y)\le3\) in characteristic \(p=2\).
+2. **Bounded-degree coreless loci in \(\mathcal M_g\).** For every genus \(g\ge2\) and every degree bound \(D\ge1\), the locus of curves \(X\in\mathcal M_g(k)\) admitting a coreless bi-étale span \(X\leftarrow Z\to Y\) (to any hyperbolic curve \(Y/k\)) with \(\deg(Z/X)\le D\) and \(\deg(Z/Y)\le D\) is a constructible subset of \(\mathcal M_g\) of dimension at most \(\max(1,1+\lfloor(g-3)/p\rfloor)\) (for \(p\ge3\)) or \(\max(1,\lfloor g/2\rfloor)\) (for \(p=2\)).
+3. **Compactness of \(\operatorname{Aut}(M)\) over large-dimensional function fields.** Let \(S/k\) be an irreducible variety carrying a smooth projective curve \(\mathcal X\to S\) of genus \(g\ge2\) whose classifying map \(\mu:S\to\mathcal M_g\) has image of dimension \(d>\max(1,1+\lfloor(g-3)/p\rfloor)\) (for \(p\ge3\)) or \(d>\max(1,\lfloor g/2\rfloor)\) (for \(p=2\)). Then over \(K_0=\overline{k(S)}\), the geometric generic fibre \(X_{\bar\eta}\) admits **no** coreless bi-étale span to any smooth projective connected hyperbolic curve over \(K_0\); equivalently, every common finite étale cover with any curve over \(K_0\) has a core, and \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is **compact**. This applies in particular to:
    * the geometric generic curve of \(\mathcal M_g\) and of \(\mathcal H_g\) for every \(g\ge2\) and every \(p\ge2\),
-   * the geometric generic curve of every surface in \(\mathcal M_g\) with \(2\le g\le p+2\) in every odd characteristic \(p\ge3\), and every surface in \(\mathcal M_2\) in characteristic \(p=2\).
+   * the geometric generic curve of every surface in \(\mathcal M_g\) with \(2\le g\le p+2\) in every odd characteristic \(p\ge3\), and every surface in \(\mathcal M_2\) or \(\mathcal M_3\) in characteristic \(p=2\).
 
 ## Canonical flat meromorphic connection and clump dichotomy
 
@@ -30,13 +30,13 @@ of hyperbolic curves of genera \(g_X,g_Y,g_Z\ge2\) whose geometric generic fibre
        1\le |S_{X,\bar\eta}|\le
        \begin{cases}
          \left\lfloor\dfrac{g_X-2}{1+(d-1)p}\right\rfloor & (p\ge3),\\[2ex]
-         \left\lfloor\dfrac{g_X-1}{2d-2}\right\rfloor & (p=2),
+         \left\lfloor\dfrac{g_X-1}{2d-1}\right\rfloor & (p=2),
        \end{cases}
        \qquad
        1\le |S_{Y,\bar\eta}|\le
        \begin{cases}
          \left\lfloor\dfrac{g_Y-2}{1+(d-1)p}\right\rfloor & (p\ge3),\\[2ex]
-         \left\lfloor\dfrac{g_Y-1}{2d-2}\right\rfloor & (p=2).
+         \left\lfloor\dfrac{g_Y-1}{2d-1}\right\rfloor & (p=2).
        \end{cases}
      \]
      Equivalently, every generically **clumpless** coreless family over \(k\) satisfies \(d\le1\) in every characteristic \(p\ge2\).
@@ -44,7 +44,9 @@ of hyperbolic curves of genera \(g_X,g_Y,g_Z\ge2\) whose geometric generic fibre
      \[
        \sigma:V^0\xrightarrow{\ \sim\ }\pi_*\mathcal E^{(m)}\subset\pi_*\bigl(T_{\mathcal X_{U'}}(m\mathcal S_X)\bigr)
      \]
-     on an **involutive** subbundle \(V^0\subseteq T_{U'}\) of rank \(d_0=\dim U'\ge d\) (for \(p\ge3\)) or \(d_0\ge\dim U'-1\ge d-1\) (for \(p=2\)), satisfying \(\sigma([v,w])=[\sigma(v),\sigma(w)]\) identically on \(\mathcal X_{U'}\). Its \(d_0\) strictly increasing pole-order jumps \(1\le r_1<r_2<\dots<r_{d_0}\le m\) along \(\mathcal S_X\) are **all congruent modulo \(p\)**.
+     on an **involutive** subbundle \(V^0\subseteq T_{U'}\) of rank \(d_0=\dim U'\ge d\) (for \(p\ge3\)) or \(d_0\ge\dim U'-1\ge d-1\) (for \(p=2\)), satisfying \(\sigma([v,w])=[\sigma(v),\sigma(w)]\) identically on \(\mathcal X_{U'}\). Its \(d_0\) strictly increasing pole-order jumps \(1\le r_1<r_2<\dots<r_{d_0}\le m\) along \(\mathcal S_X\) are **all congruent modulo \(p\)**, and obey the **\(p\)-curvature jump law**: every jump \(r_k\equiv-1\pmod p\) with \((p(r_k+1)-1)|S_{X,\bar\eta}|<2(g_X-1)\) satisfies \(p(r_k+1)-1\in\{r_1,\dots,r_{d_0}\}\). In characteristic \(p=2\), this forces:
+     - when \(d_0=\dim U'-1\) (or when \(|S_{X,\bar\eta}|=1\)), **all jumps \(r_1,\dots,r_{d_0}\) are even**;
+     - when \(d_0=\dim U'\) and all jumps are odd, one has \(|S_{X,\bar\eta}|\ge2\), \(r_{k+1}=2r_k+1\) for every \(1\le k\le d_0-1\), and hence \(|S_{X,\bar\eta}|(2^{d_0}-1)\le g_X-2\) (in particular \(2^d\le g_X/2\) and \(g_X\ge8\)).
 5. **Global clump invariance of \(\operatorname{Aut}(M)\) for \(d\ge2\) in odd characteristic, and realization in every dimension.** Assume \(p\ge3\) and let \(S/k\) carry \(\mathcal X\to S\) of genus \(g\ge p+3\) with \(d=\dim\mu(S)\ge2\). If \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is noncompact over \(K_0=\overline{k(S)}\), then there is a **unique** nonempty finite subset \(S_{X,\bar\eta}\subset X_{\bar\eta}(K_0)\) (of size \(1\le|S_{X,\bar\eta}|\le\lfloor(g-2)/(1+(d-1)p)\rfloor\)) whose valuation preimage in \(M_{X_{\bar\eta}}\) is preserved by the **entire** group \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\). Equivalently, \(S_{X,\bar\eta}\) is a matched clump of **every** bi-étale self-span of \(X_{\bar\eta}\) over \(K_0\), cored or coreless. Conversely, in every odd characteristic \(p\ge3\) and for **every** dimension \(d\ge2\), the [additive-polynomial families](../partners/higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md) realize this regime with \(|S_{X,\bar\eta}|=1\), giving curves over function fields of arbitrary transcendence degree \(d\ge2\) whose \(\operatorname{Aut}_{K_0}(M)\) is **noncompact** yet admits **no clumpless self-span**.
 6. **One-parameter clumpless families (\(d=1\)) force cofinite Frobenius instability and unbounded clumps.** Suppose \(d=1\) and \(Z_{\bar\eta}\) is **clumpless** over \(K_0\) (which automatically implies corelessness). Replacing \(S\) by the smooth locus of its reduced image curve \(T\subseteq\mathcal H\) in the rigidified moduli scheme of bi-étale spans (which agrees with \(S\) generically whenever \(\mu\) is separable), the Kodaira–Spencer extension \(0\to T_{X_{\bar\eta}}\to E_{\bar\eta}\to\mathcal O_{X_{\bar\eta}}\to0\) along \(T\) is **strongly semistable** over \(K_0\), whereas for all but finitely many closed points \(t\in T(k)\):
    * \(Z_t\) is coreless, \(\dim W_1(Z_t)=1\), and the specialized extension \(E_t\) is **not** strongly semistable, with least unstable Frobenius pullback \(e(t)\to\infty\) cofinitely;
