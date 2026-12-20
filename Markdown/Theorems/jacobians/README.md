@@ -31,6 +31,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Descent from bounded multiplicities of isogeny factors](bounded_isogeny_multiplicities_force_curve_quotients_to_descend.md)
 - [Growth of Cartier kernels on Roquette towers](unbounded_cartier_growth_in_roquette_cover_classes.md)
 - [Wild different slopes, Cartier torsion, and forced Raynaud-theta inclusion](wild_different_slopes_and_cartier_torsion_on_pullbacks.md)
+- [Iterated Frobenius rank-loss loci and lower bounds on cohomology defects](iterated_frobenius_rank_loss_loci_and_cohomology_defect_bounds.md)
 - [Uniform torsion cosets on subvarieties of bounded degree](uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 
 ## Auxiliary bounds for covers
