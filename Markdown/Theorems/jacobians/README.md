@@ -30,6 +30,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [When a finite part of an abelian tower suffices at fixed primes](fixed_prime_support_abelian_towers_truncate_for_nonordinary_targets.md)
 - [Descent from bounded multiplicities of isogeny factors](bounded_isogeny_multiplicities_force_curve_quotients_to_descend.md)
 - [Growth of Cartier kernels on Roquette towers](unbounded_cartier_growth_in_roquette_cover_classes.md)
+- [Wild different slopes, Cartier torsion, and forced Raynaud-theta inclusion](wild_different_slopes_and_cartier_torsion_on_pullbacks.md)
 - [Uniform torsion cosets on subvarieties of bounded degree](uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 
 ## Auxiliary bounds for covers
