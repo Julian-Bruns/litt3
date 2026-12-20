@@ -18,6 +18,19 @@ Write \(r_X=g+\lceil B_X\rceil\) for the value on \(2g\) generators. Thus the de
                  \max\{2g-\gamma,\ r_X-1\}.
 \]
 
+## Universal lower bound and exact genus-two relator count over \(\overline{\mathbf F}_p\)
+
+When \(k=\overline{\mathbf F}_p\), the prime-to-\(p\) torsion points on the Raynaud theta divisor \(\Theta_1\subset J(X^{(p)})\) are **Zariski dense** in every irreducible component of \(\Theta_1\). Consequently there are infinitely many nontrivial prime-to-\(p\) characters \(\chi:P\to k^\times\) with \(d_P(\chi)\ge1\), giving
+\[
+  \max(1,\ g-\gamma)\ \le\ B_X\ \le\ \max(b,\ g-\gamma).
+\]
+In particular, on \(u\) topological generators \(P\) requires at least \(u-g+\max(1,g-\gamma)\) profinite relators. For **every genus-two curve \(X/\overline{\mathbf F}_p\)** (\(b=1\)), the upper and lower bounds coincide:
+\[
+  B_X = \max(1,\ 2-\gamma),\qquad
+  r_X = \max(3,\ 4-\gamma) = \begin{cases} 3 & (\gamma\ge1),\\ 4 & (\gamma=0), \end{cases}
+\]
+with deficiency \(\min(1,\gamma)\), and the kernel of any epimorphism from the profinite genus-two surface group to \(P\) requires **exactly \(4-\gamma\)** normal generators.
+
 ## A bound that persists on every further cover
 
 For **every** connected finite étale \(Y\to X\),

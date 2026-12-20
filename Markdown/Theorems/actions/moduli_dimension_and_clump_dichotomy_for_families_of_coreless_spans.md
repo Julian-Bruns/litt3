@@ -1,4 +1,4 @@
-# Moduli dimension bound and clump dichotomy for families of coreless spans
+# Moduli dimension bound, flat connection, and clump dichotomy for families of coreless spans
 
 Let \(k=\overline{\mathbf F}_p\) for **any** prime \(p\ge2\). Let \(S/k\) be an irreducible variety of finite type carrying a smooth projective connected bi-étale span
 \[
@@ -6,41 +6,46 @@ Let \(k=\overline{\mathbf F}_p\) for **any** prime \(p\ge2\). Let \(S/k\) be an 
 \]
 of hyperbolic curves of genera \(g_X,g_Y,g_Z\ge2\) whose geometric generic fibre \(Z_{\bar\eta}\) over \(K_0=\overline{k(S)}\) is **coreless**. Let \(d=\dim\mu(S)\ge0\) be the dimension of the image of the moduli classifying map \(\mu:S\to\mathcal M_{g_X}\).
 
-## Universal moduli dimension bound
+## Universal moduli dimension bound and compactness over function fields
 
-1. **Sharp upper bound on \(d\).** One has
+1. **Factor-of-\(p\) upper bound on \(d\).** One has
    \[
      d \ \le\
      \begin{cases}
-       \max\bigl(1,\ \min(g_X,g_Y)-2\bigr) & (p\ge3),\\
-       \max\bigl(1,\ \min(g_X,g_Y)-1\bigr) & (p=2).
+       \max\!\left(1,\ 1+\left\lfloor\dfrac{\min(g_X,g_Y)-3}{p}\right\rfloor\right) & (p\ge3),\\[2ex]
+       \max\!\left(1,\ \left\lfloor\dfrac{\min(g_X,g_Y)+1}{2}\right\rfloor\right) & (p=2).
      \end{cases}
    \]
-   In particular, \(d\le1\) whenever \(\min(g_X,g_Y)=2\) in **every** characteristic \(p\ge2\), and also whenever \(\min(g_X,g_Y)=3\) in every odd characteristic \(p\ge3\).
-2. **Bounded-degree coreless loci in \(\mathcal M_g\).** For every genus \(g\ge2\) and every degree bound \(D\ge1\), the locus of curves \(X\in\mathcal M_g(k)\) admitting a coreless bi-étale span \(X\leftarrow Z\to Y\) (to any hyperbolic curve \(Y/k\)) with \(\deg(Z/X)\le D\) and \(\deg(Z/Y)\le D\) is a constructible subset of \(\mathcal M_g\) of dimension at most \(\max(1,g-2)\) (for \(p\ge3\)) or \(\max(1,g-1)\) (for \(p=2\)).
-3. **Compactness of \(\operatorname{Aut}(M)\) over large-dimensional function fields.** Let \(S/k\) be an irreducible variety carrying a smooth projective curve \(\mathcal X\to S\) of genus \(g\ge2\) whose classifying map \(\mu:S\to\mathcal M_g\) has image of dimension \(d>\max(1,g-2)\) (for \(p\ge3\)) or \(d>\max(1,g-1)\) (for \(p=2\)). Then over \(K_0=\overline{k(S)}\), the geometric generic fibre \(X_{\bar\eta}\) admits **no** coreless bi-étale span to any smooth projective connected hyperbolic curve over \(K_0\); equivalently, every common finite étale cover with any curve over \(K_0\) has a core, and \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is **compact**. This applies in particular to:
-   * the geometric generic curve of \(\mathcal M_g\) for every \(g\ge2\) and every \(p\ge2\) (\(3g-3>\max(1,g-1)\)),
-   * the geometric generic hyperelliptic curve of \(\mathcal H_g\) for every \(g\ge2\) and every \(p\ge2\) (\(2g-1>\max(1,g-1)\)), and
-   * the geometric generic curve of every surface in \(\mathcal M_2\) (every \(p\ge2\)) or in \(\mathcal M_3\) (every odd \(p\ge3\)).
+   In particular, \(d\le1\) whenever \(\min(g_X,g_Y)\le p+2\) in odd characteristic \(p\ge3\), and whenever \(\min(g_X,g_Y)=2\) in characteristic \(p=2\).
+2. **Bounded-degree coreless loci in \(\mathcal M_g\).** For every genus \(g\ge2\) and every degree bound \(D\ge1\), the locus of curves \(X\in\mathcal M_g(k)\) admitting a coreless bi-étale span \(X\leftarrow Z\to Y\) (to any hyperbolic curve \(Y/k\)) with \(\deg(Z/X)\le D\) and \(\deg(Z/Y)\le D\) is a constructible subset of \(\mathcal M_g\) of dimension at most \(\max(1,1+\lfloor(g-3)/p\rfloor)\) (for \(p\ge3\)) or \(\max(1,\lfloor(g+1)/2\rfloor)\) (for \(p=2\)).
+3. **Compactness of \(\operatorname{Aut}(M)\) over large-dimensional function fields.** Let \(S/k\) be an irreducible variety carrying a smooth projective curve \(\mathcal X\to S\) of genus \(g\ge2\) whose classifying map \(\mu:S\to\mathcal M_g\) has image of dimension \(d>\max(1,1+\lfloor(g-3)/p\rfloor)\) (for \(p\ge3\)) or \(d>\max(1,\lfloor(g+1)/2\rfloor)\) (for \(p=2\)). Then over \(K_0=\overline{k(S)}\), the geometric generic fibre \(X_{\bar\eta}\) admits **no** coreless bi-étale span to any smooth projective connected hyperbolic curve over \(K_0\); equivalently, every common finite étale cover with any curve over \(K_0\) has a core, and \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is **compact**. This applies in particular to:
+   * the geometric generic curve of \(\mathcal M_g\) and of \(\mathcal H_g\) for every \(g\ge2\) and every \(p\ge2\),
+   * the geometric generic curve of every surface in \(\mathcal M_g\) with \(2\le g\le p+2\) in every odd characteristic \(p\ge3\), and every surface in \(\mathcal M_2\) in characteristic \(p=2\).
 
-## Clump dichotomy for non-isotrivial coreless families
+## Canonical flat meromorphic connection and clump dichotomy
 
-4. **Higher-dimensional families (\(d\ge2\)) force a generic moving clump.** If \(d\ge2\), then the geometric generic span \(Z_{\bar\eta}\) necessarily admits nonempty finite matched clumps \(S_{X,\bar\eta}\subset X_{\bar\eta}(K_0)\) and \(S_{Y,\bar\eta}\subset Y_{\bar\eta}(K_0)\) (\(f_{\bar\eta}^{-1}(S_{X,\bar\eta})=g_{\bar\eta}^{-1}(S_{Y,\bar\eta})\)) of sizes
-   \[
-     1\le |S_{X,\bar\eta}|\le
-     \begin{cases}
-       \lfloor(g_X-2)/d\rfloor & (p\ge3),\\
-       \lfloor(g_X-1)/d\rfloor & (p=2),
-     \end{cases}
-     \qquad
-     1\le |S_{Y,\bar\eta}|\le
-     \begin{cases}
-       \lfloor(g_Y-2)/d\rfloor & (p\ge3),\\
-       \lfloor(g_Y-1)/d\rfloor & (p=2).
-     \end{cases}
-   \]
-   Equivalently, every generically **clumpless** coreless family over \(k\) satisfies \(d\le1\) in every characteristic \(p\ge2\).
-5. **Global clump invariance of \(\operatorname{Aut}(M)\) for \(d\ge2\) in odd characteristic.** Assume \(p\ge3\) and let \(S/k\) carry \(\mathcal X\to S\) of genus \(g\ge4\) with \(d=\dim\mu(S)\ge2\). If \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is noncompact over \(K_0=\overline{k(S)}\), then there is a **unique** nonempty finite subset \(S_{X,\bar\eta}\subset X_{\bar\eta}(K_0)\) (of size \(1\le|S_{X,\bar\eta}|\le\lfloor(g-2)/d\rfloor\)) whose valuation preimage in \(M_{X_{\bar\eta}}\) is preserved by the **entire** group \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\). Equivalently, \(S_{X,\bar\eta}\) is a matched clump of **every** bi-étale self-span of \(X_{\bar\eta}\) over \(K_0\), cored or coreless.
+4. **Higher-dimensional families (\(d\ge2\)) force a generic moving clump and a flat meromorphic connection.** Assume \(d\ge2\).
+   * The geometric generic span \(Z_{\bar\eta}\) necessarily admits nonempty finite matched clumps \(S_{X,\bar\eta}\subset X_{\bar\eta}(K_0)\) and \(S_{Y,\bar\eta}\subset Y_{\bar\eta}(K_0)\) (\(f_{\bar\eta}^{-1}(S_{X,\bar\eta})=g_{\bar\eta}^{-1}(S_{Y,\bar\eta})\)) of sizes
+     \[
+       1\le |S_{X,\bar\eta}|\le
+       \begin{cases}
+         \left\lfloor\dfrac{g_X-2}{1+(d-1)p}\right\rfloor & (p\ge3),\\[2ex]
+         \left\lfloor\dfrac{g_X-1}{2d-2}\right\rfloor & (p=2),
+       \end{cases}
+       \qquad
+       1\le |S_{Y,\bar\eta}|\le
+       \begin{cases}
+         \left\lfloor\dfrac{g_Y-2}{1+(d-1)p}\right\rfloor & (p\ge3),\\[2ex]
+         \left\lfloor\dfrac{g_Y-1}{2d-2}\right\rfloor & (p=2).
+       \end{cases}
+     \]
+     Equivalently, every generically **clumpless** coreless family over \(k\) satisfies \(d\le1\) in every characteristic \(p\ge2\).
+   * After passing to a nonempty smooth affine open \(U'\) of a finite étale cover of the reduced image \(T\subseteq\mathcal H\) in the rigidified moduli scheme of bi-étale spans (so \(\dim U'\ge d\) and the clump spreads out to a disjoint union of sections \(\mathcal S_X\subset\mathcal X_{U'}\)), the relative tangent exact sequence \(0\to T_{\mathcal X_{U'}/U'}(m\mathcal S_X)\to\mathcal E^{(m)}\to\pi^*T_{U'}\to0\) with \(m=\lfloor(g_X-2)/|S_{X,\bar\eta}|\rfloor\) admits a **unique canonical flat meromorphic partial connection**
+     \[
+       \sigma:V^0\xrightarrow{\ \sim\ }\pi_*\mathcal E^{(m)}\subset\pi_*\bigl(T_{\mathcal X_{U'}}(m\mathcal S_X)\bigr)
+     \]
+     on an **involutive** subbundle \(V^0\subseteq T_{U'}\) of rank \(d_0=\dim U'\ge d\) (for \(p\ge3\)) or \(d_0\ge\dim U'-1\ge d-1\) (for \(p=2\)), satisfying \(\sigma([v,w])=[\sigma(v),\sigma(w)]\) identically on \(\mathcal X_{U'}\). Its \(d_0\) strictly increasing pole-order jumps \(1\le r_1<r_2<\dots<r_{d_0}\le m\) along \(\mathcal S_X\) are **all congruent modulo \(p\)**.
+5. **Global clump invariance of \(\operatorname{Aut}(M)\) for \(d\ge2\) in odd characteristic, and realization in every dimension.** Assume \(p\ge3\) and let \(S/k\) carry \(\mathcal X\to S\) of genus \(g\ge p+3\) with \(d=\dim\mu(S)\ge2\). If \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) is noncompact over \(K_0=\overline{k(S)}\), then there is a **unique** nonempty finite subset \(S_{X,\bar\eta}\subset X_{\bar\eta}(K_0)\) (of size \(1\le|S_{X,\bar\eta}|\le\lfloor(g-2)/(1+(d-1)p)\rfloor\)) whose valuation preimage in \(M_{X_{\bar\eta}}\) is preserved by the **entire** group \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\). Equivalently, \(S_{X,\bar\eta}\) is a matched clump of **every** bi-étale self-span of \(X_{\bar\eta}\) over \(K_0\), cored or coreless. Conversely, in every odd characteristic \(p\ge3\) and for **every** dimension \(d\ge2\), the [additive-polynomial families](../partners/higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md) realize this regime with \(|S_{X,\bar\eta}|=1\), giving curves over function fields of arbitrary transcendence degree \(d\ge2\) whose \(\operatorname{Aut}_{K_0}(M)\) is **noncompact** yet admits **no clumpless self-span**.
 6. **One-parameter clumpless families (\(d=1\)) force cofinite Frobenius instability and unbounded clumps.** Suppose \(d=1\) and \(Z_{\bar\eta}\) is **clumpless** over \(K_0\) (which automatically implies corelessness). Replacing \(S\) by the smooth locus of its reduced image curve \(T\subseteq\mathcal H\) in the rigidified moduli scheme of bi-étale spans (which agrees with \(S\) generically whenever \(\mu\) is separable), the Kodaira–Spencer extension \(0\to T_{X_{\bar\eta}}\to E_{\bar\eta}\to\mathcal O_{X_{\bar\eta}}\to0\) along \(T\) is **strongly semistable** over \(K_0\), whereas for all but finitely many closed points \(t\in T(k)\):
    * \(Z_t\) is coreless, \(\dim W_1(Z_t)=1\), and the specialized extension \(E_t\) is **not** strongly semistable, with least unstable Frobenius pullback \(e(t)\to\infty\) cofinitely;
    * \(Z_t\) acquires a unique nonempty finite matched clump \(S_{X,t}\subset X_t(k)\) (and \(S_{Y,t}\subset Y_t(k)\)) of exact sizes

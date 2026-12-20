@@ -37,7 +37,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## Lifting a correspondence
 
 - [First Frobenius instability bounds deformations of coreless diagrams](first_frobenius_instability_bounds_deformations_of_coreless_spans.md)
-- [Moduli dimension bound and clump dichotomy for families of coreless spans](moduli_dimension_and_clump_dichotomy_for_families_of_coreless_spans.md)
+- [Moduli dimension bound, flat connection, and clump dichotomy for families of coreless spans](moduli_dimension_and_clump_dichotomy_for_families_of_coreless_spans.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The Cartier obstruction and descent of compatible classes](one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)
 - [Deciding second-Witt lifts of coreless étale spans](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
