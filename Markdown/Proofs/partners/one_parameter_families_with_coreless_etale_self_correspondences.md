@@ -2,32 +2,62 @@
 
 [Statement](../../Theorems/partners/one_parameter_families_with_coreless_etale_self_correspondences.md).
 
-## Generic corelessness over \(\overline{\mathbf F_p(\lambda)}\)
+## Generic clumplessness and corelessness over \(\overline{\mathbf F_p(\lambda)}\)
 
-Work over \(K_0=\overline{\mathbf F_p(\lambda)}\) and suppose for contradiction that \(L=f_\lambda^*K_0(K_{q+1}(\lambda))\cap g_\lambda^*K_0(K_{q+1}(\lambda))\supsetneq K_0\) inside \(K_0(Z_{q,r,\lambda})\). Since \(p\nmid(q+1)\), let \(\tau\) generate \(\operatorname{Gal}(K_0(Z_{q,r,\lambda})/K_0(C_{q,r,\lambda}))\cong C_{q+1}\), acting by \(\tau(x_1)=\zeta x_1\) for a primitive \((q+1)\)-st root of unity \(\zeta\) while fixing \(u,z_1,z_2\). From \(x_1x_2=\beta(u-1)(u-r)/u\) we have \(\tau(x_2)=\zeta^{-1}x_2\). Hence \(\tau\) preserves both \(K_0(z_1,x_1)\) and \(K_0(z_2,x_2)\), and therefore preserves their intersection \(L\). Since \(\langle\tau\rangle\) is finite and \(\operatorname{trdeg}_{K_0}L=1\), the fixed field
+Work over \(K_0=\overline{\mathbf F_p(\lambda)}\). We first show that **no nonempty finite subset** \(T\subset\mathbf P^1_z(K_0)\) is closed under the correspondence \(z_1\leftrightarrow z_2\) on \(C_{q,r,\lambda}\) (meaning that whenever \(P\in C_{q,r,\lambda}(K_0)\) has \(z_1(P)\in T\), we also have \(z_2(P)\in T\)).
+
+Set \(t=\lambda-r\) and extend the \(t\)-adic valuation on \(\mathbf F_p(\lambda)\) to a valuation \(v:K_0^\times\to\mathbf Q\) with \(v(t)=1\) and \(v(\overline{\mathbf F}_p^\times)=0\). Writing \(\lambda=r+t\) puts the defining polynomial of \(C_{q,r,\lambda}\) into the form
 \[
-  L^{\langle\tau\rangle}=K_0(z_1,x_1)^{\langle\tau\rangle}\cap K_0(z_2,x_2)^{\langle\tau\rangle}=K_0(z_1)\cap K_0(z_2)\subset K_0(C_{q,r,\lambda})
+  F(z,u) = r(1-r)(z-u)(z-u^q) - t\,G(z,u),
 \]
-still strictly contains \(K_0\). Pick a nonconstant \(h\in K_0(z_1)\cap K_0(z_2)\). The hyperelliptic involution \(\sigma\) swaps \(z_1\leftrightarrow z_2\) and therefore preserves \(K_0(z_1)\cap K_0(z_2)\). Not both \(h+\sigma(h)\) and \(h\sigma(h)\) can lie in \(K_0\) (else \(h\) would be algebraic over \(K_0\), hence constant). Choosing one that is nonconstant and writing it as \(\phi(z_1)\) gives a nonconstant rational function \(\phi\in K_0(T)\) satisfying \(\phi(z_1)=\phi(z_2)\) in \(K_0(C_{q,r,\lambda})\).
+where \(G(z,u)=\bigl(u^{q+1}+r-r(u^q+u)\bigr)z-(1-r)u^{q+1}\). Suppose for contradiction that \(T\subset\mathbf P^1_z(K_0)\) is nonempty, finite, and closed under \(z_1\leftrightarrow z_2\). Pick \(z\in T\) and let \(\bar z\in\mathbf P^1(\overline{\mathbf F}_p)\) be its reduction modulo the maximal ideal of the valuation ring of \(v\). We treat three cases according to \(\bar z\).
 
-Set \(t=\lambda-r\) and extend the \(t\)-adic valuation on \(\mathbf F_p(\lambda)\) to a valuation \(v:K_0^\times\to\mathbf Q\) with \(v(t)=1\) and \(v(\overline{\mathbf F}_p^\times)=0\). The fibre \(S=\phi^{-1}(\phi(0))\subset\mathbf P^1(K_0)\) is finite, contains \(0\), and is closed under the correspondence \(z_1\leftrightarrow z_2\) on \(C_{q,r,\lambda}\): if \(P\in C_{q,r,\lambda}(K_0)\) satisfies \(z_1(P)\in S\), then \(\phi(z_2(P))=\phi(z_1(P))=\phi(0)\), so \(z_2(P)\in S\).
-
-We construct a sequence \(z^{(1)},z^{(2)},\dots\in S\) with \(v(z^{(n)})=q^{-(n-1)}\). Starting from \(z^{(0)}=0\in S\), the equation \(F(0,u)=\lambda(1-r)u^{q+1}=0\) gives \(u=0\), and \(F(z,0)=rz((1-r)z-t)=0\) gives \(z^{(1)}=t/(1-r)\in S\) with \(v(z^{(1)})=1\). Inductively, suppose \(z\in S\) satisfies \(\alpha=v(z)\in(0,1]\), with \(z=z^{(1)}\) if \(\alpha=1\). Write \(F(z,u)=c_{q+1}u^{q+1}+c_qu^q+c_1u+c_0\), where (substituting \(\lambda=r+t\))
+**Case 1: \(\bar z\in\{0,1,r,\infty\}\).** The \(V_4\)-automorphisms \(\iota_1(u,z)=(r/u,\lambda/z)\) and \(\iota_2(u,z)=((u-r)/(u-1),(z-\lambda)/(z-1))\) on \(C_{q,r,\lambda}\) commute with the hyperelliptic involution \(\sigma\) (swapping \(z_1\leftrightarrow z_2\)), so \(\tau(T)\) remains closed under \(z_1\leftrightarrow z_2\) for every \(\tau\in V_4\). Since \(\lambda\equiv r\pmod t\), the induced action of \(V_4\) on \(\bar z\) is transitive on \(\{0,1,r,\infty\}\). Replacing \(T\) by \(\tau(T)\) for a suitable \(\tau\in V_4\), we may assume \(\bar z=0\), i.e. \(\alpha=v(z)\in(0,\infty]\). Write \(F(z,u)=c_{q+1}u^{q+1}+c_qu^q+c_1u+c_0\), where
 \[
   c_{q+1}=r(1-r)+(1-r)t-tz,\qquad
   c_q=c_1=-r(1-r-t)z,\qquad
   c_0=rz\bigl((1-r)z-t\bigr).
 \]
-Thus \(v(c_{q+1})=0\) and \(v(c_q)=v(c_1)=\alpha\) in every characteristic \(p\ge2\).
+Hence \(v(c_{q+1})=0\) and \(v(c_q)=v(c_1)=\alpha\) in every characteristic \(p\ge2\). Whenever \(z\ne0\), Vieta's product identity \(z_1z_2=(\lambda/r)u^{q+1}\) (with \(v(\lambda/r)=0\)) gives a point of \(C_{q,r,\lambda}(K_0)\) with \(z_1=z\) and \(z_2\in T\) satisfying \(v(z_2)=(q+1)v(u)-\alpha\).
 
-* If \(\alpha=1\) (so \(z=z^{(1)}=t/(1-r)\)), then \(c_0=0\). Dividing by \(u\) gives \(c_{q+1}u^q+c_qu^{q-1}+c_1=0\), whose Newton polygon has vertices \((0,1)\) and \((q,0)\) (as \((q-1,1)\) lies strictly above the joining segment). Thus there are \(q\) roots \(u\in K_0\) with \(v(u)=1/q\).
-* If \(0<\alpha<1\), then \(v((1-r)z-t)=\alpha\), so \(v(c_0)=2\alpha\). The Newton polygon has vertices \((0,2\alpha)\), \((1,\alpha)\), and \((q+1,0)\) (as \((q,\alpha)\) lies strictly above the segment from \((1,\alpha)\) to \((q+1,0)\) for \(q\ge3\)). Thus there are \(q\) roots \(u\in K_0\) with \(v(u)=\alpha/q\).
+* If \(0<\alpha<1\), then \(v(c_0)=2\alpha\). The Newton polygon has vertices \((0,2\alpha)\), \((1,\alpha)\), and \((q+1,0)\) (since \((q,\alpha)\) lies strictly above the segment from \((1,\alpha)\) to \((q+1,0)\) for \(q\ge3\)), yielding a root \(u\in K_0\) with \(v(u)=\alpha/q\) and hence \(z_2\in T\) with \(v(z_2)=\alpha/q\in(0,1)\). Iterating gives points in \(T\) of strictly decreasing valuations \(\alpha/q^n\to0^+\), contradicting finiteness of \(T\).
+* If \(\alpha=1\), then \(v(c_0)\ge2\) (possibly \(c_0=0\)) and \(v(c_1)=v(c_q)=1\). Since the line through \((1,1)\) and \((q+1,0)\) has height \((q+1)/q\le4/3<2\) at \(0\), the segment \((1,1)\to(q+1,0)\) lies on the lower convex hull (and if \(c_0=0\), dividing by \(u\) yields the same slope \(-1/q\)). Choosing a root \(u\) with \(v(u)=1/q\) yields \(z_2\in T\) with \(v(z_2)=1/q\in(0,1)\), reducing to the first subcase.
+* If \(\alpha=\infty\) (\(z=0\)), then \(F(0,u)=\lambda(1-r)u^{q+1}=0\) gives \(u=0\), and \(F(z_2,0)=rz_2((1-r)z_2-t)=0\) gives \(z_2=t/(1-r)\in T\) with \(v(z_2)=1\), reducing to \(\alpha=1\).
+* If \(1<\alpha<\infty\), then \(v(c_0)=\alpha+1\). The rightmost edge of the Newton polygon ending at \((q+1,0)\) has root valuation \(v(u)=\min\bigl((\alpha+1)/(q+1),\alpha/q\bigr)\). For \(1<\alpha<q\) this gives \(v(u)=\alpha/q\) and \(v(z_2)=\alpha/q\in(0,1)\); for \(\alpha\ge q\) it gives \(v(u)=(\alpha+1)/(q+1)\) and \(v(z_2)=1\), reducing to the previous subcases.
 
-In either case, choose a root \(u\in K_0\) with \(v(u)=\alpha/q\). The Vieta identity \(z_1z_2=(\lambda/r)u^{q+1}\) (with \(v(\lambda/r)=0\)) gives a point of \(C_{q,r,\lambda}(K_0)\) with \(z_1=z\) and \(z_2\in S\) satisfying
+For the remaining two cases, write \(\bar z=\xi\in\overline{\mathbf F}_p\setminus\{0,1,r\}\), set \(u_0=\xi^{1/q}\in\overline{\mathbf F}_p\setminus\{0,1,r\}\) (so \(u_0^q=\xi\)), and substitute \(z=\xi+\delta\) (with \(\alpha=v(\delta)\in(0,\infty]\)) and \(u=u_0+w\) into \(F(z,u)\). Expanding with \((u_0+w)^q=\xi+w^q\) gives \(F(\xi+\delta,u_0+w)=c_{q+1}w^{q+1}+c_qw^q+c_1w+c_0\) with no intermediate powers of \(w\), where
 \[
-  v(z_2)=(q+1)\frac{\alpha}{q}-\alpha=\frac{\alpha}{q}.
+\begin{aligned}
+  c_{q+1} &= r(1-r)-t(\xi-1+r+\delta),\\
+  c_q &= -r(1-r)(\xi-u_0+\delta)-t\bigl(u_0(\xi-1+r)-r\xi+(u_0-r)\delta\bigr),\\
+  c_1 &= -r(1-r)\delta-t\bigl(\xi(\xi-1)+(\xi-r)\delta\bigr),\\
+  c_0 &= r(1-r)\bigl((\xi-u_0)\delta+\delta^2\bigr)-t\bigl(\xi(\xi-1)(u_0-r)+(\xi u_0+r-r\xi-ru_0)\delta\bigr).
+\end{aligned}
 \]
-Setting \(z^{(n+1)}=z_2\) produces infinitely many distinct valuations \(1,q^{-1},q^{-2},\dots\) in the finite set \(S\), a contradiction. Hence \(Z_{q,r,\lambda}\) is coreless over \(K_0\).
+Here \(v(c_{q+1})=0\), \(v(\xi(\xi-1))=0\), and \(v(\xi(\xi-1)(u_0-r))=0\). Writing the partner root as \(z_2=u_0+\delta_2\), Vieta's sum identity \(z_1+z_2=u^q+u+\frac{t}{r(1-r)}(u^{q+1}+r-r(u^q+u))\) gives
+\[
+  \delta_2 = w + w^q - \delta + \frac{t}{r(1-r)}\bigl(u^{q+1}+r-r(u^q+u)\bigr).
+\]
+Whenever a root \(w\in K_0\) satisfies \(0<v(w)<\min(\alpha,1)\), we have \(v(u)\ge0\), \(v(w^q)=qv(w)>v(w)\), \(v(\delta)=\alpha>v(w)\), and \(v(t(\cdots))\ge1>v(w)\), whence \(v(\delta_2)=v(w)\).
+
+**Case 2: \(\bar z=a\in\mathbf F_q\setminus\{0,1,r\}\).** Here \(\xi=u_0=a\), so \(\xi-u_0=0\).
+
+* If \(0<\alpha<1/2\), then \(v(c_0)=2\alpha<1\), \(v(c_1)=v(c_q)=\alpha\), and \(v(c_{q+1})=0\). The segment \((1,\alpha)\to(q+1,0)\) is an edge of the lower convex hull (since \((q,\alpha)\) lies strictly above it for \(q\ge3\)), giving a root \(w\) with \(v(w)=\alpha/q<\min(\alpha,1)\), hence \(z_2=a+\delta_2\in T\) with \(v(\delta_2)=\alpha/q\in(0,1/2)\). Iterating yields infinitely many distinct valuations \(v(z^{(n)}-a)=\alpha/q^n\), contradicting finiteness of \(T\).
+* If \(\alpha=1/2\), then \(v(c_0)\ge1\) and \(v(c_1)=v(c_q)=1/2\). Since \((q+1)/(2q)\le2/3<1\) for \(q\ge3\), the segment \((1,1/2)\to(q+1,0)\) lies on the lower convex hull, giving \(v(w)=1/(2q)<1/2\) and \(v(\delta_2)=1/(2q)\in(0,1/2)\), reducing to the first subcase.
+* If \(\alpha>1/2\) (including \(\alpha=\infty\)), then \(v(c_0)=1\) and \(v(c_1),v(c_q)\ge\min(\alpha,1)>1/2\). The rightmost edge of the Newton polygon ending at \((q+1,0)\) yields a root \(w\) with \(0<v(w)=\min\bigl(1/(q+1),v(c_1)/q,v(c_q)\bigr)\le1/(q+1)\le1/4<\min(\alpha,1)\), whence \(v(\delta_2)=v(w)\in(0,1/2)\), again reducing to the first subcase.
+
+**Case 3: \(\bar z=\xi\in\overline{\mathbf F}_p\setminus\mathbf F_q\).** Here \(u_0=\xi^{1/q}\in\overline{\mathbf F}_p\setminus\mathbf F_q\) satisfies \(\xi-u_0\ne0\), so \(v(c_{q+1})=v(c_q)=0\) while \(v(c_1),v(c_0)\ge\min(\alpha,1)>0\). Thus the positive-valuation roots \(w\) are governed by the lower convex hull to the left of \((q,0)\).
+
+* If \(0<\alpha<1\), then \(v(c_0)=v(c_1)=\alpha\), so the rightmost negative-slope edge ending at \((q,0)\) gives a root \(w\) with \(v(w)=\min(\alpha/q,\alpha/(q-1))=\alpha/q<\min(\alpha,1)\). Hence \(z_2=u_0+\delta_2\in T\) has \(\bar z_2=\xi^{1/q}\in\overline{\mathbf F}_p\setminus\mathbf F_q\) and \(v(\delta_2)=\alpha/q\in(0,1)\). Iterating gives points \(z^{(n)}=\xi^{1/q^n}+\delta^{(n)}\in T\) with \(v(\delta^{(n)})=\alpha/q^n\in(0,1)\) strictly decreasing. These points are pairwise distinct: if \(z^{(m)}=z^{(n)}\) for \(m<n\), then \(\xi^{1/q^m}-\xi^{1/q^n}=\delta^{(n)}-\delta^{(m)}\) would lie in \(\overline{\mathbf F}_p\) yet have valuation \(\alpha/q^n\in(0,1)\), impossible. This contradicts finiteness of \(T\).
+* If \(\alpha>1\) (including \(\alpha=\infty\)), then \(v(c_0)=v(c_1)=1\), giving \(v(w)=1/q<1=\min(\alpha,1)\) and \(v(\delta_2)=1/q\in(0,1)\), reducing to the first subcase.
+* If \(\alpha=1\), write \(\delta=\gamma t+\delta'\) with \(\gamma\in\overline{\mathbf F}_p^\times\) and \(v(\delta')>1\). The \(t\)-coefficients of \(c_0\) and \(c_1\) are \(r(1-r)(\xi-u_0)\gamma-\xi(\xi-1)(u_0-r)\) and \(-r(1-r)\gamma-\xi(\xi-1)\). They cannot vanish simultaneously: substituting \(r(1-r)\gamma=-\xi(\xi-1)\) into the first gives \(-\xi(\xi-1)(\xi-r)\ne0\). Thus \(\min(v(c_0),v(c_1))=1\). If \(v(c_0)=1\), then the edge ending at \((q,0)\) gives \(v(w)=1/q\). If \(v(c_0)>1\) (including \(c_0=0\)), then \(v(c_1)=1\), and the edge ending at \((q,0)\) gives \(v(w)=\min(v(c_0)/q,1/(q-1))\in(1/q,1/(q-1)]\). In either case \(0<v(w)\le1/(q-1)\le1/2<1=\min(\alpha,1)\), whence \(v(\delta_2)=v(w)\in(0,1)\), again reducing to the first subcase.
+
+In all three cases we reach a contradiction, proving that no nonempty finite subset \(T\subset\mathbf P^1_z(K_0)\) is closed under \(z_1\leftrightarrow z_2\).
+
+We deduce both claims over \(K_0\):
+
+1. **Clumplessness.** Suppose \(S_K\subset K_{q+1}(\lambda)(K_0)\) is a nonempty finite clump of \(Z_{q,r,\lambda}\), and let \(\pi:K_{q+1}(\lambda)\to\mathbf P^1_z\) be the cyclic Kummer projection. Then \(T=\pi(S_K)\subset\mathbf P^1_z(K_0)\) is nonempty and finite. For any \(P\in C_{q,r,\lambda}(K_0)\) with \(z_1(P)\in T\), pick \(Q\in S_K\) with \(\pi(Q)=z_1(P)\). If \(z_1(P)\notin\{0,1,\lambda,\infty\}\), then \(K_{q+1}(\lambda)\to\mathbf P^1_z\) is étale over \(z_1(P)\), so \((P,Q)\) defines a point \(R\in Z_{q,r,\lambda}(K_0)\) over \(P\) with \(f_\lambda(R)=Q\); if \(z_1(P)\in\{0,1,\lambda,\infty\}\), then \(Q\) is the unique point of \(K_{q+1}(\lambda)\) over \(z_1(P)\), so any preimage \(R\in Z_{q,r,\lambda}(K_0)\) of \(P\) under the surjective map \(Z_{q,r,\lambda}\to C_{q,r,\lambda}\) satisfies \(f_\lambda(R)=Q\). In either case \(R\in f_\lambda^{-1}(S_K)=g_\lambda^{-1}(S_K)\), so \(z_2(P)=\pi(g_\lambda(R))\in T\). Thus \(T\) is closed under \(z_1\leftrightarrow z_2\), contradiction.
+2. **Corelessness.** Suppose \(L=f_\lambda^*K_0(K_{q+1}(\lambda))\cap g_\lambda^*K_0(K_{q+1}(\lambda))\supsetneq K_0\) inside \(K_0(Z_{q,r,\lambda})\). Since \(p\nmid(q+1)\), let \(\tau\) generate \(\operatorname{Gal}(K_0(Z_{q,r,\lambda})/K_0(C_{q,r,\lambda}))\cong C_{q+1}\), acting by \(\tau(x_1)=\zeta x_1\) while fixing \(u,z_1,z_2\). From \(x_1x_2=\beta(u-1)(u-r)/u\) we have \(\tau(x_2)=\zeta^{-1}x_2\), so \(\tau\) preserves \(K_0(z_1,x_1)\), \(K_0(z_2,x_2)\), and hence \(L\). Since \(\langle\tau\rangle\) is finite and \(\operatorname{trdeg}_{K_0}L=1\), the fixed field \(L^{\langle\tau\rangle}=K_0(z_1)\cap K_0(z_2)\subset K_0(C_{q,r,\lambda})\) strictly contains \(K_0\). Pick a nonconstant \(h\in K_0(z_1)\cap K_0(z_2)\). The hyperelliptic involution \(\sigma\) swaps \(z_1\leftrightarrow z_2\) and preserves \(K_0(z_1)\cap K_0(z_2)\), and not both \(h+\sigma(h)\) and \(h\sigma(h)\) can be constant; writing a nonconstant one as \(\phi(z_1)\) gives a nonconstant \(\phi\in K_0(T)\) with \(\phi(z_1)=\phi(z_2)\) in \(K_0(C_{q,r,\lambda})\). Then \(T=\phi^{-1}(\phi(0))\subset\mathbf P^1_z(K_0)\) is nonempty, finite, and closed under \(z_1\leftrightarrow z_2\), contradiction.
 
 ## Cofinite specialization over \(\overline{\mathbf F}_p\)
 

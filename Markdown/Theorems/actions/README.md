@@ -4,7 +4,7 @@
 
 When the two maps have no common quotient, there may still be local data preserved by both. Jets record how a correspondence transports a local parameter. We study which finite actions extend along the tower, how large the resulting orbits can be, and how simultaneous lifting restricts them. The examples distinguish avoiding points from avoiding equations on jets.
 
-The PDF includes the necessary proofs from [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md).
+The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md).
 
 ## Extending finite group schemes
 
@@ -37,6 +37,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 ## Lifting a correspondence
 
 - [First Frobenius instability bounds deformations of coreless diagrams](first_frobenius_instability_bounds_deformations_of_coreless_spans.md)
+- [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The Cartier obstruction and descent of compatible classes](one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)
 - [Deciding second-Witt lifts of coreless étale spans](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)

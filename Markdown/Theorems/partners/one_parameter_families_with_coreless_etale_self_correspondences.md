@@ -6,9 +6,9 @@ Fix **any** prime \(p\ge2\), a \(p\)-power \(q=p^a\ge3\) (so \(q\ge4\) when \(p=
 \]
 be the symmetric bi-étale self-span of degree \(q+1\) from the [degree-\((q+1)\) four-point atlas classification](four_point_hyperelliptic_atlases_of_degree_q_plus_one.md).
 
-## Generic and cofinite corelessness
+## Generic clumplessness, corelessness, and cofinite specialization
 
-1. **Function-field base.** Over \(K_0=\overline{\mathbf F_p(\lambda)}\), the connected bi-étale self-span \(Z_{q,r,\lambda}\) is **coreless**.
+1. **Function-field base (clumpless and coreless).** Over \(K_0=\overline{\mathbf F_p(\lambda)}\), no nonempty finite subset of \(\mathbf P^1_z(K_0)\) is closed under the correspondence \(z_1\leftrightarrow z_2\) on \(C_{q,r,\lambda}\). Consequently, the connected bi-étale self-span \(Z_{q,r,\lambda}\) is both **clumpless** (it has no nonempty finite matched clump \(f_\lambda^{-1}(S)=g_\lambda^{-1}(S)\)) and **coreless** over \(K_0\).
 2. **Cofinite specialization over \(\overline{\mathbf F}_p\).** For **all but at most finitely many** \(\lambda_0\in\overline{\mathbf F}_p\setminus\{0,1,r\}\), the specialized span \(Z_{q,r,\lambda_0}\) is **coreless**. In particular, for all but finitely many \(\lambda_0\in\overline{\mathbf F}_p\setminus\{0,1\}\), the common-cover class of the four-point orbifold \(\mathcal O_{q+1}(\lambda_0)\) has **noncompact** étale symmetry group \(\operatorname{Aut}_{\overline{\mathbf F}_p}(M)\), and every curve in this class admits infinitely many coreless normalized self-images with monodromy primes dividing \(|\mathrm{PSL}_2(\mathbf F_q)|\).
 
 ## Non-isotrivial families in every characteristic
