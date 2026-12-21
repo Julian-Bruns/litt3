@@ -7,6 +7,7 @@ Replace a curve by the union of the function fields of its finite étale covers.
 ## The maximal étale field
 
 - [Counting distinct images by double cosets and detecting common quotients by compactness](cored_orbifold_bridge.md)
+- [Separable moduli descent of étale towers and Frobenius-twist separation](separable_moduli_descent_and_frobenius_twist_separation.md)
 - [One orbifold for the entire class, or infinitely many images for every pair](one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md)
 - [Tame branching along a clump preserves noncompactness](tame_branching_along_a_clump_preserves_noncompactness.md)
 - [Wild Artin–Schreier branching along a clump preserves noncompactness](wild_branching_along_a_clump_preserves_noncompactness.md)
