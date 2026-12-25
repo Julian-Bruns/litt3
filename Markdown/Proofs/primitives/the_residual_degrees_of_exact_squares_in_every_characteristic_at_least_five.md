@@ -14,7 +14,7 @@ The [isotropic line theorem](squares_killed_by_twisted_cartier_via_isotropic_lin
 
 Take such an \(N\) of degree \(n\ge0\). On an open covering use local generators \(s\) and regular primitives \(t\) with \(dt=s^2\). They exist by the Cartier criterion and removal of polar \(p\)-th powers. Under a change of generator, \(s\mapsto a^p s\) and \(t\mapsto a^{2p}t+c^p\).
 
-Put \(m=(p-1)/2\). For \(0\le i<m\) saturate the common cover over \(p\)-th powers of
+Put \(m=(p-1)/2\). For \(0\le i<m\) saturate the subsheaf generated over \(p\)-th powers by
 \[
                         s,\ st,\ldots,st^i
 \]
