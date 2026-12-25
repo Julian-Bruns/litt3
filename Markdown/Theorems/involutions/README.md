@@ -4,7 +4,7 @@
 
 In characteristic two the Cartier operator connects exact forms, theta characteristics and constraints on local parameters. We start with maps joining several explicit curves. The resulting diagrams let us compare two phenomena in the same tower, a finite matched set of points and a correspondence with no such set. The last tests ask which of these maps can survive a lift.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md), [Finite actions, jets and deformations](../actions/README.md), [Exact classes in characteristic three](../tango/README.md).
+The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md), [Finite actions, jets and deformations](../actions/README.md), [Exact classes in characteristic three](../tango/README.md).
 
 ## Joining the Klein and Fermat curves
 

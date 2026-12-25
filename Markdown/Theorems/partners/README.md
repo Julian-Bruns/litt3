@@ -12,6 +12,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Minimal hyperelliptic four-point atlases of degree q+1](four_point_hyperelliptic_atlases_of_degree_q_plus_one.md)
 - [One-parameter families with coreless étale self-correspondences](one_parameter_families_with_coreless_etale_self_correspondences.md)
 - [Higher-dimensional families of coreless spans from additive polynomials](higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md)
+- [Parametric wild Artin–Schreier clump families of coreless spans](parametric_wild_clump_families_of_coreless_spans.md)
 - [Hyperelliptic curves with three totally ramified fibres at minimal degree](hyperelliptic_curves_with_three_totally_ramified_fibres_at_the_minimal_degree.md)
 - [Free tame abelian actions on smooth plane curves](free_tame_abelian_actions_on_smooth_plane_curves.md)
 - [One Bolza level has a uniform triple elliptic fibre](one_triple_elliptic_fibre_on_an_etale_bolza_level.md)
