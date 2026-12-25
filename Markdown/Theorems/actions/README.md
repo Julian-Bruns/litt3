@@ -39,6 +39,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [First Frobenius instability bounds deformations of coreless diagrams](first_frobenius_instability_bounds_deformations_of_coreless_spans.md)
 - [The Cartier obstruction and descent of compatible classes](one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)
 - [Deciding second-Witt lifts of coreless étale spans](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
+- [Frobenius-instability slope barrier for Kodaira–Spencer extensions](frobenius_instability_slope_barrier_for_kodaira_spencer_extensions.md)
 - [Moduli dimension bound, flat connection, and clump dichotomy for families of coreless spans](moduli_dimension_and_clump_dichotomy_for_families_of_coreless_spans.md)
 - [Generic orbifold rigidity and the Frobenius-twist dichotomy for common covers](generic_orbifold_rigidity_and_frobenius_twist_dichotomy.md)
 - [Strong semistability, Schiffer avoidance, and compact one-parameter families in $\mathcal M_g$](strong_semistability_schiffer_avoidance_and_compact_one_parameter_families.md)
