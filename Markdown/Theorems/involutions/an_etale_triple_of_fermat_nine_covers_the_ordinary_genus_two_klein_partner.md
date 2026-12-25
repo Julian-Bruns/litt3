@@ -1,4 +1,4 @@
-# An étale triple of Fermat nine covers the ordinary genus-two Klein partner
+# A degree 3 cover of Fermat nine covers the ordinary genus-two Klein partner
 
 Over an algebraically closed field of characteristic two there is a smooth projective connected curve \(A\) of genus 82 with finite étale maps
 \[
@@ -7,7 +7,7 @@ Over an algebraically closed field of characteristic two there is a smooth proje
 \]
 The first map is cyclic, and the second has geometric monodromy a \(3\)-group. Their common intermediate rational parameter \(v\) has uniform tame index three above \(\mathbf F_4^\times\cup\{\infty\}\) and no other branching on both endpoints.
 
-Consequently the [Klein class](a_common_wild_quotient_for_the_klein_quartic_fermat_seven_and_an_ordinary_genus_two_curve.md) contains **Fermat seven and Fermat nine**, including the Hermitian curve \(y^8+y=x^9\) and the genus-four curve \(y^2+y=x^9\). On an arbitrary tower membership in this class is equivalent to finding a map with any one of these full tame signatures on an étale level.
+Consequently the [Klein class](a_common_wild_quotient_for_the_klein_quartic_fermat_seven_and_an_ordinary_genus_two_curve.md) contains **Fermat seven and Fermat nine**, including the Hermitian curve \(y^8+y=x^9\) and the genus-four curve \(y^2+y=x^9\). On an arbitrary tower membership in this class is equivalent to finding a map with any one of these full tame signatures on a cover.
 
 * Three marked fibres of indices \(7,7,7\).
 * Three marked fibres of indices \(9,9,9\).

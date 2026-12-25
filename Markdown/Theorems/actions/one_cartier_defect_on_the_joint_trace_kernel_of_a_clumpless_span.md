@@ -19,12 +19,12 @@ Then \(\dim W_p\le1\), with equality exactly when the specified diagram lifts to
 
 ## The joint trace kernel
 
-Suppose now \(k=\overline{\mathbf F}_p\) and the span is clumpless. Put
+Suppose now \(k=\overline{\mathbf F}_p\) and the common cover is clumpless. Put
 \[
  Q_d=\ker\bigl(H^0(C,\omega_C^{d+1})
       \xrightarrow{(\operatorname{Tr}_f,\operatorname{Tr}_h)}
       H^0(X,\omega_X^{d+1})\oplus H^0(Y,\omega_Y^{d+1})\bigr).
 \]
-Cartier tensored with \(\omega^d\) induces \(Q_{pd}\to Q_d\). It has cokernel of dimension one for \(d=1\) and is surjective for \(d>1\). Dually, the obstruction to lifting the diagram to \(W_2\) spans the kernel of every positive Frobenius iterate starting at \(d=1\). Precomposing both legs with a connected finite étale cover preserves the obstruction by injective pullback.
+Cartier tensored with \(\omega^d\) induces \(Q_{pd}\to Q_d\). It has cokernel of dimension one for \(d=1\) and is surjective for \(d>1\). Dually, the obstruction to lifting the diagram to \(W_2\) spans the kernel of every positive Frobenius iterate starting at \(d=1\). Precomposing both legs with a cover preserves the obstruction by injective pullback.
 
 [Proof](../../Proofs/actions/one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)

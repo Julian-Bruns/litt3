@@ -1,4 +1,4 @@
-# Line flags with bounded degrees on finite étale covers
+# Line flags with bounded degrees on covers
 
 Let \(X/k\) be a smooth projective connected curve of genus \(b+1\ge2\) over an algebraically closed field of positive characteristic. Normalize degrees on a connected finite étale \(Y\to X\) by dividing by its degree. A line flag is a full filtration by subbundles, listed from the subline to the last quotient.
 
@@ -23,7 +23,7 @@ For rank \(s\ge2\) the first line can have degree arbitrarily close to \(\mu(E)-
 \[
          \sum_i(\mu_i-t)_+<b,\qquad \sum_i(t-\mu_i)_+<b,
 \]
-one can give \(E\) a line flag on a finite étale level with every degree strictly between \(t-b\) and \(t+b\). Again the level can be uniform for bounded ranks and bounded denominators of \(t\).
+one can give \(E\) a line flag on a cover with every degree strictly between \(t-b\) and \(t+b\). Again the level can be uniform for bounded ranks and bounded denominators of \(t\).
 
 All assertions hold simultaneously on finitely many intermediate curves in a finite étale Galois diagram by [changing the base and preserving the sheet actions](changing_the_base_while_preserving_a_finite_etale_action.md). For this version prescribe jets at points already separated on an allowed level.
 

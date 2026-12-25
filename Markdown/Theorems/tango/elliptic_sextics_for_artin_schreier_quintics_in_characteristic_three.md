@@ -8,7 +8,7 @@ An **elliptic sextic** here is a degree-six map \(x:E\to\mathbf P^1\) from a smo
 
 * Every \(X\) has matched elliptic sextics. Among ordinary \(E\) with \(S\sim3O\), the matches up to isomorphism over the line form a connected finite étale family of degree **75** over the entire \((a,b)\)-plane.
 * For **any** match, the normalized fibre product \(Y\) is connected and finite étale of degree six over \(X\). Its monodromy is \(A_6\), and the Galois closures of distinct matches are jointly linearly disjoint over \(X\).
-* The Galois closure \(D\) of \(E\) over the line and its degree-six quotient \(Z\) in the other six-letter action of \(A_6\) both share an étale cover with \(X\). The curve \(Z\) has genus seven and \(x\) has two triple poles there.
+* The Galois closure \(D\) of \(E\) over the line and its degree-six quotient \(Z\) in the other six-letter action of \(A_6\) both share a cover with \(X\). The curve \(Z\) has genus seven and \(x\) has two triple poles there.
 
 The map \(Y\to E\) itself is ramified.
 

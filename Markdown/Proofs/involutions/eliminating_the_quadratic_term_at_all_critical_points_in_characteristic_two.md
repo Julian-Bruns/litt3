@@ -9,7 +9,7 @@ After a connected finite étale change, use a [level-two projective structure of
                  \rho:F^{2*}E\longrightarrow\theta^{-5}.
 \]
 
-The semistable bundle \(E^\vee\) has rank two and degree \(2(g-1)\). By the [strict quotient bound](../sections/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) make it globally generated on a further étale level. A general section is nowhere zero, giving
+The semistable bundle \(E^\vee\) has rank two and degree \(2(g-1)\). By the [strict quotient bound](../sections/a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) make it globally generated on a further cover. A general section is nowhere zero, giving
 \[
              0\longrightarrow K^{-1}\xrightarrow{i} E
                    \xrightarrow{b}\mathcal O\longrightarrow0.
@@ -18,7 +18,7 @@ Restrict \(\rho\) along \(F^{2*}i\). This gives a section \(s\) of \(\theta^3\),
 
 ## Correcting the lift
 
-View \(s\) also as a map \(K^{-1}\to\theta\). On a further connected finite étale cover it extends to a map \(l:E\to\theta\), because the obstruction lies in \(H^1(\theta)\), killed by [positive line pullback](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Now \(F^{2*}l\) and \(s^3\rho\) agree on \(F^{2*}K^{-1}\), both being multiplication by \(s^4\). Write
+View \(s\) also as a map \(K^{-1}\to\theta\). On a further cover it extends to a map \(l:E\to\theta\), because the obstruction lies in \(H^1(\theta)\), killed by [positive line pullback](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Now \(F^{2*}l\) and \(s^3\rho\) agree on \(F^{2*}K^{-1}\), both being multiplication by \(s^4\). Write
 \[
              F^{2*}l-s^3\rho=U\ F^{2*}b,\qquad U\in H^0(K^2).
 \]

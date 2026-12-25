@@ -1,6 +1,6 @@
 # Finite composition-closed images give an effective orbifold
 
-Let \(C\) be a smooth projective connected curve over an algebraically closed field of arbitrary characteristic. From any collection of finite étale self-spans, form all paths using the spans, their reverses and the identity. Take each connected path component separately. The following are equivalent.
+Let \(C\) be a smooth projective connected curve over an algebraically closed field of arbitrary characteristic. From any collection of common self-covers, form all paths using the common covers, their reverses and the identity. Take each connected path component separately. The following are equivalent.
 
 * The set \(\mathcal F\) of distinct reduced joint images in \(C\times C\) is finite.
 * Some nonconstant rational function on \(C\) has equal pullbacks on the two legs of every generating span.

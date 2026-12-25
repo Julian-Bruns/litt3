@@ -13,7 +13,7 @@ Here addition translates every residue. Thus one may compare the entire sets eve
 
 If both maps are étale, for each \(c\ne0\) the numbers of points with **Wronskian order** \(c\bmod p\), multiplied by the respective map degrees, agree.
 
-For a span with basis \(\eta,t\eta,\ldots,t^{d-1}\eta\) and \(t\) separating, there is a set formula even at wild points. On any separating pullback \(f\), the order residues are
+For a common cover with basis \(\eta,t\eta,\ldots,t^{d-1}\eta\) and \(t\) separating, there is a set formula even at wild points. On any separating pullback \(f\), the order residues are
 \[
   \operatorname{ord}_P(f^*\eta)
   +\big(1+\operatorname{ord}_P d(f^*t)\big)\{0,\ldots,d-1\}

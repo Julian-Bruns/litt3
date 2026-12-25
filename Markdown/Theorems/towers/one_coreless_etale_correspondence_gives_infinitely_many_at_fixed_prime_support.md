@@ -1,6 +1,6 @@
 # Finitely many or infinitely many common covers?
 
-Let the curves be smooth, projective, connected and of genus at least two over an algebraically closed field, in any characteristic. Two curves are in the same **class** if they share a finite étale cover.
+Let the curves be smooth, projective, connected and of genus at least two over an algebraically closed field, in any characteristic. Two curves are in the same **class** if they share a cover.
 
 Count diagrams \(X\leftarrow C\to Y\) with both maps finite étale by their images in \(X\times Y\). This removes repetitions from further covers of \(C\). Equivalently, take \(C\) to be the normalization of the image and count up to isomorphism over \(X,Y\). A diagram has a **core** if a nonconstant function on \(C\) is the pullback of a function from both endpoints.
 

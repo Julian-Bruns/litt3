@@ -37,7 +37,7 @@ Here \(Nd=2g_Y-2+2d\) is the different degree when \(t\) separates. Separation f
 \]
 or all \(q\) identities hold and \(R=1\).
 * All \(q\) identities hold exactly for the pullbacks of \(x,dx/y\) under a finite étale map \(Y\to Z\), allowing a scalar in \(\mathbf F_q^\times\) on the differential.
-* The supremum over all such data on all connected finite étale levels over a given curve, taken as zero if empty, is a common-cover invariant. It exceeds the bound exactly in the class of \(Z\).
+* The supremum over all such data on all covers over a given curve, taken as zero if empty, is a common-cover invariant. It exceeds the bound exactly in the class of \(Z\).
 
 ## Stopping earlier
 

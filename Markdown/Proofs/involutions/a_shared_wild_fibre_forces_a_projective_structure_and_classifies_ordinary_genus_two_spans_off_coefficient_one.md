@@ -63,4 +63,4 @@ Conversely under those conditions the two function fields over the \(F\)-line ha
        \langle F,\lambda^2F+b/F\rangle,\qquad
        \langle \lambda^2F,F+b/F\rangle .
 \]
-Indeed use \(y+\lambda t\) and \(y'+t'/\lambda\) as second generators. Their sum has dimension three by the simple poles. The two planes restrict to the same local space at each point, so their genus-three compositum is étale of degree two over each. Every given span with this relation contains this compositum, and its map to it is étale by transitivity.
+Indeed use \(y+\lambda t\) and \(y'+t'/\lambda\) as second generators. Their sum has dimension three by the simple poles. The two planes restrict to the same local space at each point, so their genus-three compositum is étale of degree two over each. Every given common cover with this relation contains this compositum, and its map to it is étale by transitivity.

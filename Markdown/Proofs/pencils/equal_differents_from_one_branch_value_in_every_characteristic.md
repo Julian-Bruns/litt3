@@ -7,7 +7,7 @@
 \]
 Thus equality is exactly constancy of the displayed fractions across the tuple of images. Every tuple over a point of \(B\) occurs on some component, since the maps are finite flat and the normalization is surjective. With at least two factors we can fix one entry and vary another. This proves the criterion. Composing \(b_i\) with an étale map \(Y_i\to X_i\) preserves the different, and Riemann–Hurwitz gives the balance.
 
-Choose a nonzero exact regular differential \(\omega\) of the stated zero orders on an [étale level](../../Theorems/sections/cartier_and_frobenius_are_surjective_on_the_etale_tower.md) of each endpoint, or use the given form. Put \(D=\operatorname{div}\omega\). Apply [free poles for primitives](../../Theorems/primitives/pure_power_poles_for_primitives_on_an_etale_tower.md) with \(q=p,\ P=0,\ R=mD\). After pulling back to the resulting étale level, the function has
+Choose a nonzero exact regular differential \(\omega\) of the stated zero orders on an [cover](../../Theorems/sections/cartier_and_frobenius_are_surjective_on_the_etale_tower.md) of each endpoint, or use the given form. Put \(D=\operatorname{div}\omega\). Apply [free poles for primitives](../../Theorems/primitives/pure_power_poles_for_primitives_on_an_etale_tower.md) with \(q=p,\ P=0,\ R=mD\). After pulling back to the resulting cover, the function has
 \[
              df=\omega,\quad (f)_\infty=mpD,\quad
              D_f=\operatorname{div}(df)+2(f)_\infty=(2mp+1)D.

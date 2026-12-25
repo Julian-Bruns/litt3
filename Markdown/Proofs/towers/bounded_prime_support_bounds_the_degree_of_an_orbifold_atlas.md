@@ -52,7 +52,7 @@ For \(N=\ker(G\to J)\) put \(H_0=H\cap N\). We have
              [H:H_0]\le R,\qquad
              [N:H_0]= d[H:H_0]/|J|\le t:=D_0 R .
 \]
-So \(N\) has at most \(k=1+R(2g-1)+t\) generators, using Schreier on \(H_0\) and adding coset representatives. All \(G\)-conjugates of \(H_0\) have the same index at most \(t\) in \(N\). There are at most \((t!)^k\) of them, by labeling the cosets with the subgroup first and counting homomorphisms to the symmetric group. Now \(N_G(H_0)/H_0\) acts faithfully on \(D/H_0\), an étale cover of \(X\) of degree at most \(R\). Hence
+So \(N\) has at most \(k=1+R(2g-1)+t\) generators, using Schreier on \(H_0\) and adding coset representatives. All \(G\)-conjugates of \(H_0\) have the same index at most \(t\) in \(N\). There are at most \((t!)^k\) of them, by labeling the cosets with the subgroup first and counting homomorphisms to the symmetric group. Now \(N_G(H_0)/H_0\) acts faithfully on \(D/H_0\), a cover of \(X\) of degree at most \(R\). Hence
 \[
  d\le [G:H_0]\le (t!)^k\,81\bigl(1+(g-1)R\bigr)^4
 \]

@@ -1,6 +1,6 @@
 # The first free jet determines all orbit closures without an affine connection
 
-Let a finite connected diagram of finite étale spans of smooth projective hyperbolic curves over an algebraically closed field of odd characteristic \(p\) have no finite point orbit. This includes a single clumpless span \(X\leftarrow C\to Y\). Assume there is no compatible rational affine connection, equivalently [height zero](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#frobenius-height). This is automatic if one vertex has \(p\nmid g-1\).
+Let a finite connected diagram of common covers of smooth projective hyperbolic curves over an algebraically closed field of odd characteristic \(p\) have no finite point orbit. This includes a single clumpless common cover \(X\leftarrow C\to Y\). Assume there is no compatible rational affine connection, equivalently [height zero](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md#frobenius-height). This is automatic if one vertex has \(p\nmid g-1\).
 
 Use [parametrized jets](jet_density_for_clumpless_etale_correspondences.md) and let \(m\) be the first free degree after two, with \(m=\infty\) if none occurs.
 

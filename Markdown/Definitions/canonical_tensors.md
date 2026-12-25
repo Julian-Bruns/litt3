@@ -19,15 +19,15 @@ canonical invariant line bundle (omega_X,omega_Y,phi_can), and
     Pic0(X<-Z->Y)=ker(Pic0(X) x Pic0(Y) --f^*-g^*--> Pic0(Z)).
 
 The canonical ring is R(C)=⊕_(d≥0)H^0(C,omega_C^d). Its intersection
-A on the span equals ⊕_(d≥0)H0(Ω^d), embedded in R(Z) by the
+A on the common cover equals ⊕_(d≥0)H0(Ω^d), embedded in R(Z) by the
 actual pullbacks. If A=k[s], d=deg(s) is the primitive weight.
-This polynomial-ring alternative is a theorem for coreless spans.
+This polynomial-ring alternative is a theorem for coreless common covers.
 
 For a tensor with uniform zero divisor eD, D reduced, e/d is the
 zero-multiplicity/weight ratio. An *equal-weight-zero tensor* has
 div(s)=dD. Its marking D has degree 2g(C)-2. A *canonically sized
 marking* is any reduced divisor of that degree. This is a condition
-on an actual finite point set, not an assertion that every span has one.
+on an actual finite point set, not an assertion that every common cover has one.
 Write L_D=omega_C(-D).
 
 If p|d, omega_C^d has the canonical Frobenius connection. In a local

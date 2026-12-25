@@ -2,7 +2,7 @@
 
 ## Generation
 
-The two marked sets have sizes \((q+1)n,(r+1)n'\), with the latter strictly larger by Hurwitz. A [round over the larger Roquette curve](../../Theorems/equations/the_flag_generated_by_conjugates_of_exact_forms_on_roquette_levels.md) on any nonzero regular exact form fills at least the middle flag space off \(W_q\), in the sense that it generates a flag bundle containing that space there. At a point above \(W_r\setminus W_q\), its span in the fibre therefore contains an order-one direction. The round over \(R_r\) gives everywhere generation. Starting with the regular exact forms of \(R_q\) needs only the last round, since those forms already generate the middle space on \(Z\).
+The two marked sets have sizes \((q+1)n,(r+1)n'\), with the latter strictly larger by Hurwitz. A [round over the larger Roquette curve](../../Theorems/equations/the_flag_generated_by_conjugates_of_exact_forms_on_roquette_levels.md) on any nonzero regular exact form fills at least the middle flag space off \(W_q\), in the sense that it generates a flag bundle containing that space there. At a point above \(W_r\setminus W_q\), its common cover in the fibre therefore contains an order-one direction. The round over \(R_r\) gives everywhere generation. Starting with the regular exact forms of \(R_q\) needs only the last round, since those forms already generate the middle space on \(Z\).
 
 Each refinement is made over the indicated endpoint, with the other map initially retained by composition. The conjugate forms are pulled back by changing the map to the preceding level by an automorphism on the new level. Composing gives the asserted maps to \(Z\). There is no claim of a simultaneous Galois closure over both endpoints.
 
@@ -30,7 +30,7 @@ At every point of \(W_q\), \(u=\phi^5\) and \(u\in\mathbf P^1(\mathbf F_5)\), so
 
 ## Changing the Bolza leg
 
-Use the [cyclic étale triple](../primitives/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) \(Y:v^3=u^5-u\to R_5\) and its translates by \(\mathrm{PSL}_2(\mathbf F_5)\). All their canonical planes contain \(du/v\), an invariant differential which descends under every cyclic group in question. Together the planes span the full canonical series. Indeed a basis is
+Use the [cyclic degree 3 cover](../primitives/reciprocal_local_primitives_recognize_roquette_and_hermitian_covers.md#the-common-model-at-infinity) \(Y:v^3=u^5-u\to R_5\) and its translates by \(\mathrm{PSL}_2(\mathbf F_5)\). All their canonical planes contain \(du/v\), an invariant differential which descends under every cyclic group in question. Together the planes span the full canonical series. Indeed a basis is
 \[
                  du/v,\quad du/v^2,\quad u\,du/v^2,\quad u^2\,du/v^2
 \]

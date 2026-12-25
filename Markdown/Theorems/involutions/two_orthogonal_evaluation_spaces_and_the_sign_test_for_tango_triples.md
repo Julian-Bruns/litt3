@@ -13,7 +13,7 @@ These two linear spaces have dimension \(b\) and are each other's orthogonal com
 
 ## Translation space
 
-Take a regular Cartier-fixed \(w\) on an étale level whose conjugates differ by \(\mathbf F_3\)-multiples of \(h\). The principal parts \(v\) of \(w/h\) at \(D\) are independent of the sheets. Their space consists exactly of solutions
+Take a regular Cartier-fixed \(w\) on a cover whose conjugates differ by \(\mathbf F_3\)-multiples of \(h\). The principal parts \(v\) of \(w/h\) at \(D\) are independent of the sheets. Their space consists exactly of solutions
 \[
             v^3-v\equiv x_P a^3+x_P^{-1}c^3\pmod{\mathcal O_P}
            \quad(P\in D),\qquad a\in L_+,\quad c\in L_- .
@@ -29,7 +29,7 @@ Here \([3]\) means cubing the coefficients, so \(L_\pm^{[3]}\) use the leading c
 
 ## Sign test
 
-For [three exact classes with a common remainder](../tango/tango_pairs_and_five_term_relations_in_characteristic_three.md#every-triple-and-the-first-dependence), require trace \(h\) and permutation by translations over \(X\). The complete test is **\(c=0,\ v\ne0\)** in the equation above. The identity or an étale cyclic cubic suffices. To allow all permutations, one can also test on étale doubles, requiring \(v\) anti-invariant under the involution.
+For [three exact classes with a common remainder](../tango/tango_pairs_and_five_term_relations_in_characteristic_three.md#every-triple-and-the-first-dependence), require trace \(h\) and permutation by translations over \(X\). The complete test is **\(c=0,\ v\ne0\)** in the equation above. The identity or an étale cyclic cubic suffices. To allow all permutations, one can also test on degree 2 covers, requiring \(v\) anti-invariant under the involution.
 
 Here are all local choices when \(c=0\). At each zero put \(M=\lfloor(\ell+1)/2\rfloor\) and write \(v=\sum_{j=1}^M v_j z^{-j}\), extending by zero at larger indices.
 

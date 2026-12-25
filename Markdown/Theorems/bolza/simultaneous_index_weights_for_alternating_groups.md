@@ -14,7 +14,7 @@ In particular for \(T=A_n,\ n\ge5\), the action on \(n\) letters attains the ine
 
 ## Stable degree
 
-For a smooth projective connected hyperbolic curve \(X\) over an algebraically closed field, let \(\Lambda(X)\) be its [group of signed composition factors](composition_factors_give_an_etale_commensurability_invariant.md). For \(v\in\Lambda(X)\), write \(d_X(v)\) for the least degree on either side of a self-span realizing \(v\). Then
+For a smooth projective connected hyperbolic curve \(X\) over an algebraically closed field, let \(\Lambda(X)\) be its [group of signed composition factors](composition_factors_give_an_etale_commensurability_invariant.md). For \(v\in\Lambda(X)\), write \(d_X(v)\) for the least degree on either side of a common self-cover realizing \(v\). Then
 \[
  \|v\|_X=\lim_{m\to\infty}\frac{\log d_X(mv)}m
         =\inf_{m\ge1}\frac{\log d_X(mv)}m
@@ -64,7 +64,7 @@ For nonnegative integers \(k_a\) put \(v=\sum_{a\in I}k_av_{p^a}\). Then
  \prod_{a\in I}(2p^a)^{k_a}
  \prod_{k_a>0}d_a e_a .
 \]
-Consequently \(\|v\|_X=\sum k_a\log(2p^a)\), also for nonnegative real coefficients. For arbitrary signs there is the unconditional lower estimate on this span
+Consequently \(\|v\|_X=\sum k_a\log(2p^a)\), also for nonnegative real coefficients. For arbitrary signs there is the unconditional lower estimate on this common cover
 \[
  \|v\|_X\ge\sup_{b\ge2}
  \left|\sum_{a\in I,\ a\ge b} k_a\log(2p^a)\right|.

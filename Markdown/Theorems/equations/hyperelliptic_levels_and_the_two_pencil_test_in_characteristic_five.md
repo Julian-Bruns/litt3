@@ -20,13 +20,13 @@ Then \(V_Z\) gives the unique possible \(x\) up to projectivity, and \(y\) is ca
 
 Suppose hyperelliptic inversion acts by a **nonidentity projectivity** on \(x\). Normalize it to \(x\mapsto -x\). At every Weierstrass point \(x\) has index one and the values of \(x,y\) are \(0,\infty\) in some order. Split the branch set into \(S,T\) according as \(x\) is zero or infinite there. Both parts are nonempty and even.
 
-On the connected étale double of \(Z\) given by this split, the two pencils become canonical. Each of the two hyperelliptic factors branched at \(S,T\) must carry a regular exact form **nonvanishing above every branch point of the other factor**.
+On the degree 2 cover of \(Z\) given by this split, the two pencils become canonical. Each of the two hyperelliptic factors branched at \(S,T\) must carry a regular exact form **nonvanishing above every branch point of the other factor**.
 
 In particular on \(R_q:v^2=t^q-t\) for \(q=5^j>5\), a pencil on which inversion acts projectively must be moved and satisfy
 \[
                     \min(|S|,|T|)>q/5+1 .
 \]
-For \(q=125\) it requires both parts to have at least 28 points. In addition, **no hyperelliptic finite étale level over \(R_q\)** admits a canonical input pencil, regardless of degree.
+For \(q=125\) it requires both parts to have at least 28 points. In addition, **no hyperelliptic cover over \(R_q\)** admits a canonical input pencil, regardless of degree.
 
 These restrictions apply before minimizing the [number of branch values](coincidences_on_two_pencils_and_the_branch_value_gap_for_roquette_covers.md) on the full tower. A pencil can also move to a different pencil under inversion. Higher levels can be nonhyperelliptic.
 

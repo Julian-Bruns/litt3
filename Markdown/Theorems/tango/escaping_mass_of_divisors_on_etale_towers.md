@@ -13,14 +13,14 @@ For \(X/k\) define
  \frac{1}{b_Y}
  \sum_{\substack{P\in Y(k)\\ [F(\pi P):F]>R}}\operatorname{mult}_P D .
 \]
-The outer choice is **one arbitrary finite étale cover** and a finite field of definition of that cover and its endpoints. Inside the limit the maps are finite étale over \(F\) with geometric monodromy in \(\mathcal G\). Empty suprema have value zero. The limit exists by monotonicity. It deletes every fixed finite set on \(B\), in the sense that the degree cutoffs are cofinal among such sets.
+The outer choice is **one arbitrary cover** and a finite field of definition of that cover and its endpoints. Inside the limit the maps are finite étale over \(F\) with geometric monodromy in \(\mathcal G\). Empty suprema have value zero. The limit exists by monotonicity. It deletes every fixed finite set on \(B\), in the sense that the degree cutoffs are cofinal among such sets.
 
-**Invariance.** Curves with a common finite étale cover have the same value.
+**Invariance.** Curves with a common cover have the same value.
 
-**Lower bound from correspondences.** Suppose a finite connected collection of finite étale spans satisfies the [spreading theorem](../actions/uniformly_small_fibre_intersections_from_one_infinite_return.md), with all leg monodromies in \(\mathcal G\). For any vertex \(X\) of this collection and any \(D\in\mathcal D(W/F_0)\), one has
+**Lower bound from common covers.** Suppose a finite connected collection of common covers satisfies the [spreading theorem](../actions/uniformly_small_fibre_intersections_from_one_infinite_return.md), with all leg monodromies in \(\mathcal G\). For any vertex \(X\) of this collection and any \(D\in\mathcal D(W/F_0)\), one has
 \[
                     e_{\mathcal G}(\mathcal D;X)\ge \deg D/b_W
 \]
-provided \(W\) has a common finite étale cover with a vertex by legs of monodromy in \(\mathcal G\). Only this lower bound requires the correspondences. The invariance applies to **unrestricted** finite étale spans.
+provided \(W\) has a common cover with a vertex by legs of monodromy in \(\mathcal G\). Only this lower bound requires the correspondences. The invariance applies to **unrestricted** common covers.
 
 [Proof](../../Proofs/tango/escaping_mass_of_divisors_on_etale_towers.md)

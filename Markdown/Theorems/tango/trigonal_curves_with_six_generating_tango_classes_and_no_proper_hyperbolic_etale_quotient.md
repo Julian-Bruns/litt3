@@ -11,6 +11,6 @@ with \(A,C\) of homogeneous degree \(n\) and \(B\) of degree \(n-1\). Suppose th
 * Consequently for \(n>1\) there is **no étale map from \(Y\) to any genus-four curve**, even using a different configuration.
 * For **every odd \(n\ge3\)** there are such \(Y\) with no proper finite étale map to any hyperbolic curve.
 
-Thus six generating classes can persist in unbounded genus without any lower hyperbolic quotient by an étale map. This leaves open what happens on further étale levels.
+Thus six generating classes can persist in unbounded genus without any lower hyperbolic quotient by an étale map. This leaves open what happens on further covers.
 
 [Proof](../../Proofs/tango/trigonal_curves_with_six_generating_tango_classes_and_no_proper_hyperbolic_etale_quotient.md)

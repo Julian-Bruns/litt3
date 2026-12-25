@@ -33,6 +33,6 @@ On all curves and sections as above one has
 \[
                     \sum_Q d(T_Q)\le D(T).
 \]
-Use rational frames regular at \(Q\) and a uniformizer in the function field. In particular this order pulls up unchanged on étale levels and its sum divided by \(2g-2\) is preserved. For matrix rank \(d\) equals the normalized minimal order of a maximal minor. No uniqueness for general spectral points is asserted.
+Use rational frames regular at \(Q\) and a uniformizer in the function field. In particular this order pulls up unchanged on covers and its sum divided by \(2g-2\) is preserved. For matrix rank \(d\) equals the normalized minimal order of a maximal minor. No uniqueness for general spectral points is asserted.
 
 [Proof](../../Proofs/recognition/simultaneous_adelic_comparison_for_tensors_over_function_fields.md)

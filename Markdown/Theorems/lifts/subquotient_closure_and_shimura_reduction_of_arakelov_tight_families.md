@@ -2,7 +2,7 @@
 
 Let \(X/k\) be a smooth projective connected curve of genus at least two over an algebraically closed field of odd characteristic \(p\). Fix an indefinite rational division quaternion algebra \(D\) split at \(p\). Write \(S_D\) for any connected smooth fine level of its Shimura curve, with level prime to \(p\).
 
-**Criterion.** The curves \(X\) and \(S_D\) have a common finite étale cover exactly when there is a generically ordinary, prime-to-\(p\) polarized abelian scheme \(A/X\) with invertible Kodaira–Spencer map and the following property on the geometric generic fibre.
+**Criterion.** The curves \(X\) and \(S_D\) have a common cover exactly when there is a generically ordinary, prime-to-\(p\) polarized abelian scheme \(A/X\) with invertible Kodaira–Spencer map and the following property on the geometric generic fibre.
 
 There is an idempotent
 \[
@@ -10,7 +10,7 @@ There is an idempotent
 \]
 whose image has dimension two and whose corner \(e\operatorname{End}^0(A_{\bar\eta})e\) contains \(D\) with identity \(e\). Image means the connected image of any positive integral multiple clearing denominators. Equivalently \(e\) has rank four on a rational prime-to-\(p\) Tate module.
 
-The quaternion action must be on the indicated surface. An action on a larger power can mix different copies. Integrality at \(p\) lets the surface extend over the entire base after an étale cover. The criterion has no bound on the dimension of \(A\).
+The quaternion action must be on the indicated surface. An action on a larger power can mix different copies. Integrality at \(p\) lets the surface extend over the entire base after a cover. The criterion has no bound on the dimension of \(A\).
 
 ## Two facts used in the reduction
 

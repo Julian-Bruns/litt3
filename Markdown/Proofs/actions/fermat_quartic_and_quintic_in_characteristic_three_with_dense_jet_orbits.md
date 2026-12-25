@@ -6,7 +6,7 @@ Use the [degree-five triangle](../partners/hyperelliptic_curves_with_three_total
 \[
          ab=-t^5,\qquad (1-a)(1-b)=-(1-t)^5.
 \]
-In \(z=t+1\) the branch polynomial of the double is \(z^2(z^2+1)^2-(1-z^2)\). Substitution \(w=1/z\) and multiplication by \(-w^6\) gives \((w^3-w)^2-1\), the discriminant for \(x\) on \(H_1\). Thus the triangle result gives the two étale legs to \(H_1,C_5\) and also a span with Fermat of degree five.
+In \(z=t+1\) the branch polynomial of the double is \(z^2(z^2+1)^2-(1-z^2)\). Substitution \(w=1/z\) and multiplication by \(-w^6\) gives \((w^3-w)^2-1\), the discriminant for \(x\) on \(H_1\). Thus the triangle result gives the two étale legs to \(H_1,C_5\) and also a common cover with Fermat of degree five.
 
 On \(H_{-1}\) put \(s=w^3-w,\ y=x+1/x\), so \(y^2=s^2+1\). Then
 \[
@@ -15,9 +15,9 @@ On \(H_{-1}\) put \(s=w^3-w,\ y=x+1/x\), so \(y^2=s^2+1\). Then
 The eight points over \(\mathbf P^1(\mathbf F_3)\) in the \(w\)-line are simple poles of \(T\). The six zeros of \(y\) therefore account for all ramification, with index four over the three finite prime-field values, since \(6\cdot3=2g-2+2\cdot8\).
 ## The common four-group quotient
 
-On the \(w\)-line, \(T\) has degree four and over each branch value two points of index two, since \(y=0\) gives the double cover's branch points. The inertia permutations are double transpositions. They generate the monodromy up to conjugacy since the line has no étale covers, forcing the transitive Klein four-group. This is the unique elementary abelian double-root cover of the three marked values, by Kummer theory.
+On the \(w\)-line, \(T\) has degree four and over each branch value two points of index two, since \(y=0\) gives the branch points of the degree 2 approximate cover (not unramified). The inertia permutations are double transpositions. They generate the monodromy up to conjugacy since the line has no covers, forcing the transitive Klein four-group. This is the unique elementary abelian approximate cover (not unramified) of the three marked values, by Kummer theory.
 
-After aligning the three values, the Fermat quartic over its fourth-power line therefore contains this very \(w\)-line, obtained by squaring the two fourth roots. Over it the quartic is Galois of degree four and \(H_{-1}\) is quadratic. Both are tame of index two over the same six points. Their normalized product is étale over both. It is connected, since otherwise the quartic would cover \(H_{-1}\) by an étale double. Such a double is impossible. An involution of the smooth plane quartic acts projectively in the canonical embedding, so fixes a line pointwise and has a fixed point on the curve. Thus the product has genus five, minimal since any other source has odd genus at least three and genus three would give the excluded double.
+After aligning the three values, the Fermat quartic over its fourth-power line therefore contains this very \(w\)-line, obtained by squaring the two fourth roots. Over it the quartic is Galois of degree four and \(H_{-1}\) is quadratic. Both are tame of index two over the same six points. Their normalized product is étale over both. It is connected, since otherwise the quartic would cover \(H_{-1}\) by a degree 2 cover. Such a double is impossible. An involution of the smooth plane quartic acts projectively in the canonical embedding, so fixes a line pointwise and has a fixed point on the curve. Thus the product has genus five, minimal since any other source has odd genus at least three and genus three would give the excluded double.
 
 The triangle source over Fermat five has degree \(25\) over \(H_1\) and factors through \(C_5\), with degree \(25\) over it as well. Pull back first by the cubic span over \(H_1\), then by the genus-five source over \(H_{-1}\). Coprimality at both steps gives connectedness. Multiplying degrees and applying Hurwitz gives the stated simultaneous source.
 
@@ -37,7 +37,7 @@ Use on \(H_1\) the point \(P\) with \(t=0,a=0,b=-1\). Here \(w=1\) and \(x=x_0\)
 \]
 Indeed \(b=1+(1-t)^5+O(t^5)\), \(t=-\delta/(1+\delta)\), and the normalized factor from \(b\) is \(1-t-t^2+O(t^3)\).
 
-Use the span over \(x\) to reach \(H_{-1}\) at \(x=x_0\), with its other coordinate \(v=-x_0=v_0\) satisfying \(v^3-v=x-1/x\). The double over \(v\) branches at the six points of \(\mathbf F_9\setminus\mathbf F_3\). Multiplication of \((v-v_0)/(v+v_0)\) by a primitive fourth root preserves this set, since it is a projectivity over \(\mathbf F_3\) by Frobenius conjugation. It lifts to an order-eight rotation in \(\rho=\sqrt{(v-v_0)/(v+v_0)}\) on the disc. In \(s=(x-x_0)/x_0\) one has
+Use the common cover over \(x\) to reach \(H_{-1}\) at \(x=x_0\), with its other coordinate \(v=-x_0=v_0\) satisfying \(v^3-v=x-1/x\). The double over \(v\) branches at the six points of \(\mathbf F_9\setminus\mathbf F_3\). Multiplication of \((v-v_0)/(v+v_0)\) by a primitive fourth root preserves this set, since it is a projectivity over \(\mathbf F_3\) by Frobenius conjugation. It lifts to an order-eight rotation in \(\rho=\sqrt{(v-v_0)/(v+v_0)}\) on the disc. In \(s=(x-x_0)/x_0\) one has
 \[
  v-v_0=-(x-x_0)^2/x+O(s^6),\quad
  \rho\sim s+s^2-s^3+O(s^4),\qquad

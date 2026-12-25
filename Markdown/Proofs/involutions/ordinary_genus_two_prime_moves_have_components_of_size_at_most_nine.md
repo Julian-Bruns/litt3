@@ -1,6 +1,6 @@
 # Proof of prime moves among ordinary genus-two curves in characteristic two
 
-## Double covers
+## Degree 2 covers
 
 First quotient by the hyperelliptic involution. This gives a projective line with three stack points of order two. At \(0,1,\infty\) its local extensions have simple-pole coefficients \(a,b,c\). These are intrinsic once the three points are ordered. In fact at a stack point the completed extension is recovered from any étale atlas with algebraically closed residue field by taking a lift of the point. The completed local ring on a common refinement is unchanged on both sides. For a quadratic extension in reduced form a simple principal part is unique.
 
@@ -50,6 +50,6 @@ Its representative is invariant modulo \(h\), hence belongs to the [translation 
 \]
 Thus \(v=1,d,d+1\). Since \(v^3=q^3\), this proves the restriction.
 
-For sharpness take \(b=c\). Let \(s^2+s=d^2(t^2+t)\). Over \(X\) this defines an étale cover of degree at most two by the same local calculation, or by replacing \(s\) with \(s+d\cdot t\), which changes the right side to \(a t\). That Artin–Schreier class is locally trivial at infinity by the equation of \(X\) and regular elsewhere. Choose a component. Then \(ds/(s^2+s)=h\) and \(s h\) is fixed and regular. At infinity its ratio to \(g\) is \(d\). At \(t=0,1\) the corresponding simple-pole coefficients for \(s=0,1\) are both \(b d^2\), since the local parameters at those branches satisfy \(s-s(P)=d^2(t-t(P))+O((t-t(P))^2)\). Equivalently the term \(b d^2/(s-s(P))\) has the same polar part as \(b/(t-t(P))\). The local test gives, after at most one more étale double, a second leg to the curve with coefficients \(a/d^3,b d^2,b d^2\). The first composite has 2-group monodromy. Replacing \(d\) by \(d+1\) realizes the third value, and the identity realizes \(a\).
+For sharpness take \(b=c\). Let \(s^2+s=d^2(t^2+t)\). Over \(X\) this defines a cover of degree at most two by the same local calculation, or by replacing \(s\) with \(s+d\cdot t\), which changes the right side to \(a t\). That Artin–Schreier class is locally trivial at infinity by the equation of \(X\) and regular elsewhere. Choose a component. Then \(ds/(s^2+s)=h\) and \(s h\) is fixed and regular. At infinity its ratio to \(g\) is \(d\). At \(t=0,1\) the corresponding simple-pole coefficients for \(s=0,1\) are both \(b d^2\), since the local parameters at those branches satisfy \(s-s(P)=d^2(t-t(P))+O((t-t(P))^2)\). Equivalently the term \(b d^2/(s-s(P))\) has the same polar part as \(b/(t-t(P))\). The local test gives, after at most one more degree 2 cover, a second leg to the curve with coefficients \(a/d^3,b d^2,b d^2\). The first composite has 2-group monodromy. Replacing \(d\) by \(d+1\) realizes the third value, and the identity realizes \(a\).
 
 [Statement](../../Theorems/involutions/ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md#a-shared-fibre)

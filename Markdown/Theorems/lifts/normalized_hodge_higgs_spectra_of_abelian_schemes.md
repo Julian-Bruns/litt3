@@ -49,6 +49,6 @@ The right endpoint is attained even with strongly semistable Hodge bundle. This 
 \]
 jointly with **all four extra conditions** for \(D\), together with a sequence of positive values tending to \(0\) attained with strongly semistable Hodge bundle. Passing from \(\mathcal H_T(X)\) to a uniform positive interval inside \(\mathcal H(X)=\bigcap_T\mathcal H_T(X)\) in characteristic \(p\) reduces to displacing the supersingular locus on a single quaternionic Shimura curve \(\mathcal S_D(N)\) over \(\overline{\mathbf F}_p\) (as realized at \(p=5\) via \(B\sim X_1^6(7)\)).
 
-On any curve in the Bolza class there are families of value \(1\) with pairwise disjoint nonempty nonordinary loci, avoiding any prescribed finite set. For each \(m\ge1\) a single étale level carries a product of \(m\) such quaternionic surfaces with connected monodromy \(\mathrm{SL}_2^m\) for \(\ell\nmid 2\cdot3\cdot5\cdot7\). For \(m>1\) neither this product nor its Weil restriction lifts as a polarized family with its base to mixed characteristic.
+On any curve in the Bolza class there are families of value \(1\) with pairwise disjoint nonempty nonordinary loci, avoiding any prescribed finite set. For each \(m\ge1\) a single cover carries a product of \(m\) such quaternionic surfaces with connected monodromy \(\mathrm{SL}_2^m\) for \(\ell\nmid 2\cdot3\cdot5\cdot7\). For \(m>1\) neither this product nor its Weil restriction lifts as a polarized family with its base to mixed characteristic.
 
 [Proof](../../Proofs/lifts/normalized_hodge_higgs_spectra_of_abelian_schemes.md)

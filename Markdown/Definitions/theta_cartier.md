@@ -14,7 +14,7 @@ This convention fixes the twist: B_{1,C} is on C^(1), not on C. For an
 etale q:W→C the comparison uses q^(1)*B_{1,C}=B_{1,W}. The a-number is
 a(C)=dim H^0(C^(1),B_{1,C}), equivalently the dimension of the Cartier
 kernel on regular differentials. Ordinarity means Frobenius on
-H^1(O_C) is invertible; it is not preserved by arbitrary etale covers.
+H^1(O_C) is invertible; it is not preserved by arbitrary covers.
 
 For genus two in odd characteristic, Pauly's normalized Raynaud bundle
 R_kappa is a separate rank-four degree-zero construction. Set
@@ -41,4 +41,4 @@ multiplicity, whereas a set of its geometric points does not.
 
 For X←Z→Y, the *two-endpoint parameter family* consists of actual line
 bundles f^(1)*L⊗g^(1)*M on Z^(1). Generic vanishing on this family is
-an additional assertion, not implied by the definition of a bi-etale span.
+an additional assertion, not implied by the definition of a common cover.

@@ -6,9 +6,9 @@ One can choose \(w\in H^0(X,L)\) **on this very curve** with simple zero divisor
 \[
         E_w=\{j:\ d(w\sqrt{dj})|_D=0\}.
 \]
-Here \(\sqrt{dj}\) is a meromorphic section of \(\theta\), and the differential of \(w\sqrt{dj}\) uses square frames of \(B^2\). Then \(E_w\) admits a filtration by positive lines after a finite étale cover. Such sections \(w\) include the reduced-divisor part of a hypersurface of degree \(g-1-\deg L\) in the given linear system.
+Here \(\sqrt{dj}\) is a meromorphic section of \(\theta\), and the differential of \(w\sqrt{dj}\) uses square frames of \(B^2\). Then \(E_w\) admits a filtration by positive lines after a cover. Such sections \(w\) include the reduced-divisor part of a hypersurface of degree \(g-1-\deg L\) in the given linear system.
 
-In particular, at each point of \(D\) one may prescribe the value of \(d(w\sqrt{dj})\) in \(K B^2\) independently. There is a rational function \(j\) realizing the values on every sheet of a further connected finite étale cover, with no poles outside \(D\) and a simple pole at every point of \(D\). The leading coefficients can avoid any given finite sets. This works also after any intervening étale change, for new data on that level.
+In particular, at each point of \(D\) one may prescribe the value of \(d(w\sqrt{dj})\) in \(K B^2\) independently. There is a rational function \(j\) realizing the values on every sheet of a further cover, with no poles outside \(D\) and a simple pole at every point of \(D\). The leading coefficients can avoid any given finite sets. This works also after any intervening étale change, for new data on that level.
 
 ## Odd roots of the canonical theta characteristic
 

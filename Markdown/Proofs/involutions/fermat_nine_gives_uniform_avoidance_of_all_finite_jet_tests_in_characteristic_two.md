@@ -19,7 +19,7 @@ Use the automorphism
 \[
               \alpha:(z,w)\longmapsto(z+1,w+z+\omega).
 \]
-Choose lifts \(P,Q\) as above over a point with \(z=\omega\) and its image by \(\alpha\). The normalized relation \(\pi(Q)=\alpha\pi(P)\) gives an étale span by tame uniqueness at the unique branch value. Use the component through this pair. Its path germ \(f:P\to Q\) is defined over \(\mathbf F_{64}\) by the local isomorphisms there.
+Choose lifts \(P,Q\) as above over a point with \(z=\omega\) and its image by \(\alpha\). The normalized relation \(\pi(Q)=\alpha\pi(P)\) gives a common cover by tame uniqueness at the unique branch value. Use the component through this pair. Its path germ \(f:P\to Q\) is defined over \(\mathbf F_{64}\) by the local isomorphisms there.
 
 ## The third coefficient
 

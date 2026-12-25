@@ -1,6 +1,6 @@
-# Étale levels carry isotropic pencils with prescribed jets in characteristic five
+# Covers carry isotropic pencils with prescribed jets in characteristic five
 
-Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic \(5\). On some connected finite étale level \(U\to X\) there are exact regular differentials \(\alpha,\beta\) with the following properties.
+Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic \(5\). On some cover \(U\to X\) there are exact regular differentials \(\alpha,\beta\) with the following properties.
 
 * They have no common zero and their [Raynaud pairing](pairing_of_regular_exact_differentials.md) vanishes.
 * They are independent in **every fibre** of the rank-four bundle of locally exact forms on \(U^{(1)}\). Their Wronskian \(w\) has only simple zeros.

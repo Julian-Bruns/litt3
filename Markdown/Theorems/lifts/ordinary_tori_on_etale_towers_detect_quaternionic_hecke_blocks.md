@@ -8,6 +8,6 @@ More generally, the smallest Serre–Tate formal subtorus containing the germ of
 
 At one ordinary quaternionic point \(x\) on a finite level, any pointed tower automorphism that commutes with an infinite-order Serre–Tate power acts in that coordinate by \(q\mapsto q^{\alpha/\bar\alpha}\) for a quaternion-linear quasi-endomorphism \(\alpha\) of the abelian surface at \(x\). The ratio uses one of the two embeddings of its imaginary quadratic commutant into \(\mathbf Q_p\).
 
-On the Bolza étale tower this distinguishes the ordinary subgroups from discriminants six and fourteen at every point where both chosen pullbacks are ordinary. On the full tower their discriminant labels are invariant under transport. Distinct labels may both occur on one common finite étale level.
+On the Bolza étale tower this distinguishes the ordinary subgroups from discriminants six and fourteen at every point where both chosen pullbacks are ordinary. On the full tower their discriminant labels are invariant under transport. Distinct labels may both occur on one common cover.
 
 [Proof](../../Proofs/lifts/ordinary_tori_on_etale_towers_detect_quaternionic_hecke_blocks.md)

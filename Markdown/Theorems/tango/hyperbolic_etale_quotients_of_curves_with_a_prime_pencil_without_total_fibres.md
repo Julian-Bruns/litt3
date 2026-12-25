@@ -16,6 +16,6 @@ Take a positive-genus curve \(R\) with a degree-\(p\) function \(t\) whose only 
 \]
 Conversely their compositum always gives **both étale legs** of degree \(p\), and has a degree-\(p\) pencil without total fibres. This construction allows isomorphic targets too.
 
-The pencil condition is on the common source. Arbitrary further étale covers need not preserve it.
+The pencil condition is on the common source. Arbitrary further covers need not preserve it.
 
 [Proof](../../Proofs/tango/hyperbolic_etale_quotients_of_curves_with_a_prime_pencil_without_total_fibres.md)

@@ -2,7 +2,7 @@
 
 [Statement](../../Theorems/actions/lifting_finite_torsors_on_the_etale_tower.md)
 
-We use [Esnault–Hô Hai–Sun, Theorems 2.9 and 3.5](https://page.mi.fu-berlin.de/esnault/preprints/helene/83nori070514c.pdf#page=13). Representations of \(\Lambda_X\) are the local finite bundles on pointed étale levels with morphisms after refinement. Restricting to levels above any one cover is cofinal, giving invariance. A finite quotient descends to one such level. Indeed its coordinate algebra factors through the connected part of some finite quotient of \(P_X\). Kill that quotient's component group on a connected étale level. The connected image stays full by invariance, giving the desired quotient there. Over a perfect field the reduced subgroup of each finite group scheme splits the component map, functorially. Taking limits gives \(P_X=\Lambda_X\rtimes\Pi_X\).
+We use [Esnault–Hô Hai–Sun, Theorems 2.9 and 3.5](https://page.mi.fu-berlin.de/esnault/preprints/helene/83nori070514c.pdf#page=13). Representations of \(\Lambda_X\) are the local finite bundles on pointed covers with morphisms after refinement. Restricting to levels above any one cover is cofinal, giving invariance. A finite quotient descends to one such level. Indeed its coordinate algebra factors through the connected part of some finite quotient of \(P_X\). Kill that quotient's component group on a cover. The connected image stays full by invariance, giving the desired quotient there. Over a perfect field the reduced subgroup of each finite group scheme splits the component map, functorially. Taking limits gives \(P_X=\Lambda_X\rtimes\Pi_X\).
 
 ## Keeping the prescribed étale information
 

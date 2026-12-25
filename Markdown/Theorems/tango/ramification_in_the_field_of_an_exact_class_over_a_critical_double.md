@@ -2,7 +2,7 @@
 
 Work over an algebraically closed field of characteristic three. Let \(t:U\to\mathbf P^1\) be a separable map of degree \(n\) with only simple ramification, \(S\) its critical set, and \(Y\to U\) a double branched precisely at \(S\). Use smooth projective connected curves with \(Y\) hyperbolic. This includes [all ordinary hyperelliptic curves](a_finite_test_for_prescribed_simple_ramification_on_the_etale_tower_in_characteristic_three.md#the-same-bundle-on-the-double) over their double line.
 
-Let \(Z\to Y\) be **any finite étale level**. For a rational exact class on \(Z\) denote by \(R\) its reduced divisor of orders one modulo three. Take any intermediate field of \(Z/U\) over which the class is defined,
+Let \(Z\to Y\) be **any cover**. For a rational exact class on \(Z\) denote by \(R\) its reduced divisor of orders one modulo three. Take any intermediate field of \(Z/U\) over which the class is defined,
 \[
               Z\xrightarrow{\ a\ } W\xrightarrow{\ d\ } U ,
 \]

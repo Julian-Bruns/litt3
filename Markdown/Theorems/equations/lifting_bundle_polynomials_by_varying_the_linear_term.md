@@ -8,7 +8,7 @@ where \(t\) is a global section, \(\lambda\) is linear, and \(H\) admits a polyn
 \[
                         C=A\times_{W,\lambda} S .
 \]
-If \(C\) has a filtration by positive lines, then on a connected finite étale level there is an affine family of sections \(\xi\) of \(S\) such that **every \(T(\xi)\) lifts to a section of \(A\)**. In each fibre the family of \(\xi\) takes every value. No positivity is required of the kernel of \(A\to W\).
+If \(C\) has a filtration by positive lines, then on a cover there is an affine family of sections \(\xi\) of \(S\) such that **every \(T(\xi)\) lifts to a section of \(A\)**. In each fibre the family of \(\xi\) takes every value. No positivity is required of the kernel of \(A\to W\).
 
 More generally prescribe jets of \(\xi\) along an effective divisor \(D\) on \(X\), pulled up on every sheet. It suffices that \(C(-D)\) have such a filtration. The family then takes every value away from \(D\).
 

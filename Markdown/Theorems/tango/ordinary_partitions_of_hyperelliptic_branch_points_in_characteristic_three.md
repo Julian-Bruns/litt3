@@ -8,7 +8,7 @@ Call a partition **ordinary** if both parts are even and the double lines they d
   \[
                  a(X)\le k\le g+1-a(X).
   \]
-* For a nonempty proper even part \(I\) the corresponding connected étale double of \(X\) has ordinary Prym exactly when the partition is ordinary. Such a double always exists.
+* For a nonempty proper even part \(I\) the corresponding degree 2 cover of \(X\) has ordinary Prym exactly when the partition is ordinary. Such a double always exists.
 
 ## Nearest ordinary partition
 

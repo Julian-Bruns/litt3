@@ -12,9 +12,9 @@ The [normalized signatures](../../Theorems/monodromy/coprime_roquette_defects_bo
 
 The local generators sum to zero and generate the indicated group. Kummer equations, one for each cyclic coordinate, give the connected cover for arbitrary distinct marked points. Its ramification is exactly the indicated weights, so it is an étale scheme atlas. Its degree is \(k\) in each row and its genus is two by Hurwitz.
 
-For \((2,2,2,3)\), first take the rational double cover branched at two of the order-two marks. This leaves an orbifold of signature \((2,2,3,3)\), so the cyclic degree-six construction gives a degree-twelve atlas of the original core.
+For \((2,2,2,3)\), first take the rational degree 2 approximate cover (not unramified) branched at two of the order-two marks. This leaves an orbifold of signature \((2,2,3,3)\), so the cyclic degree-six construction gives a degree-twelve atlas of the original core.
 
-For \((2,2,2,4)\) and \((2,2,2,6)\), take the elliptic double cover branched at all four marks. The elliptic chart has one mark of order two or three, respectively. In the first case the [uniform elliptic double-fibre construction](../../Theorems/partners/one_marked_elliptic_atlases_and_bolza.md) gives a degree-four genus-two atlas over that chart, and hence degree eight over the core.
+For \((2,2,2,4)\) and \((2,2,2,6)\), take the elliptic degree 2 approximate cover (not unramified) branched at all four marks. The elliptic chart has one mark of order two or three, respectively. In the first case the [uniform elliptic double-fibre construction](../../Theorems/partners/one_marked_elliptic_atlases_and_bolza.md) gives a degree-four genus-two atlas over that chart, and hence degree eight over the core.
 
 For the order-three mark, translate it to the elliptic origin and write
 \[

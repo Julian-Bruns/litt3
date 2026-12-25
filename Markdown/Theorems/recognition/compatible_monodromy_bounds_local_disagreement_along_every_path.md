@@ -2,7 +2,7 @@
 
 Let \(f:C\to X,\ g:C\to Y\) be finite separable maps of smooth projective connected hyperbolic curves over an algebraically closed field. Keep these endpoints and use the degrees \(d,e\) on this source. Put \(b_Z=g_Z-1\).
 
-Call two finite monodromy actions **compatible** when they are representations of \(\Pi_X,\Pi_Y\) in the same finite group and their pullbacks to \(\Pi_C\) agree up to conjugacy. Their size here is the **smaller** order of the two images. Equivalently one can use paired finite étale covers with isomorphic pullbacks and take the orders of the permutation groups. Two connected such covers of degree \(m\) give size at least \(m\).
+Call two finite monodromy actions **compatible** when they are representations of \(\Pi_X,\Pi_Y\) in the same finite group and their pullbacks to \(\Pi_C\) agree up to conjugacy. Their size here is the **smaller** order of the two images. Equivalently one can use paired covers with isomorphic pullbacks and take the orders of the permutation groups. Two connected such covers of degree \(m\) give size at least \(m\).
 
 ## A threshold for recovering a true cover
 
@@ -12,7 +12,7 @@ at each source point, for parameters on the three curves. If
 \[
                         q>4(b_X+b_Y)
 \]
-and there are compatible actions of unbounded size, the joint normalization of the two maps is an actual common finite étale cover.
+and there are compatible actions of unbounded size, the joint normalization of the two maps is a common cover.
 
 In fact put \(\epsilon=1-4(b_X+b_Y)/q\). Unless the joint normalization is étale over both endpoints, **every** compatible pair has size at most
 \[

@@ -1,4 +1,4 @@
-# First Frobenius instability bounds deformations of coreless étale spans
+# First Frobenius instability bounds deformations of coreless common covers
 
 Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be finite étale maps of smooth projective connected hyperbolic curves over \(k=\overline{\mathbf F}_p\) with \(k(X)\cap k(Y)=k\) in \(k(C)\). Put \(a=g(X)-1\). For \(b\ge1\) let \(W_b\) be the space of pairs of classes in \(H^1(X,T_X^b)\) and \(H^1(Y,T_Y^b)\) with equal pullbacks on \(C\). In particular \(W_1\) is the space of marked first-order deformations of the whole diagram.
 
@@ -9,7 +9,7 @@ For the usual tangent space \(W_1\) in characteristic \(p\ge5\) there are just t
 * \(s<a\). Then \(W_1\) is exactly the space of matched polar parts of vector fields on the endpoint sets of order at most \(\lfloor(a-1)/s\rfloor\). Its dimension is at most that bound.
 * \(s=(p^e-1)a\), \(e\ge1\). Then \(\dim W_1=1\). The maximal destabilizing line at the first unstable Frobenius pullback \(e\) projects to \(\mathcal O_X(-S_X)\), and a matched rational section of \(\omega_X^{1-p^e}\) has divisor \(-2S_X\). The same holds on \(Y\).
 
-In every characteristic a genus-two endpoint gives \(\dim W_1\le1\). For Bolza and \(R_{125}\) a nonzero tangent on a coreless span forces the two sizes \(5^e-1\) and \(61(5^e-1)\) on that very diagram.
+In every characteristic a genus-two endpoint gives \(\dim W_1\le1\). For Bolza and \(R_{125}\) a nonzero tangent on a coreless common cover forces the two sizes \(5^e-1\) and \(61(5^e-1)\) on that very diagram.
 
 ## All weights and small characteristics
 

@@ -1,6 +1,6 @@
 # Component norms factor through small tame Roquette atlases
 
-Let \(m\ge2\) and \(n>m\) be integers with coprime Roquette genus defects \(B=a_{5^m}\) and \(A=a_{5^n}\). Suppose an actual common finite étale span has a tame rational core \(\mathcal S\) with normalized atlas degrees \(kA,kB\). Assume \(2^{v_2(n)}>6\) (i.e. \(8\mid n\)), that \(n\) is sufficiently large, and that \(5^n>10k^2B\).
+Let \(m\ge2\) and \(n>m\) be integers with coprime Roquette genus defects \(B=a_{5^m}\) and \(A=a_{5^n}\). Suppose a common cover has a tame rational core \(\mathcal S\) with normalized atlas degrees \(kA,kB\). Assume \(2^{v_2(n)}>6\) (i.e. \(8\mid n\)), that \(n\) is sufficiently large, and that \(5^n>10k^2B\).
 
 Every maximal intermediate tower of the larger atlas has a first large primitive step
 \[

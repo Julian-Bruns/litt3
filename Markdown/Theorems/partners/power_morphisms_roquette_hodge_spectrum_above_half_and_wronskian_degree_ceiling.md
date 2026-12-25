@@ -17,7 +17,7 @@ For \(m\mid n\) put \(d=(Q-1)/(q-1)\). For odd \(a\) the map to \(R_q\)
 \[
              (u,v)=(x^d,x^{(d-1)/2}y)
 \]
-has degree \(d\). For even \(a\) use the connected étale double \(Z\to R_Q\) obtained by adjoining \(t^2=x\), with \(v=t^{d-1}y\). It then has degree \(2d\). In both cases the ramification index is \(d\) at the points over zero and infinity, and one elsewhere. For either map \(f:Y\to R_q\),
+has degree \(d\). For even \(a\) use the degree 2 cover \(Z\to R_Q\) obtained by adjoining \(t^2=x\), with \(v=t^{d-1}y\). It then has degree \(2d\). In both cases the ramification index is \(d\) at the points over zero and infinity, and one elsewhere. For either map \(f:Y\to R_q\),
 \[
  \frac{\deg f\,(g(R_q)-1)}{g(Y)-1}=\frac{(q-3)(Q-1)}{(q-1)(Q-3)}.
 \]

@@ -1,10 +1,10 @@
-# Jet-dense étale correspondences from three tame fibres in every odd characteristic
+# Jet-dense common covers from three tame fibres in every odd characteristic
 
 Over \(\overline{\mathbf F}_p\) take **any** odd prime power \(q=p^e\ge5\), \(d=q+2\), and the smooth curve
 \[
                   C_d:\quad c^d=a(1-a).
 \]
-There is a single smooth connected finite étale span
+There is a single smooth common cover
 \[
                      C_d\ \xleftarrow{f}\ Z\ \xrightarrow{g}\ C_d
 \]

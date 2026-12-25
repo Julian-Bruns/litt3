@@ -2,7 +2,7 @@
 
 Let \(X\) be a smooth projective connected hyperbolic curve with a [Tango structure](affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md), over an algebraically closed field of characteristic \(p>0\). In particular this includes every such curve in characteristic two. Let \(N\) be a line bundle and put \(r=p^e,\ Q=p^{e+a}\), \(e\ge1,\ a\ge0\).
 
-On a connected finite étale level, with pullbacks understood, there is a rank-\(r\) subbundle \(W\subset F_*^{e+a}N\) such that
+On a cover, with pullbacks understood, there is a rank-\(r\) subbundle \(W\subset F_*^{e+a}N\) such that
 \[
                         F^{a*}W\simeq F_*^e N .
 \]

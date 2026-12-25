@@ -7,7 +7,7 @@ Let \(X\) be smooth projective connected over an algebraically closed field of c
 \]
 use the principal parts of the indicated lists. The first is the [primitive class](pure_power_poles_for_primitives_on_an_etale_tower.md). Both are independent of all choices and commute with étale pullback. Write \({\rm nil}\) for projection to the nilpotent factor of Frobenius.
 
-Suppose that on some connected finite étale level \(f\) can be taken with pole divisor \(2D\), using pullback notation, and the local quadratic extensions above infinity all have equations
+Suppose that on some cover \(f\) can be taken with pole divisor \(2D\), using pullback notation, and the local quadratic extensions above infinity all have equations
 \[
                     y^2+y=A f^5+B f^3+C_P f ,
                   \qquad A\ne0,\quad A,B\text{ independent of }P .

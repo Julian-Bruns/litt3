@@ -10,7 +10,7 @@ Only finitely many fibres can contain two different classes by the [pair count](
 \[
                 F_{X/k}^*:\operatorname{Pic}^t X_1\to\operatorname{Pic}^{3t}X .
 \]
-If the three-rank were positive this isogeny would have a nontrivial étale quotient, since its geometric kernel has size \(3^{f_X}\) by the factorization of multiplication by three. Such a quotient pulls back to a connected étale cover by the Abel map. Indeed after translation, a disconnected pullback would give a lift of the Abel map to a nontrivial intermediate isogeny, hence a section of that isogeny by the universal property of the Jacobian. Connectedness persists after purely inseparable pullback, contradicting the lift. Now the kernel has just one geometric point. A line with the given pullback admits at most one class, since its adjoint map is an isomorphism up to scalar.
+If the three-rank were positive this isogeny would have a nontrivial étale quotient, since its geometric kernel has size \(3^{f_X}\) by the factorization of multiplication by three. Such a quotient pulls back to a cover by the Abel map. Indeed after translation, a disconnected pullback would give a lift of the Abel map to a nontrivial intermediate isogeny, hence a section of that isogeny by the universal property of the Jacobian. Connectedness persists after purely inseparable pullback, contradicting the lift. Now the kernel has just one geometric point. A line with the given pullback admits at most one class, since its adjoint map is an isomorphism up to scalar.
 
 ## The tensor
 

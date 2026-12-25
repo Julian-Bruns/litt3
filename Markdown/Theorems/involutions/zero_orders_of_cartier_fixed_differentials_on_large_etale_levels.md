@@ -1,6 +1,6 @@
-# Zero orders of Cartier-fixed differentials on large étale levels
+# Zero orders of Cartier-fixed differentials on large covers
 
-Let \(X\) be a smooth projective connected hyperbolic curve over an algebraically closed field of characteristic \(p>0\). For every sufficiently large prime \(\ell\ne p\), one can choose a cyclic étale cover \(Y\to X\) of degree \(\ell\) with ordinary Prym as follows.
+Let \(X\) be a smooth projective connected hyperbolic curve over an algebraically closed field of characteristic \(p>0\). For every sufficiently large prime \(\ell\ne p\), one can choose a cyclic cover \(Y\to X\) of degree \(\ell\) with ordinary Prym as follows.
 
 Choose a uniformly random nonzero regular Cartier-fixed form \(\eta\) on \(Y\). For fixed \(m\ge1\) put \(t=m-\lfloor m/p\rfloor\). Then
 \[

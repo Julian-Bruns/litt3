@@ -27,7 +27,7 @@ The 2-primary class of \(H_{-1}\) consists of itself and
 \[
        y^2=t^6+t^4+1,\qquad y^2=(t^2-1)(t^4-i),\quad i^2=-1 .
 \]
-Every pair of distinct members already shares an étale double. The other ten constitute the 2-primary class of \(H_1\). On the set consisting of zero, infinity and the roots of \(s^3+s^2+s-1\), choose two points. Put them at zero and infinity, and take as branch points the square roots of the remaining three values. The ten choices are distinct up to isomorphism. The only cubic move between different members is \(H_{-1}\leftrightarrow H_1\), realized by cyclic cubics.
+Every pair of distinct members already shares a degree 2 cover. The other ten constitute the 2-primary class of \(H_1\). On the set consisting of zero, infinity and the roots of \(s^3+s^2+s-1\), choose two points. Put them at zero and infinity, and take as branch points the square roots of the remaining three values. The ten choices are distinct up to isomorphism. The only cubic move between different members is \(H_{-1}\leftrightarrow H_1\), realized by cyclic cubics.
 
 Use the [critical-value coordinates](four_critical_values_classify_genus_two_curves_in_characteristic_three.md) below for an extension-free test. The degrees exhibited to \(H_{-1}\) need not be minimal. Here \(c\) runs through all roots of the indicated polynomial.
 

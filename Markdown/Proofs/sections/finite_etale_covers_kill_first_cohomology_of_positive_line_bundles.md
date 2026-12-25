@@ -35,13 +35,13 @@ The classes with \(1\le r\le2g-1\) span \(H^1(X,\mathcal O_X)\) by duality or \(
 
 ## One cover generating all positive lines
 
-Work on a connected finite étale level \(C\) of genus \(h\) prime to \(2p\). The next subsection constructs such a level with the required prime avoidance.
+Work on a cover \(C\) of genus \(h\) prime to \(2p\). The next subsection constructs such a level with the required prime avoidance.
 
 Embed \(C\) by an Abel map \(i\) into its Jacobian \(J\) and take a symmetric theta line \(H\). The standard Abel–Jacobi identities give \(\deg i^*H=h\) and \(i^*:\operatorname{Pic}^0 J\to\operatorname{Pic}^0 C\) an isomorphism. Choose a line \(A\) of degree one with \(A^h=i^*H\), possible by divisibility. Take a connected component \(W\) of the pullback of \([h]:J\to J\), with maps \(\pi:W\to C,\ j:W\to J\). It is finite étale over \(C\). Since \([h]^*H=H^{h^2}\), the line
 \[
                      \pi^*A\otimes j^*H^{-h}
 \]
-has order dividing \(h\). Kill it by one fixed cyclic étale cover. Every positive line on \(C\) can be written \(A^d\otimes i^*P\) with \(d>0,\ P\in\operatorname{Pic}^0 J\). Its pullback is now pulled back from \(H^{hd}\otimes[h]^*P\) on \(J\). This is generated because it is a translate of a theta power of exponent at least two. This proves uniform generation, also for all positive lines pulled up from \(X\).
+has order dividing \(h\). Kill it by one fixed cyclic cover. Every positive line on \(C\) can be written \(A^d\otimes i^*P\) with \(d>0,\ P\in\operatorname{Pic}^0 J\). Its pullback is now pulled back from \(H^{hd}\otimes[h]^*P\) on \(J\). This is generated because it is a translate of a theta power of exponent at least two. This proves uniform generation, also for all positive lines pulled up from \(X\).
 
 **Lifting symmetries.** The two Jacobian steps together are Galois over any base over which \(C\) is Galois. Indeed write \(T=\pi^*A\otimes j^*H^{-h}\). Each automorphism \(s\) of \(C\) lifts to \(W\) by the induced group automorphism on \(J\) followed by a translation lifting the change of Abel base point under \([h]\). Adjust by \(J[h]\) to preserve the chosen component. This also accounts for all deck translations of \(W/C\).
 
@@ -72,12 +72,12 @@ Every nontrivial common quotient with a solvable group has a cyclic quotient of 
 
 ## Making a positive line effective with prime avoidance
 
-Fix a positive line \(L\) of degree \(d\) over \(\overline{\mathbf F}_p\). The image of \(X^d\to J\) taking a tuple with sum \(D\) to \(\mathcal O(D)L^{-1}\) generates by differences since one entry may vary freely. By [prescribing primary components](../../Theorems/sections/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md), choose \(D\) reduced, avoiding any prescribed finite set of points, with the twist of order prime to any given finite set of primes including \(p\). Indeed the good tuples form a dense open with constructible dense image. Choose two such divisors for each line in the list, avoiding the earlier supports and the primes in all earlier orders at each step. The twists generate a cyclic group. After trivializing it by a connected cyclic étale cover, the two sections for each line have no common zero.
+Fix a positive line \(L\) of degree \(d\) over \(\overline{\mathbf F}_p\). The image of \(X^d\to J\) taking a tuple with sum \(D\) to \(\mathcal O(D)L^{-1}\) generates by differences since one entry may vary freely. By [prescribing primary components](../../Theorems/sections/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md), choose \(D\) reduced, avoiding any prescribed finite set of points, with the twist of order prime to any given finite set of primes including \(p\). Indeed the good tuples form a dense open with constructible dense image. Choose two such divisors for each line in the list, avoiding the earlier supports and the primes in all earlier orders at each step. The twists generate a cyclic group. After trivializing it by a connected cyclic cover, the two sections for each line have no common zero.
 
 ## Other degrees and jets
 
-If a line stays without sections on every étale level, triviality of a pulled-back extension of \(\mathcal O\) by it gives a unique splitting upstairs. Passing to a Galois closure this splitting descends, proving injectivity. This covers negative degree and degree zero except for prime-to-\(p\) torsion, since a trivialization in degree zero on a Galois cover gives a character into \(k^\times\).
+If a line stays without sections on every cover, triviality of a pulled-back extension of \(\mathcal O\) by it gives a unique splitting upstairs. Passing to a Galois closure this splitting descends, proving injectivity. This covers negative degree and degree zero except for prime-to-\(p\) torsion, since a trivialization in degree zero on a Galois cover gives a character into \(k^\times\).
 
-For the trivial line, a class dying on a connected finite étale Galois cover comes from group cohomology in degree one with coefficients in \(k\), by descent of splittings. It thus lies in the \(k\)-span of classes of \(\mathbf F_p\)-torsors. Conversely these classes die on finite étale covers, and their span is the Frobenius-stable part by Artin–Schreier and semilinear algebra. Common refinements give the asserted degree-zero criterion.
+For the trivial line, a class dying on a Galois cover comes from group cohomology in degree one with coefficients in \(k\), by descent of splittings. It thus lies in the \(k\)-span of classes of \(\mathbf F_p\)-torsors. Conversely these classes die on covers, and their common cover is the Frobenius-stable part by Artin–Schreier and semilinear algebra. Common refinements give the asserted degree-zero criterion.
 
-For jets kill \(H^1(X,L(-Z))\) under pullback and apply the boundary map of the restriction sequence. For points in the inverse limit first choose a finite level separating them and of sufficiently large degree to make the pulled-back line degree exceed the total prescribed length. Such levels exist by taking further cyclic prime-to-\(p\) étale covers.
+For jets kill \(H^1(X,L(-Z))\) under pullback and apply the boundary map of the restriction sequence. For points in the inverse limit first choose a finite level separating them and of sufficiently large degree to make the pulled-back line degree exceed the total prescribed length. Such levels exist by taking further cyclic prime-to-\(p\) covers.

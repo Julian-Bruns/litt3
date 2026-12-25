@@ -23,13 +23,13 @@ Take \(Q\) outside the branch set of \(w\), of arbitrarily large degree \(d\). S
 \]
 of the \(n\) points above \(Q\), keeping a nonzero form. Choose \(d\) large enough that \(k_n\le n\).
 
-On \(W\times_C C_n\) the pulled form is regular. In a parameter the pullback of a logarithmic pole has residue multiplied by the index, hence zero over \(T\). The form stays nonzero on each component by separability. There are at least \(m d k_n\) distinct qualifying zeros, and the sum of genus minus one is \(n(g_W-1)\) since the projection to \(W\) is étale. Choose a geometric component with ratio at least the ratio of these totals. It is an étale level with \(\ell\)-group monodromy over \(W\).
+On \(W\times_C C_n\) the pulled form is regular. In a parameter the pullback of a logarithmic pole has residue multiplied by the index, hence zero over \(T\). The form stays nonzero on each component by separability. There are at least \(m d k_n\) distinct qualifying zeros, and the sum of genus minus one is \(n(g_W-1)\) since the projection to \(W\) is étale. Choose a geometric component with ratio at least the ratio of these totals. It is a cover with \(\ell\)-group monodromy over \(W\).
 
 There are at most \(m\) geometric components by projection to \(C_n\). Thus a single constant extension of degree \(m!\) suffices for all choices. The counted images on \(W\) still have degree at least \(d/m!\) over those constants. For any cutoff first choose \(d\) above it by this factor, then let \(n\) tend to infinity. This gives the bound without varying the initial bridge or field.
 
 ## Small genera and the quintics
 
-When \(g\ge2\), pull back first along a connected étale cover of \(C\) of sufficiently large degree, for instance by iterating cyclic prime-to-\(p\) covers. Any component upstairs is still étale over \(W\), with the divisibility intact over any lift of a marked point. Genus at least four suffices with \(u=1\).
+When \(g\ge2\), pull back first along a cover of \(C\) of sufficiently large degree, for instance by iterating cyclic prime-to-\(p\) covers. Any component upstairs is still étale over \(W\), with the divisibility intact over any lift of a marked point. Genus at least four suffices with \(u=1\).
 
 For a ramified cyclic \(p\)-map to an elliptic curve, pull back first by multiplication by \(\ell\), giving a connected curve by coprimality. Over a branch point there are now at least four conjugate places on the elliptic base. In translated coordinates they have identical Artin–Schreier principal parts. Use one part and its negative at two such places, and no others. Their residues against an invariant differential cancel, so these are the principal parts of a global rational function by Serre duality. Its Artin–Schreier curve has genus \(1+(p-1)(j+1)\ge2\) for local jump \(j\). It matches the original completions at the two places and is unramified elsewhere. The normalized product is connected by the remaining branch points, étale over the first curve and ramified cyclic of degree \(p\) over the new base. Apply the preceding case.
 

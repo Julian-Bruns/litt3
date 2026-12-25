@@ -14,7 +14,7 @@ For each point \(P\) and each line in \(E_P\), the elementary modification impos
 
 ## Cyclic generation
 
-Let \(t\) be an allowed twist on a component \(Z\). The [cyclic selection lemma](../../Theorems/sections/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md) lets us choose successive twists in any nonempty opens of \(Z\), all in one cyclic group of order prime to \(S\). Choose sections spanning at one point. Their wedge vanishes at only finitely many points. At each of these, choose sections spanning the fibre, using the dimension estimates to avoid any prescribed line. Trivializing the cyclic group by a connected étale cover now gives generation. Conversely a section on an abelian cover of order prime to \(S\) has a nonzero character component, giving a twist of the required order.
+Let \(t\) be an allowed twist on a component \(Z\). The [cyclic selection lemma](../../Theorems/sections/prescribing_primary_components_on_subvarieties_of_abelian_varieties.md) lets us choose successive twists in any nonempty opens of \(Z\), all in one cyclic group of order prime to \(S\). Choose sections spanning at one point. Their wedge vanishes at only finitely many points. At each of these, choose sections spanning the fibre, using the dimension estimates to avoid any prescribed line. Trivializing the cyclic group by a cover now gives generation. Conversely a section on an abelian cover of order prime to \(S\) has a nonzero character component, giving a twist of the required order.
 
 ## Exceptional divisors
 
@@ -22,7 +22,7 @@ If no allowed twist exists, no component generates \(J\) by differences, by the 
 
 There are at least two such quotients since \(2\Theta\) is ample and \(g\ge2\). Two distinct degree-two maps so obtained give a birational map to their joint image, since coincident subfields would give the same kernel on \(J\). Castelnuovo–Severi gives \(g\le5\). Also Serre duality preserves \(\Theta_E\) under \(T\mapsto K_X(\det E)^{-1}T^{-1}\). It must preserve each of these fibres separately. If \(2\notin S\) and \(K_X(\det E)^{-1}\) has order prime to \(S\), the image point on each elliptic quotient has order prime to \(S\), since twice that point is the image of the translating line. It lifts to such a point of \(J\) by dropping the \(S\)-part of any lift.
 
-Finally raise the genus above five by a cyclic étale cover of sufficiently large prime degree outside \(S\). Stability persists. A destabilizing line of strictly greater slope would be unique and descend. A unique equal-slope subline would likewise descend, and two distinct ones would split the bundle. But its endomorphisms are scalars by the character decomposition, since \(E\simeq E\otimes T\) for a character twist would force \(T^2=1\). Now use the one-step result upstairs.
+Finally raise the genus above five by a cyclic cover of sufficiently large prime degree outside \(S\). Stability persists. A destabilizing line of strictly greater slope would be unique and descend. A unique equal-slope subline would likewise descend, and two distinct ones would split the bundle. But its endomorphisms are scalars by the character decomposition, since \(E\simeq E\otimes T\) for a character twist would force \(T^2=1\). Now use the one-step result upstairs.
 
 ## Exact forms
 

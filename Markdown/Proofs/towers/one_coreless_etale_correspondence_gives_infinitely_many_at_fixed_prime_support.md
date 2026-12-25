@@ -36,7 +36,7 @@ For compact \(U\le K\le A\), the kernel of \(K\) on \(K/U\) contains \(N\). The 
 
 ## Ascending chains
 
-Suppose \(K_n\) are strictly increasing compact open groups. The first contains the deck group \(U\) of some finite étale level \(X\), by the topology on \(M\). The resulting orbifold atlases from \(X\) have degrees \(d_n=[K_n:U]\to\infty\), impossible in characteristic zero by Hurwitz.
+Suppose \(K_n\) are strictly increasing compact open groups. The first contains the deck group \(U\) of some cover \(X\), by the topology on \(M\). The resulting orbifold atlases from \(X\) have degrees \(d_n=[K_n:U]\to\infty\), impossible in characteristic zero by Hurwitz.
 
 In positive characteristic every sufficiently large atlas has just one wild value. Fix a tower point above it at the first such stage. Its stabilizers in \(K_n\) act faithfully on the same formal disc. Indeed, divide first by the normal core of \(U\) in \(K_n\). This core acts simply transitively on the lifts of the point from its finite level, so the stabilizer maps isomorphically to the inertia there. All completions above \(X\) are unchanged.
 

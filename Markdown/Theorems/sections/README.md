@@ -1,8 +1,8 @@
-# Cohomology and interpolation on étale covers
+# Cohomology and interpolation on covers
 
 [All papers](../README.md) · [PDF](../../../Papers/sections.pdf)
 
-A section with prescribed local values is often the missing ingredient in a map of curves. A finite étale cover can kill its obstruction in first cohomology. We begin with the uniform result for positive line bundles, pass to filtrations and Frobenius descent, and then ask how to find the required sublines. The last part develops the estimates on families of sections used in those constructions.
+A section with prescribed local values is often the missing ingredient in a map of curves. A cover can kill its obstruction in first cohomology. We begin with the uniform result for positive line bundles, pass to filtrations and Frobenius descent, and then ask how to find the required sublines. The last part develops the estimates on families of sections used in those constructions.
 
 ## Uniform vanishing and generation
 

@@ -19,7 +19,7 @@ Absorb this remaining degree in the ternary summand via the trace form
  H(A_2)\oplus\epsilon \simeq
  \epsilon\otimes\operatorname{End}_0(\mathcal O\oplus(A_2\otimes\epsilon)).
 \]
-Indeed the two off-diagonal entries pair and the diagonal contributes the scalar line before twisting. Deform the inner rank-two bundle to \(\pi_*S\) for any connected étale double \(\pi:T'\to T\) with involution \(\sigma\), taking \(S^2=\pi^*D\) for \(\deg D=d\). Such a root exists by divisibility and \(\deg\pi_*S=d\). By projection formula
+Indeed the two off-diagonal entries pair and the diagonal contributes the scalar line before twisting. Deform the inner rank-two bundle to \(\pi_*S\) for any degree 2 cover \(\pi:T'\to T\) with involution \(\sigma\), taking \(S^2=\pi^*D\) for \(\deg D=d\). Such a root exists by divisibility and \(\deg\pi_*S=d\). By projection formula
 \[
              \operatorname{End}(\pi_*S)=\pi_*\mathcal O\oplus\pi_*(S/\sigma^*S).
 \]
@@ -37,4 +37,4 @@ On \(E=F_*\theta\) use the pairing \(C(st)\). It is perfect since locally the co
 
 For \(p=3\) start with a saturated isotropic line \(M\subset F_*\theta\) by Tsen. The adjoint section in \(\theta F^*M^{-1}\) has orders zero or two, since saturation bounds them by two and Cartier excludes one. Thus \(b-3\deg M\) is even and \(A=M\tau^{-1}\) has even degree. Degeneration gives \(H(A)\oplus\epsilon\) in \(V\)'s component. By the same trace description, we may replace \(A\) by **any** \(L\) of even degree. Indeed deform the inner rank-two bundle to \(B\oplus(BL\epsilon)\) with \(2\deg B=\deg A-\deg L\). Take the largest even degree at most \(-b\). The persistence proof still applies since the general \(L^\vee\epsilon\) has degree at least \(b\). Twisting back gives degree at least zero or minus one as claimed.
 
-When the twist has order prime to \(p\), trivialize \(N\) on its cyclic étale cover, using the corresponding cover of \(X\). The Cartier equation in this trivialization gives an actual regular exact differential by the Cartier criterion. All degree-zero lines over the finite field closure are torsion and a Jacobian of \(p\)-rank zero has no nontrivial geometric \(p\)-torsion. For \(p=5,\ g\le3\) the divisor of \(s\) has degree at most two and cannot have multiplicity two.
+When the twist has order prime to \(p\), trivialize \(N\) on its cyclic cover, using the corresponding cover of \(X\). The Cartier equation in this trivialization gives an actual regular exact differential by the Cartier criterion. All degree-zero lines over the finite field closure are torsion and a Jacobian of \(p\)-rank zero has no nontrivial geometric \(p\)-torsion. For \(p=5,\ g\le3\) the divisor of \(s\) has degree at most two and cannot have multiplicity two.

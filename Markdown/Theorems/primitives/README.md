@@ -2,9 +2,9 @@
 
 [All papers](../README.md) · [PDF](../../../Papers/primitives.pdf)
 
-The differential of a rational function constrains its ramification, but changing the function by a power can change its poles. We exploit this freedom to prescribe principal parts on an étale cover. Matching the completed extensions at all poles is the remaining step from a one-branch map to a common étale cover. The reciprocal equations express that step in terms of sections.
+The differential of a rational function constrains its ramification, but changing the function by a power can change its poles. We exploit this freedom to prescribe principal parts on a cover. Matching the completed extensions at all poles is the remaining step from a one-branch map to a common cover. The reciprocal equations express that step in terms of sections.
 
-The PDF includes the necessary proofs from [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md).
+The PDF includes the necessary proofs from [Cohomology and interpolation on covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md).
 
 ## From zero orders to a map
 

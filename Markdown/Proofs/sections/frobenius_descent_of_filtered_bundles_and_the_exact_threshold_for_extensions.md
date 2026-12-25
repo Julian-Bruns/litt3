@@ -33,7 +33,7 @@ After constructing the flags, make the étale degree of the next step divisible 
 
 ## Rank two with a chosen line
 
-The bundle \(E\otimes A^q\) has slope \(q\deg A>b/2\). It is generated on an étale level, so a general section is nowhere zero. For marked jets first make their total normalized length \(\deg Z\) small enough that
+The bundle \(E\otimes A^q\) has slope \(q\deg A>b/2\). It is generated on a cover, so a general section is nowhere zero. For marked jets first make their total normalized length \(\deg Z\) small enough that
 \[
             q\deg A-q\deg Z>b/2,\qquad 2q\deg A+q\deg Z<\lambda_X .
 \]

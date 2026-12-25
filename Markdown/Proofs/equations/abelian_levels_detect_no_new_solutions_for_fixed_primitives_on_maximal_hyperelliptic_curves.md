@@ -2,11 +2,11 @@
 
 Let \(\iota\) be inversion, \(m=(q-1)/2\) and \(h=m+1\). Replacing \(w\) by \(-w\) leaves the [linear equation](two_additive_solutions_recognize_roquette_and_hermitian_covers.md) unchanged, changing just the sign of the middle coefficient. For prime \(q\) the differential determines the input and is odd under inversion. Thus in the stated situation every lift of inversion acts on the solution space whenever it acts on the level.
 
-## The abelian case reduces to an étale double
+## The abelian case reduces to a degree 2 cover
 
-Suppose an abelian level carries a nonzero solution. If its space is one-dimensional, its deck character cuts out a cyclic level of degree dividing \(q-1\) carrying that solution. Inversion lifts there and conjugates the deck group by inversion. Indeed the Kummer class lies in prime-to-characteristic torsion of the Jacobian, on which \(\iota\) acts by negation. On a one-dimensional space this makes the character its own inverse. Thus the solution is already on an étale double.
+Suppose an abelian level carries a nonzero solution. If its space is one-dimensional, its deck character cuts out a cyclic level of degree dividing \(q-1\) carrying that solution. Inversion lifts there and conjugates the deck group by inversion. Indeed the Kummer class lies in prime-to-characteristic torsion of the Jacobian, on which \(\iota\) acts by negation. On a one-dimensional space this makes the character its own inverse. Thus the solution is already on a degree 2 cover.
 
-Otherwise the space has dimension three by the linear test. The projective image acting on it is abelian. If a nonidentity element has order other than two, choose a determinant-one representative with nonzero trace. Every other lift commutes with it, since conjugation cannot take it to its negative. Its trace-free part gives a nonzero fixed vector under the identification of trace-free endomorphisms with determinant-valued quadratics. This contradicts the base hypothesis. If every nonidentity element is an involution, simultaneous diagonalization gives a solution on an étale double again.
+Otherwise the space has dimension three by the linear test. The projective image acting on it is abelian. If a nonidentity element has order other than two, choose a determinant-one representative with nonzero trace. Every other lift commutes with it, since conjugation cannot take it to its negative. Its trace-free part gives a nonzero fixed vector under the identification of trace-free endomorphisms with determinant-valued quadratics. This contradicts the base hypothesis. If every nonidentity element is an involution, simultaneous diagonalization gives a solution on a degree 2 cover again.
 
 ## Two quotients of an actual double
 

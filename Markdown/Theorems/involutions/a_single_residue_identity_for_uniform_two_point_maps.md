@@ -22,8 +22,8 @@ Here \(F\) is absolute Frobenius, \(M/S=M\otimes S^{-1}\), and the right sum bef
 \]
 with Cartier acting in the pulled-back frames. For fixed \(s\) this is a finite choice of roots and linear algebra.
 
-**A curve \(Y\) shares a finite étale cover with the indicated target exactly when this identity holds on some connected finite étale \(X\to Y\) for some \(s\) and root choices.** A solution gives a map on \(X\) itself to the two-point line with uniform local class. The target for \(p=5\) here is the genus-five abelian cover in the odd construction. The [Bolza test](../equations/one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md) concerns a different target.
+**A curve \(Y\) shares a cover with the indicated target exactly when this identity holds on some connected finite étale \(X\to Y\) for some \(s\) and root choices.** A solution gives a map on \(X\) itself to the two-point line with uniform local class. The target for \(p=5\) here is the genus-five abelian cover in the odd construction. The [Bolza test](../equations/one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md) concerns a different target.
 
-The left class never vanishes. It can always be put in the image of \(F^{a*}\) on some étale level by a suitable choice of \(s\). The condition remaining on its preimage is the restriction to \(e\)-th roots. At fixed \(s\) and fixed root choices, a failed identity stays false after every étale pullback. New sections and new choices on different sheets remain allowed.
+The left class never vanishes. It can always be put in the image of \(F^{a*}\) on some cover by a suitable choice of \(s\). The condition remaining on its preimage is the restriction to \(e\)-th roots. At fixed \(s\) and fixed root choices, a failed identity stays false after every étale pullback. New sections and new choices on different sheets remain allowed.
 
 [Proof](../../Proofs/involutions/a_single_residue_identity_for_uniform_two_point_maps.md)

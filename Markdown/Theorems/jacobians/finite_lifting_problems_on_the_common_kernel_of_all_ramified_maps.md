@@ -8,7 +8,7 @@ Intersect the kernels on \(\Pi\) of **any family** of ramified finite separable 
 * A **surjective** lift exists whenever the kernel of \(H\to G\) is \(p\)-solvable. This means each composition factor has order prime to \(p\) or order \(p\). In particular the maximal pro-\(p\)-solvable quotient of \(N\) is free in this class of countably infinite rank.
 * For every nonzero finite discrete \(N\)-module \(M\), \(H^1(N,M)\) is infinite.
 
-The assertions also hold for every open subgroup of \(N\), and apply anew on every finite étale cover of \(C\). The lifts are on the kernel itself. No extension of a given lift to the whole curve group is asserted. For example, even after retaining every abelian quotient and the full joint image of all ramified maps, the subgroup invisible to them still surjects onto every finite solvable group. Freeness as an unrestricted profinite group is left open.
+The assertions also hold for every open subgroup of \(N\), and apply anew on every cover of \(C\). The lifts are on the kernel itself. No extension of a given lift to the whole curve group is asserted. For example, even after retaining every abelian quotient and the full joint image of all ramified maps, the subgroup invisible to them still surjects onto every finite solvable group. Freeness as an unrestricted profinite group is left open.
 
 ## Group formulation
 

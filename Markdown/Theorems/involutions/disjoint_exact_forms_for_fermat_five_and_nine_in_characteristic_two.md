@@ -7,7 +7,7 @@ The invariant distinguishing the exact forms is the [secondary class](../primiti
                     I_\omega=0\ \text{on }F_5,\qquad
                     I_\omega\ne0\ \text{on }F_9 .
 \]
-Both conclusions persist on all finite étale levels for these pulled-back forms. In particular no such source can identify the full inverse images of a line section of \(F_5\) and a cubic section of \(F_9\) as divisors.
+Both conclusions persist on all covers for these pulled-back forms. In particular no such source can identify the full inverse images of a line section of \(F_5\) and a cubic section of \(F_9\) as divisors.
 
 This allows arbitrary covering groups and different inverse images. It does not exclude a source on which the two spaces are disjoint.
 

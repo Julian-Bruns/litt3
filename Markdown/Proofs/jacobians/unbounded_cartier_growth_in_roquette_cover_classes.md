@@ -1,6 +1,6 @@
 # Proof of persistence and the explicit towers
 
-Let \(X_n\to X\) be an unramified \(\mathbf Z_p\)-tower and \(W\to X\) a connected finite étale map. Restriction of its character \(\pi_1(X)\to\mathbf Z_p\) to \(\pi_1(W)\) has open image. The connected fibre-product components form an unramified tower over \(W\) after reindexing. Each component surjects finite étale onto the corresponding \(X_n\). Pullback of exact regular differentials is injective, so their unbounded dimensions persist on the new tower. Now given a common source \(U\) of \(X,Y\), and a tower based on a finite étale cover of \(X\), take a connected component of its base's fibre product with \(U\). This component maps étale to \(Y\) and still carries an unbounded tower. Interchanging \(X,Y\) proves invariance.
+Let \(X_n\to X\) be an unramified \(\mathbf Z_p\)-tower and \(W\to X\) a connected finite étale map. Restriction of its character \(\pi_1(X)\to\mathbf Z_p\) to \(\pi_1(W)\) has open image. The connected fibre-product components form an unramified tower over \(W\) after reindexing. Each component surjects finite étale onto the corresponding \(X_n\). Pullback of exact regular differentials is injective, so their unbounded dimensions persist on the new tower. Now given a common source \(U\) of \(X,Y\), and a tower based on a cover of \(X\), take a connected component of its base's fibre product with \(U\). This component maps étale to \(Y\) and still carries an unbounded tower. Interchanging \(X,Y\) proves invariance.
 
 ## The six-sheeted étale maps
 

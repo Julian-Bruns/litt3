@@ -29,7 +29,7 @@ is regular everywhere with nonzero differential, impossible. Hence \(B=0\) and \
 
 Now \(y=h^Q z\) satisfies \(y^2+y=(\lambda f+c)^Q f\). The right side equals \(\lambda^Q f^{Q+1}+c^Q f\). Scaling \(f\), then translating it and changing \(y\), gives the monomial target since \(d\mapsto d^Q+d^{1/Q}\) is surjective. Thus the completed classes agree. The map to the smooth target is separable, of degree \(\deg D\) by the pole orders. The target differential has divisor \((Q-2)\infty\) by the single Artin–Schreier break \(Q+1\), so the map is étale.
 
-On the target in coordinates \(f,y\), \(z=y/(\lambda f+c)^Q\) has just one finite zero, at \(f=y=0\). Indeed where the denominator vanishes, on the branch with \(y=0\) one has \(z=f/(y+1)\), and on the other branch there is a pole. The zero is simple. Pullback proves the count. Conversely take \(\lambda=1,\ c=0,\ z=y/f^Q\) on the monomial target. The order of \(z\) at infinity is \(2Q-(Q+1)=Q-1\), and all assertions persist on an étale cover.
+On the target in coordinates \(f,y\), \(z=y/(\lambda f+c)^Q\) has just one finite zero, at \(f=y=0\). Indeed where the denominator vanishes, on the branch with \(y=0\) one has \(z=f/(y+1)\), and on the other branch there is a pole. The zero is simple. Pullback proves the count. Conversely take \(\lambda=1,\ c=0,\ z=y/f^Q\) on the monomial target. The order of \(z\) at infinity is \(2Q-(Q+1)=Q-1\), and all assertions persist on a cover.
 
 Finally in the [higher affine construction](one_branch_maps_with_monomial_local_equations_on_tango_towers.md#interpolating-values-at-level-qs) use its notation \(d=2s\). The two functions are
 \[

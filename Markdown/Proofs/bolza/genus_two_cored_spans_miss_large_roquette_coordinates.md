@@ -10,7 +10,7 @@ where \(L\) has finite index in both and \(c(P,L)\) is the Jordan–Hölder sum 
 
 ### Uniformization
 
-By descent to a finitely generated field and extension to \(\mathbf C\) it suffices to consider complex curves. Connected finite covers and their geometric permutation actions are unchanged under algebraically closed field extension, as can be checked on the Galois closure. Write \(X=\Gamma\backslash\mathfrak H\). Lifting both maps of a self-span to universal covers identifies the source group with a common finite-index subgroup of \(\Gamma\) and \(g\Gamma g^{-1}\) for some \(g\in\operatorname{PSL}_2(\mathbf R)\). The coset actions are the geometric monodromy actions. It suffices to kill the above homomorphism for \(P=\Gamma\).
+By descent to a finitely generated field and extension to \(\mathbf C\) it suffices to consider complex curves. Connected finite covers and their geometric permutation actions are unchanged under algebraically closed field extension, as can be checked on the Galois closure. Write \(X=\Gamma\backslash\mathfrak H\). Lifting both maps of a common self-cover to universal covers identifies the source group with a common finite-index subgroup of \(\Gamma\) and \(g\Gamma g^{-1}\) for some \(g\in\operatorname{PSL}_2(\mathbf R)\). The coset actions are the geometric monodromy actions. It suffices to kill the above homomorphism for \(P=\Gamma\).
 
 For a nonarithmetic lattice the orientation-preserving commensurator contains \(\Gamma\) with finite index by [Margulis's criterion, Chapter 8, Theorem 3.1 and Lemma 3.2](https://flab.perso.math.cnrs.fr/preprints/HypGeom.pdf). This gives vanishing.
 

@@ -6,7 +6,7 @@ For the explicit formula let \(M/L\) be the one Galois closure of these prescrib
 
 For a sheet tuple the local field of the component is the compositum of the chosen completed fields and the completion of \(L\). Indeed the tuple specifies the embeddings of the factors, and completion gives precisely their local compositum. The tuples run over all points above \(Q\), up to inertia. An extension of these fields is unramified exactly when it is trivial because the residue field is algebraically closed. This proves the zero-cost test.
 
-Components really can have different costs. In characteristic zero the cubic \(t=x^3-3x\) has geometric group \(S_3\), since it is transitive and has simple branch points. Pull back two copies along the identity of the \(t\)-line. The diagonal is a zero-cost lift on both legs. The off-diagonal component is the splitting field, a double cover of each cubic source ramified at its simple sheets over the two finite branch values. The local uniformity hypothesis below explains when *every* component is minimizing.
+Components really can have different costs. In characteristic zero the cubic \(t=x^3-3x\) has geometric group \(S_3\), since it is transitive and has simple branch points. Pull back two copies along the identity of the \(t\)-line. The diagonal is a zero-cost lift on both legs. The off-diagonal component is the splitting field, a degree 2 approximate cover (not unramified) of each cubic source ramified at its simple sheets over the two finite branch values. The local uniformity hypothesis below explains when *every* component is minimizing.
 
 ## One uniform tame atlas
 

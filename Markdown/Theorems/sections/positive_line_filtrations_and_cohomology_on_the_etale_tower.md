@@ -1,6 +1,6 @@
 # Positive line filtrations and cohomology on the étale tower
 
-Let \(X\) be a smooth projective connected curve of genus \(b+1\ge2\) over an algebraically closed field of characteristic \(p>0\). Write \(H^i_\infty(E)\) for the direct limit on connected pointed finite étale levels with transition maps given by pullback. Normalize degrees on \(u:Y\to X\) by dividing by \(\deg u\).
+Let \(X\) be a smooth projective connected curve of genus \(b+1\ge2\) over an algebraically closed field of characteristic \(p>0\). Write \(H^i_\infty(E)\) for the direct limit on connected pointed covers with transition maps given by pullback. Normalize degrees on \(u:Y\to X\) by dividing by \(\deg u\).
 
 ## The positive part
 

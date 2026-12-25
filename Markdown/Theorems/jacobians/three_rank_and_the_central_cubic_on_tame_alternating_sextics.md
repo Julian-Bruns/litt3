@@ -1,6 +1,6 @@
 # Three-rank and the central cubic on tame alternating sextics
 
-Let \(C\to X\) be a connected tame Galois cover of smooth projective curves over an algebraically closed field of characteristic three, with group \(G=A_5\) or \(A_6\). Write \(\gamma\) for three-rank, \(Y\) for a degree-six intermediate curve, and put
+Let \(C\to X\) be a Galois approximate cover (not unramified, tame) of smooth projective curves over an algebraically closed field of characteristic three, with group \(G=A_5\) or \(A_6\). Write \(\gamma\) for three-rank, \(Y\) for a degree-six intermediate curve, and put
 \[
                         s=\gamma_Y-2\gamma_X+1.
 \]

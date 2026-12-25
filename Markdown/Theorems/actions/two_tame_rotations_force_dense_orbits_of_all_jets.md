@@ -1,6 +1,6 @@
 # Two tame rotations force dense orbits of all jets
 
-Take a connected finite étale span \(X\leftarrow Z\to Y\) of smooth projective hyperbolic curves over an algebraically closed field of odd characteristic \(p\). A return at \(P\in X\) is a path of lifts and projections along the span in either direction from \(P\) back to \(P\), acting on the completed disc. Use separate copies of the endpoints even when they are isomorphic.
+Take a common cover \(X\leftarrow Z\to Y\) of smooth projective hyperbolic curves over an algebraically closed field of odd characteristic \(p\). A return at \(P\in X\) is a path of lifts and projections along the common cover in either direction from \(P\) back to \(P\), acting on the completed disc. Use separate copies of the endpoints even when they are isomorphic.
 
 Suppose two returns act by scalings of orders greater than two in respective local parameters \(x,y\). After rescaling the second parameter, write
 \[
@@ -14,6 +14,6 @@ If \(A\ne0\) and \(B\ne A^2\), **every** orbit of parametrized jets is Zariski d
 \]
 In particular a return with both entries nonzero and any return of nonidentity derivative suffice, by conjugation. Two returns with respective lower breaks one and two also suffice.
 
-The same density conclusion holds for a connected collection of spans. The two rotations need only occur in the group of returns at a single point.
+The same density conclusion holds for a connected collection of common covers. The two rotations need only occur in the group of returns at a single point.
 
 [Proof](../../Proofs/actions/two_tame_rotations_force_dense_orbits_of_all_jets.md)

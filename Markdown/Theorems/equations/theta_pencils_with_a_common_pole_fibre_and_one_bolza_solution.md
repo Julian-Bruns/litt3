@@ -2,7 +2,7 @@
 
 Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic five. Suppose the [residual infimum for exact squares](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) satisfies \(\delta_X<1/6\). This includes **every \(R_{5^n}\) for \(n\ge2\)**.
 
-On a connected finite étale level \(Z\to X\), with \(g=g_Z\), there are functions \(f,x,y\) and a reduced divisor \(D_0\) of degree \((g-1)/3\) satisfying
+On a cover \(Z\to X\), with \(g=g_Z\), there are functions \(f,x,y\) and a reduced divisor \(D_0\) of degree \((g-1)/3\) satisfying
 \[
   (f)_\infty=5D_0,\qquad \operatorname{div}(df)=6D_0,\qquad
   f^3=y^5-x,\qquad (x)_\infty=(y)_\infty=3D_0 .
@@ -15,7 +15,7 @@ One may prescribe \(\mathcal O(3D_0)\) as the pullback of any theta characterist
 
 For these data the following are equivalent.
 
-* A second independent solution occurs, even allowing further connected étale levels with this input.
+* A second independent solution occurs, even allowing further covers with this input.
 * \(y\) is an affine function of \(x\), equivalently their principal parts on \(3D_0\) are proportional by one nonzero scalar.
 * At every point of \(D_0\) choose a parameter \(z\) with \(df=d(z^7)\) and write
   \[

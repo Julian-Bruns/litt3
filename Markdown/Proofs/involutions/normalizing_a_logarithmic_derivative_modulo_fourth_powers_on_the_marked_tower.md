@@ -8,7 +8,7 @@ If the correcting \(w\) exists on a level then all its conjugates have the presc
 
 ## Calculation on the genus-two curve
 
-Write \(F=t^2+t\) and \(B=b+c\). On the connected étale double \(s^2+s=at\) put \(Y=y+s\), take \(u^2+u=B\), and set
+Write \(F=t^2+t\) and \(B=b+c\). On the degree 2 cover \(s^2+s=at\) put \(Y=y+s\), take \(u^2+u=B\), and set
 \[
                    x_0=F(Y+u)^2 .
 \]

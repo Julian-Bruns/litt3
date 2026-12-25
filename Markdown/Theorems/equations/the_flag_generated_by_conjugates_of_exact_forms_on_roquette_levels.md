@@ -13,11 +13,11 @@ Then \(\mathcal L_j^\perp=\mathcal L_{2m-j}\) under the [Cartier pairing](pairin
 
 ## One round of conjugation
 
-Start with any nonzero collection of regular exact forms on a connected finite étale level \(Z\to X\). Take a connected Galois étale refinement \(U\to X\) on which all lifts of \(\operatorname{PGL}_2(\mathbf F_q)\) on \(X\) act, and include all conjugates of the pulled-up collection under these automorphisms and the deck group. This operation only uses finite étale maps \(U\to Z\).
+Start with any nonzero collection of regular exact forms on a cover \(Z\to X\). Take a connected Galois étale refinement \(U\to X\) on which all lifts of \(\operatorname{PGL}_2(\mathbf F_q)\) on \(X\) act, and include all conjugates of the pulled-up collection under these automorphisms and the deck group. This operation only uses finite étale maps \(U\to Z\).
 
 **The saturated span of the resulting sections is the pullback of a single \(\mathcal L_j\), with \(m\le j\le2m\).** Here \(j\) is the smallest such index containing the original forms on \(Z\). Before saturation the sections generate this bundle everywhere off \(W\). If at even one point over \(W\) a linear combination of the original forms has order one, the conjugates generate **all of \(\mathcal B\) everywhere**, without saturation.
 
-This holds for a single form and for any monodromy of the original level. The span in the rational fibre is taken over \(k(U)^p\), whereas at points the conclusion concerns the first \(p\) coefficients of regular exact forms.
+This holds for a single form and for any monodromy of the original level. The common cover in the rational fibre is taken over \(k(U)^p\), whereas at points the conclusion concerns the first \(p\) coefficients of regular exact forms.
 
 ## The degrees
 

@@ -5,7 +5,7 @@ Over an algebraically closed field of characteristic \(p>0\), let \(J_i:V_i\to\m
 * all \(B_i=0\), with no restriction on the pencils, or
 * at each pole of \(J_i\) the prime-to-\(p\) part of its order is \(>B_i\), and the wild inertia in the Galois closure of each pencil is elementary abelian. The latter holds if no pole order is divisible by \(p^2\).
 
-After independently scaling the \(J_i\) by nonzero constants, the fibre product over the affine line stays connected on replacing **each** \(V_i\) by **any** connected finite étale cover of bound \(B_i\). The scalings can be made successively, avoiding finitely many values at each step. They do not depend on the covers.
+After independently scaling the \(J_i\) by nonzero constants, the fibre product over the affine line stays connected on replacing **each** \(V_i\) by **any** cover of bound \(B_i\). The scalings can be made successively, avoiding finitely many values at each step. They do not depend on the covers.
 
 In particular, given \(f_i\) regular with \(df_i\) nowhere zero on \(V_i\), take
 \[

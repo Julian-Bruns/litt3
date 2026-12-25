@@ -14,7 +14,7 @@ For \(T=D+Q\) general, let \(W_B=H^0(E(-qB))\) for any subdivisor \(B\) of \(T\)
 \]
 Fix \(w\in W_T\). Then \(fw\) is regular. At \(P\in D\) with principal part \(a/t_P^q\), its jet on \(qP\) is that of \(a t_P^{-q}w\). The latter is a regular germ in the rational span \(K^q W_{T-P}\).
 
-Every such germ has the same jet as a section \(v_P\in W_{T-P}\). Indeed choose a basis of this span among the sections. The jets of the basis are independent at \(P\), since \(P\) is general relative to \(T-P\). In a \(K^q\)-linear combination regular at \(P\) all coefficients are regular there. Otherwise multiply by a positive \(q\)-divisible power of \(t_P\) just clearing the poles. Reduction modulo \(t_P^q\) would give a nontrivial constant relation among the jets. The regular coefficients can now be replaced by their values.
+Every such germ has the same jet as a section \(v_P\in W_{T-P}\). Indeed choose a basis of this common cover among the sections. The jets of the basis are independent at \(P\), since \(P\) is general relative to \(T-P\). In a \(K^q\)-linear combination regular at \(P\) all coefficients are regular there. Otherwise multiply by a positive \(q\)-divisible power of \(t_P\) just clearing the poles. Reduction modulo \(t_P^q\) would give a nontrivial constant relation among the jets. The regular coefficients can now be replaced by their values.
 
 Each \(v_P\) has zero jet at the other points of \(D\). Hence \(fw-\sum_{P\in D}v_P\in W_D\), proving \(fw\in S_D\). Since \(W_T\) spans \(S_D\) over \(K^q\), this proves stability. The stabilizing scalars form a field for a nonzero finite-dimensional span, giving the divisibility. For zero span it is immediate.
 

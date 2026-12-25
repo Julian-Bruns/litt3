@@ -4,7 +4,7 @@
 
 ## The source
 
-For a non-Galois cubic take the \(S_3\)-closure and its quadratic intermediate \(L\to X\). It corresponds to a partition of the six hyperelliptic branch points into two and four. Indeed the fifteen differences of distinct Weierstrass points up to sign give all nonzero two-torsion, by the unique degree-two pencil. Thus \(L\) is the compositum of the two double covers of the branch line, a rational curve \(R\) and an elliptic curve \(E\).
+For a non-Galois cubic take the \(S_3\)-closure and its quadratic intermediate \(L\to X\). It corresponds to a partition of the six hyperelliptic branch points into two and four. Indeed the fifteen differences of distinct Weierstrass points up to sign give all nonzero two-torsion, by the unique degree-two pencil. Thus \(L\) is the compositum of the two degree 2 approximate covers (not unramified) of the branch line, a rational curve \(R\) and an elliptic curve \(E\).
 
 The cyclic cubic over \(L\) defines a line in \(H^1_{\rm et}(L,\mathbf F_3)\) anti-invariant under the involution of \(L/X\), since a transposition acts by inversion. This whole anti-invariant space comes from \(E\). In fact decompose under the four group characters of the biquadratic cover. Invariants under each subgroup are the cohomology of its quotient by exact averaging and the finite direct image, also at branch points. The rational quotients contribute zero.
 

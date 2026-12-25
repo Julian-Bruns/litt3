@@ -14,11 +14,11 @@ The spin identification identifies the domain with H0(C,L^(p+2)).
 Cartier here is the relative twisted Cartier map; after absolute-twist
 identifications it is p^(-1)-semilinear. Its kernel is a k-vector space.
 
-A spin-preserving etale span includes an isomorphism f^*L_X=g^*L_Y
+A spin-preserving common cover includes an isomorphism f^*L_X=g^*L_Y
 compatible with their spin isomorphisms via omega_Z. Equality of pulled
 back sections is equality under this specified isomorphism. Do not infer
 such an identification from abstract equality of the degrees of L_X,L_Y.
 
 [Conventions](base_conventions.md) ·
-[Actual correspondences](correspondences.md) ·
+[Common covers](correspondences.md) ·
 [Twisted Cartier](theta_cartier.md).

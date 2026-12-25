@@ -27,7 +27,7 @@ Lifting \(KM(-P)\) splits the pulled-back extension. Thus the functional kills \
 
 ## Cofinal covers
 
-Put \(g_0=\max(9,2p+1)\). Starting from the prescribed level we first take a connected étale cover \(B\) of genus \(g\ge g_0\) and gonality at least five.
+Put \(g_0=\max(9,2p+1)\). Starting from the prescribed level we first take a cover \(B\) of genus \(g\ge g_0\) and gonality at least five.
 
 ### Obtaining the auxiliary curve
 
@@ -41,7 +41,7 @@ Write \(K=\omega_B\). In \(J=\operatorname{Pic}^0(B)\) take the exceptional set 
 
 Apply [cyclic avoidance](../sections/a_dense_locally_cyclic_subgroup_avoiding_a_proper_closed_set.md). Choose a prime \(\ell\ge7\), different from \(p\), large enough to give an order-\(\ell\) class \(A\) with every nontrivial power good.
 
-Form the étale cyclic cover \(\pi:D\to B\) using \(A^\ell\simeq\mathcal O_B\). In the character splitting put
+Form the cyclic cover \(\pi:D\to B\) using \(A^\ell\simeq\mathcal O_B\). In the character splitting put
 \[
  H_i=H^0(B,K A^i),\qquad J_s=H^0(B,K^2 A^s)
  \qquad (i,s\in\mathbf Z/\ell).

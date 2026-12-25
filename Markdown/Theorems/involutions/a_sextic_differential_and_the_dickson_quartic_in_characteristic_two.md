@@ -21,7 +21,7 @@ On a connected splitting cover of degree dividing 168 the roots are a generating
   (X_1^2+X_2^2+X_3^2+X_1X_2+X_2X_3+X_3X_1)^2
                      + X_1 X_2 X_3(X_1+X_2+X_3)=0.
 \]
-Any such generating triple gives an étale map to the Klein quartic on its own curve. Conversely any such map gives the triple and a sextic passing the test. Existence of a solution on some étale level is therefore equivalent to sharing a cover with \(y^2+y=t+1/t+1/(t+1)\), or with Fermat seven.
+Any such generating triple gives an étale map to the Klein quartic on its own curve. Conversely any such map gives the triple and a sextic passing the test. Existence of a solution on some cover is therefore equivalent to sharing a cover with \(y^2+y=t+1/t+1/(t+1)\), or with Fermat seven.
 
 For \(Q=2^n>8\) there is **no** analogous étale splitting of \(S^Q+U S^2+(dU)S\) for \(U\) of weight \(Q-2\) under the same nonvanishing assumptions.
 

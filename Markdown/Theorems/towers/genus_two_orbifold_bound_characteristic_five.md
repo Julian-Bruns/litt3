@@ -31,10 +31,10 @@ Wild inertia forces rational coarse curve with exactly one wild point and at mos
 
 These lists give necessary numerical signatures.
 
-For every fixed smooth projective hyperbolic curve \(T/k\), only finitely many genus-two isomorphism classes occur in a cored finite étale span with \(T\). For any fixed \(X\) as above and any fixed \(h\ge2\), only finitely many genus-\(h\) isomorphism classes occur in such a span with \(X\). These conclusions include all \(5\)-ranks and arbitrary one-leg monodromy. Coreless spans are the remaining case.
+For every fixed smooth projective hyperbolic curve \(T/k\), only finitely many genus-two isomorphism classes occur in a cored common cover with \(T\). For any fixed \(X\) as above and any fixed \(h\ge2\), only finitely many genus-\(h\) isomorphism classes occur in such a common cover with \(X\). These conclusions include all \(5\)-ranks and arbitrary one-leg monodromy. Coreless common covers are the remaining case.
 
 ## One weight detects a core
 
-In characteristic five, given two actual finite étale maps on one connected smooth projective source with hyperbolic endpoints of coprime genus defects, the span has a core if and only if the shared canonical tensors of weight \(21000\) have dimension at least two. In that case their ratios generate the full common field. This includes every span with one endpoint of genus two.
+In characteristic five, given two actual finite étale maps on one connected smooth projective source with hyperbolic endpoints of coprime genus defects, the common cover has a core if and only if the shared canonical tensors of weight \(21000\) have dimension at least two. In that case their ratios generate the full common field. This includes every common cover with one endpoint of genus two.
 
 [Proof](../../Proofs/towers/genus_two_orbifold_bound_characteristic_five.md).

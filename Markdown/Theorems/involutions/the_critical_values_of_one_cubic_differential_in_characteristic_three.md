@@ -2,7 +2,7 @@
 
 Let \(X\) be a smooth connected projective hyperbolic curve over an algebraically closed field of characteristic three. Put \(K=\omega_X\). Differentiating the coefficients of \(W\in H^0(K^3)\) gives \(U=dW\in H^0(K^4)\). At a zero \(P\) of \(U\) the derivative \(U'(P)\) is intrinsic in \(K^5|_P\).
 
-There is a common finite étale cover of \(Y\) and the ordinary genus-two curve \(H:z^2=(t^2+1)(t^4+1)\) precisely when on some connected finite étale \(X\to Y\) there is a cubic \(W\) with \(dW\ne0\) such that at **every** zero of \(U=dW\)
+There is a common cover of \(Y\) and the ordinary genus-two curve \(H:z^2=(t^2+1)(t^4+1)\) precisely when on some connected finite étale \(X\to Y\) there is a cubic \(W\) with \(dW\ne0\) such that at **every** zero of \(U=dW\)
 \[
                          U'(P)^3=W(P)^5\ne0 .
 \]

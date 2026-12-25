@@ -1,6 +1,6 @@
 # A quadratic map on pole coefficients for ordinary genus-two curves with a unit mark
 
-Let \(D,h,A\) be as in the [normalization test](normalizing_a_logarithmic_derivative_modulo_fourth_powers_on_the_marked_tower.md) in characteristic two, with \(\operatorname{div}h=2A\) reduced after halving. Assume the test succeeds. On any connected finite étale level \(Z\) use the pulled-back notation and set
+Let \(D,h,A\) be as in the [normalization test](normalizing_a_logarithmic_derivative_modulo_fourth_powers_on_the_marked_tower.md) in characteristic two, with \(\operatorname{div}h=2A\) reduced after halving. Assume the test succeeds. On any cover \(Z\) use the pulled-back notation and set
 \[
      W=\{s\in H^0(Z,\mathcal O(A)):ds=(s^4+s)h\}/\mathbf F_4 .
 \]

@@ -73,4 +73,4 @@ In the remainder of \(P'P'''-(P'')^2\) modulo \(P\) the coefficients in degrees 
 \]
 contradicting integrality.
 
-Finally any of the stated common covers transfers the pair by pullback of both functions on the same connected étale level. All passages between atlases use connected components of normalized fibre products with equal tame indices.
+Finally any of the stated common covers transfers the pair by pullback of both functions on the same cover. All passages between atlases use connected components of normalized fibre products with equal tame indices.

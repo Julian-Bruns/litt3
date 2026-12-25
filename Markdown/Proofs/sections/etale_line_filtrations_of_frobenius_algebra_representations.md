@@ -11,13 +11,13 @@ Write \(H_q(j)=(k[z]/z^q)(dz)^j\). Its associated bundle is \(F_*^e K_X^j\), usi
 \]
 uses translation by the nilpotent parameter \(z\) and treats \(V_j\) on the right as a multiplicity space. It is equivariant. Indeed the subgroup fixing zero acts on the least weight quotient by the linear coefficient to power \(j\), since higher terms raise weights. For a substitution \(u\), expand \(u(z+w)\) about \(u(z)\). The centered substitution has linear coefficient \(u'(z)\), giving precisely the required formula. This works over arbitrary coefficient algebras.
 
-The kernel is \(W_{j+1}V\). Evaluation at zero detects all weight \(j\) vectors, and translations preserve every subrepresentation. Applying this successively embeds each layer \(W_j V/W_{j+1}V\) into copies of \(H_q(j)\). In particular no line above \(t\) on an étale level can survive projection to a layer with \(2bj/q\le t\), starting with the least weight. This gives the stated upper containment at every threshold.
+The kernel is \(W_{j+1}V\). Evaluation at zero detects all weight \(j\) vectors, and translations preserve every subrepresentation. Applying this successively embeds each layer \(W_j V/W_{j+1}V\) into copies of \(H_q(j)\). In particular no line above \(t\) on a cover can survive projection to a layer with \(2bj/q\le t\), starting with the least weight. This gives the stated upper containment at every threshold.
 
 ## Simple representations
 
 Every nonzero submodule of \(H_q(j)\) contains \((dz)^j\). It contains a monomial by the torus action, then its constant coefficient after nilpotent translation. Thus the orbit span \(S_q(j)\) of \((dz)^j\) is simple and the preceding embedding gives all simple representations this way.
 
-If \(q\mid j\) this span is a line. Otherwise write \(j=p^a h,\ p\nmid h\), \(Q=q/p^a\). The span consists of the \(p^a\)-th powers of the monomials in \(S_Q(h)\). Indeed the orbit of the constant generator is given by \(u'(z)^j\), and every centered substitution modulo \(z^Q\) lifts. Constants of translations do not affect this derivative. In the smaller algebra:
+If \(q\mid j\) this common cover is a line. Otherwise write \(j=p^a h,\ p\nmid h\), \(Q=q/p^a\). The common cover consists of the \(p^a\)-th powers of the monomials in \(S_Q(h)\). Indeed the orbit of the constant generator is given by \(u'(z)^j\), and every centered substitution modulo \(z^Q\) lifts. Constants of translations do not affect this derivative. In the smaller algebra:
 
 * All exponents \(0\le i<Q\) other than \(-1\bmod p\) occur, using \(u=z+c z^{i+1}\) for \(i>0\) and taking the linear coefficient in \(c\).
 * If \(h\equiv1\bmod p\), these are all. A derivative multiplied by a \(p\)-th power has no terms in the omitted positions.

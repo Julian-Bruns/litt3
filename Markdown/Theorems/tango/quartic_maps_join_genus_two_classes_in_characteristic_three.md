@@ -9,7 +9,7 @@ The exact component sizes are
 \[
              \boxed{1,\ 2,\ 10,\ 20,\ 25,\ 40,\ 50,\ 60,\ 75}.
 \]
-Each component has one smooth connected curve covering all its members by finite étale maps. The bound concerns these moves only. Other triangles, wild quotients and coreless spans can require different arguments.
+Each component has one smooth connected curve covering all its members by finite étale maps. The bound concerns these moves only. Other triangles, wild quotients and coreless common covers can require different arguments.
 
 ## The new move
 

@@ -14,6 +14,6 @@ The abelian image is a finite semisimple \(H\)-module. On a component \(V^m\) pu
 \[
          m\le\dim_D\operatorname{Hom}_P(K,V)\le a\dim_D V .
 \]
-Choose \(m\) independent columns in \(V^a\) over \(D\) and take the \(a\) rows as generators of \(V^m\). No nonzero equivariant map to \(V\) kills them all, so their span under the group action is the whole component. Combine the rows for all isomorphism types and lift the tuple. This passes every test on the list.
+Choose \(m\) independent columns in \(V^a\) over \(D\) and take the \(a\) rows as generators of \(V^m\). No nonzero equivariant map to \(V\) kills them all, so their common cover under the group action is the whole component. Combine the rows for all isomorphism types and lift the tuple. This passes every test on the list.
 
 Finally scalar extension commutes with the cohomology and invariants here by continuous cochains with finite image. Each simple module over a finite prime field splits over its algebraic closure into Galois conjugate simples of the same dimension and with the same numerator. Every absolutely simple module with finite image occurs this way by finite group algebra theory. Hence the supremum is unchanged.

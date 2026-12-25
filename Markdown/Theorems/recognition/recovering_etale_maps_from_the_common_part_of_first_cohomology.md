@@ -7,11 +7,11 @@ Let \(f:C\to X,\ g:C\to Y\) be finite separable maps of smooth projective connec
 \]
 This compares continuous characters of the projective fundamental groups. The subtraction discards the contribution possible from an elliptic quotient.
 
-## A test on one span
+## A test on one common cover
 
-Let \(D\) be the normalization of the joint image in \(X\times Y\). Write \(X_0,Y_0\) for the largest connected étale intermediate covers in \(D/X,D/Y\), respectively. The following are equivalent.
+Let \(D\) be the normalization of the joint image in \(X\times Y\). Write \(X_0,Y_0\) for the largest intermediate covers in \(D/X,D/Y\), respectively. The following are equivalent.
 
-1. \(D\to X,Y\) are both étale. Equivalently the two maps from \(C\) factor together through a genuine common étale cover.
+1. \(D\to X,Y\) are both étale. Equivalently the two maps from \(C\) factor together through a common cover.
 2. \(\ker f_*=\ker g_*\) on \(\Pi_C\). Equivalently the joint image is the graph of an isomorphism between open subgroups.
 3. For the maps from \(D\) to \(X_0,Y_0\) we have \(A>1/2\).
 4. After some connected finite étale changes of \(X,Y\), on some component of the simultaneous pullback, \(A>1/2\).
@@ -37,11 +37,11 @@ For the one-sided test divide instead by \(b_Y\) and use the upper bound \(1/d_X
 
 After arbitrary connected finite étale changes of the endpoints, take **any** component. The bounds hold with the new joint degrees, which are multiples of \(\deg(D/X_0),\deg(D/Y_0)\), respectively. In particular any local index \(e\) on either leg of \(D\) bounds both scores by \(1/e\) on every such component. Further finite separable refinements of the source do not change the scores.
 
-If the two-sided test fails, **both scores tend uniformly to zero** as the endpoint covers shrink to cofinal open subgroups. For any requested bound one sufficiently deep pair of finite étale levels works on all further levels. If it passes, one can instead attain one above every pair of levels by choosing compatible refinements.
+If the two-sided test fails, **both scores tend uniformly to zero** as the endpoint covers shrink to cofinal open subgroups. For any requested bound one sufficiently deep pair of covers works on all further levels. If it passes, one can instead attain one above every pair of levels by choosing compatible refinements.
 
 ## Keeping one map and replacing the other
 
-Let \(T\to X\) be the largest étale intermediate cover of **\(C/X\)**. There exists a finite separable replacement \(h:C\to Y\) making the joint normalization with \(f\) an étale span exactly when \(T\) admits an étale map to \(Y\). Every such replacement comes by composition from \(T\). If \(\deg(f)b_X=\deg(g)b_Y\), all replacements have the original degree over \(Y\) and different divisor \(\operatorname{Diff}(f)\).
+Let \(T\to X\) be the largest intermediate cover of **\(C/X\)**. There exists a finite separable replacement \(h:C\to Y\) making the joint normalization with \(f\) a common cover exactly when \(T\) admits an étale map to \(Y\). Every such replacement comes by composition from \(T\). If \(\deg(f)b_X=\deg(g)b_Y\), all replacements have the original degree over \(Y\) and different divisor \(\operatorname{Diff}(f)\).
 
 This is also a finite test on the supplied data. If a solution of first degree at most \(m\) exists, every comparison starting over the intersection of all index-at-most-\(m\) subgroups of \(\Pi_X\) allows this replacement. The bound \(m\) is an input. Failure on such a level excludes degrees through that bound. It gives no upper bound for a solution.
 

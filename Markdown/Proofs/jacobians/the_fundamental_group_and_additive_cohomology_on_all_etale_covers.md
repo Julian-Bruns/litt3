@@ -4,7 +4,7 @@
 
 ## An injective object
 
-Fix \(x\in X(k)\) and write \(D_Y\) for its full preimage on a finite étale cover \(Y\). Set
+Fix \(x\in X(k)\) and write \(D_Y\) for its full preimage on a cover \(Y\). Set
 \[
  W_Y=H^1(Y,\mathcal O_Y(-D_Y)),\qquad W=\varinjlim W_Y.
 \]
@@ -12,7 +12,7 @@ If \(T\to Y\) is Galois of group \(G\), descent gives
 \[
  W_Y=W_T^G,\qquad H^i(G,W_T)=0\quad(i>0).
 \]
-Indeed the descent spectral sequence has just the row in degree one, since the negatively twisted sheaf has no sections. It can be obtained by taking group cochains of the Čech complex over an affine cover of \(Y\). Over each affine intersection the positive group cohomology of sections vanishes, as one sees after faithfully flat base change splitting the torsor. The same argument with a constant factor \(V\) on a trivializing level gives
+Indeed the descent spectral sequence has just the row in degree one, since the negatively twisted sheaf has no sections. It can be obtained by taking group cochains of the Čech complex over an affine open covering of \(Y\). Over each affine intersection the positive group cohomology of sections vanishes, as one sees after faithfully flat base change splitting the torsor. The same argument with a constant factor \(V\) on a trivializing level gives
 \[
  (W\otimes V)^\Pi=H^1(X,E_V(-x)).
 \]
@@ -48,7 +48,7 @@ Descent of constant sections gives \(H^0(E_V)=V^\Pi\). The exact sequence at \(x
 \]
 The arrow comes from the boundary on the tower and factors through the stable summand. Its cokernel there is \(H^1(\Pi,V)\) by the sequence of constants in \(R\), since \(R\otimes V\) with diagonal action is a sum of copies of \(R\). This proves the claimed formula, naturally in \(V\). On permutation modules the maps on functions of finite sets given by pullback and summing along fibres are exactly pullback and trace. The stable identification respects Frobenius by construction. Serre duality applied to \(V^\vee\) gives the assertion for differentials, interchanging pullback and trace.
 
-Riemann–Roch now gives the defect formula. Injectivity of \(N\) gives additivity, and induction gives the same fixed space by the tensor identity and Frobenius reciprocity. To see minimality of \(g\), take a cyclic étale cover with ordinary Prym as in [Raynaud's theorem](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes). Some nontrivial one-dimensional character \(V\) has zero defect, since the permutation defect is already accounted for by the trivial character. Then \(((R/k)\otimes V)^\Pi\) has dimension \(1+b=g\), which forces \(m\ge g\).
+Riemann–Roch now gives the defect formula. Injectivity of \(N\) gives additivity, and induction gives the same fixed space by the tensor identity and Frobenius reciprocity. To see minimality of \(g\), take a cyclic cover with ordinary Prym as in [Raynaud's theorem](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes). Some nontrivial one-dimensional character \(V\) has zero defect, since the permutation defect is already accounted for by the trivial character. Then \(((R/k)\otimes V)^\Pi\) has dimension \(1+b=g\), which forces \(m\ge g\).
 
 ## Dual support
 

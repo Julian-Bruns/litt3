@@ -21,7 +21,7 @@ For instance let \(B_a=\ker(C^a:F_*^a K_X\to K_X)\), \(a\ge1\). Its single jump 
  \qquad
  \frac{p b}{p-1}\le p\eta(B_1)\le q\eta(B_a)\le2b.
 \]
-Here \(u:Y\to X\) ranges over connected finite étale levels and \(\omega\ne0\) over rational differentials killed by \(C^a\) there. The coefficients of \(R_q\) are the orders reduced to \(0,\ldots,q-1\). Thus a single line above a threshold in \(B_a\) on one level suffices for a full filtration above it on a further level. See also the [calculation for algebra representations](etale_line_filtrations_of_frobenius_algebra_representations.md).
+Here \(u:Y\to X\) ranges over covers and \(\omega\ne0\) over rational differentials killed by \(C^a\) there. The coefficients of \(R_q\) are the orders reduced to \(0,\ldots,q-1\). Thus a single line above a threshold in \(B_a\) on one level suffices for a full filtration above it on a further level. See also the [calculation for algebra representations](etale_line_filtrations_of_frobenius_algebra_representations.md).
 
 For comparison put \(D_a=F_*^a\mathcal O/\mathcal O\). At \(a=1\) differentiation identifies \(D_1=B_1\). At every height the jumps of \(D_a\) are exactly
 \[

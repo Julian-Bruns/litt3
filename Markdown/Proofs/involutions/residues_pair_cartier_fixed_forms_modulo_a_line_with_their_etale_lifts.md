@@ -2,7 +2,7 @@
 
 ## Residue pairing
 
-The difference character is continuous and well-defined, and its kernel on \(\Gamma\) fixes the actual differential. Invariant regular differentials descend through finite étale Galois covers, so the kernel on classes of \(w\mapsto\chi_w\) is \(W\). For \(s=w/h\) the principal parts are independent of lifts since deck translations add constants. If they all vanish, \(s\) is regular on a connected projective level, therefore constant, and Cartier forces that constant into \(\mathbf F_p\).
+The difference character is continuous and well-defined, and its kernel on \(\Gamma\) fixes the actual differential. Invariant regular differentials descend through Galois covers, so the kernel on classes of \(w\mapsto\chi_w\) is \(W\). For \(s=w/h\) the principal parts are independent of lifts since deck translations add constants. If they all vanish, \(s\) is regular on a connected projective level, therefore constant, and Cartier forces that constant into \(\mathbf F_p\).
 
 Artin–Schreier theory identifies \(H^1_{\rm et}(D,\mathbf F_p)\) with the Frobenius-fixed part of \(H^1(D,\mathcal O_D)\). Serre duality on the fixed spaces is perfect over \(\mathbf F_p\) since Frobenius and Cartier are adjoint with the Frobenius twist, and semilinear descent applies on their stable images. Restriction on these cohomology classes is dual to trace on fixed forms.
 
@@ -27,7 +27,7 @@ Conversely use \(T\) as stated. The equation for \(u\) is regular off \(A\). At 
 \[
  t=a^{-1}(z^{-2}+z^{-1})+O(1).
 \]
-Replacing \(u\) by \(u+Tt\) leaves right side \((T^2+T)t\) with polar coefficients \((v^2+v)/a\) and \((v^2+v+r)/a\) in degrees \(-2,-1\). Equality of the former with the square of the latter is precisely the claimed equation. It is equivalent to local splitting. Thus a component defines an étale cover. The form \(w=u h\) is regular since \(u\) has poles bounded by \(2A\). It is Cartier-fixed by \(du=(u^2+u)h\), obtained by differentiation. Changing the root adds \(h\) to \(w\).
+Replacing \(u\) by \(u+Tt\) leaves right side \((T^2+T)t\) with polar coefficients \((v^2+v)/a\) and \((v^2+v+r)/a\) in degrees \(-2,-1\). Equality of the former with the square of the latter is precisely the claimed equation. It is equivalent to local splitting. Thus a component defines a cover. The form \(w=u h\) is regular since \(u\) has poles bounded by \(2A\). It is Cartier-fixed by \(du=(u^2+u)h\), obtained by differentiation. Changing the root adds \(h\) to \(w\).
 
 The local polar part of \(u\) is \((v z^{-2}+v^2 z^{-1})/a\), so \(w(P)=v g(P)\). Uniqueness and the number of solutions now follow from the residue theorem for the translation space. For a second form the constant and linear coefficients of \(w'/dz\) are \(v'\) and \((v')^2\), giving the stated pairing by taking the residue of \(u w'\).
 

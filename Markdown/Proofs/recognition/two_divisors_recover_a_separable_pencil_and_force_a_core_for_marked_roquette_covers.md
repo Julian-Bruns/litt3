@@ -6,7 +6,7 @@
 \]
 They have the indicated divisors in \(L^{q+1}\) and \(K_X L^2\), respectively. The Wronskian assertion follows in either affine chart from the local derivative, including at wild points.
 
-For another such pencil the two lines therefore differ by torsion of order dividing \(\gcd(q+1,2)\). Trivialize this difference on a connected finite étale cover, of degree at most two and trivial in characteristic two. Proving equality up to a constant projectivity here suffices by surjectivity. Now the corresponding \(J\)'s, and likewise the \(W\)'s, are proportional. Their divisors and the bound on the different pull back unchanged in local parameters.
+For another such pencil the two lines therefore differ by torsion of order dividing \(\gcd(q+1,2)\). Trivialize this difference on a cover, of degree at most two and trivial in characteristic two. Proving equality up to a constant projectivity here suffices by surjectivity. Now the corresponding \(J\)'s, and likewise the \(W\)'s, are proportional. Their divisors and the bound on the different pull back unchanged in local parameters.
 
 In a rational line frame put
 \[
@@ -27,8 +27,8 @@ On \(H\) the abscissa has index \(m\) at exactly the marked points. Composing wi
 \[
                      (y_2/y_1)^m=(ad-bc)/(c x+d)^{q+1}.
 \]
-When \(m\mid q+1\) this gives the claimed lift directly, the factor differing only by a constant. For the cover by all the roots, the Kummer classes of \(x-i\) are independent over \(\mathbf Z/m\) by their valuations at finite marked points. Every projectivity over \(\mathbf F_q\) preserves their span, the classes represented by functions with divisors supported on the marking. Thus it lifts, and the lifts may be adjusted by independent root scalars to match the two maps. All indices on this cover over the marked points are again \(m\) by tame cyclicity in the completions.
+When \(m\mid q+1\) this gives the claimed lift directly, the factor differing only by a constant. For the cover by all the roots, the Kummer classes of \(x-i\) are independent over \(\mathbf Z/m\) by their valuations at finite marked points. Every projectivity over \(\mathbf F_q\) preserves their common cover, the classes represented by functions with divisors supported on the marking. Thus it lifts, and the lifts may be adjusted by independent root scalars to match the two maps. All indices on this cover over the marked points are again \(m\) by tame cyclicity in the completions.
 
-In either case take a connected Galois closure over \(Y\) of the original source. It remains finite étale over both endpoints. Every deck transformation over \(Y\) carries its map to the marked target to another with the same marking, and hence induces a unique automorphism of that target. This gives a homomorphism with image \(G\), finite since the lifts of any projectivity form a finite set. Quotienting the source by the kernel gives the stated étale span, by multiplicativity of ramification indices. The composite to the quotient by \(G\) is invariant over \(Y\).
+In either case take a connected Galois closure over \(Y\) of the original source. It remains finite étale over both endpoints. Every deck transformation over \(Y\) carries its map to the marked target to another with the same marking, and hence induces a unique automorphism of that target. This gives a homomorphism with image \(G\), finite since the lifts of any projectivity form a finite set. Quotienting the source by the kernel gives the stated common cover, by multiplicativity of ramification indices. The composite to the quotient by \(G\) is invariant over \(Y\).
 
 For the cyclic curve without divisibility use the invariant function field of \(\operatorname{PGL}_2(\mathbf F_q)\) on the abscissa line instead. On the Galois closure over \(Y\) all the abscissas differ by this group, so this field is common to the original endpoints.

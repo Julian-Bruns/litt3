@@ -6,7 +6,7 @@
 
 First take the given \(\omega\). We want local regular primitives \(x_i\) vanishing to order \(q-1\) at the marks with differences that are \(q\)-th powers. Local primitives exist by removing polar and low terms that are \(p\)-th powers. Start with differences that are \(p\)-th powers.
 
-Suppose the differences are \(p^j\)-th powers, \(1\le j<e\). Take an open cover with each mark in just one member, refining the chosen neighbourhoods if necessary. Modulo \(p\)-th powers the \(p^j\)-th roots of the differences define a cocycle in
+Suppose the differences are \(p^j\)-th powers, \(1\le j<e\). Take an open covering with each mark in just one member, refining the chosen neighbourhoods if necessary. Modulo \(p\)-th powers the \(p^j\)-th roots of the differences define a cocycle in
 \[
               B_1(-qD/p^{j+1}),\qquad B_1=F_*\mathcal O/\mathcal O .
 \]

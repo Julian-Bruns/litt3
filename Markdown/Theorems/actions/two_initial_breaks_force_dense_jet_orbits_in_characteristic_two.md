@@ -1,6 +1,6 @@
 # Two initial breaks force dense jet orbits in characteristic two
 
-Take a connected collection of finite étale spans of hyperbolic curves over \(\overline{\mathbf F}_2\), with transport in both directions. Suppose at one point two paths return to it with germs
+Take a connected collection of common covers of hyperbolic curves over \(\overline{\mathbf F}_2\), with transport in both directions. Suppose at one point two paths return to it with germs
 \[
                 z+a z^2+\cdots,\qquad z+b z^3+\cdots,\qquad ab\ne0 .
 \]
@@ -16,6 +16,6 @@ When \(h=1\), the exceptional reduction, if it exists, is unique and amounts to 
 
 ## Transfer
 
-In the first situation, for any ordered pair of curves in this common-cover class, any \(n\ge1\), any finite-dimensional space of regular functions on the output parametrized jet space \(P_n\), and any \(\epsilon>0\), one connected finite étale span between those curves makes **less than an \(\epsilon\) fraction** of every input jet's outputs vanish on any given nonzero member of the space. One field of definition suffices for every order and space for fixed endpoints and tolerance.
+In the first situation, for any ordered pair of curves in this common-cover class, any \(n\ge1\), any finite-dimensional space of regular functions on the output parametrized jet space \(P_n\), and any \(\epsilon>0\), one common cover between those curves makes **less than an \(\epsilon\) fraction** of every input jet's outputs vanish on any given nonzero member of the space. One field of definition suffices for every order and space for fixed endpoints and tolerance.
 
 [Proof](../../Proofs/actions/two_initial_breaks_force_dense_jet_orbits_in_characteristic_two.md)

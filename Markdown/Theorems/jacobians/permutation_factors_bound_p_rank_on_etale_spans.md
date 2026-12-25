@@ -1,4 +1,4 @@
-# Permutation factors and group cohomology bound \(p\)-rank on tame covers
+# Permutation factors and group cohomology bound \(p\)-rank on approximate covers
 
 Let \(k\) be algebraically closed of characteristic \(p>0\). For a smooth projective connected curve \(X/k\) write \(\gamma_X\) for its \(p\)-rank and \(\delta_X=g_X-\gamma_X\). For a connected finite separable map \(f:Z\to X\) of degree \(n\) with **tame** Galois closure \(\pi:C\to X\) of group \(G\), write \(m_f(V)\) for the composition multiplicities of simple modules in the \(\mathbf F_p\)-permutation module on the geometric generic fibre. Put \(t_f=m_f(\mathbf 1)\) and
 \[
@@ -36,7 +36,7 @@ The two functions
 \]
 are additive, with \(a\ge0\). On the permutation module of any intermediate curve they give its \(p\)-rank minus one and its defect, respectively. All linear relations among modular permutation classes give the same relations on these two numbers.
 
-For étale covers these functions on the associated local system \(\mathcal L\) read
+For covers these functions on the associated local system \(\mathcal L\) read
 \[
  b_X(\mathcal L)=\dim H^1_{\rm et}(X,\mathcal L)-\dim H^0_{\rm et}(X,\mathcal L),\qquad
  a_X(\mathcal L)=\operatorname{rk}(\mathcal L)(g_X-1)-b_X(\mathcal L).
@@ -53,7 +53,7 @@ The sums count repeated stabilizers with multiplicity. When \(f\) is étale, for
 
 ## Consequences for zero \(p\)-rank against ordinary targets
 
-- For any prime \(p\ge3\), every connected degree-\(p\) finite étale cover of **any genus-two curve of \(p\)-rank zero** has \(p\)-rank at most \(p-3\) (so at most \(2\) in characteristic five, and \(0\) in characteristic three). For \(p\in\{3,5\}\) the same source admits no finite étale map to any ordinary curve of genus at least two. This includes every degree-five Bolza cover and applies to arbitrary geometric monodromy.
-- In every characteristic \(p\), let \(X\) have genus two and \(p\)-rank zero, and let \(Y\) be ordinary of any genus at least two. If the monodromy groups of a common span are \(P_X\rtimes Q_X\) and \(P_Y\rtimes Q_Y\) as above, their complement orders satisfy \(2/|Q_X|+1/|Q_Y|\le1\). If the two degrees are powers of \(p\) (more generally if \(|Q_X|\nmid\deg f\) or \(|Q_Y|\nmid\deg h\)), the span is also excluded for the two equality pairs \((3,3)\) and \((4,2)\). These exclusions have no degree bound.
+- For any prime \(p\ge3\), every connected degree-\(p\) cover of **any genus-two curve of \(p\)-rank zero** has \(p\)-rank at most \(p-3\) (so at most \(2\) in characteristic five, and \(0\) in characteristic three). For \(p\in\{3,5\}\) the same source admits no finite étale map to any ordinary curve of genus at least two. This includes every degree-five Bolza cover and applies to arbitrary geometric monodromy.
+- In every characteristic \(p\), let \(X\) have genus two and \(p\)-rank zero, and let \(Y\) be ordinary of any genus at least two. If the monodromy groups of a common cover are \(P_X\rtimes Q_X\) and \(P_Y\rtimes Q_Y\) as above, their complement orders satisfy \(2/|Q_X|+1/|Q_Y|\le1\). If the two degrees are powers of \(p\) (more generally if \(|Q_X|\nmid\deg f\) or \(|Q_Y|\nmid\deg h\)), the common cover is also excluded for the two equality pairs \((3,3)\) and \((4,2)\). These exclusions have no degree bound.
 
 [Proof](../../Proofs/jacobians/permutation_factors_bound_p_rank_on_etale_spans.md)

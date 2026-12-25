@@ -33,7 +33,7 @@ The vectors \(v_F=\mathbf 1_{G_{k(t)}}-\mathbf 1_{G_F}\) in \(L^2(U,\mu)\) satis
 \]
 The squared distance is itself a metric on embedded maximal étale fields. The group \(\Gamma\) acts by affine similarities, with squared scale \(1/s(\gamma k(t))\) for \(\gamma\in\Gamma\). A hyperbolic field's stabilizer at \(v_F\) acts by isometries.
 
-**Two curves share a finite étale cover exactly when their vectors are in the same orbit.** For fixed embeddings equality of vectors gives the two actual étale maps on the smooth curve of \(FG\). Closeness of orbits alone gives no such implication.
+**Two curves share a cover exactly when their vectors are in the same orbit.** For fixed embeddings equality of vectors gives the two actual étale maps on the smooth curve of \(FG\). Closeness of orbits alone gives no such implication.
 
 In particular, for fields \(F_i\) at the vertices of any finite rooted tree with edges directed away from vertex zero,
 \[

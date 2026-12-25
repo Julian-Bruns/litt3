@@ -1,6 +1,6 @@
 # Prime moves among ordinary genus-two curves in characteristic two
 
-## Double covers
+## Degree 2 covers
 
 In characteristic two over an algebraically closed field write the [ordinary genus-two curves](two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md) as
 \[
@@ -11,12 +11,12 @@ The order of the coefficients is immaterial. For a repeated coefficient write th
  W(a,c)=a\langle 1,d^2\rangle_{\mathbf F_2}\subset k,\qquad d^2+d=c .
 \]
 
-Two such curves have a common connected finite étale cover with both monodromies 2-groups exactly in the following cases.
+Two such curves have a common cover with both monodromies 2-groups exactly in the following cases.
 
 * With pairwise distinct coefficients the unordered triples must coincide.
 * With repeated coefficients on both sides the spaces \(W\) must coincide as subspaces of \(k\).
 
-Each repeated-coefficient class contains exactly three isomorphism classes, one per nonzero member of \(W\) as repeated coefficient. All three share **one genus-three source** by étale double covers. Thus even allowing arbitrarily large non-Galois 2-primary covers of ordinary genus-two curves gives no additional partners.
+Each repeated-coefficient class contains exactly three isomorphism classes, one per nonzero member of \(W\) as repeated coefficient. All three share **one genus-three source** by degree 2 covers. Thus even allowing arbitrarily large non-Galois 2-primary covers of ordinary genus-two curves gives no additional partners.
 
 The restriction is on both monodromy groups. A power of two as the degree of a leg need not imply this restriction.
 
@@ -31,7 +31,7 @@ Work in characteristic two over an algebraically closed field. Join two isomorph
 \[
  E_t,\qquad E_{t/d^3},\qquad E_{t/(d+1)^3}.
 \]
-The entries are distinct unless \(t=1\), when they coincide. Distinct members share a connected étale cyclic triple cover.
+The entries are distinct unless \(t=1\), when they coincide. Distinct members share a cyclic degree 3 cover.
 * Every connected component has at most nine vertices, and nine occurs. For any fixed \(t\) the component of \(E_t\) is exactly the union of the 2-primary classes of the displayed curves.
 
 The result imposes no bound on paths through higher genus endpoints or spans with mixed monodromy.

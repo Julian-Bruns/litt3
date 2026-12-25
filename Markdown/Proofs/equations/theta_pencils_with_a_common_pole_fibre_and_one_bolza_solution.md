@@ -1,6 +1,6 @@
 # Prescribing a projection while lifting a square
 
-[Statement](../../Theorems/equations/theta_pencils_with_a_common_pole_fibre_and_one_bolza_solution.md). We pass to connected finite étale levels throughout, pulling up all existing data. Write \(K=\theta^2\) and take \(P^3=\theta\), first making \(g-1\) divisible by three. We can increase degrees by prime-to-five cyclic covers and take roots of lines of divisible degree by surjectivity on the Jacobian. Put \(m=\deg P=(g-1)/3\), with degrees measured on the current level.
+[Statement](../../Theorems/equations/theta_pencils_with_a_common_pole_fibre_and_one_bolza_solution.md). We pass to covers throughout, pulling up all existing data. Write \(K=\theta^2\) and take \(P^3=\theta\), first making \(g-1\) divisible by three. We can increase degrees by prime-to-five cyclic covers and take roots of lines of divisible degree by surjectivity on the Jacobian. Put \(m=\deg P=(g-1)/3\), with degrees measured on the current level.
 
 For \(R_{5^n}:y^2=x^{5^n}-x\), the exact form \(dx/y=-2\,dy\) has divisor \((5^n-3)[\infty]\) and residual divisor \([\infty]\). Thus \(\delta_X\le2/(5^n-3)<1/6\) for \(n\ge2\).
 

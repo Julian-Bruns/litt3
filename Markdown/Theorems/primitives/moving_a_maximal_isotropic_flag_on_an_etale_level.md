@@ -1,4 +1,4 @@
-# Moving a maximal isotropic flag on an étale level
+# Moving a maximal isotropic flag on a cover
 
 Let \(X\) be smooth projective connected over an algebraically closed field of odd characteristic \(p\), with \(b=g-1>0\). Let \(G\) have rank \(2m+1,\ m\ge2\), with a perfect symmetric pairing into the canonical line. Suppose there is a totally isotropic flag
 \[
@@ -7,7 +7,7 @@ Let \(X\) be smooth projective connected over an algebraically closed field of o
 \]
 with line increments. Fix a surjection \(\rho:F^{a*}G\to L\) to a line whose adjoint \(G\to F^a_*L\) is generically injective.
 
-For every \(\epsilon>0\) there is a connected finite étale level with another totally isotropic flag \(V_i\) such that
+For every \(\epsilon>0\) there is a cover with another totally isotropic flag \(V_i\) such that
 \[
     \left|\frac{\deg(V_i/V_{i-1})}{\deg(\text{cover})}-d_i\right|<\epsilon ,
        \qquad \rho:F^{a*}V_m\longrightarrow L

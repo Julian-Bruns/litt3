@@ -33,7 +33,7 @@ Take \(L=K,\ E=B_1\) the bundle of locally exact forms. Its coefficients in a pa
  0\to B_1(-D)\to F_*(K(-3D))
                \xrightarrow{\mathcal C} K(-D)\to0
 \]
-with \(\mathcal C\) Cartier on forms. Thus on a further étale level every section of \(K(-D)\) from the current level can be written \(\mathcal C(h\omega)\) with \(h\in H^0(\mathcal O(D))\). Indeed \(\omega\) identifies \(\mathcal O(D)\) with \(K(-3D)\), and pullback kills the first cohomology obstruction in the kernel by the [positive line theorem](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) applied twice. The same argument makes the kernel generated.
+with \(\mathcal C\) Cartier on forms. Thus on a further cover every section of \(K(-D)\) from the current level can be written \(\mathcal C(h\omega)\) with \(h\in H^0(\mathcal O(D))\). Indeed \(\omega\) identifies \(\mathcal O(D)\) with \(K(-3D)\), and pullback kills the first cohomology obstruction in the kernel by the [positive line theorem](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) applied twice. The same argument makes the kernel generated.
 
 At each \(P\in D\), use the [normalized local expansion](../primitives/one_branch_maps_of_break_four_or_two_from_exact_powers.md#local-calculation)
 \[

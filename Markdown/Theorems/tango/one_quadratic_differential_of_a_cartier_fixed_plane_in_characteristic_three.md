@@ -21,7 +21,7 @@ Assume the pencil has no base point. The following are equivalent.
 \]
 pulling \(dt/z,t\,dt/z\) back to \(h,w\). In particular all four lines then pass at every zero.
 
-Thus \(Y\) shares a finite étale cover with \(H\) precisely when some connected finite étale level over \(Y\) admits a generating plane with \(J=0\). [Generating planes exist on every tower](../involutions/a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md). Vanishing remains a condition.
+Thus \(Y\) shares a cover with \(H\) precisely when some cover over \(Y\) admits a generating plane with \(J=0\). [Generating planes exist on every tower](../involutions/a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md). Vanishing remains a condition.
 
 ## Arbitrary genus-two targets
 
@@ -65,7 +65,7 @@ This is the [Cartier moment score](cartier_moments_and_a_ramification_gap_for_ta
 
 * Either \(R_F\le2/3\), or \(D_F=0\) and \(R_F=1\).
 * Every counted point has index two. This includes the case of only partial agreement.
-* The supremum \(\rho_F(X)\) of \(R_F\) on all connected finite étale levels is a common-cover invariant, with empty supremum zero. It exceeds \(2/3\) precisely in the class of \(Z\), where a single pair attains one. The score is unchanged by a change of hyperelliptic coordinates on \(Z\).
+* The supremum \(\rho_F(X)\) of \(R_F\) on all covers is a common-cover invariant, with empty supremum zero. It exceeds \(2/3\) precisely in the class of \(Z\), where a single pair attains one. The score is unchanged by a change of hyperelliptic coordinates on \(Z\).
 
 Thus the common-cover problem in characteristic three is equivalent to \(\rho_0(X)>2/3\) for every \(X\). The target for zero is also in the [Fermat quartic class](../actions/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md). The [single-form invariant](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md) instead has maximum \(2/3\).
 

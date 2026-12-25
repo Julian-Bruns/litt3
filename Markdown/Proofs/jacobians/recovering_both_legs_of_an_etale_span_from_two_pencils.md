@@ -1,4 +1,4 @@
-# Recovering both legs of an étale span from two pencils
+# Recovering both legs of a common cover from two pencils
 
 [Statement](../../Theorems/jacobians/recovering_both_legs_of_an_etale_span_from_two_pencils.md)
 
@@ -10,7 +10,7 @@ Since \(L/D\) is Galois and \(W\cap L=D\), the fields \(W,L\) are linearly disjo
 
 ## Recovery
 
-Under the hypotheses \(D=F\) or \(K\). In the second case \(V=F\). Fix a local Galois closure inside the completion of \(L\), with group \(I\) the inertia at the chosen point. The completions of \(F\) and their conjugates are the fixed fields of the letter stabilizers in \(I\), by the orbit description of the fibre. Their intersection is the base local field by the inertia hypothesis. Thus \(W/K\) is unramified. The line has no nontrivial connected étale cover by Riemann–Hurwitz.
+Under the hypotheses \(D=F\) or \(K\). In the second case \(V=F\). Fix a local Galois closure inside the completion of \(L\), with group \(I\) the inertia at the chosen point. The completions of \(F\) and their conjugates are the fixed fields of the letter stabilizers in \(I\), by the orbit description of the fibre. Their intersection is the base local field by the inertia hypothesis. Thus \(W/K\) is unramified. The line has no nontrivial cover by Riemann–Hurwitz.
 
 For the lifting assertion, use the given étale lift to embed \(F\) in the function field of the refinement. This field lies in \(M\), and the field of the given curve strictly contains \(K\) by positive genus. It therefore contains \(F\), and the induced map to \(X\) is étale since the composite is. A second lift on the curve gives the same least proper overfield. The two lifts differ by an element of \(N_G(H)/H\).
 

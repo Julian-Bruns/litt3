@@ -4,7 +4,7 @@
 
 Modulo multiplication by cubes, the zero orders of an exact differential retain a small remainder. We ask how these remainders can be chosen together on one cover. Relations between classes give equations for maps, while families of sublines bound how often the required classes can occur. The final examples show how these constraints interact in small genus.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md), [Finite actions, jets and deformations](../actions/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Cohomology and interpolation on covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md), [Finite actions, jets and deformations](../actions/README.md).
 
 ## Exact classes and their relations
 
@@ -36,9 +36,9 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Ordinary partitions of hyperelliptic branch points in characteristic three](ordinary_partitions_of_hyperelliptic_branch_points_in_characteristic_three.md)
 - [Prescribing every critical point in characteristic two](prescribing_every_critical_point_of_a_map_in_characteristic_two.md)
 - [A finite test for prescribed simple ramification in characteristic three](a_finite_test_for_prescribed_simple_ramification_on_the_etale_tower_in_characteristic_three.md)
-- [Reduction to cyclic covers branched at the critical points of a pencil](the_common_cover_problem_for_cyclic_covers_branched_at_the_critical_points_of_a_pencil.md)
+- [Reduction to cyclic approximate covers branched at the critical points of a pencil](the_common_cover_problem_for_cyclic_covers_branched_at_the_critical_points_of_a_pencil.md)
 - [Inertia and collisions of triple zeros](inertia_and_the_loss_of_distinct_triple_zeros_in_characteristic_three.md)
-- [Ramification in the field of an exact class over a double cover](ramification_in_the_field_of_an_exact_class_over_a_critical_double.md)
+- [Ramification in the field of an exact class over a degree 2 approximate cover](ramification_in_the_field_of_an_exact_class_over_a_critical_double.md)
 - [Ordinary quotients and tame pencils from hyperelliptic exact classes](ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md)
 - [How much of a divisor can move away from a fixed finite set?](escaping_mass_of_divisors_on_etale_towers.md)
 - [Multiple zeros in the Fermat quartic class and pairs of exact classes](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md)
@@ -52,8 +52,8 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [One quadratic differential and a ramification threshold in characteristic three](one_quadratic_differential_of_a_cartier_fixed_plane_in_characteristic_three.md)
 - [Reconstructing genus-two curves from four critical values](four_critical_values_classify_genus_two_curves_in_characteristic_three.md)
 - [Factoring solvable étale maps between hyperelliptic curves](solvable_etale_maps_between_hyperelliptic_curves_by_prime_quartic_nine_and_sixteen_steps.md)
-- [The nine pairs joined by a common non-Galois triple cover](nine_pairs_of_genus_two_curves_with_a_common_non_galois_cubic_in_characteristic_three.md)
-- [Quartic covers joining genus-two curves to the Fermat class](quartic_maps_join_genus_two_classes_in_characteristic_three.md)
+- [The nine pairs joined by a non-Galois degree 3 common cover](nine_pairs_of_genus_two_curves_with_a_common_non_galois_cubic_in_characteristic_three.md)
+- [Degree 4 covers joining genus-two curves to the Fermat class](quartic_maps_join_genus_two_classes_in_characteristic_three.md)
 - [Classifying the genus-two graph for primary and cubic moves](primary_and_cubic_moves_among_genus_two_curves_in_characteristic_three.md)
 - [Testing maps from hyperelliptic curves at their branch points](branch_points_test_cartier_fixed_planes_on_a_hyperelliptic_curve.md)
 - [Cartier and trace on étale elliptic isogenies](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md)

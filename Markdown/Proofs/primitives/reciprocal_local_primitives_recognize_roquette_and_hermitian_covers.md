@@ -45,7 +45,7 @@ Before twisting, \(t_i'\) vanishes to order \(q\tau\) at each mark and \(w_i\) t
 \]
 which vanishes to order \(q\tau-2m=\tau\) after twisting and hence comes from a local splitting. These lifts use the same identification of the quotient, since their difference lies in the section line. The class of this extension is \(R(\alpha)\), up to a common sign. Isomorphism of the marked bundles is precisely proportionality by a nonzero constant.
 
-If \(P^2=\mathcal O(\tau D)\), then \(P^{q-1}=\mathcal O(mD)\). Thus a solution fixes \(E_\alpha P^{-1}\) under Frobenius to power \(e\). Local frames fixed by the resulting semilinear isomorphism form a finite étale torsor under \(\operatorname{GL}_2(\mathbf F_q)\) by Lang's theorem. This gives strong semistability, also before any étale pullback. Square roots exist in even degree by divisibility of the Jacobian. Odd degree here requires odd characteristic, when a nontrivial double cover is available.
+If \(P^2=\mathcal O(\tau D)\), then \(P^{q-1}=\mathcal O(mD)\). Thus a solution fixes \(E_\alpha P^{-1}\) under Frobenius to power \(e\). Local frames fixed by the resulting semilinear isomorphism form a finite étale torsor under \(\operatorname{GL}_2(\mathbf F_q)\) by Lang's theorem. This gives strong semistability, also before any étale pullback. Square roots exist in even degree by divisibility of the Jacobian. Odd degree here requires odd characteristic, when a nontrivial degree 2 cover is available.
 
 ## The common model at infinity
 

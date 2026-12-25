@@ -21,7 +21,7 @@ Joining \(k(R)\) to \(A\) recovers each \(z\) and \(Y_e\) in the respective coor
 
 The [terminal orbifold theorem](../towers/full_roquette_orbifolds_are_terminal.md) makes \(K\) maximal compact. Thus \(D=\bigcap_{j\in J}jKj^{-1}\) is the largest compact normal subgroup, since the product of \(K\) with any compact normal subgroup of \(J\) is compact. It preserves both \(k(R)\) and \(s(k(R))\) setwise.
 
-By the [explicit self-span](one_weierstrass_fibre_on_abelian_roquette_covers.md) their compositum has Galois group \(\mathbf F_q^+\rtimes\{\pm1\}\) over the first copy. Its unique quadratic subextension is given in adapted coordinates by \(z^2=x\). Hence the image of \(D\) on \(R\) preserves the corresponding class in \(J(R)[2]\). This class determines the unordered pair of Weierstrass points. Indeed the even branch subsets modulo complements identify with \(J(R)[2]\), by Kummer pullback as in the [branch-pair calculation](#branch-pairs), and a pair is shorter than its complement.
+By the [explicit common self-cover](one_weierstrass_fibre_on_abelian_roquette_covers.md) their compositum has Galois group \(\mathbf F_q^+\rtimes\{\pm1\}\) over the first copy. Its unique quadratic subextension is given in adapted coordinates by \(z^2=x\). Hence the image of \(D\) on \(R\) preserves the corresponding class in \(J(R)[2]\). This class determines the unordered pair of Weierstrass points. Indeed the even branch subsets modulo complements identify with \(J(R)[2]\), by Kummer pullback as in the [branch-pair calculation](#branch-pairs), and a pair is shorter than its complement.
 
 The image of \(D\) is normal under \(K/U=\operatorname{Aut}(R)\). It therefore fixes every pair of branch points by double transitivity of \(\operatorname{PGL}_2(\mathbf F_q)\). It fixes each point and acts trivially on the abscissa line, so \(D\subset N\).
 
@@ -47,7 +47,7 @@ In fact the centralizer of \(A\) in \(\operatorname{PGL}_3(k)\) is \(A\). Projec
 
 By the [unitary theorem](../towers/roquette_jacobians_define_irreducible_unitary_representations.md) the action kernel on the Bolza space is \(\operatorname{core}_J U_B\). A scalar operator preserves the Bolza fixed space, whose pointwise stabilizer in \(J\) is \(U_B\). Thus the projective kernel lies in \(K_B\), and by normality in \(D\). A nonzero translated mixed norm identifies the Roquette and Bolza representations, giving \(D=\operatorname{core}_J U_{R_q}\).
 
-### Passing along a double cover
+### Passing along a degree 2 cover
 
 Suppose \(K_C\subset J\). Since \(D\subset U_S\) and \([U_S:U_W]=2\), the subgroup \(D\cap U_C\) has index at most two in \(D\). As \(U_C\) normalizes \(D\), the index of \(U_C\) in \(D U_C\) is at most two. Thus \(U_C\) is normal there. The image of \(D\) on \(C\) has order at most two and is normalized by the Klein quartic group \(\operatorname{PSL}_2(7)\), so centralizes it. A commuting automorphism descends to the quotient line and fixes each of its three marks of distinct orders \(2,3,7\). It is therefore a deck transformation and belongs to the trivial center. This gives \(D\subset U_C\). Since the degrees \(2,9\) of the [genus-nineteen span](../partners/one_triple_elliptic_fibre_on_an_etale_bolza_level.md) are coprime, \(k(W)=k(S)k(C)\), so \(D\subset U_W\).
 
@@ -55,7 +55,7 @@ Suppose \(K_C\subset J\). Since \(D\subset U_S\) and \([U_S:U_W]=2\), the subgro
 
 If \(D\subset U_X\) and \(K_X\subset J\), the space of characters in \(H^1(X,\mathbf F_\ell)\) killing \(D\) is invariant under \(\operatorname{Aut}(X)\). One nonzero character suffices when this module is irreducible.
 
-For \(R_q\) this irreducibility holds for every \(\ell\ne5\). Extend scalars to \(\overline{\mathbf F}_\ell\). The translation group of order \(q\) has rational quotient, hence no invariants by finite pushforward and averaging. Its nontrivial characters are transitive under scalings and the space has dimension \(q-1\), so each occurs once. Apply this at \(B\) with \(\ell=3\) using \(S\to B\). For the [positive span](etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md), the mixed norm is nonzero and the compositum is the specified double of \(R_{25}\) by the unitary theorem. Use that double with \(\ell=2\). Normality under \(U_B\) puts its entire [alternating closure](alternating_monodromy_of_the_roquette_bolza_control.md) in \(M^D\).
+For \(R_q\) this irreducibility holds for every \(\ell\ne5\). Extend scalars to \(\overline{\mathbf F}_\ell\). The translation group of order \(q\) has rational quotient, hence no invariants by finite pushforward and averaging. Its nontrivial characters are transitive under scalings and the space has dimension \(q-1\), so each occurs once. Apply this at \(B\) with \(\ell=3\) using \(S\to B\). For the [positive common cover](etale_bolza_maps_on_quadratic_fibre_products_of_roquette_curves.md), the mixed norm is nonzero and the compositum is the specified double of \(R_{25}\) by the unitary theorem. Use that double with \(\ell=2\). Normality under \(U_B\) puts its entire [alternating closure](alternating_monodromy_of_the_roquette_bolza_control.md) in \(M^D\).
 
 For \(S\) use the affine model \(y^5+y=x^6\) and the automorphisms
 \[

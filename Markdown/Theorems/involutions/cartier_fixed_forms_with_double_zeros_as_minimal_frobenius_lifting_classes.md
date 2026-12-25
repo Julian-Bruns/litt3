@@ -7,7 +7,7 @@ If \(\delta\) is represented by simple principal parts at \(n\) points, then \(n
                    \frac{1}{a_P z}\,(\partial_z)^2,\qquad
               h=(a_P z^2+O(z^4))\,dz .
 \]
-The correspondence commutes with finite étale pullback. Thus two such endpoint lifts admit a lift of a given étale span exactly when the two zero sets have equal inverse images.
+The correspondence commutes with finite étale pullback. Thus two such endpoint lifts admit a lift of a given common cover exactly when the two zero sets have equal inverse images.
 
 ## Four-term relations
 
@@ -21,6 +21,6 @@ For four distinct such forms, the sum of their lifts in the affine space over th
    \]
    Here \(d\) differentiates a quadratic differential in a parameter frame. The proportionality scalar is nonzero.
 
-For the second alternative the proportionality test is equivalent to constancy of \(a_{i,P}/\prod_{j\ne i}(h_j/dz)(P)\) across the four zero sets, evaluated at zeros of \(h_i\). The four-term criterion holds unchanged in the union over étale levels.
+For the second alternative the proportionality test is equivalent to constancy of \(a_{i,P}/\prod_{j\ne i}(h_j/dz)(P)\) across the four zero sets, evaluated at zeros of \(h_i\). The four-term criterion holds unchanged in the union over covers.
 
 [Proof](../../Proofs/involutions/cartier_fixed_forms_with_double_zeros_as_minimal_frobenius_lifting_classes.md)

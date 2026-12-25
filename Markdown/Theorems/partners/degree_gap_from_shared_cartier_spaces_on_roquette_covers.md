@@ -22,7 +22,7 @@ Then \((\deg h)D(X_r)\le jD(X_q)\), recovering the displayed bound on full sets.
 
 For full comparison sets the Wronskian divisors modulo \(p\) have residue \(\binom b2\) on every Weierstrass point and zero elsewhere on the endpoints. For two étale legs use the [cross rank bound](../equations/local_orders_bound_cartier_pairings_and_exclude_additive_solutions_on_hyperelliptic_levels.md). On a direct separating map \(X_q\to X_r\) containment is automatic, so the degree bound is unconditional there. At \(p=r=5\) it reads \(10\deg h\le j(3q-5)\); for \(q=125,j=1\) it gives 37 instead of the degree 61 required for étaleness.
 
-If \(\mathbf F_r\subsetneq\mathbf F_q\), the normalized fibre product on the same \(x\)-line is already a degree-two étale cover of \(R_q\) where the two Cartier spaces are transverse. Together they span the full \((p-1)\)-dimensional space of exact rational differentials over \(p\)-th powers. Its degree-two projection to \(R_r\) ramifies. Thus transversality is attainable on the first double and the degree gap uses the actual second map.
+If \(\mathbf F_r\subsetneq\mathbf F_q\), the normalized fibre product on the same \(x\)-line is already a degree-two cover of \(R_q\) where the two Cartier spaces are transverse. Together they span the full \((p-1)\)-dimensional space of exact rational differentials over \(p\)-th powers. Its degree-two projection to \(R_r\) ramifies. Thus transversality is attainable on the first double and the degree gap uses the actual second map.
 
 **Weierstrass zeros in arbitrary odd characteristic.** For \(q=p^a\) odd, \(g=(q-1)/2\ge2\), every nonzero Cartier-killed regular differential on \(R_q\) vanishes at most at
 \[

@@ -1,6 +1,6 @@
 # Proof by choosing the dimension of a Prym
 
-[Statement](../../Theorems/sections/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). Use any \(a\) as in the last assertion. For the unconditional thresholds set \(a=\lfloor b\rho\rfloor\). We construct a connected degree-four étale cover \(C\to X\) with an involution whose quotient \(C\to Z\) is branched at \(8a\) points. Riemann–Hurwitz then gives
+[Statement](../../Theorems/sections/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md). Use any \(a\) as in the last assertion. For the unconditional thresholds set \(a=\lfloor b\rho\rfloor\). We construct a connected degree-four cover \(C\to X\) with an involution whose quotient \(C\to Z\) is branched at \(8a\) points. Riemann–Hurwitz then gives
 \[
  b_C=4b,\qquad g_Z-1=2b-2a,\qquad
                   \dim P=2s,\quad s=b+a .
@@ -8,12 +8,12 @@
 
 ## Choosing the double
 
-For \(a=0\) take a cyclic étale cover of degree four and its deck involution. For \(a>0\) first construct an étale double \(X'\to X\) and a branched double \(X'\to U'\).
+For \(a=0\) take a cyclic cover of degree four and its deck involution. For \(a>0\) first construct a degree 2 cover \(X'\to X\) and a branched double \(X'\to U'\).
 
-* If \(g_U>0\) pull back along a connected étale double \(U'\to U\). The product is connected by ramification. The double over \(U'\) has \(4r\) branch points.
+* If \(g_U>0\) pull back along a degree 2 cover \(U'\to U\). The product is connected by ramification. The double over \(U'\) has \(4r\) branch points.
 * If \(U\) is the line, take a double of the line branched at two of the branch points and normalize the product. The common quadratic ramification cancels at those two values, so the map to \(X\) is étale. The double over the new line has \(2(2b+4-2)=4b+4\) branch points.
 
-Choose \(4a\) of the branch points over \(U'\). Take \(Z\to U'\) a double branched precisely at the **remaining** points. Such a cover exists by divisibility of the Jacobian. If none remain then \(g_{U'}>0\), and we choose a connected étale double. Let \(C\) normalize \(X'\times_{U'}Z\). This product is connected since the quadratic fields have different branch sets. The map \(C\to X'\) is étale by cancellation, while \(C\to Z\) branches over the two lifts of each of the chosen \(4a\) points.
+Choose \(4a\) of the branch points over \(U'\). Take \(Z\to U'\) a double branched precisely at the **remaining** points. Such a cover exists by divisibility of the Jacobian. If none remain then \(g_{U'}>0\), and we choose a degree 2 cover. Let \(C\) normalize \(X'\times_{U'}Z\). This product is connected since the quadratic fields have different branch sets. The map \(C\to X'\) is étale by cancellation, while \(C\to Z\) branches over the two lifts of each of the chosen \(4a\) points.
 
 ## Sections and improvement
 
@@ -29,4 +29,4 @@ If \(X\) carries a Tango class, its line \(N\subset B_X\) has degree \(2b/3\). A
 
 Use [ordinary character lifting](lifting_an_ordinary_character_section_makes_a_degree_zero_subline_positive.md) for the uniform positive lines and filtrations on rank-two bundles. The preliminary tower has solvable Galois closure over \(X\), since its stages are doubles, abelian covers and the Kummer and elementary abelian covers in the lifting proof. Apply [uniform interpolation after a preliminary cover](a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md) to the filtrations. In particular for the normalized plane \(B_XN^{-1}\) the quotient by the trivial subline has degree \(2b-2t\). The given bound on \(t\) is exactly the line threshold on this quotient. Twist the resulting positive line back and use the residual formula \(2-3t/b\).
 
-For the strict bound take a connected étale double so that \(b\) on the new level is even. By [Mukai–Sakai](https://projecteuclid.org/journals/arkiv-for-matematik/volume-43/issue-1/Mukai-Sakai-bound-for-equivariant-principal-bundles/10.1007/BF02383614.pdf#page=1) a maximal subline has degree at least \((2b-g)/2=(b-1)/2\), hence at least \(b/2\). In case of equality apply the improvement with \(\rho=0\).
+For the strict bound take a degree 2 cover so that \(b\) on the new level is even. By [Mukai–Sakai](https://projecteuclid.org/journals/arkiv-for-matematik/volume-43/issue-1/Mukai-Sakai-bound-for-equivariant-principal-bundles/10.1007/BF02383614.pdf#page=1) a maximal subline has degree at least \((2b-g)/2=(b-1)/2\), hence at least \(b/2\). In case of equality apply the improvement with \(\rho=0\).

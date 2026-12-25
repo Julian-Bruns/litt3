@@ -19,7 +19,7 @@ For \(q=3\) and a pair, the two pulled-back rank-two Raynaud bundles agree on th
 
 ## Exact test at the next level
 
-Use [the one-branch maps with coefficients \(U_i,V_i\)](one_branch_maps_with_two_local_coefficients_for_hermitian_covers.md) on connected finite étale levels \(Y_i\to X_i\). Take **any** connected component of the normalized fibre product over \(J\). Above infinity use the same \(T^{q-1}=J\) for all coefficients at a point.
+Use [the one-branch maps with coefficients \(U_i,V_i\)](one_branch_maps_with_two_local_coefficients_for_hermitian_covers.md) on covers \(Y_i\to X_i\). Take **any** connected component of the normalized fibre product over \(J\). Above infinity use the same \(T^{q-1}=J\) for all coefficients at a point.
 
 The algebras match locally at \(pq\) if and only if all pairs \((U_i,V_i)\) agree, equivalently \(e=1\). For two different pairs the first nonintegral Hasse derivative of one endpoint parameter in the other occurs in order \(q\), except in characteristic two for equal \(V\)'s, when the order is \(q+2\).
 

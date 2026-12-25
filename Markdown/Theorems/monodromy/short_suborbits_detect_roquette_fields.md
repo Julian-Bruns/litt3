@@ -4,7 +4,7 @@ Let \(Q=p^n\) with \(p\ge5\), and take two actual finite étale legs \(R_Q\xleft
 
 Equality of assigned fields partitions the sheets into blocks of imprimitivity. Every \(H\)-orbit of length \(t\) with \(Q>10Dt\) lies in the block of the original sheet. The same holds if \(Q\ge4(Dt)^2\). If the partition has one block, the two endpoint fields have nonconstant intersection and \(N\mid D|\operatorname{Aut}(R_Q)|\).
 
-In particular, for primitive monodromy and either a coreless span or \(N\nmid D|\operatorname{Aut}(R_Q)|\), every off-diagonal subdegree is at least \(Q/(10D)\). The permutation rank is at most \(1+10D(N-1)/Q\).
+In particular, for primitive monodromy and either a coreless common cover or \(N\nmid D|\operatorname{Aut}(R_Q)|\), every off-diagonal subdegree is at least \(Q/(10D)\). The permutation rank is at most \(1+10D(N-1)/Q\).
 
 More generally let \(W\xrightarrow{d}\mathcal T\xrightarrow{n}Y\) factor the second leg. If the step of degree \(n\) is primitive and the single-block conclusion is excluded, every off-diagonal subdegree is at least \(Q/(10Dd)\).
 

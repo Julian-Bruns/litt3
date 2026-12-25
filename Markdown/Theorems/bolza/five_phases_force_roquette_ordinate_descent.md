@@ -3,7 +3,7 @@
 Let \(k\) be algebraically closed of characteristic five, \(q=5^a\) with \(a\ge1\), and \(R_q:y^2=x^q-x\). Let \(f:W\to Y\) and \(r:W\to R_q\) be finite étale maps of smooth projective connected curves. Suppose \(f\) has degree five and \(f^{-1}(P)=r^{-1}(\infty)\) for some \(P\in Y(k)\). Then the ordinate \(r^*y\) belongs to \(k(Y)\). Exactly one of the following holds.
 
 * The whole Roquette map descends to a pointed isomorphism \((Y,P)\simeq(R_q,\infty)\).
-* The given \(W\to Y\) is a cyclic étale cover of degree five. Its group acts faithfully by translations on \(r^*x\), and \(r\) is equivariant for that translation action on \(R_q\).
+* The given \(W\to Y\) is a cyclic cover of degree five. Its group acts faithfully by translations on \(r^*x\), and \(r\) is equivariant for that translation action on \(R_q\).
 
 In particular, on a specified degree-61 Bolza level \(Y\), existence of a five-sheeted refinement carrying an actual \(R_{125}\)-map with this fibre is equivalent to success of the [one-point residue test with additive rank one](two_polar_classes_measure_additive_roquette_descent.md) at one of the 366 candidate points, with the test at \(P\) itself when the point is prescribed. The input refinement may have arbitrary monodromy. The divisor equality is essential to the argument.
 

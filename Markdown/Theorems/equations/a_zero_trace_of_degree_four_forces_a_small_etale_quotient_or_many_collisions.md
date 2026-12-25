@@ -28,15 +28,15 @@ Differentiate the defining section of \(R\) along \(X\) in the Frobenius frames 
 \]
 The first case is exactly when the section and its first two derivatives are generically dependent. In this case every cluster in a fibre has the same size, with distinct tangents. Apart from the smooth case the following list is exhaustive as necessary conditions.
 
-* The fibre divisors span a fixed pencil. The maps come from its [Galois quotient](../towers/zero_mixed_norm_reconstructs_etale_spans_over_pencils.md) and \(f\) factors into two étale doubles.
-* The [quartic pencils](../tango/complete_curves_of_quartic_pencils_on_a_genus_two_curve.md) vary with three theta nodes. Then \(p=5,\ Y\simeq\{y^2=x^5-x\}\) and \(b=7d\) with \(X\) nonhyperelliptic admitting a separable map of degree \(d\) to a genus-two curve. Here \(\delta=60d\). [All such spans](doubling_three_weights_on_the_bolza_line_in_characteristic_five.md#classification-of-the-three-node-case) are pullbacks of one Klein four cover and \(d\) is even.
-* They vary with four nodes. Then \(p=5\), the two maps have a common quotient and \(f\) factors into two étale doubles. The target is an elliptic double of the [wild genus-two list](matching_a_reduced_canonical_divisor_on_genus_two_curves.md). Let \(r\) be the order of the difference of the two elliptic branch values. The [paired elliptic maps](two_elliptic_maps_with_two_double_fibres_and_the_same_differential.md) give the following possibilities, where \(n\) is the degree of a separable map from \(X\) to a supersingular elliptic curve.
+* The fibre divisors span a fixed pencil. The maps come from its [Galois quotient](../towers/zero_mixed_norm_reconstructs_etale_spans_over_pencils.md) and \(f\) factors into two degree 2 covers.
+* The [quartic pencils](../tango/complete_curves_of_quartic_pencils_on_a_genus_two_curve.md) vary with three theta nodes. Then \(p=5,\ Y\simeq\{y^2=x^5-x\}\) and \(b=7d\) with \(X\) nonhyperelliptic admitting a separable map of degree \(d\) to a genus-two curve. Here \(\delta=60d\). [All such common covers](doubling_three_weights_on_the_bolza_line_in_characteristic_five.md#classification-of-the-three-node-case) are pullbacks of one Klein four cover and \(d\) is even.
+* They vary with four nodes. Then \(p=5\), the two maps have a common quotient and \(f\) factors into two degree 2 covers. The target is an elliptic double of the [wild genus-two list](matching_a_reduced_canonical_divisor_on_genus_two_curves.md). Let \(r\) be the order of the difference of the two elliptic branch values. The [paired elliptic maps](two_elliptic_maps_with_two_double_fibres_and_the_same_differential.md) give the following possibilities, where \(n\) is the degree of a separable map from \(X\) to a supersingular elliptic curve.
 
 | \(r\) | Necessary condition | \(n\) | \(\delta\) |
 |---|---|---|---|
 | 3 | \(3\mid b\) | \(2b/3\) or \(4b/3\) | \(20b-10n\) |
 | 2 | \(4\mid b\) | \(b\) | \(10b\) |
 
-In particular for **any genus-two target** a primitive quartic span with singular joint image satisfies \(\delta\ge2b+2l\). Over \(R_{125}\) the same holds with arbitrary monodromy unless the span comes from a fixed pencil, in which case \(\delta=1220\). Nonzero trace and other joint degrees remain open under this test.
+In particular for **any genus-two target** a primitive quartic span with singular joint image satisfies \(\delta\ge2b+2l\). Over \(R_{125}\) the same holds with arbitrary monodromy unless the common cover comes from a fixed pencil, in which case \(\delta=1220\). Nonzero trace and other joint degrees remain open under this test.
 
 [Proof](../../Proofs/equations/a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md)

@@ -10,7 +10,7 @@ The pencil is unique for this \(\omega,\theta\). Its three products span a syste
              \omega^3=a r^5+b v^5,\qquad
              V=\langle r^2,rv,v^2\rangle,\qquad r,v\in H^0(\theta).
 \]
-The two pencils are \(b/a\) and \(-r/v\). Conversely any generating exact conic with generating Cartier output gives these data after at most an étale double.
+The two pencils are \(b/a\) and \(-r/v\). Conversely any generating exact conic with generating Cartier output gives these data after at most a degree 2 cover.
 
 ## The remaining condition
 
@@ -22,7 +22,7 @@ for binary quadratics \(P\), raising the coefficients to the fifth power. Thus t
 
 ## Construction on a tower
 
-If the [residual infimum for exact squares](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) is strictly below one, then for **every** chosen \(\theta\) the equivalent conditions hold on some connected finite étale level, with a new \(\omega\) allowed there. Both pencils then have degree \(g-1\) on the resulting level, the first has only triple ramification, and
+If the [residual infimum for exact squares](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) is strictly below one, then for **every** chosen \(\theta\) the equivalent conditions hold on some cover, with a new \(\omega\) allowed there. Both pencils then have degree \(g-1\) on the resulting level, the first has only triple ramification, and
 \[
                     [b/a=(-r/v)^5]=3\operatorname{div}\omega .
 \]

@@ -1,4 +1,4 @@
-# A section with split symplectic quotient on an étale level
+# A section with split symplectic quotient on a cover
 
 Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field of odd characteristic. Let \(B\) be a rank-four bundle with a perfect alternating pairing valued in \(H^2\) for a line \(H\). Suppose a Lagrangian subbundle \(E\) satisfies
 \[
@@ -6,7 +6,7 @@ Let \(X\) be smooth projective connected of genus at least two over an algebraic
              E\otimes L^{-1}\ \text{has a filtration by positive lines}.
 \]
 
-On some connected finite étale level there is a nowhere-zero section \(\omega\) of \(B\) with
+On some cover there is a nowhere-zero section \(\omega\) of \(B\) with
 \[
                      \omega^\perp/\mathcal O\omega\simeq H\oplus H .
 \]

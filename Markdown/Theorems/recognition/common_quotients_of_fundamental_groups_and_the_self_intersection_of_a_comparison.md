@@ -4,7 +4,7 @@ Work over an algebraically closed field with finite separable maps \(f:D\to X,\ 
 \[
   Q=\Pi_D/(\ker f_*\,\ker g_*),\qquad \Pi_T=\pi_1(T).
 \]
-The joint image is \(\Pi_X\times_Q\Pi_Y\), of index \(|Q|\) when finite. Every open \(U\le Q\) gives connected étale covers of the same degree on all three curves, with
+The joint image is \(\Pi_X\times_Q\Pi_Y\), of index \(|Q|\) when finite. Every open \(U\le Q\) gives covers of the same degree on all three curves, with
 \(D_U=D\times_X X_U=D\times_Y Y_U\). These are exactly the pointed simultaneous covers obtained by pulling the **same cover of \(D\)** from either side. The two maps out of \(D_U\) still have degrees \(d,e\), and the new common quotient is \(U\).
 
 ## Bounds on every cover
@@ -49,4 +49,4 @@ In particular when \(w>0\) the branch elements normally generate \(Q\).
 
 There is one open normal \(U_0\le Q\) separating all nontrivial branch elements. If \(Q\) is infinite and there is no core, then \(W_{U_0}^2<0\), and on **every** finite quotient of \(U_0\) the corresponding trace for each nontrivial \(\rho\) is exactly \(-W_{U_0}^2\dim\rho\). The rank of the mixed map on that multiplicity space is at least \((-W_{U_0}^2/de)\dim\rho\).
 
-[Proof](../../Proofs/recognition/common_quotients_of_fundamental_groups_and_the_self_intersection_of_a_comparison.md) · [Recovering an actual étale span](recovering_etale_maps_from_the_common_part_of_first_cohomology.md) · [Finite characters](finite_character_agreement_and_the_degree_of_a_separable_comparison.md)
+[Proof](../../Proofs/recognition/common_quotients_of_fundamental_groups_and_the_self_intersection_of_a_comparison.md) · [Recovering a common cover](recovering_etale_maps_from_the_common_part_of_first_cohomology.md) · [Finite characters](finite_character_agreement_and_the_degree_of_a_separable_comparison.md)

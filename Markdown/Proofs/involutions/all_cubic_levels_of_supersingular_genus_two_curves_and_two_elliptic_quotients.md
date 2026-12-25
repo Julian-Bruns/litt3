@@ -4,7 +4,7 @@
 
 ## From a cubic to an ordinary elliptic curve
 
-There is no connected étale double of \(S_c\), so the degree-three monodromy is alternating. The hyperelliptic involution acts by inversion on the Jacobian. By Kummer theory it lifts to the cyclic triple, inverting its deck group. Any lift squares to one since its square is in that group and fixed by inversion. We obtain an \(S_3\)-cover of the hyperelliptic line, ramified only over infinity with transposition inertia of jump five.
+There is no degree 2 cover of \(S_c\), so the degree-three monodromy is alternating. The hyperelliptic involution acts by inversion on the Jacobian. By Kummer theory it lifts to the cyclic triple, inverting its deck group. Any lift squares to one since its square is in that group and fixed by inversion. We obtain an \(S_3\)-cover of the hyperelliptic line, ramified only over infinity with transposition inertia of jump five.
 
 The quotient by a transposition is a cubic over the line with a ramified point \(P\) of index two and an unramified point \(Q\) there. It has genus one by the different exponent six. The differential of the line coordinate has divisor \(2P-2Q\), so with origin \(P\) this elliptic curve is ordinary with \(Q\) its other two-torsion point.
 
@@ -35,4 +35,4 @@ gives the two stated equations for \(Y_d\). By Deuring–Shafarevich the two-ran
 
 ## The local tests
 
-On the line with coordinate \(u\), adjoining \(\wp(w)=u^3\) and \(\wp(x)=\alpha^2 u\) gives exactly the quadratic resolvent above. On the elliptic subfield the remaining extension has jump one by the genera and the single point over infinity. This gives the first and third tests. The second and fourth follow from \(T_d,Y_d\) respectively. For each test normalize the fibre product of the given level with the corresponding model over the stated target. Matching completed fields make both projections étale on every connected component. Composition with the actual maps above gives the two required legs. Conversely refine a common source along the appropriate étale cover of \(S_c\) and use the displayed quotient.
+On the line with coordinate \(u\), adjoining \(\wp(w)=u^3\) and \(\wp(x)=\alpha^2 u\) gives exactly the quadratic resolvent above. On the elliptic subfield the remaining extension has jump one by the genera and the single point over infinity. This gives the first and third tests. The second and fourth follow from \(T_d,Y_d\) respectively. For each test normalize the fibre product of the given level with the corresponding model over the stated target. Matching completed fields make both projections étale on every connected component. Composition with the actual maps above gives the two required legs. Conversely refine a common source along the appropriate cover of \(S_c\) and use the displayed quotient.

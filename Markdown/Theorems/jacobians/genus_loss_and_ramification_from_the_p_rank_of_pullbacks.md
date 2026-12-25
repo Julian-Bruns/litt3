@@ -4,7 +4,7 @@ Let \(C,X\) be smooth projective connected curves over an algebraically closed f
 \[
              \alpha:\Pi_C\twoheadrightarrow\Pi_X,\qquad K=\ker\alpha .
 \]
-For a connected finite étale cover \(Y\to X\) write \(C_Y\to C\) for the connected cover obtained via \(\alpha\) and put \(\Delta(Y)=\gamma_{C_Y}-\gamma_Y\). Then
+For a cover \(Y\to X\) write \(C_Y\to C\) for the connected cover obtained via \(\alpha\) and put \(\Delta(Y)=\gamma_{C_Y}-\gamma_Y\). Then
 \[
  \Delta(Y)=\dim H^1(K,\mathbf F_p)^{\Pi_Y}.
 \]

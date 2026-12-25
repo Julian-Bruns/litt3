@@ -14,6 +14,6 @@ More generally, in positive characteristic the following hold with effective con
 * For all sufficiently large \(d\), every quotient \(J\) of \(G\) with \(p\)-part of its order less than \(d/L\) has quotient curve \(D/\ker(G\to J)\) of genus zero. Either \(|J|\) is bounded or \(J\) has a normal elementary abelian \(p\)-subgroup of bounded index. In either case the image of \(H\) in \(J\) has bounded order.
 * Choose a quotient of least order among those whose order has \(p\)-part at least \(d/L\). For sufficiently large \(d\) this quotient has a **unique** minimal normal subgroup. It is a power of a nonabelian simple group of order divisible by \(p\), and the simple group order tends to infinity with \(d\).
 
-See [the consequence for every common étale cover](one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md).
+See [the consequence for every common cover](one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md).
 
 [Proof](../../Proofs/towers/bounded_prime_support_bounds_the_degree_of_an_orbifold_atlas.md)

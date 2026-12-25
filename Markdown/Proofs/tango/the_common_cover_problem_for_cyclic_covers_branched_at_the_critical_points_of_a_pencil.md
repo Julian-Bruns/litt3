@@ -12,7 +12,7 @@ If \(S\subsetneq T\), the normalized product of \(D_S(X)\) and \(D_T(X)\) is con
 
 It suffices to compare \(X\) with arbitrary \(D_S(X)\). For doubles this follows from the [bounded branch test](../pencils/a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md). For triples in characteristic two choose [maps with only triple ramification](../pencils/triple_ramification_by_elementary_modifications_in_characteristic_two.md) on two arbitrary curves, in large degree with disjoint branch sets and one critical point over each branch value. In the compositum of their Galois closures over the line each completion over either curve is tame of degree one or three, the same on every sheet. On each curve the set of points with nontrivial inertia has size at least two, already using the branch values of the other pencil. A cyclic triple with that set therefore shares an étale source with the compositum. The two comparisons suffice by transitivity.
 
-We may assume \(N\mid b=g_X-1\) and \(2N\mid |S|\). Indeed first pull back by a connected étale cover of degree divisible by \(2N\). The marked cyclic cover stays connected by ramification and maps étale to the original one. Such étale degrees are available by cyclic steps for prime-to-characteristic factors. In characteristic \(p>0\) first acquire positive \(p\)-rank using an [ordinary Prym](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes) and take successive étale \(p\)-steps, retaining positive rank by Deuring–Shafarevich. Now \(N\mid g_W-1\) as well.
+We may assume \(N\mid b=g_X-1\) and \(2N\mid |S|\). Indeed first pull back by a cover of degree divisible by \(2N\). The marked cyclic cover stays connected by ramification and maps étale to the original one. Such étale degrees are available by cyclic steps for prime-to-characteristic factors. In characteristic \(p>0\) first acquire positive \(p\)-rank using an [ordinary Prym](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes) and take successive étale \(p\)-steps, retaining positive rank by Deuring–Shafarevich. Now \(N\mid g_W-1\) as well.
 
 ## Doubles from a square and a square root
 
@@ -21,7 +21,7 @@ First suppose \(f\) on a curve \(V\) has simple zeros and poles, with union \(B\
   f^2:V\longrightarrow\mathbf P^1,\qquad
   u:W_f\longrightarrow\mathbf P^1 .
 \]
-Their critical sets are \(B\cup C\) and the preimage of \(C\), respectively. Indeed at \(B\) the function \(u\) is unramified and away from \(B\) both root and square operations are étale on the target. Consequently the two ramified doubles in the tests share a finite étale cover by the nested-set calculation above. The tests imply \(V\sim W_f\) whenever \(N\mid g_V-1,\deg f\), since the two pencil degrees are \(2\deg f,\deg f\) and \(g_{W_f}-1=2(g_V-1)+\deg f\).
+Their critical sets are \(B\cup C\) and the preimage of \(C\), respectively. Indeed at \(B\) the function \(u\) is unramified and away from \(B\) both root and square operations are étale on the target. Consequently the two ramified doubles in the tests share a cover by the nested-set calculation above. The tests imply \(V\sim W_f\) whenever \(N\mid g_V-1,\deg f\), since the two pencil degrees are \(2\deg f,\deg f\) and \(g_{W_f}-1=2(g_V-1)+\deg f\).
 
 Now write \(|S|=2v\) and take \(L^2=\mathcal O_X(S)\). Choose mutually disjoint reduced divisors \(C_i,D_i\), disjoint also from \(S\), with
 \[

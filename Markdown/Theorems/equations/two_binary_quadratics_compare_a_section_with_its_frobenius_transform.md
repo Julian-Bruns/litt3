@@ -13,9 +13,9 @@ Consider the \(\mathbf F_q\)-space
 \]
 Use the determinant identification for the right side. Evaluation at \(s\) is injective.
 
-## Growth on étale levels
+## Growth on covers
 
-Write \(V_\infty\) for the union on pointed connected finite étale levels. It has dimension at most three. The following are equivalent.
+Write \(V_\infty\) for the union on pointed covers. It has dimension at most three. The following are equivalent.
 
 * \(\dim V_\infty=3\).
 * There is a return \((E',kS)\simeq(E,ks)\) on some such level.
@@ -25,7 +25,7 @@ In this case the action on the three-dimensional space is through a subgroup of 
 
 **Two independent solutions** force one of the following. In all cases \(\dim_{\mathbf F_q}V\le3\).
 
-* Some solution has two distinct projective roots. Work on \(X\) itself, except that in characteristic two we may first need a connected étale double to order those roots. Then \(E=H^{\oplus2}\), \(H^2=L,\ H^{q-1}=M\). In compatible frames \(s,S\) give the same pencil, up to a constant projectivity. On this level \(V\) consists of all binary quadratics over \(\mathbf F_q\) in suitable coordinates, up to a common scalar. Its dimension is three.
+* Some solution has two distinct projective roots. Work on \(X\) itself, except that in characteristic two we may first need a degree 2 cover to order those roots. Then \(E=H^{\oplus2}\), \(H^2=L,\ H^{q-1}=M\). In compatible frames \(s,S\) give the same pencil, up to a constant projectivity. On this level \(V\) consists of all binary quadratics over \(\mathbf F_q\) in suitable coordinates, up to a common scalar. Its dimension is three.
 * In characteristic two only, \(V\) has dimension two and consists of forms with zero polar form. Its two evaluations at \(s\) generate \(L\). If the union still has dimension two, deck transformations act through \(\operatorname{SL}_2(\mathbf F_q)\).
 
 ## Deciding a return from one solution

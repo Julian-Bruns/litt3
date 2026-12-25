@@ -1,6 +1,6 @@
-# Deciding second-Witt lifts of coreless étale spans
+# Deciding second-Witt lifts of coreless common covers
 
-Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be a coreless finite étale span of smooth connected projective hyperbolic curves over \(k=\overline{\mathbf F}_p\). We test a marked lift of **both maps on the same source** to \(W_2(k)\).
+Let \(X\xleftarrow{f}C\xrightarrow{h}Y\) be a coreless common cover of smooth connected projective hyperbolic curves over \(k=\overline{\mathbf F}_p\). We test a marked lift of **both maps on the same source** to \(W_2(k)\).
 
 ## The matched divisor
 
@@ -27,6 +27,6 @@ Given these data the following tests are necessary and sufficient. Use either en
 
 Except for \(q=2,\ j>1\), **exactly one** of a second-Witt lift and a nonzero marked tangent exists once the divisor conditions hold. In the lift case every Witt length has at most one lift up to unique marked isomorphism. In the exceptional lift case, let \(d\) be the order of the return group on \(n\)-jets. It divides \(2j+1\), and the tangent dimension is the number of multiples of \(d\) in \([2,j]\).
 
-On a clumpless span **in every characteristic** the completed marked deformation ring over \(W(k)\) is \(k\). In particular Bolza and \(R_{125}\) have a common étale cover exactly if they have one with this absolute completed deformation ring. If they do, infinitely many distinct jointly minimal spans have this property. This uses a change of source via the clumpless Bolza construction. It imposes no lifting hypothesis on the initially given source.
+On a clumpless common cover **in every characteristic** the completed marked deformation ring over \(W(k)\) is \(k\). In particular Bolza and \(R_{125}\) have a common cover exactly if they have one with this absolute completed deformation ring. If they do, infinitely many distinct jointly minimal common covers have this property. This uses a change of source via the clumpless Bolza construction. It imposes no lifting hypothesis on the initially given source.
 
 [Proof](../../Proofs/actions/witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)

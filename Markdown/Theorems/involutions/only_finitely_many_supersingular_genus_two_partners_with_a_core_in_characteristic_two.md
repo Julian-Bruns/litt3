@@ -11,7 +11,7 @@ Consequently, for all but finitely many \(c\), **every** pair of finite étale m
                          k(S_0)\cap k(S_c)=k
                          \quad\text{inside } k(Z).
 \]
-This applies over \(\overline{\mathbf F}_2\). It does not exclude coreless spans or bound the degrees of the two legs of a span.
+This applies over \(\overline{\mathbf F}_2\). It does not exclude coreless common covers or bound the degrees of the two legs of a common cover.
 
 The proof also excludes on \(S_0\) alone a two-branch atlas with three points over the wild value, wild index \(5gq\), and tame index \(3g\), for \(g=1,3\) and a power of two \(q>2\).
 

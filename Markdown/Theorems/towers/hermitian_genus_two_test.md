@@ -1,4 +1,4 @@
-# The Hermitian sextic is an étale cover of Bolza
+# The Hermitian sextic is a cover of Bolza
 
 In characteristic five let \(H:X^6+Y^6+Z^6=0\) and let \(\zeta\) be a primitive cube root of unity. The projective transformations
 \[

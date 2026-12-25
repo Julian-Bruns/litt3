@@ -18,7 +18,7 @@ The proper case has just **two explicit forms**. Write \(n=\dim U\). There is a 
 \]
 Conversely either list gives a proper closed series whenever its multiples by \(a\) are regular sections of \(L\). The successive flag terms simply delete the highest power. The image is rational and the fixed divisor equals \(\operatorname{div}(a)-d(t)_\infty\), where \(d\) is the highest exponent. In particular \(q^{n-2}\operatorname{gon}(X)\le\deg L\) in this case.
 
-The Wronskians have no common zero exactly in the first case with \(D=0\). Existence with this generation condition on some finite étale level over a given curve is equivalent to a common finite étale cover with the Fermat target. Two specializations are useful.
+The Wronskians have no common zero exactly in the first case with \(D=0\). Existence with this generation condition on some cover over a given curve is equivalent to a common cover with the Fermat target. Two specializations are useful.
 
 * In characteristic three with \(q=3\) one uses canonical forms. The operation is the [cube root of the bracket determinant](../equations/two_gauss_steps_and_the_local_scalar_for_hermitian_covers.md).
 * In characteristic two with \(q=4\) one can fix \(L=\theta\), the canonical theta characteristic. The test is \(C(ab)\in U^{[2]}\) for every \(a,b\in U\), with these products after Cartier generating \(K_X\). This detects the class of \(y^2+y=x^5\).

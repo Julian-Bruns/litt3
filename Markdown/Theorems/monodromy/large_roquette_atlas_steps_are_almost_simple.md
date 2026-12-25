@@ -8,6 +8,6 @@ of total degree \(ka_Q\), where every inertia order on the effective orbicurve \
 
 Every maximal chain of intermediate atlases therefore has an almost simple primitive step at the first cumulative degree outside the divisors of \(k\). An alternating socle acts naturally. In a family of steps with unbounded Lie rank, the remaining socles act in bounded-dimensional standard classical actions in the sense of Liebeck, Macpherson and Tent.
 
-There is a minimum-span consequence. Let \(2\le m<n\) with \(m\mid n\), \(n\) even, coprime defects \(B=a_{5^m}\) and \(A=a_{5^n}\), and assume that the smallest prime factor of \(n-1\) is not five or that \(25\mid n-1\) (in particular this includes all powers of two). For sufficiently large \(n\), if the leg of degree \(A\) in an actual finite étale span \(R_{5^n}\xleftarrow{B}W\xrightarrow{A}R_{5^m}\) is primitive, its geometric monodromy is almost simple. This allows composite \(A\).
+There is a minimum-span consequence. Let \(2\le m<n\) with \(m\mid n\), \(n\) even, coprime defects \(B=a_{5^m}\) and \(A=a_{5^n}\), and assume that the smallest prime factor of \(n-1\) is not five or that \(25\mid n-1\) (in particular this includes all powers of two). For sufficiently large \(n\), if the leg of degree \(A\) in a common cover \(R_{5^n}\xleftarrow{B}W\xrightarrow{A}R_{5^m}\) is primitive, its geometric monodromy is almost simple. This allows composite \(A\).
 
 [Proof using subdegrees, primitive group types, and the degree equation](../../Proofs/monodromy/large_roquette_atlas_steps_are_almost_simple.md)

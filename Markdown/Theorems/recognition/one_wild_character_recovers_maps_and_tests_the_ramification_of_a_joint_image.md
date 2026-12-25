@@ -36,6 +36,6 @@ Let \(f:C\to X,\ g:C\to Y\) be finite separable maps of degrees \(d,e\). Write \
 
 On the normalization of \(C\times_X C\), compare the two pullbacks of \(g^*\xi\) at **every point above \((c,c)\)** for \(c\in\operatorname{Ram} f\). Agreement on inertia everywhere in this test is equivalent to \(D\to X\) being étale. More precisely, the resulting equivalence classes of local sheets count the exact ramification index of \(D\to X\) at the image of \(c\). One may replace the Witt character in this local test by two order-\(p\) characters of respective local breaks \(n,n+h\).
 
-The two maps recover a common finite étale cover exactly when this test succeeds and \(f,g\) have the same ramification indices pointwise. The procedure bounds the conductor for a given input. It gives no bound on a first common cover.
+The two maps recover a common cover exactly when this test succeeds and \(f,g\) have the same ramification indices pointwise. The procedure bounds the conductor for a given input. It gives no bound on a first common cover.
 
 [Proof](../../Proofs/recognition/one_wild_character_recovers_maps_and_tests_the_ramification_of_a_joint_image.md)

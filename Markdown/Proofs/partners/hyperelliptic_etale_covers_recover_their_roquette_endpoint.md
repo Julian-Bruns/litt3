@@ -6,7 +6,7 @@ Treat both families together. Move a branch point to infinity. A squarefree bina
 \]
 Indeed the root at infinity is simple and a common factor would contradict squarefreeness. For \(R_q\) take \(v=q/p,\ A=x^v,\ B=-1\).
 
-Write \(m=(p-1)/2,\ b=(pv-3)/2,\ \eta=dx/y\), so \(\operatorname{div}(\eta)=b\,x^*(\infty)\). On an étale level \(C\to X\), write a regular Cartier-killed form as \(\omega=H\eta\). Suppose \(H,x\) belong to an intermediate field \(k(D)\subset k(C)\), with \(d=\deg(x:D\to\mathbf P^1)\). On \(D\) the poles of \(H\) are bounded by \(b\,x^*(\infty)\) by pulling back to \(C\), and the indices of \(x\) are one or two.
+Write \(m=(p-1)/2,\ b=(pv-3)/2,\ \eta=dx/y\), so \(\operatorname{div}(\eta)=b\,x^*(\infty)\). On a cover \(C\to X\), write a regular Cartier-killed form as \(\omega=H\eta\). Suppose \(H,x\) belong to an intermediate field \(k(D)\subset k(C)\), with \(d=\deg(x:D\to\mathbf P^1)\). On \(D\) the poles of \(H\) are bounded by \(b\,x^*(\infty)\) by pulling back to \(C\), and the indices of \(x\) are one or two.
 
 Use \(x\) as a separating variable on \(D\) to write
 \[
@@ -33,7 +33,7 @@ In particular the sufficient bound is \(2g(D)-2<(v-3)d/2\). Conversely the \(m\)
 The plane \(P_x\) detects the reduced Weierstrass pullback. Indeed the [Wronskian residue formula](wronskian_residues_force_ramification_for_shared_differential_spaces.md) gives order \(t=\binom m2\) at the finite branch points, zero at other finite points, and \(-3t+m(pv-3)\equiv t\bmod p\) at infinity, using the Wronskian \(c(dx)^t\eta^m\) with \(c\ne0\). Here \(t\ne0\bmod p\). This applies also to \(v=1\).
 
 Suppose an involution \(\tau\) on \(C\) has the indicated small quotient genus \(h\), and let \(D=C/\tau\). For every étale map \(C\to X\) of degree \(n\), its function \(x\) belongs to \(k(D)\). Otherwise \(x,k(D)\) generate \(k(C)\); the Castelnuovo–Severi bound from degrees \(2n,2\) gives
-\(1+bn=g(C)\le2h+2n-1\), or \(2h-2\ge(pv-7)n/2\), incompatible with the hypothesis. It follows that \(\tau(y)=\pm y\). The plus sign would make \(\tau\) a deck transformation on the étale cover of \(X\), hence free, giving \(2h-2=bn\), also excluded. Thus \(\tau\) induces the hyperelliptic involution. The ratio of **any** anti-invariant regular differential to \(\eta\) lies in \(k(D)\), with \(d=n\) in the coefficient bound. The rational span of the anti-invariant Cartier kernel is therefore exactly \(P_x\).
+\(1+bn=g(C)\le2h+2n-1\), or \(2h-2\ge(pv-7)n/2\), incompatible with the hypothesis. It follows that \(\tau(y)=\pm y\). The plus sign would make \(\tau\) a deck transformation on the cover of \(X\), hence free, giving \(2h-2=bn\), also excluded. Thus \(\tau\) induces the hyperelliptic involution. The ratio of **any** anti-invariant regular differential to \(\eta\) lies in \(k(D)\), with \(d=n\) in the coefficient bound. The rational span of the anti-invariant Cartier kernel is therefore exactly \(P_x\).
 
 If a second map of the given type intertwines \(\tau\) with hyperelliptic inversion, its \(m\) independent forms belong to this anti-invariant kernel, hence span the same plane. Thus the two Weierstrass preimages agree. Writing \(s=pv'\), \(q=pv\) and \(n'\) for the second degree, branch count and Hurwitz give
 \[
@@ -43,7 +43,7 @@ Thus \(q=s,\ n=n'\), and [marked pencil rigidity](ramification_and_marked_fibres
 
 ## Small pencils
 
-Let \(u\) be separating of degree \(d\) with \(2(d-1)\le b\) on an étale level \(C\to R_q\) of degree \(n\). Write \(F=k(R_q)\subset k(C)\). Put \(D_0=k(u,x)\), of index \(t\) in \(k(C)\). If \(F\subset D_0\), étaleness and Castelnuovo–Severi give
+Let \(u\) be separating of degree \(d\) with \(2(d-1)\le b\) on a cover \(C\to R_q\) of degree \(n\). Write \(F=k(R_q)\subset k(C)\). Put \(D_0=k(u,x)\), of index \(t\) in \(k(C)\). If \(F\subset D_0\), étaleness and Castelnuovo–Severi give
 \[
                 1+bn/t\le(d/t-1)(2n/t-1)<1+bn/t .
 \]

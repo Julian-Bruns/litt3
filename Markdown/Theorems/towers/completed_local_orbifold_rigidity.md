@@ -11,7 +11,7 @@ For two maps, in particular, it suffices to check a single connected source when
 
 ## Changing the coarse curve
 
-Fix such a target \(\mathcal S\) and denote its completed field at \(b\) by \(L_b/K_b\). A finite separating map \(B'\to B\) underlies a representable finite étale cover of \(\mathcal S\) exactly when at every \(b'\mapsto b\) the completed field \(K_{b'}\) embeds into \(L_b\) over \(K_b\). The source orbifold over \(B'\) is then determined. Its completed fields must be \(L_b/K_{b'}\). This last test decides the question also for a prescribed source orbifold with a scheme atlas.
+Fix such a target \(\mathcal S\) and denote its completed field at \(b\) by \(L_b/K_b\). A finite separating map \(B'\to B\) underlies a representable cover of \(\mathcal S\) exactly when at every \(b'\mapsto b\) the completed field \(K_{b'}\) embeds into \(L_b\) over \(K_b\). The source orbifold over \(B'\) is then determined. Its completed fields must be \(L_b/K_{b'}\). This last test decides the question also for a prescribed source orbifold with a scheme atlas.
 
 ## Hermitian quotients
 
@@ -22,6 +22,6 @@ In characteristic five, for \((t,m)=(8,7),(24,21)\), with \(m\) the tame order, 
  [H/\operatorname{PSU}_3(5)]\longrightarrow [H/\operatorname{PGU}_3(5)],
  \qquad H:\ y^5+y=x^6 .
 \]
-The arrow is finite étale of degree three. Bolza is an atlas of degrees \(14000,42000\) respectively. Every curve atlas of either has an actual common finite étale cover with Bolza.
+The arrow is finite étale of degree three. Bolza is an atlas of degrees \(14000,42000\) respectively. Every curve atlas of either has a common cover with Bolza.
 
 [Proof](../../Proofs/towers/completed_local_orbifold_rigidity.md)

@@ -36,7 +36,7 @@ For any rational exact class on a level \(Z\), let \(R\) consist of its points o
        \frac{2b_Z-\deg S-e}{3},\qquad
        e=|R\setminus S|+2|S\setminus R| .
 \]
-Thus semistability of \(E_S\) is equivalent to \(e\ge (\deg S-2b_Z)/2\) for every class on every étale level. It already suffices to check this on \(X\).
+Thus semistability of \(E_S\) is equivalent to \(e\ge (\deg S-2b_Z)/2\) for every class on every cover. It already suffices to check this on \(X\).
 
 When \(t\) exists on \(Z\), the class \([(t-u^3)dt]\) has
 \[

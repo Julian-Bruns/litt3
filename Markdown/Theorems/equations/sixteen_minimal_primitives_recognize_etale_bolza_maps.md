@@ -17,7 +17,7 @@ such that
 
 **These data give an étale map from \(Z\) to Bolza.** No ratios of leading coefficients, assignments of the pole sets, or linear independence conditions need to be prescribed. In fact \(V_i=g_i^5\), and the \(g_i^2\) differ by distinct constants. The common double-pole pencil and \(F\) give the map.
 
-Conversely every étale map to Bolza supplies these data after a connected étale step of degree dividing sixteen. Thus existence on some connected finite étale level is equivalent to a common finite étale cover with Bolza. On the tower over \(R_{125}\) one minimal primitive is known to exist. The simultaneous assertion there remains open.
+Conversely every étale map to Bolza supplies these data after a connected étale step of degree dividing sixteen. Thus existence on some cover is equivalent to a common cover with Bolza. On the tower over \(R_{125}\) one minimal primitive is known to exist. The simultaneous assertion there remains open.
 
 The incidence is forced. The marks divide into sixteen equal nonempty sets labelled by \(u\in S\). At a mark with label \(u\), precisely the ten primitives at Hamming distance two from \(u\) vanish. The remaining six have poles.
 

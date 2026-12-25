@@ -19,7 +19,7 @@ Assume \(v=\alpha u\in V_h(D)\) with \(u\in\mathbf F_4^A\) and \(\alpha^3=1/a\).
 \[
  v_P^2 z^{-4}+(v_P^4+v_P)z^{-2}+v_P^2 z^{-1}.
 \]
-Multiplication by \(d^2\) gives this same formula with \(v_P\) replaced by \(d v_P\), since \(a v_P^4=v_P\). Thus \(t_1^2+t_1=d^2 F\) splits locally everywhere and a component is an étale cover. There \(t_1 h\) is regular, has the required values and is Cartier-fixed by differentiation. This proves the test. At a nonzero entry the marked coefficient is \(1/v_P^3\), as claimed.
+Multiplication by \(d^2\) gives this same formula with \(v_P\) replaced by \(d v_P\), since \(a v_P^4=v_P\). Thus \(t_1^2+t_1=d^2 F\) splits locally everywhere and a component is a cover. There \(t_1 h\) is regular, has the required values and is Cartier-fixed by differentiation. This proves the test. At a nonzero entry the marked coefficient is \(1/v_P^3\), as claimed.
 
 For \(\epsilon\in\mathbf F_4^\times\) one has \(W_{\epsilon\lambda}=\epsilon^2 W_\lambda\), so \(S_{\epsilon\lambda}=\epsilon S_\lambda\). Changing a normalized parameter scales the evaluations at that coordinate by a cube root of unity, preserving the conclusions. The three nonzero elements of \(W_\lambda\) give precisely the possible coefficients \(a,a/d^3,a/(d+1)^3\) at the same index. Indeed one can rescale any root with the same index by a cube root of unity to put it in this plane.
 

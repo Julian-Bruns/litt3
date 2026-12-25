@@ -8,7 +8,7 @@ In a prime-field subspace of dimension \(r\ge1\) at least \(2^{r-1}-1\) nonzero 
 \[
                  7b(2^{r-1}-1)\le3b(2^r-1),
 \]
-forcing \(r\le3\). This bound holds on every étale level and hence on the union by common refinement.
+forcing \(r\le3\). This bound holds on every cover and hence on the union by common refinement.
 
 Equality forces the seven sections to have simple zeros supported on \(D\), with exactly three vanishing at each mark. Evaluation divided by \(\lambda_P\) is a nonzero prime-field functional. For any one functional, add the degrees of the three sections in its kernel. The points in its block count three times and all others once. Thus each block has degree \(b\).
 

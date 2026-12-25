@@ -1,6 +1,6 @@
 # Common quotients and compact groups on the étale tower
 
-Let \(X\) be a smooth projective connected curve of genus at least two over an algebraically closed field \(k\). Write \(K=k(X)\), and let \(M\) be the union of the function fields of all connected finite étale covers of \(X\) in a separable closure. Put
+Let \(X\) be a smooth projective connected curve of genus at least two over an algebraically closed field \(k\). Write \(K=k(X)\), and let \(M\) be the union of the function fields of all covers of \(X\) in a separable closure. Put
 \[
   G=\operatorname{Aut}_k(M),\qquad U=\operatorname{Gal}(M/K)=\pi_1(X)
 \]
@@ -8,7 +8,7 @@ with pointwise convergence on the discrete field. Call a subfield \(L=k(Y)\subse
 
 ## Counting diagrams
 
-[Normalized joint images](../../Definitions/correspondences.md) of common étale covers of \(X,Y\) correspond to double cosets \(U\backslash G/V\). For \(UaV\) take the curve of the compositum \(K\,aL\), with the indicated identifications of the endpoint fields. Its two degrees are
+[Normalized joint images](../../Definitions/correspondences.md) of common covers of \(X,Y\) correspond to double cosets \(U\backslash G/V\). For \(UaV\) take the curve of the compositum \(K\,aL\), with the indicated identifications of the endpoint fields. Its two degrees are
 \[
              [U:U\cap aVa^{-1}],\qquad [aVa^{-1}:U\cap aVa^{-1}].
 \]
@@ -26,7 +26,7 @@ For **any nonempty family** of endpoint fields in \(M\), their intersection is n
 
 ## Characters of the full core
 
-For a cored span \(X\xleftarrow{f}C\xrightarrow{h}Y\) in characteristic \(p>0\), let \(\mathcal S\) be the orbifold for the **full field intersection**, \(B\) its coarse curve, \(I_z\) the inertia at a mark, and \(\gamma\) the \(p\)-rank. With \(H^1=H^1_{\mathrm{\acute{e}t}}(-,\mathbf F_p)\),
+For a cored common cover \(X\xleftarrow{f}C\xrightarrow{h}Y\) in characteristic \(p>0\), let \(\mathcal S\) be the orbifold for the **full field intersection**, \(B\) its coarse curve, \(I_z\) the inertia at a mark, and \(\gamma\) the \(p\)-rank. With \(H^1=H^1_{\mathrm{\acute{e}t}}(-,\mathbf F_p)\),
 \[
  \gamma_B+\sum_z\dim_{\mathbf F_p}\operatorname{Hom}(I_z,\mathbf F_p)
  \ \le\ \dim\ker\left(H^1(X)\oplus H^1(Y)
@@ -43,7 +43,7 @@ The **setwise stabilizer of any finitely generated nonconstant \(k\)-subfield** 
 
 For the family \(sK\) with \(s\) in any subgroup \(P\le G\), the criterion is also equivalent to each of the following.
 
-* \(P\) preserves the field of a finite Galois étale cover of \(X\).
+* \(P\) preserves the field of a finite Galois cover of \(X\).
 * \(\langle U,P\rangle\) is compact.
 * The degrees \([K\,aK:K]\) for \(a\in\langle U,P\rangle\) are bounded.
 

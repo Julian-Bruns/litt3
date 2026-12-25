@@ -27,7 +27,7 @@ In the first case of the comparison theorem, \(E=H^{\oplus2}\), \(H^2=L,\ H^{q-1
 \[
                     \operatorname{div}(a^q b-a b^q)=hD .
 \]
-For \(d=2\) use \(H^2=\mathcal O(D)\). For \(d=1\) we need \(H=\mathcal O(D)\), which costs at most an étale double in odd characteristic since their ratio is two-torsion. In even characteristic the ratio also has order dividing \(q-1\), so is trivial. On the resulting level, letting \(\sigma\) be the canonical section of \(\mathcal O(D)\), put
+For \(d=2\) use \(H^2=\mathcal O(D)\). For \(d=1\) we need \(H=\mathcal O(D)\), which costs at most a degree 2 cover in odd characteristic since their ratio is two-torsion. In even characteristic the ratio also has order dividing \(q-1\), so is trivial. On the resulting level, letting \(\sigma\) be the canonical section of \(\mathcal O(D)\), put
 \[
                  t=b/a,\qquad x=c\sigma/a^d .
 \]

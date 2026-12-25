@@ -1,27 +1,27 @@
-# Correspondences in characteristic two
+# Common covers in characteristic two
 
 [All papers](../README.md) · [PDF](../../../Papers/involutions.pdf)
 
-In characteristic two the Cartier operator connects exact forms, theta characteristics and constraints on local parameters. We start with maps joining several explicit curves. The resulting diagrams let us compare two phenomena in the same tower, a finite matched set of points and a correspondence with no such set. The last tests ask which of these maps can survive a lift.
+In characteristic two the Cartier operator connects exact forms, theta characteristics and constraints on local parameters. We start with maps joining several explicit curves. The resulting diagrams let us compare two phenomena in the same tower, a finite matched set of points and a common cover with no such set. The last tests ask which of these maps can survive a lift.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md), [Finite actions, jets and deformations](../actions/README.md), [Exact classes in characteristic three](../tango/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Cohomology and interpolation on covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md), [Finite actions, jets and deformations](../actions/README.md), [Exact classes in characteristic three](../tango/README.md).
 
 ## Joining the Klein and Fermat curves
 
 - [Matching the entire pole fibre for a family of ordinary genus-three curves](matching_all_alternating_group_poles_for_a_family_of_ordinary_genus_three_curves_in_characteristic_two.md)
 - [The Klein quartic, Fermat seven and ordinary genus two share a wild quotient](a_common_wild_quotient_for_the_klein_quartic_fermat_seven_and_an_ordinary_genus_two_curve.md)
-- [A cyclic étale triple joins Fermat nine to the Klein class](an_etale_triple_of_fermat_nine_covers_the_ordinary_genus_two_klein_partner.md)
+- [A cyclic degree 3 cover joins Fermat nine to the Klein class](an_etale_triple_of_fermat_nine_covers_the_ordinary_genus_two_klein_partner.md)
 - [Elliptic quotients of cubic covers of supersingular genus-two curves](all_cubic_levels_of_supersingular_genus_two_curves_and_two_elliptic_quotients.md)
 - [Maximality of the Klein quotient for its seventh differential](maximality_of_the_klein_quotient_for_its_seventh_differential.md)
-- [A genus-two correspondence with seven matched points and no common quotient](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md)
-- [An étale correspondence without a clump in characteristic two](a_clumpless_finite_etale_correspondence_in_characteristic_two.md)
+- [A genus-two common cover with seven matched points and no common quotient](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md)
+- [A clumpless common cover in characteristic two](a_clumpless_finite_etale_correspondence_in_characteristic_two.md)
 
 ## Cartier-fixed forms and equations
 
 - [The residue pairing on lifts of fixed forms](residues_pair_cartier_fixed_forms_modulo_a_line_with_their_etale_lifts.md)
 - [Orthogonal coefficient spaces over four elements at one marked fibre](orthogonal_subspaces_over_four_elements_for_a_marked_cartier_fixed_form.md)
 - [Completing a Cartier-fixed form to a basepoint-free pencil](a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md)
-- [Zero orders of Cartier-fixed forms on large cyclic étale levels](zero_orders_of_cartier_fixed_differentials_on_large_etale_levels.md)
+- [Zero orders of Cartier-fixed forms on large cyclic covers](zero_orders_of_cartier_fixed_differentials_on_large_etale_levels.md)
 - [Two fixed forms and local coefficients for ordinary genus-two targets](two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md)
 - [One quadratic differential recognizes a fixed genus-two target in characteristic two](one_quadratic_differential_recognizes_a_fixed_genus_two_target_in_characteristic_two.md)
 - [A sextic differential, eight roots and the Dickson quartic in characteristic two](a_sextic_differential_and_the_dickson_quartic_in_characteristic_two.md)
@@ -37,7 +37,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Disjoint differential spaces for Fermat five and nine on every common source](disjoint_exact_forms_for_fermat_five_and_nine_in_characteristic_two.md)
 - [A quadratic test for the supersingular elliptic curve with one triple fibre](the_secondary_class_and_a_quadratic_test_for_one_triple_fibre_on_the_supersingular_elliptic_curve.md)
 - [Local vanishing at a zero of order four](a_secondary_class_at_zeros_of_order_four_and_a_local_vanishing_test.md)
-- [A nonzero secondary class on a Kummer cover of $y^2+y=x^5$](three_distinct_points_on_the_curve_y_squared_plus_y_equals_x_to_the_fifth.md)
+- [A nonzero secondary class on a Kummer approximate cover of $y^2+y=x^5$](three_distinct_points_on_the_curve_y_squared_plus_y_equals_x_to_the_fifth.md)
 - [A bound of nine for components under prime moves in ordinary genus two](ordinary_genus_two_prime_moves_have_components_of_size_at_most_nine.md)
 - [A shared wild fibre forces a projective structure](a_shared_wild_fibre_forces_a_projective_structure_and_classifies_ordinary_genus_two_spans_off_coefficient_one.md)
 - [Normalizing logarithmic derivatives modulo fourth powers](normalizing_a_logarithmic_derivative_modulo_fourth_powers_on_the_marked_tower.md)

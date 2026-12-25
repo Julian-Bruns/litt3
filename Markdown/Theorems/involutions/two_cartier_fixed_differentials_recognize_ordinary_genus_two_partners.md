@@ -25,6 +25,6 @@ at **all** zeros of the respective first arguments. A degree at most two over \(
 \]
 Under the three tests, the prescribed \(x\) lifts already on \(D\) exactly when \(\ell_{h,g}=0\). For any finite list of successful tests on the same \(D\), the least degree of a connected finite étale refinement realizing all prescribed maps is \(2^r\), where \(r\) is the dimension over \(\mathbf F_2\) of the span of these functionals.
 
-For any hyperbolic \(Y\), the existence of such a pair of forms on some finite étale \(D\to Y\) is equivalent to a common finite étale cover with \(X_{a,b,c}\). One can also use a pair in the [union of fixed forms](../../Definitions/cartier_quadrics.md), since the tests are unchanged under étale refinement.
+For any hyperbolic \(Y\), the existence of such a pair of forms on some finite étale \(D\to Y\) is equivalent to a common cover with \(X_{a,b,c}\). One can also use a pair in the [union of fixed forms](../../Definitions/cartier_quadrics.md), since the tests are unchanged under étale refinement.
 
 [Proof](../../Proofs/involutions/two_cartier_fixed_differentials_recognize_ordinary_genus_two_partners.md)

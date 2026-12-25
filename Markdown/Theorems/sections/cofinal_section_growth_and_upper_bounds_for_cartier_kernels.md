@@ -1,4 +1,4 @@
-# Uniform cohomology on finite étale covers from the Harder–Narasimhan polygon
+# Uniform cohomology on covers from the Harder–Narasimhan polygon
 
 Let \(X/k\) be a smooth projective connected curve of genus at least two over an algebraically closed field of any characteristic. Put \(b_Y=g_Y-1\). For a vector bundle \(E\) on a curve \(Y\), with Harder–Narasimhan ranks and slopes \((r_i,\mu_i)\), put
 \[
@@ -27,7 +27,7 @@ Define
  c(X)=\sup_{E\ne0\ {\rm semistable}}
        \frac{\min(h^0(E),h^1(E))}{b_X\operatorname{rk}E}.
 \]
-It is at most \(g_X/b_X\) and never increases under finite étale covers. For \(m>0\) invertible in \(k\), let \(X_m\) be the connected cover obtained by pulling multiplication by \(m\) back along the Abel map. Then
+It is at most \(g_X/b_X\) and never increases under covers. For \(m>0\) invertible in \(k\), let \(X_m\) be the connected cover obtained by pulling multiplication by \(m\) back along the Abel map. Then
 \[
           c(X_m)\le \tfrac12 c(X)+\frac{g_X^2}{m^2 b_X}.
 \]
@@ -39,7 +39,7 @@ In characteristic \(p>0\), use \(C\) for Cartier on regular differentials and \(
 \[
  \dim\ker C^e \le e\,a(Y)\le e(p-1)\varepsilon b_Y\qquad(e\ge1).
 \]
-For any bundle \(E\) trivialized by a finite étale cover, the corresponding bound is
+For any bundle \(E\) trivialized by a cover, the corresponding bound is
 \[
  \dim\ker\big(F^e:H^1(E)\to H^1(F^{e*}E)\big)
  \le\sum_{j=0}^{e-1}h^0(B_1\otimes F^{j*}E)

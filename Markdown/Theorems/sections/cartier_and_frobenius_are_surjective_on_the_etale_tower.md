@@ -1,6 +1,6 @@
 # Cartier and Frobenius are surjective on the étale tower
 
-Let \(X\) be smooth projective connected of genus \(g\ge2\) over an algebraically closed field of characteristic \(p\). On the direct limits over connected pointed finite étale levels,
+Let \(X\) be smooth projective connected of genus \(g\ge2\) over an algebraically closed field of characteristic \(p\). On the direct limits over connected pointed covers,
 \[
  C:\varinjlim H^0(\omega)\to\varinjlim H^0(\omega),
  \qquad
@@ -12,11 +12,11 @@ are both surjective. Both kernels have countably infinite dimension. The second 
 
 For \(a\ge1\) and relative \(F:X\to X^{(a)}\), \(q=p^a\), put \(B_a=F_*\mathcal O_X/\mathcal O_{X^{(a)}}\) and \(b=g-1\). If \(F^*E\) is semistable, both \(B_a\otimes E\) and \(B_a^\vee\otimes\omega_{X^{(a)}}\otimes E\) are semistable of slope \(b+\mu(E)\).
 
-For fixed \(a\) and a bound on \(r=\operatorname{rk}E\), **one** connected finite étale Galois cover works simultaneously for every such \(E\) with
+For fixed \(a\) and a bound on \(r=\operatorname{rk}E\), **one** Galois cover works simultaneously for every such \(E\) with
 \[
                        r(q-1)(d-\mu(E))< b,\qquad d\ge0.
 \]
-It can have solvable group with abelianization of order prime to any finite list of primes, in particular be disjoint from a given finite étale Galois cover. On this level the two bundles above become globally generated and pullback kills their first cohomology, even after twisting them down on the base by any effective divisor of degree \(d\). In particular all classes in the target of each arrow
+It can have solvable group with abelianization of order prime to any finite list of primes, in particular be disjoint from a given Galois cover. On this level the two bundles above become globally generated and pullback kills their first cohomology, even after twisting them down on the base by any effective divisor of degree \(d\). In particular all classes in the target of each arrow
 \[
  \begin{split}
  H^1(X,F^*E)&\ \xleftarrow{F^*}\ H^1(X^{(a)},E),\\

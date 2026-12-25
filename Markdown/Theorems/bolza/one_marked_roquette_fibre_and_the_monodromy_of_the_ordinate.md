@@ -20,6 +20,6 @@ Suppose \(p\nmid n\). At one lift write \(s\) for the mean of the \(n\) phases. 
 
 ## No degree bound from the number of marks
 
-For \(p\ge5\), **every** matched span with the differential descending, even with multiple marks, gives spans with the same marked endpoints and unbounded ordinate degree. Already over \(R_{125}\) with one mark there is a primitive example of ordinate degree \(250\), with just two distinct phases at a chosen lift. Thus the group hypothesis above cannot be omitted from the descent argument merely because the number of possible local coefficients is small.
+For \(p\ge5\), **every** matched common cover with the differential descending, even with multiple marks, gives spans with the same marked endpoints and unbounded ordinate degree. Already over \(R_{125}\) with one mark there is a primitive example of ordinate degree \(250\), with just two distinct phases at a chosen lift. Thus the group hypothesis above cannot be omitted from the descent argument merely because the number of possible local coefficients is small.
 
 [Proof](../../Proofs/bolza/one_marked_roquette_fibre_and_the_monodromy_of_the_ordinate.md)

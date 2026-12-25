@@ -1,4 +1,4 @@
-# Generic stability of the adjoint quotient on finitely many étale levels
+# Generic stability of the adjoint quotient on finitely many covers
 
 Let \(X/k\) be a smooth projective connected curve of genus at least two over an algebraically closed field of characteristic \(p>0\). Fix finitely many connected finite étale maps \(Y_i\to X\). Take a general rank \(n\ge2\) bundle \(E\) of trivial determinant.
 
@@ -14,12 +14,12 @@ More generally fix finitely many representations of \(\mathrm{SL}_n\) with no pr
 
 ## A dichotomy on arbitrary Galois covers
 
-Suppose \(E\) and \(\mathfrak{psl}(E)\) are stable on \(X\). If \(p=2,\ n\equiv2\bmod4\), also require stability of \(E\) on every connected étale double of \(X\). These are open conditions satisfied by a general \(E\).
+Suppose \(E\) and \(\mathfrak{psl}(E)\) are stable on \(X\). If \(p=2,\ n\equiv2\bmod4\), also require stability of \(E\) on every degree 2 cover of \(X\). These are open conditions satisfied by a general \(E\).
 
-For every connected finite étale Galois cover \(f:Y\to X\), either \(f^*E\) is stable or
+For every Galois cover \(f:Y\to X\), either \(f^*E\) is stable or
 \[
                         f^*E=M^{\oplus n},\qquad M^n=\mathcal O_Y .
 \]
-Thus failure of stability on **any** connected finite étale cover trivializes the projective bundle on its Galois closure. In the second case the projective action of the Galois group on the fibre is irreducible and primitive, meaning it preserves no nontrivial direct sum decomposition even up to permutation.
+Thus failure of stability on **any** cover trivializes the projective bundle on its Galois closure. In the second case the projective action of the Galois group on the fibre is irreducible and primitive, meaning it preserves no nontrivial direct sum decomposition even up to permutation.
 
 [Proof](../../Proofs/recognition/generic_stability_of_the_adjoint_quotient_on_finitely_many_etale_levels.md)

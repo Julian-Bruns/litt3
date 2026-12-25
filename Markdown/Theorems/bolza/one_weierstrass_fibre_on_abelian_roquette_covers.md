@@ -4,7 +4,7 @@ Version 12. Let \(q=p^a\), \(p\ge5\), and \(R_q:y^2=x^q-x\) over \(\overline{\ma
 
 ## Counting maps with one fixed fibre on any source
 
-Let \(h:C\to R_q\) be any connected finite étale cover, put \(D=h^{-1}(\infty)\) and \(s=q/p\). Use at each point of \(D\) the pulled-back uniformizer \(t\) with \(x=t^{-2}\) and \(y=t^{-q}(1-t^{2q-2})^{1/2}\). Define \(L_D\) to be the space of rational functions regular away from \(D\) with a Laurent expansion \(a_P t^{-s}+O(t^s)\) at every \(P\in D\). Put \(d=\dim L_D\), and let \(\mathcal L_D\subset k^D\) be its injective leading-coefficient image. The constant vector \(\mathbf1\) is outside \(\mathcal L_D\).
+Let \(h:C\to R_q\) be any cover, put \(D=h^{-1}(\infty)\) and \(s=q/p\). Use at each point of \(D\) the pulled-back uniformizer \(t\) with \(x=t^{-2}\) and \(y=t^{-q}(1-t^{2q-2})^{1/2}\). Define \(L_D\) to be the space of rational functions regular away from \(D\) with a Laurent expansion \(a_P t^{-s}+O(t^s)\) at every \(P\in D\). Put \(d=\dim L_D\), and let \(\mathcal L_D\subset k^D\) be its injective leading-coefficient image. The constant vector \(\mathbf1\) is outside \(\mathcal L_D\).
 
 Every nonzero word of \(\mathcal L_D\) has support of size at least \(\lceil |D|/2\rceil\). The number of actual finite étale maps from \(C\) to \(R_q\) with the prescribed inverse fibre \(D\), up to target automorphisms, is at most
 \[
@@ -34,7 +34,7 @@ Let the source have an involution \(\iota\) with \(r\) geometric fixed points. C
 
 Let a finite \(p\)-group \(U\) act faithfully on a smooth connected projective curve, preserving the divisor of a nonzero regular differential \(\omega\). At a fixed point \(P\), the order of \(\omega\) is congruent to the different exponent of the quotient by \(U\) modulo \(|U|\). If every nonidentity element has lower break \(b\) at \(P\), this says \(|U|\mid \operatorname{ord}_P(\omega)+b+1\).
 
-In particular, if \(U\ne1\) preserves the reduced infinity fibre of an étale map to \(R_q\), then every fixed point where \(U\) has pure lower break two belongs to that fibre and forces \(|U|\mid q\). On an étale level of \(R_{5^a}\) where all translations lift fixing one point, any Bolza Weierstrass fibre with nontrivial translation stabilizer contains that point and has stabilizer in the translations of order five.
+In particular, if \(U\ne1\) preserves the reduced infinity fibre of an étale map to \(R_q\), then every fixed point where \(U\) has pure lower break two belongs to that fibre and forces \(|U|\mid q\). On a cover of \(R_{5^a}\) where all translations lift fixing one point, any Bolza Weierstrass fibre with nontrivial translation stabilizer contains that point and has stabilizer in the translations of order five.
 
 ## Abelian covers and a sharp nonabelian example
 
@@ -47,13 +47,13 @@ There is an exact classification when only the second *additive coordinate* desc
 \]
 Here \(\lambda\ne0,\pm1\), and \(c^{2q-2}(1+\lambda)^{q-2}=1\). For each available \(z\) there are \(q-3\) nonzero choices of \(\lambda\). Each requires a connected étale extension of degree **exactly \(q\)** over \(C\) to acquire its abscissa. All solutions in these coordinates are obtained by adjoining a root of \(X^q-X=Y^2\).
 
-In particular one marked fibre admits inequivalent maps in degree \(2q\) over \(R_q\). Over the double \(z^2=x-b\), the new source is an elementary abelian étale cover of degree \(q\). Its composite over the original \(R_q\) is Galois with group \(\mathbf F_q^+\rtimes\{\pm1\}\), with inversion action. The two embedded Roquette fields jointly generate its function field. This supplies explicit same-fibre self-correspondences for Bolza in degree ten and the genus-62 Roquette curve in degree 250.
+In particular one marked fibre admits inequivalent maps in degree \(2q\) over \(R_q\). Over the double \(z^2=x-b\), the new source is an elementary abelian cover of degree \(q\). Its composite over the original \(R_q\) is Galois with group \(\mathbf F_q^+\rtimes\{\pm1\}\), with inversion action. The two embedded Roquette fields jointly generate its function field. This supplies explicit same-fibre common self-covers for Bolza in degree ten and the genus-62 Roquette curve in degree 250.
 
 For each fixed \(b\), all \(q-2\) directions occur **on one curve**, given over the double by \(2V^q-V=z^q y\). The maps have coordinates
 \[
  X=c^2 z^2+2c^2\lambda V,\qquad Y=c(y+\lambda z^q).
 \]
-These \(q-2\) fields are the **entire list on that nonabelian source** with the specified pole fibre. Each nontrivial direction and the original map have constant function-field intersection. Their common infinity fibre is their only clump. Iteration therefore gives jointly minimal étale self-correspondences of unbounded degrees preserving that one fibre. Given any actual map from a common source to \(R_q\), its infinity divisor on the full étale tower supports infinitely many distinct embedded Roquette fields, while the other endpoint map is retained by pullback. Composing two of the explicit self-correspondences with distinct marked points and distinct quadratic subcovers yields a clumpless Roquette self-correspondence of degree at most \(4q^2\) on each side.
+These \(q-2\) fields are the **entire list on that nonabelian source** with the specified pole fibre. Each nontrivial direction and the original map have constant function-field intersection. Their common infinity fibre is their only clump. Iteration therefore gives jointly minimal common self-covers of unbounded degrees preserving that one fibre. Given any actual map from a common source to \(R_q\), its infinity divisor on the full étale tower supports infinitely many distinct embedded Roquette fields, while the other endpoint map is retained by pullback. Composing two of the explicit common self-covers with distinct marked points and distinct quadratic subcovers yields a clumpless Roquette common self-cover of degree at most \(4q^2\) on each side.
 
 [Fourier support, the local code and the two maps](../../Proofs/bolza/one_weierstrass_fibre_on_abelian_roquette_covers.md).
 

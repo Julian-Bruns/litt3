@@ -6,7 +6,7 @@
 
 Every line of degree above \(t\) maps to zero on every level in the quotient by \(H_{>t}\), by [separable pullback of slopes](slopes_and_subbundles_of_frobenius_algebra_representations_are_universal.md#separable-descent-facts). Hence \(P_{>t}E\subseteq H_{>t}E\).
 
-For any bundle \(A\) of rank \(s>0\) the [line-map dimension bound](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md) on large étale levels gives
+For any bundle \(A\) of rank \(s>0\) the [line-map dimension bound](dimensions_and_maximal_lines_for_vector_bundles_on_curves.md) on large covers gives
 \[
                    \deg A\le s\eta_1(A)+(s-1)b .
 \]

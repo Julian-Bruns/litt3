@@ -11,9 +11,9 @@ Mark the unique point over infinity. Use primes for a second such curve. Let \(D
                       (1+a)^3/a^2=(1+a')^3/(a')^2 .
   \]
   In particular \(a=1\) if and only if \(a'=1\).
-* If \(a\ne1\), the following list is exhaustive. Every span factors through one of these spans by finite étale pullback.
+* If \(a\ne1\), the following list is exhaustive. Every common cover factors through one of these common covers by finite étale pullback.
   1. A marked isomorphism. Here \(a'=a\) and \(\{b,c\}=\{b',c'\}\) as multisets.
-  2. A common genus-three étale double. For some \(\lambda^2+\lambda=a\),
+  2. A common genus-three degree 2 cover. For some \(\lambda^2+\lambda=a\),
      \[
        b=c,\qquad a'=a/\lambda^3,\qquad b'=c'=\lambda^2 b,\qquad
                        t'^2+t'=\lambda^2(t^2+t).

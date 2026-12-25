@@ -13,9 +13,9 @@ Require \(dU\ne0\). At **every** zero of \(dU\), in a local parameter \(z\), req
 \]
 This condition is parameter independent.
 
-* A solution gives an actual finite étale map to \(H\) after a connected finite étale cover of \(X\) of degree dividing **12**.
+* A solution gives an actual finite étale map to \(H\) after a cover of \(X\) of degree dividing **12**.
   The least degree realizing this \(U\) can be computed on \(X\) itself.
-* Conversely an étale map \(X\to H\) gives such a \(U\). Thus a hyperbolic \(Y\) shares a finite étale cover with \(H\) exactly when a solution occurs on some connected finite étale \(X\to Y\).
+* Conversely an étale map \(X\to H\) gives such a \(U\). Thus a hyperbolic \(Y\) shares a cover with \(H\) exactly when a solution occurs on some connected finite étale \(X\to Y\).
 
 More generally, suppose \(dU\) has only double zeros and \(U\) is a unit there. Write its local coefficient at such a zero as \(A+Bz^2+Cz^3+\cdots\). The cubic
 \[

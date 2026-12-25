@@ -5,16 +5,16 @@ Let \(q\equiv1\bmod4\) be an odd prime power and \(s\) an odd power of \(q\). Le
 * hyperelliptic inversion sending the primitive class to its negative, automatic for prime \(q\), and
 * no nonzero solution on \(X\).
 
-Then **no connected abelian étale cover of \(X\) gives any nonzero solution for this input**. On the full tower there are just two possibilities.
+Then **no connected abelian cover of \(X\) gives any nonzero solution for this input**. On the full tower there are just two possibilities.
 
-1. The reciprocal test fails. There are no nonzero solutions on any finite étale level.
+1. The reciprocal test fails. There are no nonzero solutions on any cover.
 2. It passes. The three-dimensional solution space on the tower is absolutely irreducible. Its projective monodromy in \(\operatorname{PSL}_2(\mathbf F_q)\) preserves neither a point nor a pair on the geometric projective line.
 
 This applies to \(X=R_Q\) with \(Q\ne q\) and \(s\) also an odd power of \(Q\), by the [local order obstruction](local_orders_bound_cartier_pairings_and_exclude_additive_solutions_on_hyperelliptic_levels.md).
 
 ## First solutions for Bolza
 
-For \(q=5\), in the second case the group is \(A_4\) or \(A_5\). These are the exact least degrees of connected étale levels over \(X\) for the specified input.
+For \(q=5\), in the second case the group is \(A_4\) or \(A_5\). These are the exact least degrees of covers over \(X\) for the specified input.
 
 | Group | Any nonzero solution | Nonzero discriminant | All three dimensions |
 |---|---:|---:|---:|

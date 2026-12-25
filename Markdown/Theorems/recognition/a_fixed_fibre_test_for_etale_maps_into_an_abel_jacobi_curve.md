@@ -20,13 +20,13 @@ Thus failure has a gap independent of degree. With one point of length \(s\), th
 
 ## One set with a fundamental group action
 
-Run over pointed connected finite étale covers of \(X\) and form
+Run over pointed covers of \(X\) and form
 \[
      L_X(Y)=\varinjlim_C \operatorname{Hom}(J_C,J_Y)
 \]
 using precomposition with norm. The height is a positive definite quadratic form, and the geometric fundamental group \(\Pi_X\) acts by isometries. Take the elements of height \(c\) with nonzero differential passing the test **for some translate**. These conditions are unchanged on refinement.
 
-The orbits of this subset are in bijection with [jointly minimal spans](../../Definitions/correspondences.md) from \(X\) to \(Y\). Each orbit size is the degree over \(X\). The translate giving the map is unique once the Abel maps are fixed. In particular the least orbit size, with empty minimum \(+\infty\), is [the least common degree over \(X\)](least_genus_and_the_order_of_common_etale_covers.md).
+The orbits of this subset are in bijection with [jointly minimal common covers](../../Definitions/correspondences.md) from \(X\) to \(Y\). Each orbit size is the degree over \(X\). The translate giving the map is unique once the Abel maps are fixed. In particular the least orbit size, with empty minimum \(+\infty\), is [the least common degree over \(X\)](least_genus_and_the_order_of_common_etale_covers.md).
 
 This is a test of a proposed homomorphism on any level. The bound on the test divisor is independent of the level. It gives no cutoff for the levels to be searched.
 

@@ -22,7 +22,7 @@ Let \(q\ge5\) be an odd power of the characteristic. On a curve \(Z\) consider e
 \]
 This is equality of divisors, using the diagonal on the product of lines. Let \(t\) be the number of branch values of \(x\). Normalize the joint image to \(C\), and write \(D\) for the common degree on \(C\).
 
-* If \(D=1\), then \(t=q+1\) and \(Z\) shares a finite étale cover with \(R_q:v^2=u^q-u\), by a last step of degree at most two over \(Z\).
+* If \(D=1\), then \(t=q+1\) and \(Z\) shares a cover with \(R_q:v^2=u^q-u\), by a last step of degree at most two over \(Z\).
 * Otherwise
   \[
                t\ \ge\ \frac{(q+1)^2D}{4D+q-3},
@@ -30,9 +30,9 @@ This is equality of divisors, using the diagonal on the product of lines. Let \(
   \]
   The second bound is sharp. For \(q\ge9\) equality requires \(D=2\) and \(g_C=1\). For \(q=7\) the only additional possibility is \(D=3,\ g_C=4\).
 
-For every \(D\), the map \(Z\to C\) is uniformly of index two above the **unramified** coincidences on \(C\) and étale elsewhere. There are \((q-3)D+4-4g_C\) such points. Conversely take any two generating degree-\(D\) pencils on \(C\) with \(x\) separating, all its ramification of index two and contained in \(x=y^q\). A double branched at precisely the unramified coincidences gives the displayed equality. With none, take \(C\) itself. These curves and \(Z\) share a finite étale cover.
+For every \(D\), the map \(Z\to C\) is uniformly of index two above the **unramified** coincidences on \(C\) and étale elsewhere. There are \((q-3)D+4-4g_C\) such points. Conversely take any two generating degree-\(D\) pencils on \(C\) with \(x\) separating, all its ramification of index two and contained in \(x=y^q\). A double branched at precisely the unramified coincidences gives the displayed equality. With none, take \(C\) itself. These curves and \(Z\) share a cover.
 
-Thus minimizing \(t\) on the connected finite étale levels of any hyperbolic curve gives a common-cover invariant, with minimum \(q+1\) **exactly in the Roquette class**. Allow infinity for an empty set. In characteristic five at \(q=5\) it is always finite by [isotropic pencils](etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md). The [eight-value classification](eight_branch_values_in_the_bolza_pencil_test.md) describes the next possibility.
+Thus minimizing \(t\) on the covers of any hyperbolic curve gives a common-cover invariant, with minimum \(q+1\) **exactly in the Roquette class**. Allow infinity for an empty set. In characteristic five at \(q=5\) it is always finite by [isotropic pencils](etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md). The [eight-value classification](eight_branch_values_in_the_bolza_pencil_test.md) describes the next possibility.
 
 ## Iterating the rule
 

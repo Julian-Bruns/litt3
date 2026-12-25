@@ -27,7 +27,7 @@ Take \(m>1\) prime to \(p\), with \((q-1)(m-1)>2\), and let
 \[
  H_{q,m}:\quad y^m=x^q-x
 \]
-denote the smooth projective model. For a hyperbolic curve \(Y\), a common finite étale cover with \(H_{q,m}\) exists **if and only if** on some connected finite étale \(X\to Y\) there are data passing the test with
+denote the smooth projective model. For a hyperbolic curve \(Y\), a common cover with \(H_{q,m}\) exists **if and only if** on some connected finite étale \(X\to Y\) there are data passing the test with
 \[
  Z=mD,\qquad D\ \text{reduced},\qquad
  2g_X-2+2\deg L=(m-1)\deg D .
@@ -36,7 +36,7 @@ Necessarily \(K L^2\simeq\mathcal O((m-1)D)\).
 
 ## The degree for the given marking
 
-Let \(G\le\operatorname{SL}_2(\mathbf F_q)\) be the monodromy of the fixed frames in the proof, and \(\bar G\) its projective image. The marked pencil \(x\) descends to a connected étale level \(X_0\to X\) of degree \(|\bar G|\). Put
+Let \(G\le\operatorname{SL}_2(\mathbf F_q)\) be the monodromy of the fixed frames in the proof, and \(\bar G\) its projective image. The marked pencil \(x\) descends to a cover \(X_0\to X\) of degree \(|\bar G|\). Put
 \[
            \Delta=\frac1m\operatorname{div}_{X_0}(x^q-x).
 \]
@@ -52,6 +52,6 @@ When \(m\mid q+1\), one may additionally impose \(\mathcal O(D)\simeq L^d\), \(d
 \]
 When also \(m<p\), the formula for the least degree is intrinsic to \(D\). It applies to **any** realization of the pulled-back marked divisor, even if the pencil and line were not specified.
 
-In odd characteristic one may take \(m=2,\ q\ge5\), including \(q=9\) in characteristic three. The jets are then uniquely determined up to scale by the Wronskian. With the extra line condition and \(q\equiv3\bmod4\) the bound is \(q(q^2-1)/2\). See the [single cubic differential test for Bolza](one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md). In characteristic two one can take \((q,m)=(4,3)\), with last degree at most 180. In all cases the first étale level is unrestricted.
+In odd characteristic one may take \(m=2,\ q\ge5\), including \(q=9\) in characteristic three. The jets are then uniquely determined up to scale by the Wronskian. With the extra line condition and \(q\equiv3\bmod4\) the bound is \(q(q^2-1)/2\). See the [single cubic differential test for Bolza](one_cubic_differential_and_two_principal_parts_recognize_bolza_covers.md). In characteristic two one can take \((q,m)=(4,3)\), with last degree at most 180. In all cases the first cover is unrestricted.
 
 [Proof](../../Proofs/equations/prescribed_projective_line_fibres_by_two_reciprocal_principal_parts.md)

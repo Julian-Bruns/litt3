@@ -1,10 +1,10 @@
-# Prescribing nonconstant jets in power frames on an étale level
+# Prescribing nonconstant jets in power frames on a cover
 
 Let \(X\) be smooth projective connected of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). Take a positive line \(U\), an integer \(n\ge1\) and a \(p\)-power \(P>n\). At the points of a reduced divisor \(D\) fix local parameters and local frames of \(U\). Suppose
 \[
               \big(n-\lfloor n/p\rfloor\big)\deg D\le g-1 .
 \]
-Then in the induced frames of \(U^P\) one can prescribe **all coefficients of orders one through \(n\)** of a section, simultaneously on every sheet of a connected finite étale cover. The same holds for any initial affine translates of the coefficient lists. The constant terms can additionally be prescribed over any subset of fewer than \(\deg U\) of these points, and can avoid any finite sets at all remaining points.
+Then in the induced frames of \(U^P\) one can prescribe **all coefficients of orders one through \(n\)** of a section, simultaneously on every sheet of a cover. The same holds for any initial affine translates of the coefficient lists. The constant terms can additionally be prescribed over any subset of fewer than \(\deg U\) of these points, and can avoid any finite sets at all remaining points.
 
 ## Separate bounds by valuation
 
@@ -27,7 +27,7 @@ even beyond \(P\). Let \(L_{i,r}\) be the sum over \(x\) of the \(r\) largest le
 \]
 Also prescribe the coefficients of orders \(Pk,\ 0\le k<c_x\), whenever \(\sum_x c_x<\deg U\). These extra prescriptions include the values.
 
-For fixed \(P\), **one solvable Galois étale cover** works for all these data, all \(U\) and all choices of points and frames. It can be taken disjoint from any given finite étale Galois cover.
+For fixed \(P\), **one solvable Galois cover** works for all these data, all \(U\) and all choices of points and frames. It can be taken disjoint from any given Galois cover.
 
 The use of power frames matters. In particular this gives no interpolation of arbitrary values at all points of \(D\) when \(\deg D\ge\deg U\).
 

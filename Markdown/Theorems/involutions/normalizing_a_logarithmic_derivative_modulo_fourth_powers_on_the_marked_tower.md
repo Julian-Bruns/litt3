@@ -7,7 +7,7 @@ Call \(x\) normalized for \(h\) if
        d\log x=h,\qquad \operatorname{div}x=4N,\qquad
        x=z^{4n}d_P(1+z^3+O(z^4))\quad(P\in A,\ d_P\ne0).
 \]
-This is independent of the parameters. Throughout the connected finite étale tower, modulo fourth powers, there are **either no such classes or exactly two**, exchanged by inversion. Both appear already on \(D\) or on one canonical étale double. The order-four lines \(\mathcal O(N)\) are inverse and square to \(\mathcal O(A)\theta^{-1}\) for the canonical theta characteristic \(\theta\).
+This is independent of the parameters. Throughout the connected finite étale tower, modulo fourth powers, there are **either no such classes or exactly two**, exchanged by inversion. Both appear already on \(D\) or on one canonical degree 2 cover. The order-four lines \(\mathcal O(N)\) are inverse and square to \(\mathcal O(A)\theta^{-1}\) for the canonical theta characteristic \(\theta\).
 
 Here is an exact test on \(D\). Start with \(x_0\) satisfying the first two requirements and write its unit at \(A\) as
 \[

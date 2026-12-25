@@ -19,7 +19,7 @@ over \(K\). Require the following.
 \]
 must be integral.
 
-Each root gives the class \([dx/a_i]\) on the connected étale cover with field \(K(a_i)\). In particular all \(c_j(dx)^j\) have poles of order at most \(j\) supported where \(\operatorname{ord}(dx)\) is nonzero modulo three. The second test requires that \(-c_1 dx\) be logarithmic, with residues \(nr\) by the third test. Thus there are finitely many choices of \(c_1\) and the coefficient conditions for each choice are affine linear over \(k\). For the splitting test one need only check the poles of coefficients and the zeros of the discriminant of the monic polynomial \(\prod_i(U-a_i)\).
+Each root gives the class \([dx/a_i]\) on the cover with field \(K(a_i)\). In particular all \(c_j(dx)^j\) have poles of order at most \(j\) supported where \(\operatorname{ord}(dx)\) is nonzero modulo three. The second test requires that \(-c_1 dx\) be logarithmic, with residues \(nr\) by the third test. Thus there are finitely many choices of \(c_1\) and the coefficient conditions for each choice are affine linear over \(k\). For the splitting test one need only check the poles of coefficients and the zeros of the discriminant of the monic polynomial \(\prod_i(U-a_i)\).
 
 ## The trace-zero form
 
@@ -33,6 +33,6 @@ There are no such nonconstant polynomials of degree below three. In degree three
 \]
 The splitting condition then forces \(\operatorname{div} E\) to be even.
 
-In particular, when \(X\) has three-rank zero and \(dx\) has triple divisor, every other Tango class on any finite étale level has degree at least four. These tests describe a single leg. By the [pair correspondence](tango_pairs_and_five_term_relations_in_characteristic_three.md), a second class alongside \([dx]\) is equivalent to a nonzero regular Cartier-fixed form with triple divisor on that level.
+In particular, when \(X\) has three-rank zero and \(dx\) has triple divisor, every other Tango class on any cover has degree at least four. These tests describe a single leg. By the [pair correspondence](tango_pairs_and_five_term_relations_in_characteristic_three.md), a second class alongside \([dx]\) is equivalent to a nonzero regular Cartier-fixed form with triple divisor on that level.
 
 [Proof](../../Proofs/tango/tango_classes_in_finite_etale_extensions_by_translation_of_a_polynomial.md)

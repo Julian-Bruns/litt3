@@ -5,9 +5,9 @@
 ## Normalization and dimensions
 
 For a projective structure presented by \(F^*E_0\to L_0\) the second fundamental isomorphism gives
-\((\det E_0)^q=L_0^2 K\). Twist \(E_0\) by a line \(P\) with \(P^{q-2}=(\det E_0)L_0^{-1}\), and \(L_0\) by \(P^q\). Such a root exists as soon as the degree is divisible by \(q-2\). This can be arranged on an étale level. Use cyclic covers for prime-to-characteristic factors and, when needed, first obtain [positive \(p\)-rank](a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md) and then a cyclic degree-\(p\) cover.
+\((\det E_0)^q=L_0^2 K\). Twist \(E_0\) by a line \(P\) with \(P^{q-2}=(\det E_0)L_0^{-1}\), and \(L_0\) by \(P^q\). Such a root exists as soon as the degree is divisible by \(q-2\). This can be arranged on a cover. Use cyclic covers for prime-to-characteristic factors and, when needed, first obtain [positive \(p\)-rank](a_cartier_fixed_form_has_a_basepoint_free_cartier_fixed_companion_on_an_etale_level.md) and then a cyclic degree-\(p\) cover.
 
-Every subline \(U\subset E\) has \(\deg U\le d/q\). Indeed \(F^*U\) cannot be contained in \(T\), since it is horizontal and \(T\) has invertible second fundamental map. Use the nonzero map to \(L\). Thus \(E\) is stable, and the bound for \(E^\vee=E L^{-1}\) is \(d/q-d\). These arguments persist on every étale level. Serre duality gives the claimed duality. The negative subline bounds give \(H^0(E^\vee L^{-1})=H^0(E^\vee L^{1-q})=0\). Filter \(F^*E^\vee\) by \(L^{-1}\) and \(L^{1-q}\) and use Riemann–Roch to get both dimensions.
+Every subline \(U\subset E\) has \(\deg U\le d/q\). Indeed \(F^*U\) cannot be contained in \(T\), since it is horizontal and \(T\) has invertible second fundamental map. Use the nonzero map to \(L\). Thus \(E\) is stable, and the bound for \(E^\vee=E L^{-1}\) is \(d/q-d\). These arguments persist on every cover. Serre duality gives the claimed duality. The negative subline bounds give \(H^0(E^\vee L^{-1})=H^0(E^\vee L^{1-q})=0\). Filter \(F^*E^\vee\) by \(L^{-1}\) and \(L^{1-q}\) and use Riemann–Roch to get both dimensions.
 
 ## The extension equation
 

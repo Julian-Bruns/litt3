@@ -38,7 +38,7 @@ Suppose \(T=\sum_i z^{a_i}T_i(z)\) locally, with \(a_i\ge0\), and each \(T_i\) o
 \]
 In particular a low-value family agreeing modulo \(z^m\) gives a bound linear in \(m\), using the full format for the error.
 
-## Use on an étale span
+## Use on a common cover
 
 For \(X\xleftarrow{f}Z\xrightarrow{g}Y\) finite étale, take trivial site bundles and \(L=K_Z^a\). Suppose local estimates from the two legs give nonnegative lower bounds \(u_x,v_y\) for \(\nu_z(T)\) at each \(z\) over \(x,y\), respectively. Then
 \[

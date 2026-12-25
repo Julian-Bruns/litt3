@@ -34,7 +34,7 @@ This proves the contraction. At each step choose an invertible integer \(m\) mak
 
 ## Frobenius
 
-Use absolute Frobenius notation for the [bundle \(B_1\) of locally exact forms](../../Definitions/theta_cartier.md). It is semistable of slope \(b_Y\) and rank \(p-1\). For any bundle \(E\) trivialized on a finite étale cover, \(B_1\otimes E\) is semistable of the same slope by pullback to that cover. In
+Use absolute Frobenius notation for the [bundle \(B_1\) of locally exact forms](../../Definitions/theta_cartier.md). It is semistable of slope \(b_Y\) and rank \(p-1\). For any bundle \(E\) trivialized on a cover, \(B_1\otimes E\) is semistable of the same slope by pullback to that cover. In
 \[
       0\longrightarrow E\longrightarrow F_*F^*E
               \longrightarrow B_1\otimes E\longrightarrow0

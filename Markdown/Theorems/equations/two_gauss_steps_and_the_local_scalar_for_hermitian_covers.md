@@ -1,6 +1,6 @@
 # Two Gauss steps and the local scalar for Hermitian covers
 
-Let \(q=p^e>2\), and let \(Y\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic \(p\). Assume \(q=3\) or that some finite étale level has a [Tango structure](../primitives/affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md). This includes **every curve in characteristic two**.
+Let \(q=p^e>2\), and let \(Y\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic \(p\). Assume \(q=3\) or that some cover has a [Tango structure](../primitives/affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md). This includes **every curve in characteristic two**.
 
 On some connected finite étale \(X\to Y\) take a line \(L\) with \(L^{q-2}=K_X\). Write
 \[
@@ -37,8 +37,8 @@ In these constructions the leading class is read from the **second** Gauss step,
 \[
                  (Z/S)(P)^{q^2}=(-1)^q A_P^{q-1}.
 \]
-In the monomial construction, constancy of \(Z/S\) on \(D\) therefore suffices for a common étale cover with \(H_q:y^q-y=x^{q+1}\). A final étale step of degree dividing \(q\) suffices. If the second step even keeps the pencil \(\langle T,S\rangle\), all three planes coincide and \(X\) itself maps étale to \(H_q\).
+In the monomial construction, constancy of \(Z/S\) on \(D\) therefore suffices for a common cover with \(H_q:y^q-y=x^{q+1}\). A final étale step of degree dividing \(q\) suffices. If the second step even keeps the pencil \(\langle T,S\rangle\), all three planes coincide and \(X\) itself maps étale to \(H_q\).
 
-For any \(q>2\), sharing a finite étale cover with \(H_q\) is equivalent to obtaining the displayed bracket and divisor conditions on some level with \(V\in\langle T,S,U\rangle\). One may equivalently ask for \(V=U\). This last criterion needs no prior Tango hypothesis.
+For any \(q>2\), sharing a cover with \(H_q\) is equivalent to obtaining the displayed bracket and divisor conditions on some level with \(V\in\langle T,S,U\rangle\). One may equivalently ask for \(V=U\). This last criterion needs no prior Tango hypothesis.
 
 [Proof](../../Proofs/equations/two_gauss_steps_and_the_local_scalar_for_hermitian_covers.md)

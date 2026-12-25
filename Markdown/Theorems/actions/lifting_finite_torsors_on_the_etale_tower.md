@@ -13,9 +13,9 @@ View \(\Pi_X\) as proconstant. A surjection of group schemes means a faithfully 
 \]
 to and between finite \(k\)-group schemes, assume \(\ker(H\to G)\) meets the condition below. Every kernel with solvable identity component qualifies. There is a connected finite étale \(Y\to X\) and a surjection \(P_Y\twoheadrightarrow H\) inducing the supplied map to \(G\) by restriction. One can keep any prescribed finite étale quotient of \(\Pi_X\) surjective, even keeping its joint image with the new component group as large as the original data allow.
 
-More generally, if \(P_X\twoheadrightarrow D\twoheadrightarrow G\) is prescribed, one can realize the whole fibre product \(D\times_G H\) over \(D\) on such a level. The étale part of the kernel is arbitrary. All assertions apply anew on every connected finite étale cover.
+More generally, if \(P_X\twoheadrightarrow D\twoheadrightarrow G\) is prescribed, one can realize the whole fibre product \(D\times_G H\) over \(D\) on such a level. The étale part of the kernel is arbitrary. All assertions apply anew on every cover.
 
-**Diagrams of covers.** For finitely many problems on intermediate curves \(T_i\) of one connected étale Galois cover \(Z\to X\), one can make all the lifts on \(T_i\times_X Y\) by a single change of the base \(Y\to X\), keeping \(Z\times_X Y\) connected. The kernels can have different ranks and actions on the different curves.
+**Diagrams of covers.** For finitely many problems on intermediate curves \(T_i\) of one Galois cover \(Z\to X\), one can make all the lifts on \(T_i\times_X Y\) by a single change of the base \(Y\to X\), keeping \(Z\times_X Y\) connected. The kernels can have different ranks and actions on the different curves.
 
 ## Allowed kernels
 

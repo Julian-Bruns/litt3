@@ -32,6 +32,6 @@ For a finite set \(I\) put \(L=\mathrm{SL}_n^I\rtimes\mathfrak S_I\). Take any s
 \[
                          H=G\times_{L^{(q)},\,F^a} L .
 \]
-On a connected finite étale level there is a **saturated** pointed \(H\)-lift. One can keep any prescribed finite étale quotient, and solve finitely many such problems simultaneously on intermediate curves by [changing the base and preserving the sheet actions](../sections/changing_the_base_while_preserving_a_finite_etale_action.md).
+On a cover there is a **saturated** pointed \(H\)-lift. One can keep any prescribed finite étale quotient, and solve finitely many such problems simultaneously on intermediate curves by [changing the base and preserving the sheet actions](../sections/changing_the_base_while_preserving_a_finite_etale_action.md).
 
 [Proof](../../Proofs/actions/lifting_finite_actions_through_frobenius_of_special_linear_groups.md)

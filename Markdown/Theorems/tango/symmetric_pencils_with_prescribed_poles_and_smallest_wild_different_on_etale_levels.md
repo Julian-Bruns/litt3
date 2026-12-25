@@ -1,4 +1,4 @@
-# Symmetric pencils with prescribed poles and smallest wild different on étale levels
+# Symmetric pencils with prescribed poles and smallest wild different on covers
 
 Let \(X\) be smooth projective connected of genus \(b+1\ge2\) over an algebraically closed field of characteristic \(p>0\). Take a nonempty reduced divisor \(S\) and set \(D=\sum_{P\in S}\lambda_P P\), with \(1\le\lambda_P<p\). Assume a nonzero rational exact differential \(\alpha\) on \(X\) satisfies
 \[
@@ -19,16 +19,16 @@ One cover \(Z\) suffices for every input satisfying the bounds on \(X\), with th
 * In characteristic two, **every nonempty simple pole set** works, using any rational exact form. All finite ramification is simple wild ramification.
 * In every odd characteristic take the simple zero divisor \(S\) of a regular exact differential, available [on every tower](../sections/cartier_and_frobenius_are_surjective_on_the_etale_tower.md). Then \(D=(p-2)S\) works.
 
-The finite wild fibres have unramified sheets. This is a construction of a controlled ramified projection from an étale level, with no second étale leg asserted.
+The finite wild fibres have unramified sheets. This is a construction of a controlled ramified projection from a cover, with no second étale leg asserted.
 
 ## Exact threshold in characteristic three
 
 Write \(\delta_X\) for the [infimum of normalized residual degrees of exact forms](critical_value_interpolation_and_the_degree_spectrum_of_exact_forms_in_characteristic_three.md). Let \(R\) consist of the points where \(\operatorname{ord}\alpha\equiv1\bmod3\), and put \(c=\deg R/b\).
 
 * For \(c>\delta_X\) the construction works with **any** admissible \(D\), including \(D=R\). One cover still suffices for all eligible data on \(X\).
-* For \(c=\delta_X\) no nonconstant primitive \(r\) with \(dr/\alpha\) a cube and poles bounded by \(R\) exists on **any** finite étale level. Thus \(c>\delta_X\) is necessary and sufficient for the simple pole prescription. In particular every class with \(c>(1-3\rho)/8\) works by [ordinary character lifting](../sections/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md).
+* For \(c=\delta_X\) no nonconstant primitive \(r\) with \(dr/\alpha\) a cube and poles bounded by \(R\) exists on **any** cover. Thus \(c>\delta_X\) is necessary and sufficient for the simple pole prescription. In particular every class with \(c>(1-3\rho)/8\) works by [ordinary character lifting](../sections/an_ordinary_prym_character_without_a_maximal_subline_hypothesis_in_characteristic_three.md).
 
-Consequently on connected finite étale levels \(Y\to X\), the degrees of separable maps \(t:Y\to\mathbf P^1\) whose **different divisor is a multiple of three** satisfy
+Consequently on covers \(Y\to X\), the degrees of separable maps \(t:Y\to\mathbf P^1\) whose **different divisor is a multiple of three** satisfy
 \[
   \boxed{\quad
      \left\{\frac{\deg t}{g_Y-1}\right\}

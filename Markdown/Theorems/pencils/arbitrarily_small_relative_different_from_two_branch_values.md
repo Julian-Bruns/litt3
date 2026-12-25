@@ -8,13 +8,13 @@ Let \(Y_1,\ldots,Y_s\) be smooth projective connected curves of genera at least 
 \]
 All completed projections at a given point have the same index \(e\), are elementary abelian and have different exponent \(2(e-1)\). Thus \(R=0\) would give actual finite étale maps. No individual projection is asserted to be étale.
 
-This estimate holds **on every simultaneous étale pullback**. Replace the \(Y_i\) by arbitrary connected finite étale covers and take any connected component of the fibre product with \(C\). The ratios are unchanged. Moreover there are preliminary connected finite étale levels \(X_i\to Y_i\) through which the maps factor, such that
+This estimate holds **on every simultaneous étale pullback**. Replace the \(Y_i\) by arbitrary covers and take any connected component of the fibre product with \(C\). The ratios are unchanged. Moreover there are preliminary covers \(X_i\to Y_i\) through which the maps factor, such that
 \[
                         \pi_1(C)\longrightarrow\prod_i\pi_1(X_i)
 \]
-is **surjective**. Thus every simultaneous pullback of connected étale covers of the \(X_i\) stays connected. On the original \(Y_i\) the image is a product of open subgroups. Every component over arbitrary further étale levels still has open joint image.
+is **surjective**. Thus every simultaneous pullback of covers of the \(X_i\) stays connected. On the original \(Y_i\) the image is a product of open subgroups. Every component over arbitrary further covers still has open joint image.
 
-**Larger characteristics.** The same assertions hold for \(p\ge7\) provided each input has a connected finite étale level of genus \(b+1\) carrying a nonzero rational exact differential with all orders \(0\) or \(-2\bmod p\), at most \(2b\) of the latter. This includes every curve with a Tango structure on some level. The condition is only sufficient.
+**Larger characteristics.** The same assertions hold for \(p\ge7\) provided each input has a cover of genus \(b+1\) carrying a nonzero rational exact differential with all orders \(0\) or \(-2\bmod p\), at most \(2b\) of the latter. This includes every curve with a Tango structure on some level. The condition is only sufficient.
 
 ## Quantitative form
 
@@ -40,7 +40,7 @@ Write \(\alpha_0\) for the value in the table and \(c=\gcd(\alpha_0,q-1)\). Take
 \]
 is independent of the input curve \(Y\).
 
-There is an étale level \(X\to Y\) and a comparison \(X\xleftarrow{v} Z\xrightarrow{w}H\) as above, with \(\pi_1(Z)\to\pi_1(X)\times\pi_1(H)\) surjective and \(v\) Galois of degree **equal** to \(\deg(H/\mathbf P^1)\). It is ramified exactly over a set \(D\subset X\), with inertia the additive group of \(\mathbf F_q\) at each such point. Write \(q=p^a\). Then
+There is a cover \(X\to Y\) and a comparison \(X\xleftarrow{v} Z\xrightarrow{w}H\) as above, with \(\pi_1(Z)\to\pi_1(X)\times\pi_1(H)\) surjective and \(v\) Galois of degree **equal** to \(\deg(H/\mathbf P^1)\). It is ramified exactly over a set \(D\subset X\), with inertia the additive group of \(\mathbf F_q\) at each such point. Write \(q=p^a\). Then
 \[
   \frac{\deg\operatorname{Diff}(v)}{2\deg(v)b_X}
   =\frac{\deg\operatorname{Diff}(w)}{2\deg(w)b_H}
@@ -52,9 +52,9 @@ There is a quotient \(\Gamma\) of \(\pi_1(X\setminus D)\) with an open normal su
 
 ## Comparison with a known solution
 
-The independence choice makes the common space of rational first étale cohomology **zero on every simultaneous étale refinement**, even after further finite separable source changes. The [recovery test](../recognition/recovering_etale_maps_from_the_common_part_of_first_cohomology.md) therefore rules out extracting an étale span while retaining these two maps. For two inputs both projections have a point of index \(q\), so even the normalized product trace is at most \(1/q\) on every refinement.
+The independence choice makes the common space of rational first étale cohomology **zero on every simultaneous étale refinement**, even after further finite separable source changes. The [recovery test](../recognition/recovering_etale_maps_from_the_common_part_of_first_cohomology.md) therefore rules out extracting a common cover while retaining these two maps. For two inputs both projections have a point of index \(q\), so even the normalized product trace is at most \(1/q\) on every refinement.
 
-Given any genuine solution instead, use its source as a common preliminary étale level and use **the same** two-point map on both copies. The diagonal component returns an étale refinement of that solution, with score one on those levels.
+Given any genuine solution instead, use its source as a common preliminary cover and use **the same** two-point map on both copies. The diagonal component returns an étale refinement of that solution, with score one on those levels.
 
 One can also keep the independent construction and **replace one map**. For example take the [two genus-62 curves with a common cyclic cover of degree 63](../partners/ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md). If the first preliminary level dominates their cyclic cover, composition with its other map supplies a replacement. Without knowing the cover in advance one can start over the intersection of subgroups of index at most 63 and use the finite replacement test. A negative answer there would only exclude those degrees.
 

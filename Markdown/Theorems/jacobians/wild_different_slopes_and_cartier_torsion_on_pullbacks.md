@@ -38,10 +38,10 @@ and write \(\tau_\infty(f)=\sum_{x:\,\mu_x(f)\ge2}\bigl(\lfloor\mu_x(f)\rfloor-1
    \[
      \bigl\{M\in\operatorname{Pic}^0(C^{(q)}):h^0(C^{(q)},B_{e,C}\otimes M)\ge\tau_e(f)\bigr\}\ \subseteq\ \Theta_{e,C}.
    \]
-3. **Persistence on every finite étale pullback from \(X\).** For **every** connected finite étale cover \(Y\to X\) of degree \(d\) and every connected component \(C_Y\) of \(C\times_X Y\), the induced map \(f_Y:C_Y\to Y\) satisfies \(\tau_e(f_Y)\ge d\,\tau_e(f)\), whence
+3. **Persistence on every finite étale pullback from \(X\).** For **every** cover \(Y\to X\) of degree \(d\) and every connected component \(C_Y\) of \(C\times_X Y\), the induced map \(f_Y:C_Y\to Y\) satisfies \(\tau_e(f_Y)\ge d\,\tau_e(f)\), whence
    \[
      g_{C_Y}-\gamma_{C_Y}\ \ge\ \dim_k\ker\bigl(C^e_{C_Y}:H^0(C_Y,\omega_{C_Y})\to H^0(C_Y^{(q)},\omega_{C_Y^{(q)}})\bigr)\ \ge\ d\,\tau_e(f).
    \]
-   In particular, \(a(C_Y)\ge d\,\tau_1(f)\) and \(\gamma_{C_Y}\le g_{C_Y}-d\,\tau_\infty(f)\), so \(C_Y\) is never ordinary whenever some \(x\in X\) has \(\mu_x(f)\ge2\). Conversely, if for some \(e\ge1\) either \(f^{(q)*}(\operatorname{Pic}^0(X^{(q)}))\not\subseteq\Theta_{e,C}\), or there exists a connected finite étale cover \(Y\to X\) of degree \(d\) and a component \(C_Y\) of \(C\times_X Y\) with \(\dim_k\ker(C^e_{C_Y})<d\) (for instance, if \(C_Y\) is ordinary, or if \(\liminf_m\dim\ker(C^e_{C_{Y_m}})/[Y_m:X]<1\) along some sequence of finite étale covers \(Y_m\to X\)), then every \(x\in X\) has at least one preimage \(P\in f^{-1}(x)\) with \(d_P/e_P<2\).
+   In particular, \(a(C_Y)\ge d\,\tau_1(f)\) and \(\gamma_{C_Y}\le g_{C_Y}-d\,\tau_\infty(f)\), so \(C_Y\) is never ordinary whenever some \(x\in X\) has \(\mu_x(f)\ge2\). Conversely, if for some \(e\ge1\) either \(f^{(q)*}(\operatorname{Pic}^0(X^{(q)}))\not\subseteq\Theta_{e,C}\), or there exists a cover \(Y\to X\) of degree \(d\) and a component \(C_Y\) of \(C\times_X Y\) with \(\dim_k\ker(C^e_{C_Y})<d\) (for instance, if \(C_Y\) is ordinary, or if \(\liminf_m\dim\ker(C^e_{C_{Y_m}})/[Y_m:X]<1\) along some sequence of covers \(Y_m\to X\)), then every \(x\in X\) has at least one preimage \(P\in f^{-1}(x)\) with \(d_P/e_P<2\).
 
 [Proof](../../Proofs/jacobians/wild_different_slopes_and_cartier_torsion_on_pullbacks.md).

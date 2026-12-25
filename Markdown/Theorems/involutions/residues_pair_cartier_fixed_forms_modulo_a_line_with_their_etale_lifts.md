@@ -2,7 +2,7 @@
 
 ## Residue pairing
 
-Let \(D\) be a smooth projective connected curve over an algebraically closed field of characteristic \(p>0\), \(V=V(D)\) its [Cartier-fixed space](../../Definitions/cartier_quadrics.md), \(0\ne h\in V\), and \(\Gamma=\pi_1(D)\). Let \(V_\infty\) be the union of the fixed spaces over its finite étale levels. Put
+Let \(D\) be a smooth projective connected curve over an algebraically closed field of characteristic \(p>0\), \(V=V(D)\) its [Cartier-fixed space](../../Definitions/cartier_quadrics.md), \(0\ne h\in V\), and \(\Gamma=\pi_1(D)\). Let \(V_\infty\) be the union of the fixed spaces over its covers. Put
 \[
  A(D,h)=(V_\infty/\mathbf F_p h)^\Gamma,\qquad W=V/\mathbf F_p h .
 \]

@@ -17,13 +17,13 @@ Conversely take the ratio of the two columns in such a trivialization, viewed as
 
 ## Periodicity and termination
 
-If the projective bundle becomes trivial on a finite étale level, take a connected Galois refinement. Each deck transformation then acts by a constant projectivity on the second factor. All matrices are defined over one finite field. Pulling back by the corresponding Frobenius power preserves this descent datum. Hence for some \(i>0\) the normalized iterate
+If the projective bundle becomes trivial on a cover, take a connected Galois refinement. Each deck transformation then acts by a constant projectivity on the second factor. All matrices are defined over one finite field. Pulling back by the corresponding Frobenius power preserves this descent datum. Hence for some \(i>0\) the normalized iterate
 \[
            E_i'=(F^i)^*E_S\otimes H^{(1-3^i)/2}
 \]
 is isomorphic to \(E_S\otimes T\) for a line \(T\). The determinants give \(T^2=1\), so \(E_{2i}'\simeq E_S\).
 
-Conversely a return gives a self-map over \(X\) of the projective bundle, fibrewise the \(q=3^i\) power map followed by a projectivity. Its fixed points form a finite étale cover of degree \(q+1\). Indeed the homogeneous coincidence equation has this degree, and its roots are simple since the fibre derivative is zero. Ordering any three distinct fixed points trivializes the projective bundle. Take a connected component.
+Conversely a return gives a self-map over \(X\) of the projective bundle, fibrewise the \(q=3^i\) power map followed by a projectivity. Its fixed points form a cover of degree \(q+1\). Indeed the homogeneous coincidence equation has this degree, and its roots are simple since the fibre derivative is zero. Ordering any three distinct fixed points trivializes the projective bundle. Take a connected component.
 
 For an explicit stopping rule fix a twist \(A\) of degree \(>2b+1-\deg H/2\). At every iterate require \(E_i'\otimes A\) generated with \(H^1=0\). A return forces every iterate to split into equal lines after étale pullback, hence to be semistable. It passes both tests by duality, including after subtracting one point for generation. Thus a failure rejects. All data descend to a fixed finite field, which may be enlarged at the start. Only finitely many bundles can pass there. Their number of sections is fixed by Riemann–Roch and their evaluation quotients are parametrized by a Quot scheme of finite type. Equivalently use maps to a Grassmannian of bounded Plücker degree. Check geometric isomorphism by testing for an invertible member of the finite-dimensional Hom space. A repetition with no return to the initial bundle rejects, since the iteration on isomorphism classes is deterministic.
 

@@ -1,6 +1,6 @@
 # Common covers without clumps throughout the Bolza class
 
-Version 5. Let \(B:y^2=x^5-x\) over \(k=\overline{\mathbf F}_5\). Suppose each of the smooth proper curves \(X_1,X_2\) has a common finite étale cover with \(B\). There are infinitely many jointly minimal correspondences
+Version 5. Let \(B:y^2=x^5-x\) over \(k=\overline{\mathbf F}_5\). Suppose each of the smooth proper curves \(X_1,X_2\) has a common cover with \(B\). There are infinitely many jointly minimal common covers
 \[
  X_1\xleftarrow{f}W\xrightarrow{g}X_2
 \]
@@ -12,7 +12,7 @@ For any finite list of endpoints in this class and finite sets on them, one can 
 
 Absence of a clump implies corelessness and precludes matched nonzero regular pluricanonical forms of every positive weight. These examples give a negative answer to Question 9.7 in [Krishnamoorthy, *Correspondences without a core*](https://msp.org/ant/2018/12-5/ant-v12-n5-p05-p.pdf). The infinite family also gives the asserted multiplicity in his Question 3.21 for endpoints throughout this class.
 
-For a prescribed \(Y\), the original question whether \(B,Y\) have a common finite étale cover is therefore equivalent to whether they have one with no clump and no compatible rational projective connection. In this equivalence the source may be changed. The construction requires initial membership in the Bolza class and does not decide it for the selected high-orbit partner.
+For a prescribed \(Y\), the original question whether \(B,Y\) have a common cover is therefore equivalent to whether they have one with no clump and no compatible rational projective connection. In this equivalence the source may be changed. The construction requires initial membership in the Bolza class and does not decide it for the selected high-orbit partner.
 
 The same translation by two moves the affine line of projective connections coming from the supersingular divisor off itself.
 

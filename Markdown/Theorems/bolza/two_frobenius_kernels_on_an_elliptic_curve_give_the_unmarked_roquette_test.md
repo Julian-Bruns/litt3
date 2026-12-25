@@ -4,11 +4,11 @@ For odd \(q\ge5\) put \(Y_q:w^2=x^q-x\) over \(\overline{\mathbf F}_q\). Choose 
 \[
  M=(\ker u\setminus\{O\})\ \sqcup\ (\ker v\setminus\{O\})
 \]
-has exactly the same unrestricted common-cover partners as \(Y_q\). The degree-two étale cover of \(Y_q\) obtained using these four points maps with degree eight to \(E\), uniformly of index two above the \((q-3)/2\) marks and étale elsewhere. If both kernels have order at least three, the translation stabilizer of \(M\) is trivial.
+has exactly the same unrestricted common-cover partners as \(Y_q\). The degree-two cover of \(Y_q\) obtained using these four points maps with degree eight to \(E\), uniformly of index two above the \((q-3)/2\) marks and étale elsewhere. If both kernels have order at least three, the translation stabilizer of \(M\) is trivial.
 
 In characteristic five take the harmonic four points with elliptic curve \(E:y^2=x^3-x\). Choose \(i\) in its endomorphism ring \(\mathbf Z[i]\) up to conjugation. For \(q=125\) the two kernels can be written as those of \(u=5+i\) and \(v=6+i\). Their orders are 26 and 37. For \(q=5\) the construction gives just one double mark on the same elliptic curve, which we translate to \(O\).
 
-Consequently \(Y_{125}\) and \(B=Y_5\) admit a common finite étale cover **if and only if** for some \(n\ge1\) a single smooth connected projective curve \(C\) of genus \(61n+1\) has separating maps \(a,b:C\to E\) of degrees \(4n,244n\), respectively, for which the following two integral divisors are even:
+Consequently \(Y_{125}\) and \(B=Y_5\) admit a common cover **if and only if** for some \(n\ge1\) a single smooth connected projective curve \(C\) of genus \(61n+1\) has separating maps \(a,b:C\to E\) of degrees \(4n,244n\), respectively, for which the following two integral divisors are even:
 \[
  (u\circ a)^*[O]+(v\circ a)^*[O],\qquad b^*[O].
 \]

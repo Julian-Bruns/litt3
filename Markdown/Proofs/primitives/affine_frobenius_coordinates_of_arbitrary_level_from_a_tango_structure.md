@@ -4,7 +4,7 @@
 
 For the equivalence in the definition use a rational frame, or take the line associated to the divisor divided by \(p\). Exactness is preserved by multiplication by \(p\)-th powers. A regular exact differential locally has regular primitives, by removing \(p\)-th powers from polar parts. In characteristic two a local generator of the canonical theta line squares to the differential of a local parameter.
 
-For roots, increase the degree of the line by a multiple of the requested order and use divisibility of the Jacobian. Cyclic étale covers of any prime-to-\(p\) degree exist by Kummer theory. To allow factors of \(p\) first arrange positive \(p\)-rank by an [ordinary Prym](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) and take successive étale degree-\(p\) covers. Positive \(p\)-rank persists by Deuring–Shafarevich.
+For roots, increase the degree of the line by a multiple of the requested order and use divisibility of the Jacobian. Cyclic covers of any prime-to-\(p\) degree exist by Kummer theory. To allow factors of \(p\) first arrange positive \(p\)-rank by an [ordinary Prym](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) and take successive étale degree-\(p\) covers. Positive \(p\)-rank persists by Deuring–Shafarevich.
 
 ## The obstruction at one step
 

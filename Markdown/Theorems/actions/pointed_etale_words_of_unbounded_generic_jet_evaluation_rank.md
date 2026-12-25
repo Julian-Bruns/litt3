@@ -1,8 +1,8 @@
 # Pointed étale words of unbounded generic jet evaluation rank
 
-Let \(X/\overline{\mathbf F}_p\) be smooth projective connected and hyperbolic, initially with \(p\) odd. Fix a point \(P\) and two connected finite étale self-spans, each with a chosen source point over \((P,P)\). Suppose the two return germs pass the [third-jet tests](two_tame_rotations_force_dense_orbits_of_all_jets.md), either as two rotations or as two independent tangent returns.
+Let \(X/\overline{\mathbf F}_p\) be smooth projective connected and hyperbolic, initially with \(p\) odd. Fix a point \(P\) and two common self-covers, each with a chosen source point over \((P,P)\). Suppose the two return germs pass the [third-jet tests](two_tame_rotations_force_dense_orbits_of_all_jets.md), either as two rotations or as two independent tangent returns.
 
-Use words in the spans, taking **only the connected component through the specified path**. All words are defined over one finite field of definition of the pointed input data.
+Use words in the common covers, taking **only the connected component through the specified path**. All words are defined over one finite field of definition of the pointed input data.
 
 Given \(n\ge1\) and a finite-dimensional space \(V\) of regular functions on the parametrized jet space \(P_n(X)\), some such word \(X\leftarrow Z\to X\) tests \(V\) in both directions. At every input jet over a **general** point of either endpoint, the evaluations on the output jets are injective on \(V\). Reverses are optional and any desired initial and final words may be prescribed.
 

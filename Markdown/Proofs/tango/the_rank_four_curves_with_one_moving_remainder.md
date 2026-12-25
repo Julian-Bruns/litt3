@@ -9,7 +9,7 @@ First prove the separate criterion for \(V\). Put \(H=V^\vee\). In the frame of 
                  L=v\wedge v_1,\qquad
                  A=\langle L\rangle=\ker(\rho:\wedge^2 H\to k).
 \]
-Here the span uses all general points. The nonzero alternating form \(\rho\) is unique up to scale by the dimension hypothesis. Since the cubes of all four sections are in the Wronskian span, there is a linear surjection
+Here the common cover uses all general points. The nonzero alternating form \(\rho\) is unique up to scale by the dimension hypothesis. Since the cubes of all four sections are in the Wronskian span, there is a linear surjection
 \[
                 \pi:A\longrightarrow H^{(1)},\qquad \pi L=v^{[3]} .
 \]
@@ -41,7 +41,7 @@ For \(0\ne r\in R\) and arbitrary \(a,b\in R\), use \(P=\langle m_1+a,m_2+b,r\ra
 
 Write \(\eta\) as the wedge of two independent linear forms on \(M\otimes R\). As maps \(R\to M^\vee\) their values are proportional at each \(r\). Neither is invertible, since that would make the other a scalar multiple. Thus both have rank one with the same image line \(k a\subset M^\vee\).
 
-Identify \(M^\vee=R^\perp\subset V\), and choose \(b\) completing \(a\) to a basis of \(R^\perp\). The two factors of \(\eta\) span the pullbacks of \((R^\perp)^{(1)}\), since \(\rho\) is a multiple of \(a\wedge b\). Evaluated on \(L\) they therefore span \(\langle a^3,b^3\rangle\). On the other hand their common image line says this span is \(W(a,V)\). We have proved
+Identify \(M^\vee=R^\perp\subset V\), and choose \(b\) completing \(a\) to a basis of \(R^\perp\). The two factors of \(\eta\) span the pullbacks of \((R^\perp)^{(1)}\), since \(\rho\) is a multiple of \(a\wedge b\). Evaluated on \(L\) they therefore span \(\langle a^3,b^3\rangle\). On the other hand their common image line says this common cover is \(W(a,V)\). We have proved
 \[
             W(a,b)=0,\qquad W(a,V)=\langle a^3,b^3\rangle .
 \]

@@ -1,4 +1,4 @@
-# Every differential is a sum of six cubic pencil outputs on an étale level
+# Every differential is a sum of six cubic pencil outputs on a cover
 
 Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field of characteristic five, and \(\eta\) any regular differential. On some connected solvable Galois finite étale \(V\to X\) one has
 \[

@@ -25,7 +25,7 @@ For a passing image, the sources are exactly the connected smooth projective cur
 
 ## Images missing all ten points
 
-Then \(\partial F=0\), both \(a,b\) are positive multiples of three, and the test reduces to immersion of \(Y\to Q\) at every point. The sources are precisely the connected étale covers of \(Y\).
+Then \(\partial F=0\), both \(a,b\) are positive multiples of three, and the test reduces to immersion of \(Y\to Q\) at every point. The sources are precisely the covers of \(Y\).
 
 For six equal signs every such equation, up to scalar, is
 \[

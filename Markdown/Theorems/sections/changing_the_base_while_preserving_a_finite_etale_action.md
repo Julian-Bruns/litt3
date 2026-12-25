@@ -1,6 +1,6 @@
 # Changing the base while preserving a finite étale action
 
-Let \(X/k\) be a smooth projective connected curve of genus at least two over an algebraically closed field of positive characteristic. Fix a connected étale Galois cover \(Z\to X\) of finite group \(D\) and finitely many intermediate curves \(T_i=Z/D_i\). All base changes below are connected finite étale \(X'\to X\) with \(Z'=Z\times_X X'\) **connected**. In particular every \(T_i'=T_i\times_X X'\) stays connected and the original permutation actions on its sheets are unchanged.
+Let \(X/k\) be a smooth projective connected curve of genus at least two over an algebraically closed field of positive characteristic. Fix a Galois cover \(Z\to X\) of finite group \(D\) and finitely many intermediate curves \(T_i=Z/D_i\). All base changes below are connected finite étale \(X'\to X\) with \(Z'=Z\times_X X'\) **connected**. In particular every \(T_i'=T_i\times_X X'\) stays connected and the original permutation actions on its sheets are unchanged.
 
 **Cohomology and interpolation upstairs.** Fix a rank bound \(r\). One such change suffices for all \(T_i\) and every bundle \(E\) of rank at most \(r\) on \(T_i\) satisfying the [sharp quotient bound](a_sharp_slope_bound_for_killing_cohomology_and_interpolating_on_etale_levels.md)
 \[

@@ -4,7 +4,7 @@ Let \(Z/\overline{\mathbf F}_5\) be a smooth projective connected curve. Write \
 \[
 E_{i+1}=E_i\cap\operatorname{Fr}^{-1}\!\big(T(\textstyle\bigwedge^2 E_i\otimes E_i)\big).
 \]
-The stable space \(E_\infty(Z)\) contains all canonical pullbacks from separating maps \(Z\to B\). It is invariant under automorphisms and functorial for finite étale pullback. In a coreless alternating Galois tower for an actual étale span with one endpoint \(B\), its dimension increases strictly at every closure step after the first. Starting the closures over the endpoint opposite \(B\), the \(i\)-th level contains at least \(i+2\) independent differentials pulled back by actual étale maps to \(B\).
+The stable space \(E_\infty(Z)\) contains all canonical pullbacks from separating maps \(Z\to B\). It is invariant under automorphisms and functorial for finite étale pullback. In a coreless alternating Galois tower for a common cover with one endpoint \(B\), its dimension increases strictly at every closure step after the first. Starting the closures over the endpoint opposite \(B\), the \(i\)-th level contains at least \(i+2\) independent differentials pulled back by actual étale maps to \(B\).
 
 The stable dimension is never one. In dimension two the test is **exact**. There is a separating map with this canonical plane, unique up to an automorphism of \(B\). It is étale precisely for a base-point-free plane. In any dimension one can use \(E_\infty\) in place of the Cartier kernel throughout the finite candidate test.
 

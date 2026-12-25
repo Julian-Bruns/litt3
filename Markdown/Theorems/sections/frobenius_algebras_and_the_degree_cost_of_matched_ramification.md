@@ -29,7 +29,7 @@ Thus for a **fixed** pair, even \(\Delta_f(q)=o(q)\) along an unbounded sequence
 
 Equality \(A=B\) is equivalent to isomorphism of the two algebras pulled back from the targets over \(C^{(e)}\).
 
-* It is invariant under finite separable source refinement in both directions and passes to every component of composition. Existence defines an equivalence relation on curves, unchanged by replacing an endpoint by an étale cover. Increasing \(e\) strengthens the condition.
+* It is invariant under finite separable source refinement in both directions and passes to every component of composition. Existence defines an equivalence relation on curves, unchanged by replacing an endpoint by a cover. Increasing \(e\) strengthens the condition.
 * It forces equality of the different divisors, including wild exponents. For \(q=2\) this equality suffices. For a match, \(a_X=a_Y\), \(R=R_f=R_h\), and the bound reads \(qR_f\le d_Xd_Y+a_X\).
 
 ## Minimizing over all separable pairs
@@ -50,7 +50,7 @@ Among pairs attaining \(R_*\), \(S_*\) is the smallest eventual value of
 \]
 This nonnegative integer includes the intersections between distinct branches of the joint image. The primary cost \(R_*\) counts **absolute** different degrees divided by two.
 
-Consequently a common étale cover exists exactly when \(b_q<q\) for some \(q\), equivalently when the costs stay bounded. Then they eventually equal the least \(d_Xd_Y+a_X\) for genuine étale spans. Otherwise \(b_q\ge q\) at every level. The same dichotomy holds if one restricts the minimization to exact matches. Thus degrees \(o(\sqrt q)\) for matches along an unbounded sequence would suffice. [Every finite level is attainable](matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md), but [known polynomial degree bounds](../pencils/cubic_degree_bound_for_frobenius_matching_via_projective_structures.md) fall short. The fixed-pair threshold does not bound the degrees of an optimal pair.
+Consequently a common cover exists exactly when \(b_q<q\) for some \(q\), equivalently when the costs stay bounded. Then they eventually equal the least \(d_Xd_Y+a_X\) for genuine common covers. Otherwise \(b_q\ge q\) at every level. The same dichotomy holds if one restricts the minimization to exact matches. Thus degrees \(o(\sqrt q)\) for matches along an unbounded sequence would suffice. [Every finite level is attainable](matching_frobenius_algebras_at_any_fixed_level_by_complete_intersections.md), but [known polynomial degree bounds](../pencils/cubic_degree_bound_for_frobenius_matching_via_projective_structures.md) fall short. The fixed-pair threshold does not bound the degrees of an optimal pair.
 
 [Proof](../../Proofs/sections/frobenius_algebras_and_the_degree_cost_of_matched_ramification.md)
 

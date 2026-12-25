@@ -2,9 +2,9 @@
 
 [All papers](../README.md) · [PDF](../../../Papers/recognition.pdf)
 
-Suppose two maps from one curve are already given. When does normalizing their joint image produce an étale cover of both targets? The kernel criterion answers this for the given diagram. Characters and tensor relations then measure how much information is needed to reconstruct a map or even the entire tower. The last part explains why a list of finite quotients alone gives little control.
+Suppose two maps from one curve are already given. When does normalizing their joint image produce a common cover of both targets? The kernel criterion answers this for the given diagram. Characters and tensor relations then measure how much information is needed to reconstruct a map or even the entire tower. The last part explains why a list of finite quotients alone gives little control.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Cohomology and interpolation on covers](../sections/README.md).
 
 ## Kernels, images and minimal sources
 
@@ -14,14 +14,14 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Computing the index of each projection from a cohomology group](the_index_of_every_projection_from_the_cohomology_of_a_joint_image.md)
 - [Bounding local disagreement with common monodromy](compatible_monodromy_bounds_local_disagreement_along_every_path.md)
 - [A reversible walk estimate for label changes along paths](a_reversible_walk_bound_for_matching_labels_along_every_path.md)
-- [Least genus, shortest paths and descent on the whole étale tower](least_genus_and_the_order_of_common_etale_covers.md)
+- [Least genus, shortest paths and descent on the whole tower of covers](least_genus_and_the_order_of_common_etale_covers.md)
 - [Which degrees can occur below a prescribed cutoff?](prescribing_the_degrees_of_common_etale_covers_up_to_any_finite_bound.md)
 - [Separating two étale maps by deforming the target](separating_two_etale_maps_by_deforming_the_target.md)
 - [When one pro-$\ell$ tower detects factorization through a map](ordinary_curves_are_detected_by_their_primary_etale_towers.md)
 
 ## Recognizing a map
 
-- [Distinguishing all normalized correspondences with one character](one_character_separates_all_etale_correspondences_and_their_refinements.md)
+- [Distinguishing all normalized common covers with one character](one_character_separates_all_etale_correspondences_and_their_refinements.md)
 - [Recognizing a second étale map from a Jacobian homomorphism and one fibre](a_fixed_fibre_test_for_etale_maps_into_an_abel_jacobi_curve.md)
 - [Recovering punctures, inertia and ramification from characters at two primes](punctures_and_all_ramification_from_two_layers_of_characters.md)
 - [One character of order $p^2$ detects every étale map to a punctured target](one_wild_character_recovers_maps_and_tests_the_ramification_of_a_joint_image.md)
@@ -33,7 +33,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 
 - [Quadratic relations classify towers and give one finite system for each target](quadratic_relations_on_cartier_fixed_forms_classify_etale_towers.md)
 - [Cofinal covers cut out by quadrics in Cartier-fixed coordinates](cartier_stable_quadrics_cut_out_cofinal_etale_levels.md)
-- [One ramified span detects all common semistable bundles](one_ramified_span_detects_all_common_semistable_bundles.md)
+- [One common approximate cover detects all common semistable bundles](one_ramified_span_detects_all_common_semistable_bundles.md)
 - [Comparing local orders of tensors on different curves in one disc](local_orders_for_tensor_spectral_points_on_curves.md)
 - [Simultaneous adelic comparison for tensors over function fields](simultaneous_adelic_comparison_for_tensors_over_function_fields.md)
 - [A degree bound for tensors on spaces of parameter changes](the_degree_bound_for_tensors_on_spaces_of_parameter_changes.md)

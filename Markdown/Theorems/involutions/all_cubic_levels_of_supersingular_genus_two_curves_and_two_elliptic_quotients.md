@@ -6,20 +6,20 @@ Work over an algebraically closed field of characteristic two. Put
  E_d:\ h^2+h=z+d/z,\qquad d\ne0,\qquad
                          c^5=(d+1)^5/d^4 .
 \]
-All curves denote smooth projective models. Every connected étale degree-three cover of \(S_c\) is cyclic. Up to automorphisms of the base these covers are indexed **without repetitions** by the displayed \(d\)'s. There are five orbits of size eight for \(c\ne0\) and one of size forty for \(c=0\).
+All curves denote smooth projective models. Every degree 3 cover of \(S_c\) is cyclic. Up to automorphisms of the base these covers are indexed **without repetitions** by the displayed \(d\)'s. There are five orbits of size eight for \(c\ne0\) and one of size forty for \(c=0\).
 
-A representative of genus four and its unique connected étale double up to the cubic deck group are
+A representative of genus four and its unique degree 2 cover up to the cubic deck group are
 \[
  \begin{aligned}
   T_d &: h^2+h=z+d/z,\qquad s^2+s=d/z^3,\\
   Y_d &: a^2+a=d(r+1/r),\qquad b^2+b=d(r^3+1/r^3).
  \end{aligned}
 \]
-The composite \(Y_d\to T_d\to S_c\) is étale of degree six with Galois closure of group \(A_4\). Every imprimitive connected étale cover of degree six occurs in this way.
+The composite \(Y_d\to T_d\to S_c\) is étale of degree six with Galois closure of group \(A_4\). Every imprimitive cover of degree six occurs in this way.
 
 ## Four equivalent tests on an arbitrary tower
 
-Fix **any** of the allowed \(d\)'s, and let \(\alpha^3=d\). A hyperbolic curve shares a connected finite étale cover with \(S_c\) if and only if one of the following maps exists on some connected étale level. The indices and completed fields must hold on every sheet and there is no other ramification.
+Fix **any** of the allowed \(d\)'s, and let \(\alpha^3=d\). A hyperbolic curve shares a cover with \(S_c\) if and only if one of the following maps exists on some cover. The indices and completed fields must hold on every sheet and there is no other ramification.
 
 * To the supersingular elliptic curve \(w^2+w=u^3\), with one weak quadratic fibre at infinity of class \(\alpha^2 u\).
 * To the ordinary elliptic curve \(E_d\), with one quadratic fibre over \(z=0\) of class \(d/z^3\), of jump five.

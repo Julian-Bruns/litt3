@@ -6,7 +6,7 @@
 \]
 viewed on the twist. This means that a fifth power of a differential is read as the scalar twist of the differential, using \(F^*K=\omega^5\). By the [cubic calculation](../partners/wronskian_and_cubic_equations_recognize_bolza_maps_on_any_curve.md), this is linear in \(v\) and homogeneous quadratic in \(a\) over the structure sheaf of the twist.
 
-As in the [construction of the pencils](etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md#constructing-the-pair), choose on an étale level a line subbundle \(A\subset E\) of degree \(0<d<b/4\). Arrange that its local generator \(a\) has at worst simple zeros as a differential. Indeed the twisted bundle used for the inclusion is generated on a suitable level, and vanishing of the first two coefficients at a point costs two conditions. Scale \(b,d\) under further étale pullbacks.
+As in the [construction of the pencils](etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md#constructing-the-pair), choose on a cover a line subbundle \(A\subset E\) of degree \(0<d<b/4\). Arrange that its local generator \(a\) has at worst simple zeros as a differential. Indeed the twisted bundle used for the inclusion is generated on a suitable level, and vanishing of the first two coefficients at a point costs two conditions. Scale \(b,d\) under further étale pullbacks.
 
 There is an exact sequence
 \[
@@ -18,7 +18,7 @@ For surjectivity, if \(a\) is a unit, the degree-two coefficient of \(v\) is fre
 
 ## Two summands before removing base points
 
-Choose generating sections \(s_1,s_2\) of \(A\) on a further étale level by [positive-line generation](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) and general choice. Write the scalar twist of \(\eta\) as
+Choose generating sections \(s_1,s_2\) of \(A\) on a further cover by [positive-line generation](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) and general choice. Write the scalar twist of \(\eta\) as
 \[
  s_1^2 u_1+s_2^2 u_2,\qquad u_i\in H^0(K A^{-2}).
 \]
@@ -28,7 +28,7 @@ We can make both \(v_i\) nowhere zero as sections of \(E\), with only simple zer
 
 ## Three evaluations for each quadratic
 
-Fix \(i\), put \(v=v_i\), \(x=s_i a\). Since \(A\subset v^\perp\), the [second orthogonal complement argument](etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md#constructing-the-pair) gives global generation of \(v^\perp\) on an étale level. A general section \(y\) there gives a pair \((y,v)\) as in the statement. Translation in the section space shows that \(y,x+y,x-y\) can all be taken to do so. Use
+Fix \(i\), put \(v=v_i\), \(x=s_i a\). Since \(A\subset v^\perp\), the [second orthogonal complement argument](etale_levels_carry_isotropic_pencils_with_prescribed_jets_in_characteristic_five.md#constructing-the-pair) gives global generation of \(v^\perp\) on a cover. A general section \(y\) there gives a pair \((y,v)\) as in the statement. Translation in the section space shows that \(y,x+y,x-y\) can all be taken to do so. Use
 \[
  L_x(v)=\tfrac12 L_{x+y}(v)+\tfrac12 L_{x-y}(v)-L_y(v).
 \]

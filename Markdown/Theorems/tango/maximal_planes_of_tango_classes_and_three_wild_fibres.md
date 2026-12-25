@@ -29,6 +29,6 @@ The direction space determines the plane uniquely and recovers \(t\) up to permu
 
 If the directions have no common zero, the resulting map is étale off \(0,1,\infty\) with **different equal to index** over those three values. Its degree is \(2g_X-2\). Conversely any such map gives a maximal plane with generating directions. One can test this on \(X\) just by finding a basepoint-free canonical pencil with separating ratio and three members having \(p\)-divisible divisors. No Cartier condition on that pencil is needed.
 
-[Such maps exist](realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md) in every odd characteristic. Thus universality requires such a plane on some étale level of every tower. The assertion on three fibres alone leaves their local extensions unspecified.
+[Such maps exist](realizing_logarithmic_canonical_lines_by_finite_separable_pullback.md) in every odd characteristic. Thus universality requires such a plane on some cover of every tower. The assertion on three fibres alone leaves their local extensions unspecified.
 
 [Proof](../../Proofs/tango/maximal_planes_of_tango_classes_and_three_wild_fibres.md)

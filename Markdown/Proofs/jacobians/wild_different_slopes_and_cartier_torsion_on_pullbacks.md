@@ -55,7 +55,7 @@ Since \(\deg(-M_f)<0\) and \(\deg(-\lceil M_f/q\rceil)<0\), Serre duality gives 
 \]
 Whenever \(\tau_e(f)>0\), this places all of \(f^{(q)*}(\operatorname{Pic}^0(X^{(q)}))\) inside the indicated rank-loss locus in \(\Theta_{e,C}\).
 
-For Part 3, let \(u:Y\to X\) be any connected finite étale cover of degree \(d\) and let \(C_Y\) be any connected component of \(C\times_X Y\), with induced finite separable surjection \(f_Y:C_Y\to Y\). For every \(y\in Y\) lying over \(x=u(y)\in X\), the fibre \(f_Y^{-1}(y)\) is nonempty and every \(Q\in f_Y^{-1}(y)\) maps étale to a point \(P\in f^{-1}(x)\) with identical ramification index \(e_Q=e_P\) and different exponent \(d_Q=d_P\). Hence
+For Part 3, let \(u:Y\to X\) be any cover of degree \(d\) and let \(C_Y\) be any connected component of \(C\times_X Y\), with induced finite separable surjection \(f_Y:C_Y\to Y\). For every \(y\in Y\) lying over \(x=u(y)\in X\), the fibre \(f_Y^{-1}(y)\) is nonempty and every \(Q\in f_Y^{-1}(y)\) maps étale to a point \(P\in f^{-1}(x)\) with identical ramification index \(e_Q=e_P\) and different exponent \(d_Q=d_P\). Hence
 \[
   \mu_y(f_Y) = \min_{Q\in f_Y^{-1}(y)}\frac{d_Q}{e_Q}
              \ge \min_{P\in f^{-1}(x)}\frac{d_P}{e_P}

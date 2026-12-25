@@ -28,7 +28,7 @@ In the last row \(\nu(K)=\infty\) exactly when \(q=\infty\). For finite \(q\),
     \ \le\ \nu(K)-2b_C-4q b_X b_Y
     \ \le\ 2g_C .
 \]
-In particular when the maps have the same different degree, \(\nu(K)<2b_C\) is **equivalent** to recovering a genuine common étale cover by normalizing the joint image. All these statements are unchanged in meaning for the initial targets, since the maps from the lifted targets are étale. Use the lifted genera and degrees in the formulas.
+In particular when the maps have the same different degree, \(\nu(K)<2b_C\) is **equivalent** to recovering a common cover by normalizing the joint image. All these statements are unchanged in meaning for the initial targets, since the maps from the lifted targets are étale. Use the lifted genera and degrees in the formulas.
 
 ## A limit independent of the choice of refinements
 

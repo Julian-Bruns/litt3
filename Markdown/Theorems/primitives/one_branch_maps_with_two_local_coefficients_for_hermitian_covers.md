@@ -1,6 +1,6 @@
 # One-branch maps with two local coefficients for Hermitian covers
 
-Let \(q=p^e>2\) over an algebraically closed field of characteristic \(p\). Let \(X\) be smooth projective connected of genus at least two. Suppose \(q=3\) or that some finite étale level over \(X\) has a [Tango structure](affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md). **This includes every \(X\) in characteristic two, for every \(q\ge4\).**
+Let \(q=p^e>2\) over an algebraically closed field of characteristic \(p\). Let \(X\) be smooth projective connected of genus at least two. Suppose \(q=3\) or that some cover over \(X\) has a [Tango structure](affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md). **This includes every \(X\) in characteristic two, for every \(q\ge4\).**
 
 On a connected finite étale \(Y\to X\) there is a function \(J\) with
 \[
@@ -22,7 +22,7 @@ Put \(U=b-r^{q-1},\ V=c-r^q+r^{1/q}\). Over the tame field \(T^{q-1}=J,\ T\sim z
 \]
 Over \(J\) its isomorphism class is determined exactly by \(U\) and \(V\bmod\mathbf F_q^\times\). It is Galois exactly when \(V=0\).
 
-On some level, obtaining **\(U=V=0\) everywhere** is necessary and sufficient for \(X\) to share a finite étale cover with the Hermitian curve \(H_q:y^q-y=x^{q+1}\). The final step over \(Y\) has degree dividing \(q(q^2-1)\). Even when the coefficients vary, [comparison of these maps](simultaneous_frobenius_matching_with_small_relative_different.md) matches the Frobenius algebras at level \(q\) with small relative different.
+On some level, obtaining **\(U=V=0\) everywhere** is necessary and sufficient for \(X\) to share a cover with the Hermitian curve \(H_q:y^q-y=x^{q+1}\). The final step over \(Y\) has degree dividing \(q(q^2-1)\). Even when the coefficients vary, [comparison of these maps](simultaneous_frobenius_matching_with_small_relative_different.md) matches the Frobenius algebras at level \(q\) with small relative different.
 
 For \(p=2\) one can instead use the target
 \[

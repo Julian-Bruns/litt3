@@ -1,12 +1,12 @@
-# The fundamental group determines additive coherent cohomology on all étale covers
+# The fundamental group determines additive coherent cohomology on all covers
 
-Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). Put \(\Pi=\pi_1(X)\), \(b=g-1\), and \(R=\operatorname{LC}(\Pi,k)\) with left translation. Work with discrete \(k\)-representations with continuous action. For finite-dimensional \(V\), let \(E_V\) be the bundle descended from the constant bundle on a finite étale trivializing cover.
+Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). Put \(\Pi=\pi_1(X)\), \(b=g-1\), and \(R=\operatorname{LC}(\Pi,k)\) with left translation. Work with discrete \(k\)-representations with continuous action. For finite-dimensional \(V\), let \(E_V\) be the bundle descended from the constant bundle on a trivializing cover.
 
 **Reconstruction.** The group with the coefficient field determines, up to simultaneous isomorphism, the functors
 \[
  V\longmapsto H^i(X,E_V),\qquad V\longmapsto H^i(X,\omega_X\otimes E_V)
 \]
-with Serre duality. In particular it determines coherent cohomology of the structure sheaf and of regular differentials on **all** finite étale covers with pullbacks, traces and deck actions. The description includes the Frobenius-stable and nilpotent summands on each cover and Frobenius on the stable part. It gives neither a formula for the nilpotent operator nor multiplication of differentials.
+with Serre duality. In particular it determines coherent cohomology of the structure sheaf and of regular differentials on **all** covers with pullbacks, traces and deck actions. The description includes the Frobenius-stable and nilpotent summands on each cover and Frobenius on the stable part. It gives neither a formula for the nilpotent operator nor multiplication of differentials.
 
 **One presentation for the tower.** In the category above there is an injective object \(N\), unique up to isomorphism, satisfying
 \[

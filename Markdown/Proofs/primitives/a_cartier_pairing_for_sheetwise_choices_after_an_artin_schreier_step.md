@@ -6,7 +6,7 @@ Choose étale local lifts \(h_i\) of \(a\). Their differences may be made locall
 
 ## The relative character
 
-Write \(j:X-D\hookrightarrow X\). The map \(F-1\) on \(\mathcal O_X(-D)\) is surjective for the étale topology, with kernel \(j_!\mathbf F_p\). At a mark take the local Artin–Schreier root specializing to zero. Thus \(\chi\) is represented by a locally constant cocycle \(c_{ij}\) over the prime field vanishing on \(D\). The absolute class defines a cyclic étale cover of degree at most \(p\). On it take locally constant \(\ell_i\) over the prime field with \(\ell_j-\ell_i=c_{ij}\). They agree over the marked points, yielding the permitted sheet numbers.
+Write \(j:X-D\hookrightarrow X\). The map \(F-1\) on \(\mathcal O_X(-D)\) is surjective for the étale topology, with kernel \(j_!\mathbf F_p\). At a mark take the local Artin–Schreier root specializing to zero. Thus \(\chi\) is represented by a locally constant cocycle \(c_{ij}\) over the prime field vanishing on \(D\). The absolute class defines a cyclic cover of degree at most \(p\). On it take locally constant \(\ell_i\) over the prime field with \(\ell_j-\ell_i=c_{ij}\). They agree over the marked points, yielding the permitted sheet numbers.
 
 ## The class downstairs
 

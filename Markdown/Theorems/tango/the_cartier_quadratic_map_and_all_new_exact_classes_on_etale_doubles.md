@@ -1,4 +1,4 @@
-# The Cartier quadratic map and exact classes on double covers
+# The Cartier quadratic map and exact classes on degree 2 covers
 
 Let \(X\) be a smooth projective connected curve in characteristic three over an algebraically closed field. Let \(R\) be reduced effective with \(\deg R\equiv 2g-2\bmod 3\). On the affine space \(\mathcal A_R\) of rational differentials with divisor congruent to \(R\) modulo three, taken modulo nonzero cubes, put
 \[
@@ -26,7 +26,7 @@ Fix a reduced branch divisor \(B\), possibly empty. On a connected double \(\pi:
      1-R_P & P\in B .
   \end{cases}
 \]
-This covers **every invariant remainder** on a double, including every pullback on an étale double.
+This covers **every invariant remainder** on a double, including every pullback on a degree 2 cover.
 
 One pass through the \(3^{f_X}\) classes of \(\mathcal A_R\), where \(f_X\) is the three-rank, lists the exact classes of remainder \(R_Y\) simultaneously on all such doubles.
 

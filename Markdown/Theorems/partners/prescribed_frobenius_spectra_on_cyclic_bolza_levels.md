@@ -1,6 +1,6 @@
-# Bolza levels preserve every étale cover and realize prescribed character spectra
+# Bolza levels preserve every cover and realize prescribed character spectra
 
-Version 2. Over \(\overline{\mathbf F}_5\), for every smooth projective connected \(X\) there is a finite étale Bolza level \(D\to B\) with a finite separable odd tame map \(v:D\to X\) surjecting on the geometric étale fundamental group. A single \(v\) keeps **every** connected finite étale cover of \(X\) connected on pullback. For a prescribed finite set of points on \(X\), the indices above it can all be chosen in \(\{1,3\}\). The degree of \(v\) can stay bounded as \(\deg(D/B)\) grows without bound.
+Version 2. Over \(\overline{\mathbf F}_5\), for every smooth projective connected \(X\) there is a Bolza cover \(D\to B\) with a finite separable odd tame map \(v:D\to X\) surjecting on the geometric étale fundamental group. A single \(v\) keeps **every** cover of \(X\) connected on pullback. For a prescribed finite set of points on \(X\), the indices above it can all be chosen in \(\{1,3\}\). The degree of \(v\) can stay bounded as \(\deg(D/B)\) grows without bound.
 
 Thus for every connected finite étale Galois \(G\)-cover \(T\to X\), the actual pullback \(S=D\times_X T\) is connected with full group \(G\). Its cohomology contains \(H^1(T)\) equivariantly, with Frobenius after a finite extension defining the data. This includes groups of order divisible by five.
 

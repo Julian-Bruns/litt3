@@ -2,7 +2,7 @@
 
 Let \(X\) be smooth projective connected of genus \(g\ge2\) over an algebraically closed field \(k\) of characteristic \(p>0\). Write \(H=H^1(X,\mathcal O_X)\), \(F\) for Frobenius and \(H_{\rm st}=\bigcap_i F^iH\).
 
-At each point \(P\) of a finite set give a nonempty variety \(S_P\) and a regular family \(a_P(s)\) of \(t\)-tuples of principal parts of bounded order there. On a connected finite étale cover \(u:Y\to X\), choose **one parameter on each sheet** over each point. We seek
+At each point \(P\) of a finite set give a nonempty variety \(S_P\) and a regular family \(a_P(s)\) of \(t\)-tuples of principal parts of bounded order there. On a cover \(u:Y\to X\), choose **one parameter on each sheet** over each point. We seek
 \[
                      u^*v=\sum_P\sum_{Q\mid P}[a_P(s_Q)]
                   \qquad(v\in H^t),
@@ -30,7 +30,7 @@ If there is just one irreducible family at one pole and no nonzero linear combin
 
 ## Disconnected parameter spaces
 
-Use rows \(L\) that are constant **on each connected component** of each family. At each \(P\) retain just one reference value for each component. It is necessary and sufficient that on some connected finite étale level one can pick these finite labels on the sheets so that the residual tuple, the pulled-back target minus the sum of the chosen boundary classes, passes the same row tests on that level. All rows use the same labels.
+Use rows \(L\) that are constant **on each connected component** of each family. At each \(P\) retain just one reference value for each component. It is necessary and sufficient that on some cover one can pick these finite labels on the sheets so that the residual tuple, the pulled-back target minus the sum of the chosen boundary classes, passes the same row tests on that level. All rows use the same labels.
 
 Thus the remaining finite-label problem only involves the images under the selected rows. The [prime-field affine span](finite_choices_of_principal_parts_and_their_prime_field_affine_span.md) can be used there. [Density for two choices](two_choices_at_one_pole_give_dense_cohomology_classes_in_every_characteristic.md) alone gives no exact prescription for finite lists.
 

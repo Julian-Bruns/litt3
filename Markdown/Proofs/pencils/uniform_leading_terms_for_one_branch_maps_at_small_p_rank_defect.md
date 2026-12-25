@@ -12,7 +12,7 @@ The kernel of \(F\) is the line \(k\xi_\omega\), and its image on \(N\) is the s
 
 ## Defect one
 
-Now \(U=k\omega\) and all the \(v_P\) vanish. Since \(\gamma=g-1>0\), take a connected cyclic étale cover \(\pi\) of degree \(p\) with generator \(\tau\). Upstairs both nilpotent spaces have dimension \(p\) by Riemann–Hurwitz and Deuring–Shafarevich. Trace on the space of nilpotent forms surjects onto \(k\omega\), by duality with injectivity on \(N\) under [étale pullback](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Choose a nilpotent \(\rho\) of trace \(\omega\). Since
+Now \(U=k\omega\) and all the \(v_P\) vanish. Since \(\gamma=g-1>0\), take a connected cyclic cover \(\pi\) of degree \(p\) with generator \(\tau\). Upstairs both nilpotent spaces have dimension \(p\) by Riemann–Hurwitz and Deuring–Shafarevich. Trace on the space of nilpotent forms surjects onto \(k\omega\), by duality with injectivity on \(N\) under [étale pullback](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Choose a nilpotent \(\rho\) of trace \(\omega\). Since
 \[
           (\tau-1)^{p-1}\rho=\pi^*\omega ,
 \]

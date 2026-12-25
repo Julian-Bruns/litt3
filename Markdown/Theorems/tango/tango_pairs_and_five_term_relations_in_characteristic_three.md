@@ -43,6 +43,6 @@ The three classes belong to one \(\mathcal T_R\) precisely when the trace is reg
 
 At three-rank three, five classes with a common remainder automatically satisfy a five-term relation after relabeling, and there cannot be a sixth with that remainder.
 
-The smallest genus admitting the generating configuration is **four**, realized by a degree-three map to the line. A positive answer to the common-cover problem in characteristic three thus requires such five classes on some étale level of every tower.
+The smallest genus admitting the generating configuration is **four**, realized by a degree-three map to the line. A positive answer to the common-cover problem in characteristic three thus requires such five classes on some cover of every tower.
 
 [Proof](../../Proofs/tango/tango_pairs_and_five_term_relations_in_characteristic_three.md)

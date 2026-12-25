@@ -29,9 +29,9 @@ For any representable finite étale curve atlas \(X\to\mathcal S\) from a smooth
 
    Here \(R_p:y^2=x^p-x\) is the Roquette curve, and the threshold \(p>12(2-1)=12\) is sharp.
 
-## Automorphism groups of Galois étale covers and cored spans
+## Automorphism groups of Galois covers and cored common covers
 
-3. **Unconditional Hurwitz bound on arbitrary Galois covers.** Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) in characteristic \(p>12(g-1)\) (in particular, \(p\ge13\) when \(g=2\)). For **every** connected finite étale Galois cover \(D\to X\) (of unrestricted degree, possibly divisible by arbitrarily high powers of \(p\)):
+3. **Unconditional Hurwitz bound on arbitrary Galois covers.** Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) in characteristic \(p>12(g-1)\) (in particular, \(p\ge13\) when \(g=2\)). For **every** Galois cover \(D\to X\) (of unrestricted degree, possibly divisible by arbitrarily high powers of \(p\)):
    * every \(p\)-subgroup of \(\operatorname{Aut}_k(D)\) acts **freely** on \(D\) (equivalently, every point stabilizer in \(\operatorname{Aut}_k(D)\) has order prime to \(p\));
    * \([\operatorname{Aut}_k(D):\operatorname{Aut}_k(D/X)]\le 84(g-1)\), and hence
      \[
@@ -39,7 +39,7 @@ For any representable finite étale curve atlas \(X\to\mathcal S\) from a smooth
      \]
 
 4. **Single-weight core detection and uniform partner bounds.**
-   * If \(p>12(g_0-1)\) and \(X\leftarrow Z\to Y\) is an actual finite étale span of smooth projective connected hyperbolic curves with \(\gcd(g(X)-1,g(Y)-1)=g_0-1\), then the span has a core if and only if the shared canonical tensors of weight \(42\) have dimension at least two; in that case their ratios generate the full common field.
-   * For every \(g\ge2\) with \(p>12(g-1)\), and for \(g=2\) with every \(p\ge5\), there is an explicit constant \(L(g,p)\) (depending only on \(g\) when \(p>12(g-1)\)) such that for every smooth projective connected curve \(X/k\) of genus \(g\), at most \(L(g,p)\) isomorphism classes of genus-\(g\) curves share a cored finite étale cover with \(X\). In particular, every compact common-cover class containing a curve of genus \(g\) contains at most \(L(g,p)\) isomorphism classes of curves of genus \(g\).
+   * If \(p>12(g_0-1)\) and \(X\leftarrow Z\to Y\) is a common cover of smooth projective connected hyperbolic curves with \(\gcd(g(X)-1,g(Y)-1)=g_0-1\), then the common cover has a core if and only if the shared canonical tensors of weight \(42\) have dimension at least two; in that case their ratios generate the full common field.
+   * For every \(g\ge2\) with \(p>12(g-1)\), and for \(g=2\) with every \(p\ge5\), there is an explicit constant \(L(g,p)\) (depending only on \(g\) when \(p>12(g-1)\)) such that for every smooth projective connected curve \(X/k\) of genus \(g\), at most \(L(g,p)\) isomorphism classes of genus-\(g\) curves share a cored cover with \(X\). In particular, every compact common-cover class containing a curve of genus \(g\) contains at most \(L(g,p)\) isomorphism classes of curves of genus \(g\).
 
 [Proof](../../Proofs/towers/tame_orbifold_hurwitz_bound_in_large_characteristic.md)

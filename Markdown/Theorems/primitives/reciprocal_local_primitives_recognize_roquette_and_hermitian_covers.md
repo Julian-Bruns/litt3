@@ -20,7 +20,7 @@ Require \(dw_i=\omega\ne0\). Then \(\operatorname{div}\omega=(m-1)D\). Let \(R(\
 **Require \(R(\alpha)\in k^\times\alpha\).** For fixed data this test is preserved and reflected by every finite étale pullback.
 
 * After scaling to \(R(\alpha)=-\alpha\), solutions are in bijection with functions \(J\) regular and unramified off \(D\) having at each mark the exact formal expression \(J=z^m+z^{-qm}\) in some parameter. The differential is \(dJ=\omega\).
-* A solution gives a connected finite étale cover of \(X\) of degree dividing \(q(q^2-1)/d\) mapping finite étale to \(Y_d\). For the targets \(R_q\) at \(d=2\) or \(S\) in even characteristic the last step can be taken of degree **at most \(q(q-1)\)**.
+* A solution gives a cover of \(X\) of degree dividing \(q(q^2-1)/d\) mapping finite étale to \(Y_d\). For the targets \(R_q\) at \(d=2\) or \(S\) in even characteristic the last step can be taken of degree **at most \(q(q-1)\)**.
 * Conversely each finite étale map from \(X\) to the indicated target gives a solution on \(X\).
 
 **Exact cost for the specified \(J\).** Let \(G=\mathrm{SL}_2(\mathbf F_q)/\mu_d\) and \(H\subset G\) be the geometric monodromy of the normalized \(Y_d\)-pullback to \(X\) over \(J\). The least connected étale degree needed to lift this \(J\) to \(Y_d\) is \(|H|\). For the smaller targets above, let \(T\subset G\) be the image of the nonsplit torus of order \(q+1\). The least degree for a lift to that target is
@@ -32,7 +32,7 @@ Require \(dw_i=\omega\ne0\). Then \(\operatorname{div}\omega=(m-1)D\). Let \(R(\
 \]
 The identity is allowed. In particular a lift on \(X\) itself is equivalent to a common fixed point there for \(H\). Other choices of \(J\) can have different costs.
 
-Thus existence on **some** connected finite étale level over a given curve is equivalent to sharing a finite étale cover with the target. No common quotient of the original curves is assumed.
+Thus existence on **some** cover over a given curve is equivalent to sharing a cover with the target. No common quotient of the original curves is assumed.
 
 ## A residue obstruction on the given level
 
@@ -52,7 +52,7 @@ Take the extension
 \]
 of class \(\alpha\). For \(\alpha\in V_D\) with nonzero differential, \(F^{e*}E_\alpha(-mD)\) has a unique section lifting \(1\) in \(\mathcal O((q\tau-m)D)\). It is nowhere zero. The test says exactly that this new bundle with its section line is isomorphic to \((E_\alpha,ks)\).
 
-Consequently a solution makes \(E_\alpha\) strongly semistable. After twisting down by any square root of \(\mathcal O(\tau D)\) it is fixed by \(F^{e*}\) and trivialized by a finite étale cover. One may first pass to an étale double to make the degree even when necessary.
+Consequently a solution makes \(E_\alpha\) strongly semistable. After twisting down by any square root of \(\mathcal O(\tau D)\) it is fixed by \(F^{e*}\) and trivialized by a cover. One may first pass to a degree 2 cover to make the degree even when necessary.
 
 ## A single differential for prime Roquette curves
 

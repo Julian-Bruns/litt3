@@ -6,7 +6,7 @@
 
 Put \(H=D-J\). In the equality case \(rH\sim qJ\). Choose integers \(i,j\) with \(iq+jr=1\). Then \(L=\mathcal O(iH+jJ)\) satisfies \(L^q=\mathcal O(H)\), \(L^r=\mathcal O(J)\), and \(L^{(q+r)(r-1)}=K\) by the differential divisor. Take sections \(R,w\) with these divisors. Rescale to obtain \(f=R^r/(r w^q)\). Since \(df\) and \((Rw)^{r-1}\) have the same divisor, choose the identification with \(K\) making them equal. Differentiation gives \(dR=w^{q+r-1}\). The frame changes of \(L^q\) have zero derivative. The calculation reverses.
 
-If \(w^{q+r-1}\) is locally exact, differences of regular local primitives in \(L^q\) are \(p\)-th powers in \(L^{q/p}\). Their roots give a cocycle in this positive line. [Positive line pullback](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) gives a global primitive on a connected finite étale level. On a further level vary it by \(p\)-th powers of sections of the generated line \(L^{q/p}\). Avoid zero above the prescribed points and the zeros of \(w\). Every other zero is simple by the derivative formula. Necessity follows since Cartier commutes with étale pullback.
+If \(w^{q+r-1}\) is locally exact, differences of regular local primitives in \(L^q\) are \(p\)-th powers in \(L^{q/p}\). Their roots give a cocycle in this positive line. [Positive line pullback](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) gives a global primitive on a cover. On a further level vary it by \(p\)-th powers of sections of the generated line \(L^{q/p}\). Avoid zero above the prescribed points and the zeros of \(w\). Every other zero is simple by the derivative formula. Necessity follows since Cartier commutes with étale pullback.
 
 ## Applying the residual bound
 

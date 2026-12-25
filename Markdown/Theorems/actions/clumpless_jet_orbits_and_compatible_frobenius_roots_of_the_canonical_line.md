@@ -64,8 +64,8 @@ More generally, for \(1<D<\infty\), degree \(D\) is free. Except when \(p=D=2\) 
  p^{\max(0,a-h-v_p(d))}.
 \]
 
-## Projective spans
+## Projective common covers
 
-The hypothesis holds for any [clumpless finite étale span](../../Definitions/correspondences.md) \(X\leftarrow C\to Y\) of smooth projective connected curves. Take \(B=X\sqcup Y\) and the given pair from \(C\). In particular the root comparison is on \(C^{(a)}\). More generally it holds for a finite connected diagram of finite étale spans with no finite point orbit and at least one projective vertex of genus different from one. In these cases \(h<\infty\) and \(D\mid 2g(V)-2\) at every projective vertex \(V\).
+The hypothesis holds for any [clumpless common cover](../../Definitions/correspondences.md) \(X\leftarrow C\to Y\) of smooth projective connected curves. Take \(B=X\sqcup Y\) and the given pair from \(C\). In particular the root comparison is on \(C^{(a)}\). More generally it holds for a finite connected diagram of common covers with no finite point orbit and at least one projective vertex of genus different from one. In these cases \(h<\infty\) and \(D\mid 2g(V)-2\) at every projective vertex \(V\).
 
 [Proof](../../Proofs/actions/clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md)

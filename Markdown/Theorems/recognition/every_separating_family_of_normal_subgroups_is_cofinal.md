@@ -1,8 +1,8 @@
 # Every separating family of normal subgroups is cofinal
 
-Let \(C/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field and \(\Pi=\pi_1(C)\). This applies anew on every connected finite étale level.
+Let \(C/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field and \(\Pi=\pi_1(C)\). This applies anew on every cover.
 
-**Cofinality.** A nonempty family of continuous homomorphisms out of \(\Pi\) separates its elements if and only if every finite quotient of \(\Pi\) factors through the image of **one** member. No closure of the family under products is required. In particular any family of connected Galois covers with trivial intersection of the defining subgroups dominates every finite étale cover.
+**Cofinality.** A nonempty family of continuous homomorphisms out of \(\Pi\) separates its elements if and only if every finite quotient of \(\Pi\) factors through the image of **one** member. No closure of the family under products is required. In particular any family of connected Galois covers with trivial intersection of the defining subgroups dominates every cover.
 
 More generally, let \(L_i\) be closed subgroups, each subnormal by a finite chain in some open subgroup of \(\Pi\) of index at most a fixed \(h\). Then
 \[

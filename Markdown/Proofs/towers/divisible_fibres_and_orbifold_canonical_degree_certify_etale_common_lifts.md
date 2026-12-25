@@ -11,4 +11,4 @@ In completed local fields the tame atlas \(B\to T\) adjoins an \(m\)-th root of 
 
 For the unrestricted criterion in one direction compose the second leg with \(B\to T\); in the other direction compose the étale map of a component to \(C\) with \(C\to Y\).
 
-Degree equality needs the divisibility hypothesis. On the projective line take two double covers branched at disjoint six-point sets in odd characteristic. Either genus-two source has the correct degree for the other's weighted target, but the normalized fibre product ramifies on both legs.
+Degree equality needs the divisibility hypothesis. On the projective line take two degree 2 approximate covers (not unramified) branched at disjoint six-point sets in odd characteristic. Either genus-two source has the correct degree for the other's weighted target, but the normalized fibre product ramifies on both legs.

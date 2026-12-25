@@ -11,6 +11,6 @@ Suppose actual finite separating covers \(A\to C,\ B\to T\) have the given unifo
 \[
                        (m/d)n w_P+en/d-1.
 \]
-Thus divisibility alone makes the first projection étale. For the prescribed \(h\), equality under divisibility yields **two finite étale maps from every connected component** of the normalized pullback \(A\times_T B\), to \(A\) and to \(B\). Conversely any simultaneous étale lift compatible with \(h\) forces the exact index equality and tameness. With \(C\) allowed to range over finite étale covers of an endpoint \(Y\) and all \(n_P=1\), this is an equivalent pencil or map criterion for a common étale cover of \(Y\) and \(B\).
+Thus divisibility alone makes the first projection étale. For the prescribed \(h\), equality under divisibility yields **two finite étale maps from every connected component** of the normalized pullback \(A\times_T B\), to \(A\) and to \(B\). Conversely any simultaneous étale lift compatible with \(h\) forces the exact index equality and tameness. With \(C\) allowed to range over covers of an endpoint \(Y\) and all \(n_P=1\), this is an equivalent pencil or map criterion for a common cover of \(Y\) and \(B\).
 
 [Proof](../../Proofs/towers/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md).

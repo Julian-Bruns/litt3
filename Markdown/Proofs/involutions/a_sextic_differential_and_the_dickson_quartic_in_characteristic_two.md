@@ -47,6 +47,6 @@ The restriction of \(\rho\) to the fourth pullback of the subline gives \(s\in H
 \[
                    F^{2*}l-s^3\rho=U F^{2*} b.
 \]
-Locally \(U=t^4-s^3 r\) for the entries \(t,r\) on a lift of one. Thus at zeros of \(s\) the quadratic term vanishes and the cubic term is nonzero. These double zeros account for the whole degree of \(dU\), so \(s\) can be rescaled to give \(dU=s^2\). Adding a fourth power of a section of \(\theta^3\) changes the values freely over any subset of size less than \(3(g-1)\) on an étale level, while avoiding zero at the other points by the same positive-line theorem. There are \(7(g-1)\) points.
+Locally \(U=t^4-s^3 r\) for the entries \(t,r\) on a lift of one. Thus at zeros of \(s\) the quadratic term vanishes and the cubic term is nonzero. These double zeros account for the whole degree of \(dU\), so \(s\) can be rescaled to give \(dU=s^2\). Adding a fourth power of a section of \(\theta^3\) changes the values freely over any subset of size less than \(3(g-1)\) on a cover, while avoiding zero at the other points by the same positive-line theorem. There are \(7(g-1)\) points.
 
 Finally with \(s=c z+\cdots\) one has \(C=c^2\). The required local form is \(U=\lambda^4+c^2 z^3+O(z^4)\) with \(\lambda^3=c\). Dividing by \(s^4\) gives precisely the stated residue identity, since \(K M^4=S^2\) and \(S K=M^3\). Conversely those jets imply \(dU=s^2\) by degree.

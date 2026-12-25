@@ -22,7 +22,7 @@ Suppose a finite subsum exceeds \(d\). At each contributing point choose \(0<r_P
 
 For general site bundles, embedding each in a sum of copies of a sufficiently positive line with locally free quotient reduces all assertions about \(g_P,M\) to the trivial case. Indeed local left inverses preserve both values. In characteristic \(p\) first pull back by the \(k\)-linear relative Frobenius of degree \(p^e\) from the inverse twist of \(X\). The maximal slopes of the pulled site bundles equal those of the absolute Frobenius pullbacks. Each pulled bundle of maximal slope \(m_i\) embeds as above with line degree at most \(m_i+2g_X+1\), by global generation of its dual after twisting. This follows by Serre duality after subtracting one point. Divide the resulting inequality by \(p^e\) and pass to the limit. The normalized slopes increase weakly by pulling up subbundles and are bounded by an initial embedding into sums of a line.
 
-For matrices, Smith form gives the diagonal \(z^{b_i}\), \(1\le i\le r\), padded by zeros. In every tensor power the rank of each coefficient counts the diagonal positions of that weight, so \(g_P(h)=\sum_i e^{-b_i h}\). Differentiating gives the asserted minor formula. For an étale span sum the maximum of the two lower bounds and apply Hurwitz on both legs.
+For matrices, Smith form gives the diagonal \(z^{b_i}\), \(1\le i\le r\), padded by zeros. In every tensor power the rank of each coefficient counts the diagonal positions of that weight, so \(g_P(h)=\sum_i e^{-b_i h}\). Differentiating gives the asserted minor formula. For a common cover sum the maximum of the two lower bounds and apply Hurwitz on both legs.
 
 ## Putting all marked series in the same disc
 

@@ -10,6 +10,6 @@ Let a smooth projective connected \(R\) map to \(S\), with image contained in ne
                  4g(R)-4+b-2(L-m).
   \]
 
-In particular a connected ordering and a separating evaluation give a finite étale span exactly when \(b=0\) and \(L-m=2g(R)-2\). These tests permit arbitrary multiplicity of the parametrization.
+In particular a connected ordering and a separating evaluation give a common cover exactly when \(b=0\) and \(L-m=2g(R)-2\). These tests permit arbitrary multiplicity of the parametrization.
 
 [Proof](../../Proofs/monodromy/abelian_contact_and_different_of_ordered_genus_two_pairs.md)

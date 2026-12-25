@@ -15,7 +15,7 @@ There is a diagram with **one smooth projective connected source** \(Y\)
 \]
 * The left leg is finite étale Galois, with group \(\mathbf F_3^s\rtimes\{\pm1\}\) acting by translations and inversion on the final coordinate \(t\).
 * \(U\) is **ordinary** of genus \(ml+1\). The function \(t\) on \(U\) has only simple poles and only simple ramification. The double \(Y\to U\) branches at exactly its ramification points.
-* The composite \(T:Y\to\mathbf P^1\) has only tame ramification of index four. Its polar divisor is the pullback of \(R\), and \(dT\) represents the pulled-back exact class. Every double of \(U\) branched at the same points shares a finite étale cover with \(X\).
+* The composite \(T:Y\to\mathbf P^1\) has only tame ramification of index four. Its polar divisor is the pullback of \(R\), and \(dT\) represents the pulled-back exact class. Every double of \(U\) branched at the same points shares a cover with \(X\).
 
 The [proof](../../Proofs/tango/ordinary_quotients_and_tame_pencils_from_hyperelliptic_exact_classes.md#choosing-the-ordinary-curve) gives a necessary and sufficient replacement for the numerical hypothesis in the choice of ordinary subset. It computes \(m\) by Frobenius on the cohomology of a genus-\(l+1\) curve. For \(r=1\) one has \(m\ge 2l+3\).
 

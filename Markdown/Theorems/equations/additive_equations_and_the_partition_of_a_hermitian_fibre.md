@@ -18,11 +18,11 @@ Then \(f=s/t,\ y=u/t\) give a **finite étale map on \(X\) itself** to
 \[
                          y^q-y=c f^{q+1}.
 \]
-Conversely every finite étale map to the Hermitian curve supplies such data. Thus finding this two-dimensional space on some étale level over \(Y\) is equivalent to a common finite étale cover. For \(q=4\) this is the class of \(y^2+y=x^5\).
+Conversely every finite étale map to the Hermitian curve supplies such data. Thus finding this two-dimensional space on some cover over \(Y\) is equivalent to a common cover. For \(q=4\) this is the class of \(y^2+y=x^5\).
 
 If only the Wronskian equation holds, the map is separable with different divisor exactly \((q-2)B\), where \(B\subset D\) consists of the common zeros. Such points are precisely where the evaluation on \(A\) is identically zero.
 
-Every line of \(V_s\) belongs to **at most one** such subspace, even in the union over finite étale levels with \(s\) pulled back. If a partner for \(t\) exists there, one exists after a Galois étale step of degree dividing \(q\). In particular no space of dimension greater than two has all its lines good.
+Every line of \(V_s\) belongs to **at most one** such subspace, even in the union over covers with \(s\) pulled back. If a partner for \(t\) exists there, one exists after a Galois étale step of degree dividing \(q\). In particular no space of dimension greater than two has all its lines good.
 
 The [two Gauss steps](two_gauss_steps_and_the_local_scalar_for_hermitian_covers.md) give **one line with divisor \((q+1)D_0\)** on every tower in characteristic two, for \(q=3\) on every tower in characteristic three, and on any tower with a Tango structure. This leaves the other lines to find.
 

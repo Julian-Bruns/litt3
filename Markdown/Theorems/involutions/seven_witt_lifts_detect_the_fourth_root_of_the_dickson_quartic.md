@@ -1,6 +1,6 @@
 # Seven Witt lifts detect the fourth root of the Dickson quartic
 
-In characteristic two consider the [minimal lifts](cartier_fixed_forms_with_double_zeros_as_minimal_frobenius_lifting_classes.md) \(L(h)\) attached to regular Cartier-fixed forms with only double zeros. Work on one smooth projective connected hyperbolic curve over an algebraically closed field, or in the union over finite étale levels. Take seven distinct such lifts indexed by the nonzero vectors \(i\) of \(E=\mathbf F_2^3\).
+In characteristic two consider the [minimal lifts](cartier_fixed_forms_with_double_zeros_as_minimal_frobenius_lifting_classes.md) \(L(h)\) attached to regular Cartier-fixed forms with only double zeros. Work on one smooth projective connected hyperbolic curve over an algebraically closed field, or in the union over covers. Take seven distinct such lifts indexed by the nonzero vectors \(i\) of \(E=\mathbf F_2^3\).
 
 **The lifts extend to an affine map on \(E\) if and only if exactly one of the following holds.**
 

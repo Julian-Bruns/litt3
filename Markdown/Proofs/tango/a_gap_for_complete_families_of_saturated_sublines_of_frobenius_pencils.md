@@ -35,4 +35,4 @@ Conversely, on a curve \(V\) satisfying the [single-remainder condition](a_movin
 
 ## Invariance
 
-Finally under finite étale pullback of the curve carrying the sublines, \(h\) is unchanged and \(r,b_C\) multiply by the same degree. A component of a fibre product thus transports any value of \(c\) to every tower with a common étale cover. The gap and attainment now follow from the two projections.
+Finally under finite étale pullback of the curve carrying the sublines, \(h\) is unchanged and \(r,b_C\) multiply by the same degree. A component of a fibre product thus transports any value of \(c\) to every tower with a common cover. The gap and attainment now follow from the two projections.

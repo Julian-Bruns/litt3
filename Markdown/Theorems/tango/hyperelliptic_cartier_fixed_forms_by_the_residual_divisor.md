@@ -39,4 +39,4 @@ For \((0,1)\) test finite roots of \(f'\), plus infinity if \(f_{N-1}=0\). There
 \]
 where \(f^{[i]}(r)=[z^i]f(r+z)\). Include \(s=\infty\) when the quadratic coefficient vanishes and infinity branches. There are at most \(N\) unordered pairs. Skip negative \(\ell\).
 
-[All hyperelliptic étale levels in the divisible degrees](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Proof](../../Proofs/tango/hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md) · [SageMath test and exhaustive comparison](../../Proofs/tango/hyperelliptic_zero_test.py) · [How frequent the forms are](the_cost_of_multiple_zeros_on_a_hyperelliptic_curve_in_characteristic_three.md)
+[All hyperelliptic covers in the divisible degrees](a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Proof](../../Proofs/tango/hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md) · [SageMath test and exhaustive comparison](../../Proofs/tango/hyperelliptic_zero_test.py) · [How frequent the forms are](the_cost_of_multiple_zeros_on_a_hyperelliptic_curve_in_characteristic_three.md)

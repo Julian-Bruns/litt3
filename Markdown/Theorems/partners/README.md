@@ -2,20 +2,20 @@
 
 [All papers](../README.md) · [PDF](../../../Papers/partners.pdf)
 
-We construct common finite étale covers of hyperelliptic curves with different p-ranks. We explain how to construct the maps, recognize their branch data, and move marked fibres. These constructions supply the examples used to test general obstructions elsewhere in the collection.
+We construct common covers of hyperelliptic curves with different p-ranks. We explain how to construct the maps, recognize their branch data, and move marked fibres. These constructions supply the examples used to test general obstructions elsewhere in the collection.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Cohomology and interpolation on covers](../sections/README.md).
 
 ## Partners from shared branch data
 
 - [Explicit common covers of ordinary and supersingular hyperelliptic curves](ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md)
 - [Minimal hyperelliptic four-point atlases of degree q+1](four_point_hyperelliptic_atlases_of_degree_q_plus_one.md)
-- [One-parameter families with coreless étale self-correspondences](one_parameter_families_with_coreless_etale_self_correspondences.md)
-- [Higher-dimensional families of coreless spans from additive polynomials](higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md)
-- [Parametric wild Artin–Schreier clump families of coreless spans](parametric_wild_clump_families_of_coreless_spans.md)
+- [One-parameter families with coreless common self-covers](one_parameter_families_with_coreless_etale_self_correspondences.md)
+- [Higher-dimensional families of coreless common covers from additive polynomials](higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md)
+- [Parametric wild Artin–Schreier clump families of coreless common covers](parametric_wild_clump_families_of_coreless_spans.md)
 - [Hyperelliptic curves with three totally ramified fibres at minimal degree](hyperelliptic_curves_with_three_totally_ramified_fibres_at_the_minimal_degree.md)
 - [Free tame abelian actions on smooth plane curves](free_tame_abelian_actions_on_smooth_plane_curves.md)
-- [One Bolza level has a uniform triple elliptic fibre](one_triple_elliptic_fibre_on_an_etale_bolza_level.md)
+- [One cover of Bolza has a uniform triple elliptic fibre](one_triple_elliptic_fibre_on_an_etale_bolza_level.md)
 
 ## Recognizing maps by differentials
 
@@ -32,7 +32,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 
 - [Moving one exceptional orbit lets common covers avoid finite sets](displacing_one_exceptional_set_suffices_for_finite_point_avoidance.md)
 - [Bolza is the residue level at two and three for discriminant six](bolza_is_the_residue_level_at_two_and_three_for_discriminant_six.md)
-- [Every pair in the Bolza class has a correspondence without a clump](clumpless_correspondences_throughout_the_bolza_common_cover_class.md)
+- [Every pair in the Bolza class has a clumpless common cover](clumpless_correspondences_throughout_the_bolza_common_cover_class.md)
 - [Finite-dimensional invariant spaces of sections force cores or clumps](locally_finite_section_growth_on_coreless_towers.md)
 - [Prescribed Frobenius spectra on cyclic covers of Bolza](prescribed_frobenius_spectra_on_cyclic_bolza_levels.md)
 - [Preserving monodromy of independent pencils with bounded index loss](disjoint_pencil_branches_preserve_etale_monodromy_under_bounded_index.md)
@@ -41,11 +41,11 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## Fibre products and descent
 
 - [Minimizing ramification on several projections by one connected pullback](minimum_ramification_on_both_legs_of_a_fixed_correspondence.md)
-- [A marked elliptic fibre and genus-two covers of the line with orders $4,2,2,2$](one_marked_elliptic_atlases_and_bolza.md)
+- [A marked elliptic fibre and genus-two approximate covers of the line with orders $4,2,2,2$](one_marked_elliptic_atlases_and_bolza.md)
 - [Recover two maps to an intersection of quadrics from marked secant lines](marked_linear_spans_interpolate_on_a_projective_variety.md)
 - [Testing fibre divisibility with a norm and accounting for collisions](norms_of_pencils_with_divisible_fibres_and_the_normalized_incidence_curve.md)
 - [Recovering a pencil from its ramification and marked fibres](ramification_and_marked_fibres_recover_a_separating_pencil.md)
 - [Descending hyperelliptic pencils using split branch contacts](split_branch_contacts_descend_hyperelliptic_pencils_and_force_rational_eighth_division.md)
-- [Lifting through cyclic covers by rational division](rational_division_and_lifting_through_cyclic_covers.md)
+- [Lifting through cyclic approximate covers by rational division](rational_division_and_lifting_through_cyclic_covers.md)
 - [Genus-two maps from a bielliptic source](etale_genus_two_quotients_of_bielliptic_curves.md)
 - [Recovering the Roquette target and bounding gonality on a common source](hyperelliptic_etale_covers_recover_their_roquette_endpoint.md)

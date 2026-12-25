@@ -2,9 +2,9 @@
 
 [All papers](../README.md) · [PDF](../../../Papers/jacobians.pdf)
 
-The étale fundamental group controls additive cohomology on every finite level. To see the constraints this imposes on a tower, first track cohomology with a finite action. Then decompose the Jacobians along an abelian tower and follow Frobenius on the pieces. Growth bounds become descent tests when an isogeny factor occurs only a bounded number of times.
+The étale fundamental group controls additive cohomology on every cover. To see the constraints this imposes on a tower, first track cohomology with a finite action. Then decompose the Jacobians along an abelian tower and follow Frobenius on the pieces. Growth bounds become descent tests when an isogeny factor occurs only a bounded number of times.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [The fundamental group and the recovery of maps](../recognition/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Cohomology and interpolation on covers](../sections/README.md), [The fundamental group and the recovery of maps](../recognition/README.md).
 
 ## Recovering cohomology and relations
 
@@ -32,7 +32,7 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Growth of Cartier kernels on Roquette towers](unbounded_cartier_growth_in_roquette_cover_classes.md)
 - [Wild different slopes, Cartier torsion, and forced Raynaud-theta inclusion](wild_different_slopes_and_cartier_torsion_on_pullbacks.md)
 - [Iterated Frobenius rank-loss loci and lower bounds on cohomology defects](iterated_frobenius_rank_loss_loci_and_cohomology_defect_bounds.md)
-- [Heisenberg finite étale covers inside the Raynaud theta divisor](heisenberg_finite_etale_covers_inside_the_raynaud_theta_divisor.md)
+- [Heisenberg covers inside the Raynaud theta divisor](heisenberg_finite_etale_covers_inside_the_raynaud_theta_divisor.md)
 - [Uniform torsion cosets on subvarieties of bounded degree](uniform_torsion_cosets_on_bounded_degree_subvarieties.md)
 
 ## Auxiliary bounds for covers

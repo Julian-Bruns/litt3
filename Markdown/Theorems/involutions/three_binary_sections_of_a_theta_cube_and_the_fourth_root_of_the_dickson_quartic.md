@@ -6,7 +6,7 @@ Let \(X\) be smooth projective connected of genus \(b+1\ge2\) over an algebraica
                                             \text{ for every }P\in D\}.
 \]
 
-**The dimension is at most three, even in the union over all connected finite étale levels.** Every member satisfies \(s\,dt+t\,ds=t^4\). At dimension three the seven nonzero sections have simple zeros in \(D\). The divisor \(D\) splits into seven blocks of \(b\) points, one per point of the Fano plane of evaluations. Each nonzero section vanishes on the three blocks of one line.
+**The dimension is at most three, even in the union over all covers.** Every member satisfies \(s\,dt+t\,ds=t^4\). At dimension three the seven nonzero sections have simple zeros in \(D\). The divisor \(D\) splits into seven blocks of \(b\) points, one per point of the Fano plane of evaluations. Each nonzero section vanishes on the three blocks of one line.
 
 ## Classification at dimension three
 
@@ -27,7 +27,7 @@ The case **\(\ell=0\)** gives an actual étale map \(X\to B\) to the Klein quart
 
 ## Exact test for a labelled sextic
 
-For the fixed \(s,\lambda\), require a sextic \(U\) with \(dU=s^2\), \(U(P)=\lambda_P^4\) and zero quadratic term at all marks. Such a \(U\) exists on \(X\) exactly when on some connected finite étale level
+For the fixed \(s,\lambda\), require a sextic \(U\) with \(dU=s^2\), \(U(P)=\lambda_P^4\) and zero quadratic term at all marks. Such a \(U\) exists on \(X\) exactly when on some cover
 \[
        \dim W=3,\qquad \prod_{0\ne t\in W} t=s^3,\qquad \ell=0 .
 \]

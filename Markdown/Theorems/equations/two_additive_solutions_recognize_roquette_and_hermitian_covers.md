@@ -17,9 +17,9 @@ Take the \(\mathbf F_q\)-space of \(u\in H^0(\mathcal O(\tau D))\) satisfying lo
 \]
 The coefficients are unique. This space, denoted \(T_w\), has dimension at most three.
 
-**Two independent solutions suffice.** There is then an actual finite étale map to \(Y_d\) on \(X\) or on a connected étale double of \(X\). For \(d=2\) it is on \(X\) itself. Conversely every étale map to \(Y_d\) supplies input with dimension three. Thus the existence of two solutions on some connected finite étale level over a given curve is equivalent to sharing a finite étale cover with \(Y_d\).
+**Two independent solutions suffice.** There is then an actual finite étale map to \(Y_d\) on \(X\) or on a degree 2 cover of \(X\). For \(d=2\) it is on \(X\) itself. Conversely every étale map to \(Y_d\) supplies input with dimension three. Thus the existence of two solutions on some cover over a given curve is equivalent to sharing a cover with \(Y_d\).
 
-In odd characteristic dimension two is impossible. With two independent solutions one gets **all** the solutions on all further connected étale levels. Up to common scaling these are
+In odd characteristic dimension two is impossible. With two independent solutions one gets **all** the solutions on all further covers. Up to common scaling these are
 \[
              \frac{P(t)}{x^\tau},\qquad P\in\mathbf F_q[t],\quad \deg P\le2
 \]
@@ -27,20 +27,20 @@ on the resulting \(Y_d\) level. In characteristic two one may need a double to o
 
 ## First appearance on a tower
 
-Hold this input fixed and let \(T_\infty\) be the union over pointed connected finite étale levels.
+Hold this input fixed and let \(T_\infty\) be the union over pointed covers.
 
 * Dimension three is equivalent to passing the reciprocal test up to scaling on the original \(X\). On the normalized \(Y_d\) fibre product for the test, the solutions are the three binary quadratics above. The projective monodromy is a subgroup of \(\operatorname{PSL}_2(\mathbf F_q)\) acting on them. At each level take the corresponding invariants.
-* In dimension one the solution appears on a cyclic étale level of degree dividing \(q-1\), of degree at most two for nonzero discriminant.
+* In dimension one the solution appears on a cyclic cover of degree dividing \(q-1\), of degree at most two for nonzero discriminant.
 * Dimension two is possible only in characteristic two with \(q\ge8\). The action then factors through \(\operatorname{SL}_2(\mathbf F_q)\) on the plane. On a level carrying the plane, the input differs from one passing the reciprocal test by \(t_i^{q/2}\) with \(t_i\) regular, vanishing to order at least four on \(D\), and \(dt_i\) a global **nonzero** exact form. Conversely every such change, with differences \(t_j-t_i\) squares, gives this case.
 
-In particular, off the reciprocal locus in odd characteristic one need only look for solutions on cyclic étale levels of degree dividing \(q-1\).
+In particular, off the reciprocal locus in odd characteristic one need only look for solutions on cyclic covers of degree dividing \(q-1\).
 
 ## What one solution decides
 
 The discriminant \(B_i^2-4A_i u\) is a global constant. Suppose it is nonzero. Regard \(u\) as a section of \(\mathcal O(\tau D)\). Its zeros have order \(h\) on \(D\) and are simple elsewhere.
 
-* If the zeros are **all on** \(D\) or **all off** \(D\), the dimension reaches three on an étale level of degree dividing \((q-1)/\gcd(2,q-1)\) or \((q+1)/\gcd(2,q-1)\), respectively. In characteristic two allow a preliminary étale double.
-* If the zeros are mixed, on **every** connected finite étale level the space stays one-dimensional and the original marked input fails the reciprocal test even up to scaling.
+* If the zeros are **all on** \(D\) or **all off** \(D\), the dimension reaches three on a cover of degree dividing \((q-1)/\gcd(2,q-1)\) or \((q+1)/\gcd(2,q-1)\), respectively. In characteristic two allow a preliminary degree 2 cover.
+* If the zeros are mixed, on **every** cover the space stays one-dimensional and the original marked input fails the reciprocal test even up to scaling.
 
 For odd \(p\), write \(\partial f=df/\omega\). Then
 \[

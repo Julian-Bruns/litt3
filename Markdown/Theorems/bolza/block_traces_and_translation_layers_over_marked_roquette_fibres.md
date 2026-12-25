@@ -1,6 +1,6 @@
 # Block traces and translation layers over marked Roquette fibres
 
-Use a matched span and the notation \(Y,Y',W_0,V,\alpha,D\) of the [full-fibre test](the_full_fibre_of_roquette_phases_and_a_linear_descent_test.md), with \(p\ge5\) and \(dy=\alpha\) descending. Apply the following over **any** intermediate field \(k(Y)\subset k(Y_0)\subset k(Y')\). Write \(D_0\) for the pulled-back marks, \(l=[Y':Y_0]\), \(v=|V|\). For each point of \(D_0\) let \(T\) denote the sum of phases of the \(l\) sheets there, counted with multiplicity. Write \(E\subset D_0\) for its support.
+Use a matched common cover and the notation \(Y,Y',W_0,V,\alpha,D\) of the [full-fibre test](the_full_fibre_of_roquette_phases_and_a_linear_descent_test.md), with \(p\ge5\) and \(dy=\alpha\) descending. Apply the following over **any** intermediate field \(k(Y)\subset k(Y_0)\subset k(Y')\). Write \(D_0\) for the pulled-back marks, \(l=[Y':Y_0]\), \(v=|V|\). For each point of \(D_0\) let \(T\) denote the sum of phases of the \(l\) sheets there, counted with multiplicity. Write \(E\subset D_0\) for its support.
 
 ## Reading the translation layer
 

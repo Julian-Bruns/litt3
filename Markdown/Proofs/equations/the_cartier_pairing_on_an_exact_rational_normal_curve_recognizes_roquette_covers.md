@@ -42,7 +42,7 @@ Conversely on \(Y\) take \(t^i dt/v^{h-1}\) for \(0\le i\le p-3\). They are regu
 \]
 The first calculation proves exactness and gives the output \(y=t\). All formulas persist under étale pullback.
 
-If equality of degrees holds, there are \(2n\) ramification points, at most \(n/h\) per fibre. At exactly \(p+1\) values all these fibres are full. Let \(\Delta\) be the binary form of degree \(p+1\) cutting out those values. Pass to the indicated étale cover to identify \(J\) and \(H\). Write \(y=d/c\) in the common line. The contact section and \(\Delta(a,b)\) have the same divisor, so on this level
+If equality of degrees holds, there are \(2n\) ramification points, at most \(n/h\) per fibre. At exactly \(p+1\) values all these fibres are full. Let \(\Delta\) be the binary form of degree \(p+1\) cutting out those values. Pass to the indicated cover to identify \(J\) and \(H\). Write \(y=d/c\) in the common line. The contact section and \(\Delta(a,b)\) have the same divisor, so on this level
 \[
                   \Delta(1,x)=\text{constant}\cdot(x(c/a)^p-(d/a)^p).
 \]

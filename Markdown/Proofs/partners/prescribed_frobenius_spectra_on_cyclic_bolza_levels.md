@@ -6,7 +6,7 @@ Next pull the cyclic cubic \(E_0\to\mathbf P^1\) of the supersingular \(j=0\) el
 
 Compose this last map with \(\mathrm{Fr}_{q}-1\), where \(q\) varies through powers of a field defining all its branch values; this separable isogeny sends them to zero. Pull back the [fixed degree-54 atlas](one_triple_elliptic_fibre_on_an_etale_bolza_level.md) \(W\to E_0\), uniformly triply ramified at zero and unramified elsewhere. Every normalized component \(D\) maps étale to \(W\) by tame cancellation, and has degree at most 54 and indices one or three over \(Y''\). Its image in \(\pi_1(Y)\) has index at most 54. Since \(2^6>54\), one of the six composites \(D\to X\) surjects on \(\pi_1(X)\). All preserve the stated ramification bounds. As \(q\) grows the total degree over \(W\) tends to infinity and there are at most 54 components. Taking a largest one gives unbounded Bolza degrees, while each composite degree to \(X\) is bounded independently of \(q\).
 
-Pullback now preserves connectedness for every connected étale cover of \(X\). For a Galois cover, the resulting cartesian map on upper curves gives an equivariant injection in rational cohomology, by pushforward composed with pullback. All the finite data for a specified cover descend to a finite field.
+Pullback now preserves connectedness for every cover of \(X\). For a Galois cover, the resulting cartesian map on upper curves gives an equivariant injection in rational cohomology, by pushforward composed with pullback. All the finite data for a specified cover descend to a finite field.
 
 ## Prescribing a regular representation with Frobenius
 

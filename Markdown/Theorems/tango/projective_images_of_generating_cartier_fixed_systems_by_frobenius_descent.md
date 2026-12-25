@@ -1,6 +1,6 @@
 # Projective images of generating Cartier-fixed systems by Frobenius descent
 
-Over an algebraically closed field \(k\) of characteristic \(p>0\), prescribe a nondegenerate integral curve in \(\mathbf P^{r-1}\), with normalization \(Y\), function field \(L\) and coordinate ratios \(1=t_0,t_1,\ldots,t_{r-1}\). Assume these span \(L\) over \(L^p\). The following test decides whether this is the image of \(r\) regular Cartier-fixed differentials generating the canonical line of some smooth projective connected \(X\).
+Over an algebraically closed field \(k\) of characteristic \(p>0\), prescribe a nondegenerate integral curve in \(\mathbf P^{r-1}\), with normalization \(Y\), function field \(L\) and coordinate ratios \(1=t_0,t_1,\ldots,t_{r-1}\). Assume these common cover \(L\) over \(L^p\). The following test decides whether this is the image of \(r\) regular Cartier-fixed differentials generating the canonical line of some smooth projective connected \(X\).
 
 1. Require a \(p^{-1}\)-linear \(T:L\to L\) with \(T(t_i)=t_i\), necessarily unique. Choose a separating \(t\in L\) and put
 \[

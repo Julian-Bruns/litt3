@@ -17,7 +17,7 @@ The incidence stack is **smooth over the affine \(\lambda\)-line**, of relative 
 \]
 In particular a regular exact differential deforms to a logarithmic one with the same zero orders after rescaling, allowing the marked curve to vary. For fixed nonzero \(\lambda\) the projection to the unmarked curve has finite geometric fibres, so the sum in the formula is the codimension of the image whenever nonempty.
 
-## Tangents on an étale level
+## Tangents on a cover
 
 At a point put \(D=\operatorname{div}h\), \(E=\min(D,A+Z)\). For fixed \(\lambda\) the annihilator of the image of the tangent map to unmarked curves, inside \(H^0(X,\omega_X^2)\), is
 \[

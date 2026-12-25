@@ -18,7 +18,7 @@ Then
 \]
 For \(e=1\) this implies \(a(X)=g-r_1\le (1-1/p)g+(p-1)/2\), the bound in [van der Geer, Conjecture 14.3](https://arxiv.org/pdf/2112.08704#page=25).
 
-On **every** connected finite étale cover \(Y\to X\) of degree \(n\), put \(G=1+n(g-1)\). Then
+On **every** cover \(Y\to X\) of degree \(n\), put \(G=1+n(g-1)\). Then
 \[
  \operatorname{rank}C_Y^e\ \ge\
  \left\lceil\frac{G-\binom q2}{q}\right\rceil .

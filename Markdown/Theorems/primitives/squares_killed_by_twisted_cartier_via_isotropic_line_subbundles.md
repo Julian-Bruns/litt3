@@ -10,8 +10,8 @@ Cartier acts in frames pulled back from \(T\). The order of \(s\) at any point a
 
 This follows from a bundle statement in characteristic different from two. Every bundle \(E\) of **odd rank at least five** with a perfect symmetric pairing valued in \(\omega_T\) has an isotropic line subbundle of nonnegative degree.
 
-Over \(\overline{\mathbf F}_p\) a solution with \(N\) of order prime to \(p\) gives a nonzero regular exact differential with **even** zero divisor on a connected cyclic finite étale level. This applies in particular to every curve of \(p\)-rank zero. In characteristic five and genus two or three this differential has only double zeros. For general \(p\)-rank the theorem leaves a possible \(p\)-primary twist.
+Over \(\overline{\mathbf F}_p\) a solution with \(N\) of order prime to \(p\) gives a nonzero regular exact differential with **even** zero divisor on a connected cyclic cover. This applies in particular to every curve of \(p\)-rank zero. In characteristic five and genus two or three this differential has only double zeros. For general \(p\)-rank the theorem leaves a possible \(p\)-primary twist.
 
-**Characteristic three.** The same degree-zero conclusion holds when \(g\) is odd. For even \(g\) one can always take \(\deg N=1\), and degree zero is impossible in genus two since \(s\) would have a simple zero. Thus for three-rank zero the exact differential with even divisor exists after a cyclic étale cover in odd genus as well.
+**Characteristic three.** The same degree-zero conclusion holds when \(g\) is odd. For even \(g\) one can always take \(\deg N=1\), and degree zero is impossible in genus two since \(s\) would have a simple zero. Thus for three-rank zero the exact differential with even divisor exists after a cyclic cover in odd genus as well.
 
 [Proof](../../Proofs/primitives/squares_killed_by_twisted_cartier_via_isotropic_line_subbundles.md)

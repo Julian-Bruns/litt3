@@ -6,9 +6,9 @@ Let \(X\) be smooth projective connected of genus at least two over an algebraic
        \longrightarrow0,\qquad
      \deg A>0,\quad 0\ne e\in H^1(X,A^{-1}).
 \]
-On a connected finite étale level, \(E\) admits a positive line filtration exactly when it acquires a second independent section, equivalently a positive line. This is impossible for \(e\) killed by a Frobenius power.
+On a cover, \(E\) admits a positive line filtration exactly when it acquires a second independent section, equivalently a positive line. This is impossible for \(e\) killed by a Frobenius power.
 
-For \(F^n e\ne0\) for every \(n\), fix **any point** of \(X\). On some connected finite étale level \(Y\) there is a point \(P\) above it and a nonzero map \(\mathcal O(P)\to A\) whose pullback extension \(E_P\) has the following form.
+For \(F^n e\ne0\) for every \(n\), fix **any point** of \(X\). On some cover \(Y\) there is a point \(P\) above it and a nonzero map \(\mathcal O(P)\to A\) whose pullback extension \(E_P\) has the following form.
 
 * Its image \(c\in H^1(Y,\mathcal O)\) is killed by \(F^a\) for some \(a\ge1\). With \(q=p^a\) write \(c\) via local regular functions whose differences are \(q\)-th powers, taking the roots of the differences as cocycle. Their common differential is **nonzero at \(P\)**. One can require \(a\) arbitrarily large.
 * A positive subline of \(E_P\) on any level gives one of \(E\) there. Thus for proving existence for all these extensions it suffices to treat the indicated degree-one cases. Each such case itself has extension class surviving every Frobenius power.
@@ -22,6 +22,6 @@ For any such \(c,P\), choose a rational representative \(f\) modulo \(q\)-th pow
               -\deg(u^*f+g^q)_\infty/q}
          {\deg u}\right),
 \]
-where \(u:Z\to Y\) runs through connected finite étale levels and \(g\in k(Z)\). Each zero counted is simple. Thus the remaining question for these extensions is to hit more points above one mark than the pole degree divided by \(q\). An arbitrarily close approach to equality need not supply a positive line.
+where \(u:Z\to Y\) runs through covers and \(g\in k(Z)\). Each zero counted is simple. Thus the remaining question for these extensions is to hit more points above one mark than the pole degree divided by \(q\). An arbitrarily close approach to equality need not supply a positive line.
 
 [Proof](../../Proofs/primitives/one_mark_and_pole_counts_for_positive_sublines_in_rank_two.md)

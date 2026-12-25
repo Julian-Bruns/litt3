@@ -10,7 +10,7 @@ The same Lefschetz calculation applies to crystalline cohomology after inverting
 
 ## The two twists
 
-For \(x\in\mathbf F_{Q^2}\setminus\mathbf F_Q\), the \((Q-1)\)-st power of \(x^Q-x\) is \(-1\), so its quadratic character is \((-1)^{(Q+1)/2}\). The indicated model therefore attains the lower Weil bound with \(Q+1\) points. Frobenius equals \([Q]\) by semisimplicity. A geometric homomorphism between two Jacobians with this scalar commutes with Frobenius, hence equals its conjugate by surjectivity of Frobenius. The other twist attains the upper bound. On a degree-\(d\) étale cover, complete splitting there would exceed the upper bound by \((d-1)(Q+1)^2\) by Hurwitz.
+For \(x\in\mathbf F_{Q^2}\setminus\mathbf F_Q\), the \((Q-1)\)-st power of \(x^Q-x\) is \(-1\), so its quadratic character is \((-1)^{(Q+1)/2}\). The indicated model therefore attains the lower Weil bound with \(Q+1\) points. Frobenius equals \([Q]\) by semisimplicity. A geometric homomorphism between two Jacobians with this scalar commutes with Frobenius, hence equals its conjugate by surjectivity of Frobenius. The other twist attains the upper bound. On a degree-\(d\) cover, complete splitting there would exceed the upper bound by \((d-1)(Q+1)^2\) by Hurwitz.
 
 Fix a Weierstrass origin \(P_0\) for the Abel–Jacobi map \(j\). The maximal abelian cover with constant deck group splitting \(P_0\) is the pullback of \(F-1=[Q-1]\) on the Jacobian. Indeed, the Abel–Jacobi map identifies the geometric abelian fundamental group with that of the Jacobian, and splitting \(P_0\) gives the arithmetic abelian quotient by Frobenius minus one. [Abelian covers from the Jacobian](https://www.jmilne.org/math/CourseNotes/AV.pdf)
 

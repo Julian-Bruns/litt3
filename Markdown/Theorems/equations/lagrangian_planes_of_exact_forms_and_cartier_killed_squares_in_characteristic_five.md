@@ -28,7 +28,7 @@ The subline is the saturation of \(w^2\) in \(B\). In particular simple zeros of
 
 ## The determinant spectrum
 
-Write \(d=\deg D\). The maximum of \(d\) on \(X\) belongs to \([b,6b/5]\). Given any such plane with \(d\ge b\), take **any** line \(P\) with \(\deg P<d-b\) and any theta characteristic \(\theta\). On some connected finite étale level there is a section
+Write \(d=\deg D\). The maximum of \(d\) on \(X\) belongs to \([b,6b/5]\). Given any such plane with \(d\ge b\), take **any** line \(P\) with \(\deg P<d-b\) and any theta characteristic \(\theta\). On some cover there is a section
 \[
             s\in H^0(\theta P^{-5}),\qquad C(s^2)=0
 \]
@@ -36,7 +36,7 @@ with only simple zeros, avoiding any prescribed finite set pulled up from \(X\).
 
 Thus the ratios \(d/b\) on a tower form a common-cover invariant containing every rational number strictly below its supremum. The supremum is in \([1,6/5]\). Attainment of \(6/5\) is exactly existence of a [Tango structure](../primitives/affine_frobenius_coordinates_of_arbitrary_level_from_a_tango_structure.md) on the tower.
 
-* **Strict case.** If \(d>b\), take \(P=\mathcal O\). The differential \(s^2\) is exact with only double zeros. On a further connected finite étale level this gives a [one-branch map](../primitives/one_branch_maps_of_break_four_or_two_from_exact_powers.md) of pole index five, cyclic of break two at every pole. Matching the completed fields with Bolza remains open.
+* **Strict case.** If \(d>b\), take \(P=\mathcal O\). The differential \(s^2\) is exact with only double zeros. On a further cover this gives a [one-branch map](../primitives/one_branch_maps_of_break_four_or_two_from_exact_powers.md) of pole index five, cyclic of break two at every pole. Matching the completed fields with Bolza remains open.
 * **Always.** For any nonempty effective divisor \(H\), take \(P=\mathcal O(-H)\). One obtains an exact meromorphic differential with polar divisor \(10H\) and only double zeros. At \(d=b\) the original determinant can differ from \(\theta\) by a degree-zero twist. The construction of simple zeros with prescribed determinant requires a strict drop.
 
 [Proof](../../Proofs/equations/lagrangian_planes_of_exact_forms_and_cartier_killed_squares_in_characteristic_five.md)

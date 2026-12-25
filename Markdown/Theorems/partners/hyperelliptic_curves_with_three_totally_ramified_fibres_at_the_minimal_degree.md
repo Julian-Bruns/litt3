@@ -27,7 +27,7 @@ For odd \(q\), let \(E/\mathbf F_q\) be **any elliptic curve with rational two-t
  D(E,q)=\pi\left(\big(\ker(\Phi-[2])\ \cup\ \ker(\Phi+[2])\big)
                           \setminus\{0_E\}\right).
 \]
-There are \(q+3\) distinct points. The hyperelliptic doubles branched there give precisely the last row as unmarked curves. In particular **all of these curves for a fixed \(q\)** have common finite étale covers, with no isogeny hypothesis on the elliptic curves.
+There are \(q+3\) distinct points. The hyperelliptic doubles branched there give precisely the last row as unmarked curves. In particular **all of these curves for a fixed \(q\)** have common covers, with no isogeny hypothesis on the elliptic curves.
 
 For \(q\ge7\) two of these hyperelliptic curves are isomorphic **exactly when the elliptic curves have the same \(j\)-invariant**. The number of these isomorphism classes is exactly
 \[

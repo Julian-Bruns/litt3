@@ -2,7 +2,7 @@
 
 ## Tower reconstruction
 
-Let \(X,Y\) be smooth projective connected curves of genus at least two over an algebraically closed field \(k\) of characteristic \(p>0\). For the [unions over finite étale levels](../../Definitions/cartier_quadrics.md) the following are equivalent.
+Let \(X,Y\) be smooth projective connected curves of genus at least two over an algebraically closed field \(k\) of characteristic \(p>0\). For the [unions over covers](../../Definitions/cartier_quadrics.md) the following are equivalent.
 
 * There is a smooth projective connected \(Z\) with finite étale maps to \(X,Y\).
 * There is a \(k\)-isomorphism \(M_X\to M_Y\) of maximal étale fields.
@@ -23,7 +23,7 @@ The pair \((U_X,Q_X)\) can still be infinite. The equivalence does not assert th
 
 Let \(X,Y\) be smooth projective connected curves of genus at least two over an algebraically closed field of characteristic \(p>0\). Fix **one** étale \(D\to X\) as in the [cofinal levels theorem](cartier_stable_quadrics_cut_out_cofinal_etale_levels.md#cofinal-covers). Use the [Cartier-fixed spaces and relations](../../Definitions/cartier_quadrics.md).
 
-A common finite étale source for \(X,Y\) exists exactly when some finite étale level \(E\to Y\) admits an \(\mathbf F_p\)-linear injection
+A common finite étale source for \(X,Y\) exists exactly when some cover \(E\to Y\) admits an \(\mathbf F_p\)-linear injection
 \[
  V(D)\longrightarrow V(E)
 \]

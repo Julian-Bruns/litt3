@@ -2,7 +2,7 @@
 
 Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) in characteristic \(p>0\), with \(k\) algebraically closed. Write \(q=p^e>1\), \(D=X^{(q)}\), \(F:X\to D\) for relative Frobenius, and \(J=\operatorname{Pic}^0(D)\).
 
-Let \(B\subset J\) be an abelian subvariety of dimension \(d>0\), and \(E\) a numerically flat bundle of rank \(n>0\) on \(D\). This means its pullback to every smooth projective curve is semistable of degree zero. Examples include bundles trivialized on a finite étale cover and all degree-zero lines. For general \(L\) on **any translate** of \(B\), the rank of
+Let \(B\subset J\) be an abelian subvariety of dimension \(d>0\), and \(E\) a numerically flat bundle of rank \(n>0\) on \(D\). This means its pullback to every smooth projective curve is semistable of degree zero. Examples include bundles trivialized on a cover and all degree-zero lines. For general \(L\) on **any translate** of \(B\), the rank of
 \[
   F^*:H^1(D,E\otimes L)\longrightarrow H^1(X,F^*(E\otimes L))
 \]

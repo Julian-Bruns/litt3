@@ -1,4 +1,4 @@
-# A Cartier divisor for fixed forms on étale levels and all hyperelliptic sources
+# A Cartier divisor for fixed forms on covers and all hyperelliptic sources
 
 Work on a smooth projective connected curve \(X\) over an algebraically closed field of characteristic \(p\). A nonzero rational differential \(\alpha\) modulo multiplication by \(p\)-th powers specifies
 \[
@@ -11,7 +11,7 @@ At fixed \(R\) these classes correspond to \(p\)-th roots of \(\omega_X(-R)\). F
 \]
 The first is effective. Both depend only on the class and commute with étale pullback.
 
-* A regular nonzero Cartier-fixed form in this class exists on some finite étale level exactly when \(\mathcal C\alpha\ne0\) and \(D_\alpha\) is effective integral.
+* A regular nonzero Cartier-fixed form in this class exists on some cover exactly when \(\mathcal C\alpha\ne0\) and \(D_\alpha\) is effective integral.
 * In that case the smallest level is any connected component of the normalization in
   \[
                  z^{p-1}=\mathcal C\alpha/\alpha .
@@ -33,10 +33,10 @@ Let \(p\) be odd, \(X:y^2=f(x)\) with \(f\) a squarefree binary form of degree \
 \]
 of degree \((p-1)b/p\). Include infinity throughout.
 
-* A nonzero fixed form in the invariant class exists on some étale level exactly when \(P\ne0\) and \(P=c^m U^{p-1}\) with \(c\) squarefree dividing \(f\). The least degree is one for constant \(c\) and two otherwise, with partition \(c,f/c\).
+* A nonzero fixed form in the invariant class exists on some cover exactly when \(P\ne0\) and \(P=c^m U^{p-1}\) with \(c\) squarefree dividing \(f\). The least degree is one for constant \(c\) and two otherwise, with partition \(c,f/c\).
 * All zeros have order **exactly \(p\)** iff also \(U\) is reduced and coprime to \(f\). The smallest source is hyperelliptic iff \(\deg c=0\) or \(2\).
 * In characteristic three and genus four a single quadratic therefore tests every higher hyperelliptic level. It must either have a double root away from the branch set or two distinct roots in it to attain the [distinct maximum](multiple_zeros_of_cartier_fixed_differentials_escaping_finite_sets.md).
 
-Failure rules out the prescribed class on arbitrary étale levels. The exclusion of **all** classes only applies to hyperelliptic sources. On a prime-degree elliptic step in the same characteristic the calculation can be [inverted by trace](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md).
+Failure rules out the prescribed class on arbitrary covers. The exclusion of **all** classes only applies to hyperelliptic sources. On a prime-degree elliptic step in the same characteristic the calculation can be [inverted by trace](cartier_and_trace_invert_each_other_on_etale_elliptic_isogenies.md).
 
 [Proof](../../Proofs/tango/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md) · [Other remainders on a given hyperelliptic curve](hyperelliptic_cartier_fixed_forms_by_the_residual_divisor.md)

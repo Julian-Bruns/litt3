@@ -14,11 +14,11 @@ If the two labels differ and belong to \(\{1,-2,-1/2\}\), the rank is at least \
 
 The following spaces all have this form, using rational spans of regular exact differentials.
 
-* On an étale level over the hyperelliptic double of \(x=\phi(x)^p\), \(\deg\phi\) odd and positive, use the pullback of its regular Cartier kernel. The label is \(-2\) at its Weierstrass points, \(1\) elsewhere.
+* On a cover over the hyperelliptic double of \(x=\phi(x)^p\), \(\deg\phi\) odd and positive, use the pullback of its regular Cartier kernel. The label is \(-2\) at its Weierstrass points, \(1\) elsewhere.
 * For **any nonzero** [additive solution](two_additive_solutions_recognize_roquette_and_hermitian_covers.md) \(u\in T_w\) for \(R_q\), \(d=2\), use the \(b\) differentials \(u^i\omega\), \(0\le i<b\). At the marks \(D\) where \(u\) has no pole the label is \(-1/2\). For nonzero discriminant the label is \(-2\) over the Weierstrass points of the induced map to \(R_q\). Everywhere else the label is \(1\).
 
 Consequently two étale legs to doubles of the first type with different inverse Weierstrass sets have cross rank at least \(\lfloor(p-1)/4\rfloor\). Different branch counts force this condition by Hurwitz.
 
-On **any** connected finite étale level over the first double with \(p\deg\phi\ne q\), a nonzero additive solution for \(R_q\) forces at least this same cross rank with the pulled-back kernel. In particular every \(T_w\) is zero on every such level with identically zero regular pairing. This includes **all hyperelliptic étale levels over \(R_{125}\) testing for Bolza**, without a degree restriction.
+On **any** cover over the first double with \(p\deg\phi\ne q\), a nonzero additive solution for \(R_q\) forces at least this same cross rank with the pulled-back kernel. In particular every \(T_w\) is zero on every such level with identically zero regular pairing. This includes **all hyperelliptic covers over \(R_{125}\) testing for Bolza**, without a degree restriction.
 
 [Proof](../../Proofs/equations/local_orders_bound_cartier_pairings_and_exclude_additive_solutions_on_hyperelliptic_levels.md)

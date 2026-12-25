@@ -1,4 +1,4 @@
-# Proof by moving the pole divisor on a double cover
+# Proof by moving the pole divisor on a degree 2 cover
 
 [Statement](../../Theorems/primitives/prescribing_the_linear_laurent_coefficient_at_every_simple_pole_in_characteristic_two.md)
 
@@ -23,7 +23,7 @@ The first extension is the pullback of \(F_* B^2\) along multiplication by \(w:K
 
 ## Preparing the character
 
-Take a connected étale double \(u:Y\to X\), with involution \(\tau\). On \(Y\) choose a character line \(T\) of large odd prime order \(\ell\) such that
+Take a degree 2 cover \(u:Y\to X\), with involution \(\tau\). On \(Y\) choose a character line \(T\) of large odd prime order \(\ell\) such that
 \[
  H^0(Y,\theta T^{2^i})=0\quad(i\ge0),\qquad
                   T,\ T^{-1},\ \tau^*T,\ \tau^*T^{-1}
@@ -47,7 +47,7 @@ by the projection formula and effectivity of \(\theta L^{-1}\).
 
 ## Turning a zero into a positive line
 
-Take the connected abelian étale cover of \(Y\) trivializing the four characters, with deck group dual to the subgroup they generate. The four sections of \(V_w\) there have independent images in \(Q_w\) as global sections by character decomposition. No nonzero combination lifts to \(E_w\) there by the same decomposition. As \(V_w\) has rank three, a nonzero combination vanishes at a chosen point. Its saturation gives a positive line \(M\subset V_w\) with nonzero map to \(Q_w\).
+Take the connected abelian cover of \(Y\) trivializing the four characters, with deck group dual to the subgroup they generate. The four sections of \(V_w\) there have independent images in \(Q_w\) as global sections by character decomposition. No nonzero combination lifts to \(E_w\) there by the same decomposition. As \(V_w\) has rank three, a nonzero combination vanishes at a chosen point. Its saturation gives a positive line \(M\subset V_w\) with nonzero map to \(Q_w\).
 
 In \(V_w/M\) the saturation of the image of \(\theta\) is positive, and the remaining line is a quotient of \(Q_w\), hence positive by its first sequence. In \(E_w\) the inverse image of \(M\) is a nonsplit extension of \(M\) by \(\mathcal O\), since a splitting would lift the combination. Every line quotient of this extension is positive, as a nonpositive one would split it.
 
@@ -55,7 +55,7 @@ The four original obstructions to lifting through \(\mathcal O\) belong to the F
 
 ## Interpolation
 
-The local condition is a single surjective fibre functional after taking the square root of \(d(w\sqrt{dj})\). Indeed the coefficient of \(z\) in \(j\) enters with a nonzero factor after taking fourth roots, independently of the polar coefficient. The kernel is \(E_w\), which agrees with its pullback construction on étale levels. Kill the boundary in its first cohomology and generate the kernel on a further level by the [positive line theorem](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) applied along the filtration. In the kernel the polar coefficient is locally free to vary, so general corrections avoid the finitely many excluded values on every sheet.
+The local condition is a single surjective fibre functional after taking the square root of \(d(w\sqrt{dj})\). Indeed the coefficient of \(z\) in \(j\) enters with a nonzero factor after taking fourth roots, independently of the polar coefficient. The kernel is \(E_w\), which agrees with its pullback construction on covers. Kill the boundary in its first cohomology and generate the kernel on a further level by the [positive line theorem](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) applied along the filtration. In the kernel the polar coefficient is locally free to vary, so general corrections avoid the finitely many excluded values on every sheet.
 
 For the odd root take \(z\) by integrating \(w^{2m}\) locally and extracting a \((2m+1)\)-st root. Use a frame of \(L\) in which \(w\) has coefficient \(z\) and whose \(m\)-th power squares to \(dz\). In the resulting square frame of \(B^2=L^{m+1}\) the coefficient of \(w\sqrt{dj}\) is \(\sqrt a+\sqrt c\, z+O(z^2)\), as asserted.
 

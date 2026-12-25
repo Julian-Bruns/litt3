@@ -6,7 +6,7 @@ For any compact subgroup \(D\) the following are equivalent.
 
 1. \(D\) is torsion-free.
 2. \(D\) acts freely on tower points.
-3. At some \(D\)-stable finite étale level \(Y\to X\), and at all higher \(D\)-stable levels, the induced finite action is free.
+3. At some \(D\)-stable cover \(Y\to X\), and at all higher \(D\)-stable levels, the induced finite action is free.
 
 These levels are cofinal. In the free case \(Y\to Y/D\) gives a second actual finite étale map from the same source, and the quotient fields exhaust \(M^D\).
 

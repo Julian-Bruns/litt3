@@ -21,7 +21,7 @@ In the local Artin–Schreier equation reduce even polar orders by replacing \(d
 \]
 Hence \(A=a^{-6}\) and \(c=B^{1/2}a^2\). In particular \(a^{1/4}=A^{1/8}a\) at every pole. The first term of the second list contributes \(F(A^{1/8}\xi_\omega)=0\), since \(F\xi_\omega=0\). The remaining term gives \(B^{1/4}\xi_\omega\), as claimed.
 
-The [degree-zero criterion](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) gives injectivity on the nilpotent part. It gives the stated equality there on \(X\), since the projection commutes with pullback. A stable error could disappear on an étale cover, which is why the test downstairs uses the projection.
+The [degree-zero criterion](../../Theorems/sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md) gives injectivity on the nilpotent part. It gives the stated equality there on \(X\), since the projection commutes with pullback. A stable error could disappear on a cover, which is why the test downstairs uses the projection.
 
 ## The marked conclusion on the actual source
 

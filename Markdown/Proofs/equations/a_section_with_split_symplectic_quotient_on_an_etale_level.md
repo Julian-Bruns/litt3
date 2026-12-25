@@ -1,6 +1,6 @@
 # Lifting a square by correcting in a positive line
 
-Write \(G=\bigwedge^2_0 B\otimes H^{-1}\). We freely pass to connected finite étale covers, pulling up all existing data. For bundles filtered by positive lines we use [global generation and annihilation of first cohomology](lifting_bundle_polynomials_by_varying_the_linear_term.md), also for interpolation with a specified kernel.
+Write \(G=\bigwedge^2_0 B\otimes H^{-1}\). We freely pass to covers, pulling up all existing data. For bundles filtered by positive lines we use [global generation and annihilation of first cohomology](lifting_bundle_polynomials_by_varying_the_linear_term.md), also for interpolation with a specified kernel.
 
 ## The two flags
 
@@ -8,7 +8,7 @@ A Lagrangian plane \(E\subset B\) corresponds by its determinant to the isotropi
 \[
              U_P=(P\wedge P^\perp)H^{-1}\subset G .
 \]
-This is a maximal isotropic plane with determinant \(P^2\). It contains \(L\) exactly when \(P\subset E\). These correspondences work in families. Indeed isotropy of a bivector is decomposability and contraction zero means its plane is Lagrangian. Two independent orthogonal such bivectors have planes intersecting in a line \(P\), recovering \(U_P\). In particular a trivial isotropic plane gives \(P^2=\mathcal O\). If its recovered line is nontrivial, first trivialize \(P\) by an étale double for the equivalence in the statement.
+This is a maximal isotropic plane with determinant \(P^2\). It contains \(L\) exactly when \(P\subset E\). These correspondences work in families. Indeed isotropy of a bivector is decomposability and contraction zero means its plane is Lagrangian. Two independent orthogonal such bivectors have planes intersecting in a line \(P\), recovering \(U_P\). In particular a trivial isotropic plane gives \(P^2=\mathcal O\). If its recovered line is nontrivial, first trivialize \(P\) by a degree 2 cover for the equivalence in the statement.
 
 For an incident flag we have
 \[
@@ -19,7 +19,7 @@ Indeed \(B/E=E^\vee H^2=EH L^{-1}\). Modulo \(\bigwedge^2 E\) the mixed bivector
 
 ## Choosing the first section
 
-Put \(l=\deg L\). Choose a line \(P\) with \(l/2<\deg P<l\), first increasing degrees by a finite étale cover if needed. The bundle \(EP^{-1}\) has a positive filtration. After generation a general section gives a subbundle \(P\subset E\), since a zero costs two conditions at a varying point. For each specified rank test choose \(P\) to have nonzero image everywhere, avoiding just one direction at each exceptional fibre. The same avoidance works after Frobenius since the field is perfect.
+Put \(l=\deg L\). Choose a line \(P\) with \(l/2<\deg P<l\), first increasing degrees by a cover if needed. The bundle \(EP^{-1}\) has a positive filtration. After generation a general section gives a subbundle \(P\subset E\), since a zero costs two conditions at a varying point. For each specified rank test choose \(P\) to have nonzero image everywhere, avoiding just one direction at each exceptional fibre. The same avoidance works after Frobenius since the field is perfect.
 
 Put \(U=U_P\). It is filtered by \(L\) and \(P^2L^{-1}\), both positive. Also \(U^\perp P^{-1}\) is filtered by \(LP^{-1}\) and \(EL^{-1}\), so has a positive line filtration. Generate \(U\) and choose a nowhere-zero section \(a\) whose image in \(P^2L^{-1}\) has divisor \(D\) avoiding the exceptional fibres. Let \(E_a\) be the Lagrangian corresponding to \(\mathcal Oa\), so \(\det E_a=H\) and \(P\subset E_a\). It agrees with \(E\) on the nonempty \(D\). Its own rank tests thus have generic rank two and all exceptional fibres outside \(D\).
 

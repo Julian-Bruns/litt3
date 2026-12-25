@@ -16,7 +16,7 @@ Equality of the algebras ascends immediately on replacing \(C\) by any finite se
 
 In fact both lengths multiply by the refinement degree. The lattices, their sum and their product base change along the finite flat map of twists. This follows by flatness and equality at the generic point in the expansion just used. The sum of lengths therefore scales by degree.
 
-After composing two spans use the normalization of any component of the fibre product over the middle curve. The maps to that curve agree, so equality of the algebras follows by transitivity on this common refinement. Reflexivity and symmetry are immediate. For étale maps the colength is zero. Decreasing \(e\) just adjoins the smaller powers of all local functions to both algebras.
+After composing two common covers use the normalization of any component of the fibre product over the middle curve. The maps to that curve agree, so equality of the algebras follows by transitivity on this common refinement. Reflexivity and symmetry are immediate. For étale maps the colength is zero. Decreasing \(e\) just adjoins the smaller powers of all local functions to both algebras.
 
 ## Cost on the product
 

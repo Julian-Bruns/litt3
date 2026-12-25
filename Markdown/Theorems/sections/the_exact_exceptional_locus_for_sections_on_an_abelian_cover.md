@@ -1,6 +1,6 @@
 # The exact exceptional locus for sections on an abelian cover
 
-Use the [abelian cover test](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md), with \(B\) of rank \(m\), \(n=-\chi(B)\), \(L=M^m\), \(r=h^0(P,L)\) and \(S=j^*L\) on the connected finite étale cover \(u:Y\to X\). Assume \(1\le n\le h=\dim P\) and that the scheme of line maps \(I\) is empty or has the expected dimension \(h-n-1\).
+Use the [abelian cover test](a_theta_test_for_rank_m_bundles_on_the_multiplication_cover.md), with \(B\) of rank \(m\), \(n=-\chi(B)\), \(L=M^m\), \(r=h^0(P,L)\) and \(S=j^*L\) on the cover \(u:Y\to X\). Assume \(1\le n\le h=\dim P\) and that the scheme of line maps \(I\) is empty or has the expected dimension \(h-n-1\).
 
 Write \(c=n-1\), \(\sigma_c:X^{(c)}\to\widehat P\) for the sum of the \(f\)-values, and \(E=\Phi_{\widehat P}(f_*B)[1]\). For \(z\in P\) put
 \[
@@ -25,6 +25,6 @@ For \(g=m=2\) in odd characteristic embed \(X\) as \(\Theta\) in \(J_X\) by subt
  Y=[2]^{-1}(\Theta),\qquad
  T=\mathcal O_{J_X}(2\Theta)|_Y\otimes u^*\kappa^{-1}.
 \]
-It has order two. For every line \(A\) of degree one, \(h^0(Y,u^*A\otimes T)=4\). For every stable plane \(G\) of determinant \(\omega_X\), \(h^0(Y,u^*G\otimes T)=8h^0(\kappa)\). In characteristic three a noneffective \(\kappa\) therefore gives an étale double of \(Y\) with ordinary Prym, in any \(3\)-rank.
+It has order two. For every line \(A\) of degree one, \(h^0(Y,u^*A\otimes T)=4\). For every stable plane \(G\) of determinant \(\omega_X\), \(h^0(Y,u^*G\otimes T)=8h^0(\kappa)\). In characteristic three a noneffective \(\kappa\) therefore gives a degree 2 cover of \(Y\) with ordinary Prym, in any \(3\)-rank.
 
 [Proof](../../Proofs/sections/the_exact_exceptional_locus_for_sections_on_an_abelian_cover.md)

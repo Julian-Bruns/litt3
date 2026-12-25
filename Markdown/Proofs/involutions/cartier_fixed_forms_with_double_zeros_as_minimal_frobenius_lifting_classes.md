@@ -15,7 +15,7 @@ If \(\delta\) is represented by simple principal parts, the Frobenius lifts admi
 
 Conversely \(1/h\) has coefficient of derivative one. Subtract regular local divided differentials. The differences have coefficients of derivative zero, hence locally exact as differentials in horizontal frames. Local primitives have the simple parts in the statement since the pole coefficient is \(1/a_P\) and there is no simple term. In Čech terms this says that the boundary of the simple parts and the original \(\delta\) have equal images in \(H^1(T\theta)\). Their difference therefore comes from a unique change of lift. This proves both existence and uniqueness. Two distinct lists of at most \(b\) simple parts cannot give the same class since \(\deg T^2=-4b\).
 
-The construction pulls back by formal étaleness. On a fixed span, agreement of the two induced marked source lifts is equivalent to lifting the maps by invariance of finite étale covers over nilpotent thickenings. Equal inverse images of the reduced zeros give proportional forms and hence equal forms by fixedness.
+The construction pulls back by formal étaleness. On a fixed span, agreement of the two induced marked source lifts is equivalent to lifting the maps by invariance of covers over nilpotent thickenings. Equal inverse images of the reduced zeros give proportional forms and hence equal forms by fixedness.
 
 ## Four lifts
 

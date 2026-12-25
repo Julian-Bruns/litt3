@@ -14,7 +14,7 @@ There are exactly two nodes precisely for
 \[
           X_r:\quad y^2=x(x^4-x^2+r^2),\qquad r\notin\mathbf F_3 .
 \]
-Then \(R\) is connected of genus five, with an étale double to \(Z\) of genus three and an étale degree-four map to \(X_r\) with geometric monodromy \(S_4\). It is the normalization of the fibre product
+Then \(R\) is connected of genus five, with a degree 2 cover to \(Z\) of genus three and an étale degree-four map to \(X_r\) with geometric monodromy \(S_4\). It is the normalization of the fibre product
 \[
  X_r\xrightarrow{\ x^2+r^2/x^2\ }\mathbf P^1
  \xleftarrow{\ z^4+z^2+(r-r^3)z+r^2+1\ }\mathbf P^1 .

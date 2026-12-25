@@ -1,4 +1,4 @@
-# A double cover and two different supersingular divisors
+# A degree 2 cover and two different supersingular divisors
 
 [Statement](../../Theorems/lifts/characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md). Eichler's formulas for discriminant \(14\) give orbifold Euler characteristic \(-(2-1)(7-1)/6=-1\), two points of order two and none of order three. The coarse genus is one. The involution \(w_7\) is free. Its fixed points would require an embedding of \(\mathbf Q(\sqrt{-7})\), which splits at the ramified prime two. Thus it exchanges the marks, and the quotient \(T\) has genus one with one order-two mark \(O\). These data have good reduction at five, where the free translation by nonzero two-torsion stays free.
 
@@ -6,13 +6,13 @@ By Jacquet–Langlands the coarse Jacobian is isogenous to \(J_0(14)\), as is th
 
 ## The common atlas
 
-The three nonzero two-torsion points of \(T\) are equivalent by rotation. Thus its connected étale double can be written \(w^2=x-2\). Substituting \(Y=y/w\) gives the displayed \(E_{14}\). The [Bolza atlas](../partners/one_marked_elliptic_atlases_and_bolza.md) has \(x=u^4+u,\ y=(u^3-1)v\). Since
+The three nonzero two-torsion points of \(T\) are equivalent by rotation. Thus its degree 2 cover can be written \(w^2=x-2\). Substituting \(Y=y/w\) gives the displayed \(E_{14}\). The [Bolza atlas](../partners/one_marked_elliptic_atlases_and_bolza.md) has \(x=u^4+u,\ y=(u^3-1)v\). Since
 \[
          u^4+u-2=(u-1)^2(u^2+2u+3),
 \]
-the normalized pullback is the stated \(Z\) and its map has the given coordinates. The quadratic factor picks two of the six branch points of \(B\), so the double is étale and connected by the nonzero difference of these Weierstrass points. Its genus is three. A map from \(B\) itself to the discriminant-fourteen stack would have degree two by the canonical degrees. The two marks on the elliptic curve differ by nonzero two-torsion as they lie over \(O\) under an étale double, contradicting the [order-three branch difference](../partners/one_marked_elliptic_atlases_and_bolza.md#two-elliptic-classes-on-a-common-source). For discriminant six use the [degree-six atlas](../partners/bolza_is_the_residue_level_at_two_and_three_for_discriminant_six.md) of \(B\).
+the normalized pullback is the stated \(Z\) and its map has the given coordinates. The quadratic factor picks two of the six branch points of \(B\), so the double is étale and connected by the nonzero difference of these Weierstrass points. Its genus is three. A map from \(B\) itself to the discriminant-fourteen stack would have degree two by the canonical degrees. The two marks on the elliptic curve differ by nonzero two-torsion as they lie over \(O\) under a degree 2 cover, contradicting the [order-three branch difference](../partners/one_marked_elliptic_atlases_and_bolza.md#two-elliptic-classes-on-a-common-source). For discriminant six use the [degree-six atlas](../partners/bolza_is_the_residue_level_at_two_and_three_for_discriminant_six.md) of \(B\).
 
-Finite étale covers of the smooth proper Witt models lift uniquely, first through nilpotent thickenings and then by formal existence. Thus the Witt lift of the quotient stack \(T\) first lifts its étale atlas \(B\), and the lift of \(Z\) is the pullback. The deck involution on \(Z/B\) covers \(w_7\), a prime-to-five isogeny on modular fibres. It preserves supersingularity.
+Covers of the smooth proper Witt models lift uniquely, first through nilpotent thickenings and then by formal existence. Thus the Witt lift of the quotient stack \(T\) first lifts its étale atlas \(B\), and the lift of \(Z\) is the pullback. The deck involution on \(Z/B\) covers \(w_7\), a prime-to-five isogeny on modular fibres. It preserves supersingularity.
 
 ## Separating the lifts
 

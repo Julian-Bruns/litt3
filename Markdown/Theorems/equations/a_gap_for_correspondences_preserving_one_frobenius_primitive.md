@@ -7,7 +7,7 @@ Let \(q\) be a power of the characteristic \(p\) of an algebraically closed fiel
 \]
 Require a representative vanishing to order \(m\) at each point of \(D\). For \(q=p\) the data amount to one regular exact differential with these zero orders. In that case the result holds more generally for **any regular differential** \(\omega\) of this divisor, using equality of the differential pullbacks.
 
-Sum the degrees over the first factor of **all distinct joint images** of finite étale self-spans of \(X\) with equal pullbacks of \(\alpha\). Denote the sum by \(n(\alpha)\). Then
+Sum the degrees over the first factor of **all distinct joint images** of common self-covers of \(X\) with equal pullbacks of \(\alpha\). Denote the sum by \(n(\alpha)\). Then
 \[
          n(\alpha)\le ms\qquad\text{or}\qquad
          q=2m+1,\quad n(\alpha)=qms .
@@ -18,7 +18,7 @@ In the large case the quotient is rational with one branch value. In a suitable 
 
 ## An étale invariant with two outcomes at the top
 
-For odd \(q\ge5\) set \(m=(q-1)/2\). Take the supremum of \(n(\alpha)/(ms)\) on all connected finite étale levels over \(X\), using zero for an empty set. It is at most one or is attained with value \(q\). The latter holds **exactly** when \(X\) shares a finite étale cover with \(R_q:y^2=x^q-x\).
+For odd \(q\ge5\) set \(m=(q-1)/2\). Take the supremum of \(n(\alpha)/(ms)\) on all covers over \(X\), using zero for an empty set. It is at most one or is attained with value \(q\). The latter holds **exactly** when \(X\) shares a cover with \(R_q:y^2=x^q-x\).
 
 Thus to certify membership it suffices to find more than \(ms\) sheets in any finite collection of distinct preserving joint images on one level. A bound by \(ms\) on every level would separate the curve from \(R_q\). The theorem supplies the gap, without claiming such an all-level bound.
 

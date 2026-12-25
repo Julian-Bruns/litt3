@@ -1,6 +1,6 @@
 # Doubling three weights on the Bolza line in characteristic five
 
-Work over an algebraically closed field of characteristic five. On the rational line mark all six points of \(S=\mathbf P^1(\mathbf F_5)\) with weight two and increase **any three** weights to four. Every connected curve atlas of this marked line has a common finite étale cover with
+Work over an algebraically closed field of characteristic five. On the rational line mark all six points of \(S=\mathbf P^1(\mathbf F_5)\) with weight two and increase **any three** weights to four. Every connected curve atlas of this marked line has a common cover with
 \[
                          B:v^2=u^5-u .
 \]
@@ -10,9 +10,9 @@ One genus-29 curve has a degree-28 étale map to \(B\) and atlas degrees \(32,19
 \[
                   H:w^2=(z^5-z)(z^4+1)(z^8+z^4+1)
 \]
-there is an explicit jointly minimal span \(H\leftarrow W\to B\) of degrees \(8,56\).
+there is an explicit jointly minimal common cover \(H\leftarrow W\to B\) of degrees \(8,56\).
 
-An intermediate étale double \(X\to H\) gives a jointly minimal degree-four span over \(X\) with zero trace on differentials from \(B\). It realizes the [three-node case of the quartic pencil theorem](a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md). Its joint image has twelve ordinary quadruple points and forty-eight ordinary double points, with \(\delta=120,\ l=60\).
+An intermediate degree 2 cover \(X\to H\) gives a jointly minimal degree-four span over \(X\) with zero trace on differentials from \(B\). It realizes the [three-node case of the quartic pencil theorem](a_zero_trace_of_degree_four_forces_a_small_etale_quotient_or_many_collisions.md). Its joint image has twelve ordinary quadruple points and forty-eight ordinary double points, with \(\delta=120,\ l=60\).
 
 ## Classification of the three-node case
 

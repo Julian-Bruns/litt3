@@ -26,7 +26,7 @@ For the other pole bound put \(b_i=(-\ell_{i,2},\ell_{i,1})^t\). Then \(G b_1=(\
 \]
 This denominator is the marked section. Combining the two bounds shows that the entrywise \(p\)-th roots are sections of \(\mathcal O_T(E_T)\).
 
-On the nontrivial double cover the deck involution negates \(G\), since it negates the chosen identification of the two line bundles. It also negates the roots, as \(p\) is then odd. Thus in either case the roots descend to sections of \(\epsilon(E)\). If they are proportional, their determinant, a nonzero constant on \(T\), forces them to be constant. Then the pencils differ by a constant projectivity already on \(C\). Otherwise the ratio of two independent sections bounds the gonality of \(C\) by \(\deg E\). Surjectivity proves uniqueness of the projectivity and equality of the transported markings.
+On the nontrivial degree 2 cover the deck involution negates \(G\), since it negates the chosen identification of the two line bundles. It also negates the roots, as \(p\) is then odd. Thus in either case the roots descend to sections of \(\epsilon(E)\). If they are proportional, their determinant, a nonzero constant on \(T\), forces them to be constant. Then the pencils differ by a constant projectivity already on \(C\). Otherwise the ratio of two independent sections bounds the gonality of \(C\) by \(\deg E\). Surjectivity proves uniqueness of the projectivity and equality of the transported markings.
 
 ## The hyperelliptic consequence
 

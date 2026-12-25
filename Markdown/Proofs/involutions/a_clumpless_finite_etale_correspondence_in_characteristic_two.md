@@ -1,6 +1,6 @@
 # Proof by moving the seven-point set and separating the two normal closures
 
-[Statement](../../Theorems/involutions/a_clumpless_finite_etale_correspondence_in_characteristic_two.md). Write \(C\leftarrow Z_0\to C\) for the [coreless correspondence](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md) with matched set \(S\) of size seven. This is its only nonempty finite matched pair by [clump uniqueness, Theorem 9.6](https://msp.org/ant/2018/12-5/ant-v12-n5-p05-p.pdf). Use the [bridge](an_etale_triple_of_fermat_nine_covers_the_ordinary_genus_two_klein_partner.md) \(C\xleftarrow{a}A\xrightarrow{\pi}F_9\). Put
+[Statement](../../Theorems/involutions/a_clumpless_finite_etale_correspondence_in_characteristic_two.md). Write \(C\leftarrow Z_0\to C\) for the [coreless common cover](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md) with matched set \(S\) of size seven. This is its only nonempty finite matched pair by [clump uniqueness, Theorem 9.6](https://msp.org/ant/2018/12-5/ant-v12-n5-p05-p.pdf). Use the [bridge](an_etale_triple_of_fermat_nine_covers_the_ordinary_genus_two_klein_partner.md) \(C\xleftarrow{a}A\xrightarrow{\pi}F_9\). Put
 \[
                          M= Z_0\times_C A
 \]

@@ -1,4 +1,4 @@
-# Spectral Cartier–Hasse curves and finite enumeration of small-degree étale covers
+# Spectral Cartier–Hasse curves and finite enumeration of small-degree covers
 
 Let \(k\) be an algebraically closed field of odd characteristic \(p>2\), let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\), and let \(d\ge1\) be an integer. Set \(M=\omega_X^{\otimes(p-1)/2}\) and define the degree-\(d\) Cartier–Hasse Hitchin base
 \[
@@ -17,7 +17,7 @@ Because \((pj-2)(p-1)/2=1+p\bigl(j(p-1)/2-1\bigr)\), evaluating \(Q_j\) on \((e_
 
 ## Statement
 
-1. **Spectral embedding of étale Cartier–Hasse covers (all degrees \(d\ge1\)).** Let \(f:Z\to X\) be any connected finite étale cover of degree \(d\ge1\) (Galois or non-Galois), and let \(h\in\mathcal Z_{\mathcal O_Z}(Z)\setminus\{0\}\) be any nonzero untwisted rank-one Cartier–Hasse solution on \(Z\) (i.e. \(h\in H^0(Z,\omega_Z^{\otimes(p-1)/2})\) with \(C_{Z/k}(h^{p-2})=h^{(1)}\); for instance \(h=g^*h_B\) for any finite étale span \(X\xleftarrow{f}Z\xrightarrow{g}B\) over \(\overline{\mathbf F}_5\)). Let
+1. **Spectral embedding of Cartier–Hasse covers (all degrees \(d\ge1\)).** Let \(f:Z\to X\) be any cover of degree \(d\ge1\) (Galois or non-Galois), and let \(h\in\mathcal Z_{\mathcal O_Z}(Z)\setminus\{0\}\) be any nonzero untwisted rank-one Cartier–Hasse solution on \(Z\) (i.e. \(h\in H^0(Z,\omega_Z^{\otimes(p-1)/2})\) with \(C_{Z/k}(h^{p-2})=h^{(1)}\); for instance \(h=g^*h_B\) for any common cover \(X\xleftarrow{f}Z\xrightarrow{g}B\) over \(\overline{\mathbf F}_5\)). Let
    \[
     P_{f,h}(T)\;=\;\det(T\cdot\mathrm{id}-\mu_h)\;=\;T^d-e_1T^{d-1}+e_2T^{d-2}-\cdots+(-1)^d e_d
    \]
@@ -27,7 +27,7 @@ Because \((pj-2)(p-1)/2=1+p\bigl(j(p-1)/2-1\bigr)\), evaluating \(Q_j\) on \((e_
     \operatorname{len}\bigl(\mathcal Z^{(d)}(X)\bigr)\;=\;p^{\sum_{j=1}^{d}N_j}.
    \]
 3. **Spectral reconstruction and non-ordinary locus trapping for \(1\le d\le p-1\).** For every \(1\le d\le p-1\):
-   - Across **all** connected finite étale covers \(f:Z\to X\) of degree \(d\) simultaneously, there are at most \(p^{\sum_{j=1}^d N_j}-1\) possible nonzero norm sections \(e_d=\operatorname{Nm}_{Z/X}(h)\in H^0(X,M^{\otimes d})\) arising from \(h\in\mathcal Z_{\mathcal O_Z}(Z)\setminus\{0\}\), and all pushed-forward non-ordinary loci \(f(\operatorname{Supp}(\operatorname{div}(h)))=\operatorname{Supp}(\operatorname{div}(e_d))\) lie inside a fixed finite subset \(\Sigma_X^{(d)}\subset X(k)\).
+   - Across **all** covers \(f:Z\to X\) of degree \(d\) simultaneously, there are at most \(p^{\sum_{j=1}^d N_j}-1\) possible nonzero norm sections \(e_d=\operatorname{Nm}_{Z/X}(h)\in H^0(X,M^{\otimes d})\) arising from \(h\in\mathcal Z_{\mathcal O_Z}(Z)\setminus\{0\}\), and all pushed-forward non-ordinary loci \(f(\operatorname{Supp}(\operatorname{div}(h)))=\operatorname{Supp}(\operatorname{div}(e_d))\) lie inside a fixed finite subset \(\Sigma_X^{(d)}\subset X(k)\).
    - Whenever \(h\) separates the generic fiber of \(f:Z\to X\), the morphism \(z\mapsto(f(z),h(z))\) identifies \(Z\) canonically with the normalization of the spectral curve \(\Sigma_{f,h}=\{P_{f,h}(T)=0\}\subset\operatorname{Tot}(M)\). In particular, if \(f:Z\to X\) is **primitive** (for example, any prime degree \(d<p\)), then either \(h=f^*h_X\) descends to \(h_X\in\mathcal Z_{\mathcal O_X}(X)\setminus\{0\}\) (forcing a nonempty finite matched set \(\operatorname{div}(h_X)\) on \(X\)) or \(P_{f,h}(T)\) is irreducible over \(k(X)\) and \(Z\cong\widetilde{\Sigma}_{f,h}\).
 4. **Sharpness of \(d<p\).**
    - For every \(d\ge p\), \(\mathcal Z^{(d)}(X)\) contains the positive-dimensional inseparable ghost family \(\widetilde P(T)=(1-s^p T^p)\widetilde Q(T)\) with \(s\in H^0(X,M)\) arbitrary and \(\widetilde Q\in\mathcal Z^{(d-p)}(X)\), showing that the hypothesis \(d<p\) for unconditional zero-dimensionality of \(\mathcal Z^{(d)}(X)\) is sharp.

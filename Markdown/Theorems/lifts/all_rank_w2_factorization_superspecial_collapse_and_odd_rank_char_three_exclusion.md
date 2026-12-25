@@ -15,7 +15,7 @@ where the second factor has its canonical connection. The first depends only on 
 \]
 with Deligne–Illusie class and everywhere rank-one nilpotent \(p\)-curvature.
 
-**Two possibilities.** The bundle \(E\) is always semistable. The marked lift is unique, and liftability is preserved and reflected by connected finite étale covers. Exactly one of the following holds.
+**Two possibilities.** The bundle \(E\) is always semistable. The marked lift is unique, and liftability is preserved and reflected by covers. Exactly one of the following holds.
 
 * \(V\) is unstable. The family is generically ordinary and \(E\) is strongly semistable.
 * \(V\) is semistable. Then \(4\mid r\), the Hasse map has rank \(r/2\) **at every point**, and \(F^*U\) has slopes \(g-1,1-g\) with equal multiplicity. For its positive subbundle \(W\) one has \(E=V\otimes W\). The second fundamental form gives a perfect alternating pairing \(W\otimes W\to\omega_X\).
@@ -35,7 +35,7 @@ with \(\Phi\) an isometry. The Hasse map \(E\to F^*E\) is the product of \(\Phi\
 \]
 with simple zeros. Thus the nonordinary divisor with reduced structure depends only on the marked base lift. At every such point the Hasse map is zero and all elementary divisors have order one.
 
-**Finite monodromy in the first case.** The twist is trivial in odd rank. On a connected finite étale Galois cover \(U\) becomes constant as an orthogonal bundle and the filtered flat bundle becomes a sum of \(r\) copies of the rank-two one. In a suitable basis the deck group embeds in
+**Finite monodromy in the first case.** The twist is trivial in odd rank. On a Galois cover \(U\) becomes constant as an orthogonal bundle and the filtered flat bundle becomes a sum of \(r\) copies of the rank-two one. In a suitable basis the deck group embeds in
 \[
  \{A\in O(q)(\mathbf F_{p^2}): A^{(p)}=\pm A\}
 \]

@@ -23,7 +23,7 @@ This completes the proof. A proper subgroup of \(A_n\) has index at least \(n\) 
 
 ## Stable degree
 
-Two legs of a self-span have equal degree by Hurwitz. A minimum exists by well ordering, and joint normalization preserves the vector and can only reduce the degree. Reversal gives \(d_X(-v)=d_X(v)\), while the diagonal gives \(d_X(0)=1\). Taking any component of the fibre product gives
+Two legs of a common self-cover have equal degree by Hurwitz. A minimum exists by well ordering, and joint normalization preserves the vector and can only reduce the degree. Reversal gives \(d_X(-v)=d_X(v)\), while the diagonal gives \(d_X(0)=1\). Taking any component of the fibre product gives
 \[
  d_X(v+v')\le d_X(v)d_X(v')
 \]
@@ -31,9 +31,9 @@ by [componentwise additivity](composition_factors_give_an_etale_commensurability
 
 Each leg \(f\) of degree \(d\) satisfies \(0\le w_T(c(f))\le\log_{n_T}d\) by the [index inequality](#index-weight) for its sheet stabilizer. The difference of two numbers in this interval has absolute value at most its length. Applying this to \(mv\) and dividing by \(m\) proves the bound. For any nonzero vector take a simple \(T\) of largest order in its support. Every other simple in that support has weight zero, including any nonisomorphic simple of the same order, by the subgroup recursion. Thus the bound detects the coefficient of \(T\).
 
-Extend to rational combinations by homogeneity. On each finite-dimensional rational span the triangle inequality bounds the norm above by a weighted sum of absolute coordinates in a rational basis. This gives a unique continuous extension to its real span. The extensions agree on overlaps by working in the sum of any two spans. The weight inequalities persist by continuity and still separate all nonzero real vectors, which have finite support.
+Extend to rational combinations by homogeneity. On each finite-dimensional rational span the triangle inequality bounds the norm above by a weighted sum of absolute coordinates in a rational basis. This gives a unique continuous extension to its real span. The extensions agree on overlaps by working in the sum of any two common covers. The weight inequalities persist by continuity and still separate all nonzero real vectors, which have finite support.
 
-Composing a self-span on one endpoint with a fixed connecting span and its reverse adds zero to the vector and costs a factor at most \(de\) in the degree. The same holds in the reverse direction, so the stable norms agree.
+Composing a common self-cover on one endpoint with a fixed connecting span and its reverse adds zero to the vector and costs a factor at most \(de\) in the degree. The same holds in the reverse direction, so the stable norms agree.
 
 For \(T=A_{2q}\), one has \(w_T(v_q)=1\). The [explicit return](alternating_reverse_monodromy_of_roquette_self_covers.md#alternating-monodromy) realizes \(v_q\) in degree \(2q\). Submultiplicativity and the matching lower bound prove the exact formula. The same transport gives the stated two-sided estimates.
 

@@ -7,8 +7,15 @@ may explicitly use another algebraically closed field or characteristic;
 its stated hypotheses take precedence over this default.
 
 A curve is smooth, projective, geometrically connected, and one-dimensional,
-unless stated otherwise. All covering maps discussed in the main problem
-are finite, surjective, and etale. Hyperbolic means genus at least two.
+unless stated otherwise. A **cover** of a curve is always a connected,
+finite, étale cover; adjectives before *cover* indicate additional
+properties (such as *Galois cover*, *abelian cover*, *degree 2 cover*),
+never properties that stop making it a cover. A **common cover** of two
+curves is a curve equipped with covers of both. A map that fails a
+defining property of a cover is an **approximate cover**, with the
+failing property stated in parentheses when relevant (e.g., *approximate
+cover (not unramified)*, *approximate cover (not projective)*).
+Hyperbolic means genus at least two.
 Write omega_C for the canonical line bundle, J(C)=Pic^0(C), and
 kappa_C=2g(C)-2. Divisors are integral divisors on a curve, unless a
 stack divisor or rational coefficient is explicitly specified.

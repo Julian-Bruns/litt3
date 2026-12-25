@@ -6,6 +6,6 @@ Work in characteristic five. Identify the Bolza and Roquette towers by two finit
 \]
 In particular a Bolza–\(R_{125}\) span forces **a multiple of 162,750** projective factors in this orbit on a common étale refinement. The same divisibility holds for the orbit of the associated four-point supersingular tower set, or equivalently its virtual Witt lift.
 
-On the specified degree-two/degree-22 \(R_{25}\)–Bolza span with \(b^2=2\) below, the full orbit of the system, the matched set and the lift each has **exactly 5,200** elements. These numbers count the systems permuted by a specified endpoint group. The degree of the putative common source remains unrestricted.
+On the specified degree-two/degree-22 \(R_{25}\)–Bolza common cover with \(b^2=2\) below, the full orbit of the system, the matched set and the lift each has **exactly 5,200** elements. These numbers count the systems permuted by a specified endpoint group. The degree of the putative common source remains unrestricted.
 
 [Proof](../../Proofs/orbits/marked_quaternionic_orbits_on_roquette_towers.md) · [General projective orbit bound](area_bounds_virtual_projective_systems_on_roquette_towers.md)

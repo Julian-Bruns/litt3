@@ -4,20 +4,20 @@
 
 A positive solution would follow from closure of a single common-cover class under certain small cyclic quotients. The first construction explains why these quotients suffice. A second construction makes ramification small compared with the genus. The two maps can still have independent images on fundamental groups, so this estimate alone cannot supply the needed closure.
 
-The PDF includes the necessary proofs from [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Exact differentials and principal parts](../primitives/README.md).
+The PDF includes the necessary proofs from [Cohomology and interpolation on covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Exact differentials and principal parts](../primitives/README.md).
 
 ## Reducing universality to cyclic quotients
 
 - [Universality reduces to closure under small cyclic quotients of one tower](universality_is_closure_under_small_cyclic_quotients_of_one_tower.md)
-- [Arbitrary finite jets of separable maps from one étale tower](arbitrary_finite_jets_of_separable_maps_from_one_etale_tower.md)
+- [Arbitrary finite jets of separable maps from one tower of covers](arbitrary_finite_jets_of_separable_maps_from_one_etale_tower.md)
 - [Coprime maps with disjoint ramification and Jacobians as direct factors](coprime_maps_with_disjoint_ramification_from_one_etale_level.md)
-- [Reducing the problem to a ramified double of bounded branch size](a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md)
+- [Reducing the problem to a degree 2 approximate cover of bounded branch size](a_bounded_branch_double_cover_test_for_the_full_common_cover_problem.md)
 - [Interpolating finite sets by Lattès maps](lattes_maps_interpolate_finite_sets_over_algebraic_closures_of_finite_fields.md)
 
 ## Making ramification small
 
 - [Small relative different and independent images from two branch values](arbitrarily_small_relative_different_from_two_branch_values.md)
-- [One independent pole ensures connectedness on every level](one_independent_pole_for_two_point_maps_and_all_etale_pullbacks.md)
+- [One independent pole ensures connectedness on every cover](one_independent_pole_for_two_point_maps_and_all_etale_pullbacks.md)
 - [Two branch values, uniform indices and explicit Galois models](two_point_maps_with_uniform_indices_on_every_etale_tower.md)
 - [Uniform leading terms for one-branch maps at small $p$-rank defect](uniform_leading_terms_for_one_branch_maps_at_small_p_rank_defect.md)
 - [Bounding the degree of a Frobenius match by projective structures](cubic_degree_bound_for_frobenius_matching_via_projective_structures.md)
@@ -34,7 +34,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 ## Keeping covers connected
 
 - [Prescribing an open joint image with one puncture on each curve](one_puncture_and_prescribed_images_on_all_etale_covers.md)
-- [A unit differential on an affine cover with no factor of bounded ramification](affine_covers_with_a_nowhere_vanishing_exact_differential_and_no_factor_of_bounded_ramification.md)
+- [A unit differential on an approximate cover with no factor of bounded ramification](affine_covers_with_a_nowhere_vanishing_exact_differential_and_no_factor_of_bounded_ramification.md)
 - [Independence of affine pencils after all pullbacks of bounded ramification](independence_of_affine_pencils_after_all_pullbacks_of_bounded_ramification.md)
 - [Bounded-degree domination preserving connected covers of the target](primitive_bounded_degree_domination_of_etale_tails.md)
 - [Prescribed group actions on Jacobian factors and Cartier modules by bounded domination](galois_jacobian_summands_in_hyperelliptic_etale_tails.md)

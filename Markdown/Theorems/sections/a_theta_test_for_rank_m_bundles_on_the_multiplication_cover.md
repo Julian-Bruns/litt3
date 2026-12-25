@@ -2,7 +2,7 @@
 
 Let \(X\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field. Let \(P\subset J_X\) be an abelian subvariety of dimension \(h>0\), with restricted symmetric theta line \(M\) and polarization \(\lambda:P\to\widehat P\). Suppose \(\ker\lambda\) is killed by \(e\) and \(em\) is invertible in the field for a positive integer \(m\).
 
-Let \(f:X\to\widehat P\) be the Abel map followed by the dual of the inclusion, using the Jacobian polarization. Pull \(m\lambda:P\to\widehat P\) back along \(f\) to form a connected finite étale cover \(u:Y\to X\) with second map \(j:Y\to P\). Put
+Let \(f:X\to\widehat P\) be the Abel map followed by the dual of the inclusion, using the Jacobian polarization. Pull \(m\lambda:P\to\widehat P\) back along \(f\) to form a cover \(u:Y\to X\) with second map \(j:Y\to P\). Put
 \[
  L=M^m,\qquad r=h^0(P,L),\qquad \deg u=r^2,\qquad S=j^*L .
 \]

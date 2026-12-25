@@ -2,12 +2,12 @@
 
 Let \(X/k\) be smooth projective connected of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). A Tango structure here means a line \(M\) with \(M^p=K_X\) such that the \(p\)-th powers of its local frames are exact differentials. Equivalently one has a nonzero rational exact differential with divisor divisible by \(p\), taken up to multiplication by a rational \(p\)-th power. In characteristic two one can always use the canonical theta characteristic.
 
-Fix \(q=p^e>1\) and a root \(A^{q/p}=M\). On some connected finite étale level there are local parameters \(x_i\) on an open cover and frames \(a_i\) of the pulled-back \(A\) such that
+Fix \(q=p^e>1\) and a root \(A^{q/p}=M\). On some cover there are local parameters \(x_i\) on an open covering and frames \(a_i\) of the pulled-back \(A\) such that
 \[
         dx_i=a_i^q,\qquad
         x_i=c_{ij}^q x_j+d_{ij}^q,\qquad a_i=c_{ij}a_j
 \]
-with regular \(c_{ij},d_{ij}\) on overlaps. Here local parameter means an étale coordinate, which can be translated by a constant at each point. Any fixed finite level is possible. If needed, a root of any given order can first be arranged on an étale level.
+with regular \(c_{ij},d_{ij}\) on overlaps. Here local parameter means an étale coordinate, which can be translated by a constant at each point. Any fixed finite level is possible. If needed, a root of any given order can first be arranged on a cover.
 
 Equivalently the spans of \(1,x_i\) over \(q\)-th powers define a subbundle \(\mathcal P\subset F^e_*\mathcal O\) in an exact sequence
 \[

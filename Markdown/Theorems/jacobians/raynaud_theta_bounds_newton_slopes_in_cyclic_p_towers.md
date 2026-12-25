@@ -16,7 +16,7 @@ This holds simultaneously even with ordinary factors. Use \(E_X\) for \(e\) for 
 
 ## Arbitrary finite abelian first legs
 
-Assume the [uniform bound \(E\) for all translates](raynaud_theta_controls_unramified_cyclic_p_towers.md) of its formal character directions. This holds for simple Jacobians and in genus two. For any connected finite abelian étale cover \(Z\to X\) with group \(G=G_p\times G_{p'}\), and any actual étale map \(Z\to Y\) to any \(Y\) as above, one can take the same bound \(N=m+\lfloor\log_p(4(h-1))\rfloor\) with \(E\) replacing \(e\), so that the map descends to
+Assume the [uniform bound \(E\) for all translates](raynaud_theta_controls_unramified_cyclic_p_towers.md) of its formal character directions. This holds for simple Jacobians and in genus two. For any connected finite abelian cover \(Z\to X\) with group \(G=G_p\times G_{p'}\), and any actual étale map \(Z\to Y\) to any \(Y\) as above, one can take the same bound \(N=m+\lfloor\log_p(4(h-1))\rfloor\) with \(E\) replacing \(e\), so that the map descends to
 \[
  Z/\{g^{p^N}:g\in G_p\}.
 \]

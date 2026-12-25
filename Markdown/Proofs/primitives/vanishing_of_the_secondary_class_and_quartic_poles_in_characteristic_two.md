@@ -27,7 +27,7 @@ In the affine description \(U^Q=\theta\), and in frames with \(dx_i\) the corres
 \[
                     \tau_i=h_i^Q+t_i^Q x_i
 \]
-where \(t\) is a section of \(U^3\) disjoint from \(D\). It is nonzero since \(D\) is simple and nonempty. The function \(f_*=\tau^3/t^Q\) has \(df_*=\omega\) and only \(Q\)-power principal parts, by expanding the numerator at zeros of \(t\). At \(D\) it equals \(z^3\) for a local parameter \(z\). On a further étale level add a \(Q\)-th power cancelling all poles off \(D\), allowing simple poles of its root at \(D\). The obstruction in \(H^1(\mathcal O(D))\) dies under [positive line pullback](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Making this line generated and varying by a general section gives the desired order at every pole.
+where \(t\) is a section of \(U^3\) disjoint from \(D\). It is nonzero since \(D\) is simple and nonempty. The function \(f_*=\tau^3/t^Q\) has \(df_*=\omega\) and only \(Q\)-power principal parts, by expanding the numerator at zeros of \(t\). At \(D\) it equals \(z^3\) for a local parameter \(z\). On a further cover add a \(Q\)-th power cancelling all poles off \(D\), allowing simple poles of its root at \(D\). The obstruction in \(H^1(\mathcal O(D))\) dies under [positive line pullback](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md). Making this line generated and varying by a general section gives the desired order at every pole.
 
 ## Quartic poles for the fixed form
 
@@ -41,4 +41,4 @@ everywhere, taking \(b_P=0\) off \(D\). Put \(f=f_0+(v\omega)^2\). This is regul
                  f=z^3+(h_P+v\omega)^2
                    =a^4 z^{-4}+b^4+z^3+O(z^4).
 \]
-Finally make \(\mathcal O(D)\) globally generated on an étale level by the same positive-line theorem. Adding a general fourth power of a section, viewed as a function with poles bounded by \(D\), gives exact pole order four at every mark and preserves the expansion. Since \(df=\omega\), there is no ramification off the poles.
+Finally make \(\mathcal O(D)\) globally generated on a cover by the same positive-line theorem. Adding a general fourth power of a section, viewed as a function with poles bounded by \(D\), gives exact pole order four at every mark and preserves the expansion. Since \(df=\omega\), there is no ramification off the poles.

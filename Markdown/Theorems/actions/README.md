@@ -2,9 +2,9 @@
 
 [All papers](../README.md) · [PDF](../../../Papers/actions.pdf)
 
-When the two maps have no common quotient, there may still be local data preserved by both. Jets record how a correspondence transports a local parameter. We study which finite actions extend along the tower, how large the resulting orbits can be, and how simultaneous lifting restricts them. The examples distinguish avoiding points from avoiding equations on jets.
+When the two maps have no common quotient, there may still be local data preserved by both. Jets record how a common cover transports a local parameter. We study which finite actions extend along the tower, how large the resulting orbits can be, and how simultaneous lifting restricts them. The examples distinguish avoiding points from avoiding equations on jets.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Cohomology and interpolation on covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [The fundamental group and the recovery of maps](../recognition/README.md), [Jacobians and cohomology on towers](../jacobians/README.md), [Exact differentials and principal parts](../primitives/README.md), [Cyclic quotients and approximate covers](../pencils/README.md).
 
 ## Extending finite group schemes
 
@@ -18,10 +18,10 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 ## From a point to its jets
 
 - [Canonical jet quotients and Frobenius roots](clumpless_jet_orbits_and_compatible_frobenius_roots_of_the_canonical_line.md)
-- [Jet density for correspondences without clumps](jet_density_for_clumpless_etale_correspondences.md)
+- [Jet density for clumpless common covers](jet_density_for_clumpless_etale_correspondences.md)
 - [The first free jet determines all orbit closures](the_first_free_jet_determines_all_orbit_closures_without_an_affine_connection.md)
 - [Testing every fibre against a finite space of jet functions with one diagram](one_etale_span_tests_all_fibres_against_a_finite_space_of_jet_functions.md)
-- [Simple compatible bundles on correspondences with dense jet orbits](simple_compatible_bundles_on_jet_dense_etale_spans.md)
+- [Simple compatible bundles on common covers with dense jet orbits](simple_compatible_bundles_on_jet_dense_etale_spans.md)
 - [Determining simple compatible bundles by the minimum Frobenius slope](simple_bundles_on_clumpless_spans_from_the_minimum_frobenius_slope.md)
 
 ## Dense orbits and avoidance
@@ -34,15 +34,15 @@ The PDF includes the necessary proofs from [Étale towers and common quotients](
 - [Avoiding equations on every jet fibre over one finite field](uniform_avoidance_of_jet_equations_on_every_fibre_in_odd_characteristic.md)
 - [Two initial breaks force dense jet orbits in characteristic two](two_initial_breaks_force_dense_jet_orbits_in_characteristic_two.md)
 
-## Lifting a correspondence
+## Lifting a common cover
 
 - [First Frobenius instability bounds deformations of coreless diagrams](first_frobenius_instability_bounds_deformations_of_coreless_spans.md)
 - [The Cartier obstruction and descent of compatible classes](one_cartier_defect_on_the_joint_trace_kernel_of_a_clumpless_span.md)
-- [Deciding second-Witt lifts of coreless étale spans](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
+- [Deciding second-Witt lifts of coreless common covers](witt_two_liftable_coreless_spans_have_one_clump_and_no_tangent.md)
 - [Frobenius-instability slope barrier for Kodaira–Spencer extensions](frobenius_instability_slope_barrier_for_kodaira_spencer_extensions.md)
-- [Moduli dimension bound, flat connection, and clump dichotomy for families of coreless spans](moduli_dimension_and_clump_dichotomy_for_families_of_coreless_spans.md)
+- [Moduli dimension bound, flat connection, and clump dichotomy for families of coreless common covers](moduli_dimension_and_clump_dichotomy_for_families_of_coreless_spans.md)
 - [Generic orbifold rigidity and the Frobenius-twist dichotomy for common covers](generic_orbifold_rigidity_and_frobenius_twist_dichotomy.md)
 - [Strong semistability, Schiffer avoidance, and compact one-parameter families in $\mathcal M_g$](strong_semistability_schiffer_avoidance_and_compact_one_parameter_families.md)
-- [Unramified moduli and Frobenius-twist rigidity of bi-étale spans](unramified_moduli_and_frobenius_twist_rigidity_of_bi_etale_spans.md)
+- [Unramified moduli and Frobenius-twist rigidity of common covers](unramified_moduli_and_frobenius_twist_rigidity_of_bi_etale_spans.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)

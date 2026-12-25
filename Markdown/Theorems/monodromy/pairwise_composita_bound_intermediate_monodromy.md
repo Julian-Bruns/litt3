@@ -1,6 +1,6 @@
 # Pairwise composita bound intermediate monodromy
 
-Let \(Q\ge5\) be an odd prime power and take a connected finite étale span with a factorization of its second leg
+Let \(Q\ge5\) be an odd prime power and take a common cover with a factorization of its second leg
 \[
  R_Q\xleftarrow{D} W\xrightarrow{d} T\xrightarrow{n}Y .
 \]

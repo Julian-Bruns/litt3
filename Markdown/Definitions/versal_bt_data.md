@@ -15,10 +15,10 @@ is an isomorphism. Equivalently its two rank-one Hodge pieces have
 maximal Higgs field. This is a condition on the actual group and its
 Dieudonne data, not on the Jacobian of C. Etale pullback preserves it.
 
-For the specified span X <-f- Z -g-> Y, compatible level-N data means
+For the specified common cover X <-f- Z -g-> Y, compatible level-N data means
 everywhere-versal BT_N groups G_X,G_Y and a specified group-scheme
 isomorphism f^*G_X ~= g^*G_Y. Compatibility after refinement means the
-same assertion for fh,gh with some connected finite etale h:W->Z.
+same assertion for fh,gh with some cover h:W->Z.
 The actual endpoint maps are never replaced by unrelated ones.
 
 Data at different N need not extend one another unless explicitly

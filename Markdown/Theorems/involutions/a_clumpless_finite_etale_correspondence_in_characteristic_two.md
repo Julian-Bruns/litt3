@@ -1,4 +1,4 @@
-# A clumpless finite étale correspondence in characteristic two
+# A clumpless common cover in characteristic two
 
 Over \(\overline{\mathbf F}_2\) take the ordinary genus-two curve
 \[
@@ -8,6 +8,6 @@ There is a smooth connected projective curve \(Z\) with two finite étale maps \
 
 The construction uses a [coreless degree-192 span](a_coreless_etale_correspondence_preserving_seven_points_in_characteristic_two.md) on each side of the [Fermat nine bridge](an_etale_triple_of_fermat_nine_covers_the_ordinary_genus_two_klein_partner.md). The full product is connected, with both outer degrees \(81\cdot3\cdot192^2\) before joint normalization.
 
-This gives in characteristic two the failure of the finite matched set property also seen in the [Bolza class](../partners/clumpless_correspondences_throughout_the_bolza_common_cover_class.md). In particular the two function fields have constant intersection and the span cannot identify nonzero regular pluricanonical forms of any positive weight.
+This gives in characteristic two the failure of the finite matched set property also seen in the [Bolza class](../partners/clumpless_correspondences_throughout_the_bolza_common_cover_class.md). In particular the two function fields have constant intersection and the common cover cannot identify nonzero regular pluricanonical forms of any positive weight.
 
 [Proof](../../Proofs/involutions/a_clumpless_finite_etale_correspondence_in_characteristic_two.md)

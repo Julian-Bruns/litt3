@@ -20,11 +20,11 @@ Write \(K=K_Z\). In the equality case there is a line \(L\) with \(L^{(q+r)(r-1)
 \]
 after constant normalizations. The divisors of \(w,R\) are \(J,D-J\). Differentiate in pulled-back frames. Conversely these formulas with simple disjoint zero divisors give equality and \(df=(Rw)^{r-1}\).
 
-Given such an \(L\) and a section \(w\) with simple zeros, one can complete it to such data on a connected finite étale level **exactly when** \(w^{q+r-1}\) is locally exact in these frames. One may require \(R\) to avoid zero over any prescribed finite set.
+Given such an \(L\) and a section \(w\) with simple zeros, one can complete it to such data on a cover **exactly when** \(w^{q+r-1}\) is locally exact in these frames. One may require \(R\) to avoid zero over any prescribed finite set.
 
 ## Triple zeros
 
-For \(r=3\) the sharp bound on some connected finite étale level of \(X\) requires the [residual infimum for exact squares](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) to satisfy
+For \(r=3\) the sharp bound on some cover of \(X\) requires the [residual infimum for exact squares](../primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) to satisfy
 \[
                           \delta_X\le\frac{3}{q+3}.
 \]

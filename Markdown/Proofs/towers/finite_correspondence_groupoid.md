@@ -1,6 +1,6 @@
 # Normalizing the images of paths
 
-For each connected path component its map to the normalization of its joint image is finite étale, as are both projections from that normalization. Indeed each composite projection is finite étale, so all intermediate ramification indices are one. Thus passing to a normalized image loses no pointwise arrows or formal germs. Paths of normalized images lift to paths of the original spans by finite étale base change.
+For each connected path component its map to the normalization of its joint image is finite étale, as are both projections from that normalization. Indeed each composite projection is finite étale, so all intermediate ramification indices are one. Thus passing to a normalized image loses no pointwise arrows or formal germs. Paths of normalized images lift to paths of the original common covers by finite étale base change.
 
 ## Finiteness tests
 

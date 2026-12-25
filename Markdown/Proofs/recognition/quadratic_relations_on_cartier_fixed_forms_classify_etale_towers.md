@@ -12,7 +12,7 @@ Let \(T:U_X\to U_Y\) be a \(k\)-linear injection respecting quadrics. On a good 
 \]
 Such ratios generate \(k(D)\) by the embedding assertion. Therefore these embeddings are compatible under enlargement on either side. Cofinality gives a unique \(k\)-embedding \(\sigma:M_X\hookrightarrow M_Y\) acting as prescribed on ratios.
 
-For an isomorphism of pairs the inverse gives the inverse field map. For any field isomorphism form \(k(Z)=\sigma k(X)\, k(Y)\) in \(M_Y\). Over either field this compositum lies in a finite étale level, hence the two maps of the smooth projective model \(Z\) are finite étale. Conversely a common étale source identifies the two maximal fields in a common separable closure by cofinality of étale refinements, identifying their differentials and all relations. Any field isomorphism acts in this way since the same compositum argument applies to arbitrary levels.
+For an isomorphism of pairs the inverse gives the inverse field map. For any field isomorphism form \(k(Z)=\sigma k(X)\, k(Y)\) in \(M_Y\). Over either field this compositum lies in a cover, hence the two maps of the smooth projective model \(Z\) are finite étale. Conversely a common étale source identifies the two maximal fields in a common separable closure by cofinality of étale refinements, identifying their differentials and all relations. Any field isomorphism acts in this way since the same compositum argument applies to arbitrary levels.
 
 The ratio identity now makes an isomorphism \(T\) multiplication by a single rational function after the field identification. The function is constant. Indeed take a good level containing it. A pole contradicts regularity of the product with some form nonvanishing there, by basepoint freeness and unchanged orders under étale pullback. This proves the classification with \(k\)-linear maps.
 
@@ -28,7 +28,7 @@ At a general point of \(E\) the finite map is étale, \(b\) is regular, and the 
 
 ### Detecting surjectivity
 
-Present the field embedding on the base by a finite separable \(E\to X\) for some étale \(E\to Y\). If \(E\to X\) is étale, the maximal étale field of the embedded \(X\) inside \(M_Y\) is \(M_Y\) itself. The image of \(M_X\) contains every such level since finite étale covers admit finite étale Galois closures and all their roots are included. Thus \(\sigma\) is onto.
+Present the field embedding on the base by a finite separable \(E\to X\) for some étale \(E\to Y\). If \(E\to X\) is étale, the maximal étale field of the embedded \(X\) inside \(M_Y\) is \(M_Y\) itself. The image of \(M_X\) contains every such level since covers admit finite étale Galois closures and all their roots are included. Thus \(\sigma\) is onto.
 
 Otherwise choose a ramification point \(P\) of \(E\to X\). Every image differential vanishes above \(P\). Indeed pass to a finite étale refinement of \(E\) containing the required embedded level of \(X\). The map to that level has the same local different as the map to \(X\), since both level changes are étale. Evaluation along any compatible sequence of points above \(P\) therefore annihilates the image. This functional on \(U_Y\) is nonzero by the good levels and kills every quadric by multiplication.
 

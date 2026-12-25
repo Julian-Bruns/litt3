@@ -37,7 +37,7 @@ The image in pointed deformations is the kernel on first cohomology of the displ
 \]
 Indeed Cartier is dual to inclusion of the \(p\)-th powers, also with these pole bounds, by the local residue pairing. The dual of contraction multiplies by \(h\). Forgetting marks gives the inclusion \(H^0(\omega_X^2)\subset H^0(\omega_X^2(Z))\) on duals, so intersect the image with regular quadratic differentials. This is exactly the bound \(E\).
 
-A finite étale cover lifts uniquely up to unique isomorphism across a nilpotent thickening with specified special fibre. Thus the map on tangent spaces from base curves to source curves is pullback of vector-field cocycles. Its dual is trace on quadratic differentials. Taking the inverse image of the allowed tangent space gives the asserted annihilator, also for degrees divisible by \(p\).
+A cover lifts uniquely up to unique isomorphism across a nilpotent thickening with specified special fibre. Thus the map on tangent spaces from base curves to source curves is pullback of vector-field cocycles. Its dual is trace on quadratic differentials. Taking the inverse image of the allowed tangent space gives the asserted annihilator, also for degrees divisible by \(p\).
 
 ## The multiple-zero locus
 

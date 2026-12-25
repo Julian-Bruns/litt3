@@ -9,11 +9,11 @@ Suppose some power \(r=p^j\), \(1\le j\le a\), satisfies
       \frac12<\frac{qt}{r},\qquad
       \frac{qt}{r}<\frac{\lambda_Y}{2b_Y}\quad\text{if }r<q,
 \]
-where \(\lambda_Y\) is \(p\) times the supremum of the smallest normalized line degree in a full flag of \(B_1=F_*\mathcal O/\mathcal O\) on an étale level. One always has \(\lambda_Y/b_Y\ge p/(p-1)\). This elementary bound suffices for every row below. See also the [exact descent threshold](../sections/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md).
+where \(\lambda_Y\) is \(p\) times the supremum of the smallest normalized line degree in a full flag of \(B_1=F_*\mathcal O/\mathcal O\) on a cover. One always has \(\lambda_Y/b_Y\ge p/(p-1)\). This elementary bound suffices for every row below. See also the [exact descent threshold](../sections/frobenius_descent_of_filtered_bundles_and_the_exact_threshold_for_extensions.md).
 
-**Alternative for \(r=p\).** Keep the upper inequality when \(p<q\). In place of the lower one, it suffices to have a nonzero rational exact differential on an étale level whose orders are all \(0\) or \(-2\bmod p\), with fewer than \(2\alpha b/N\) of the second kind. Here \(p\) is odd and \(b\) is the genus minus one of that level. In particular a Tango structure suffices.
+**Alternative for \(r=p\).** Keep the upper inequality when \(p<q\). In place of the lower one, it suffices to have a nonzero rational exact differential on a cover whose orders are all \(0\) or \(-2\bmod p\), with fewer than \(2\alpha b/N\) of the second kind. Here \(p\) is odd and \(b\) is the genus minus one of that level. In particular a Tango structure suffices.
 
-On a connected finite étale level \(X\to Y\) there is a separable map \(J:X\to\mathbf P^1\) branched only over zero and infinity. With \(b=g_X-1\),
+On a cover \(X\to Y\) there is a separable map \(J:X\to\mathbf P^1\) branched only over zero and infinity. With \(b=g_X-1\),
 
 * every zero has tame index \(\alpha\),
 * there are \(2\alpha b/N\) poles, each of index \(q\beta\) with different exponent \(q\beta+q-2\),
@@ -22,7 +22,7 @@ On a connected finite étale level \(X\to Y\) there is a separable map \(J:X\to\
                  T^\beta=J,\qquad u^q-u=c_P T,\qquad c_P\ne0 .
   \]
 
-It is classified by \(c_P\bmod\mu_\beta\mathbf F_q^\times\) and is Galois exactly when \(\beta\mid q-1\). On **any subset of fewer than \(2\beta b/N\) poles** one can prescribe arbitrary nonzero classes after a further finite étale cover, simultaneously on all sheets. The pole divisor pulls back unchanged. The zeros may move. On one fixed final level this leaves an irreducible family of arbitrarily large dimension. For \(\beta\mid q-1\) one can require the classes at **all remaining poles** to have representatives linearly independent over \(\mathbf F_q\) modulo any given finite-dimensional \(\mathbf F_q\)-subspace of the ground field.
+It is classified by \(c_P\bmod\mu_\beta\mathbf F_q^\times\) and is Galois exactly when \(\beta\mid q-1\). On **any subset of fewer than \(2\beta b/N\) poles** one can prescribe arbitrary nonzero classes after a further cover, simultaneously on all sheets. The pole divisor pulls back unchanged. The zeros may move. On one fixed final level this leaves an irreducible family of arbitrarily large dimension. For \(\beta\mid q-1\) one can require the classes at **all remaining poles** to have representatives linearly independent over \(\mathbf F_q\) modulo any given finite-dimensional \(\mathbf F_q\)-subspace of the ground field.
 
 One can take \(J=U^\alpha/s^{q\beta}\) with \(s\) a section of \(A^{2\alpha}\), \(U\) a section of \(A^{2q\beta}\) and \(A^{2N}=K_X\). In compatible frames \(dU\) is a nonzero constant times \(s^{q-2}\), and \(U\) at each pole has constant term followed by a term of order \(q-1\).
 
@@ -58,7 +58,7 @@ Call a hyperbolic Galois cover \(H\to\mathbf P^1\) a model for these parameters 
 For **any** model \(H\) the following are equivalent.
 
 1. Some connected finite étale \(X\to Y\) has a map with the displayed indices and local equations and \(c_P^{q-1}\) **constant at all poles**.
-2. \(Y\) shares a finite étale cover with \(H\).
+2. \(Y\) shares a cover with \(H\).
 
 The last étale step over \(X\) has degree dividing the degree of the model. There is also a [comparison when some poles fail](arbitrarily_small_relative_different_from_two_branch_values.md#one-target-chosen-in-advance).
 

@@ -4,7 +4,7 @@
 
 Let \(T\) be a finite nonabelian simple group with a faithful doubly transitive action on \(n\) letters. Write \(W_m=W_m(T)\) for the group of automorphisms of a rooted \(n\)-ary tree of height \(m\) with all local permutations in \(T\), and \(W_0=1\). In particular \(|W_m|=|T|^{(n^m-1)/(n-1)}\).
 
-Consider a tower \(Z_m\to\cdots\to Z_1\to Z_0\) of connected finite étale maps of curves with each step having this monodromy. Its full geometric monodromy is \(W_m\) if every consecutive two-step composite has monodromy \(W_2\). For two steps it suffices that \(Z_2\to Z_1\) does not descend to a degree-\(n\) finite étale cover of \(Z_0\), meaning it is not isomorphic to such a pullback.
+Consider a tower \(Z_m\to\cdots\to Z_1\to Z_0\) of connected finite étale maps of curves with each step having this monodromy. Its full geometric monodromy is \(W_m\) if every consecutive two-step composite has monodromy \(W_2\). For two steps it suffices that \(Z_2\to Z_1\) does not descend to a degree-\(n\) cover of \(Z_0\), meaning it is not isomorphic to such a pullback.
 
 More generally the same pair test holds for different doubly transitive nonabelian simple groups at successive levels, with orders nondecreasing from the root \(Z_0\) outwards. Use the corresponding group at each depth. In the two-step descent criterion the degree downstairs is that of the second step.
 
@@ -22,6 +22,6 @@ The full product is connected and jointly minimal, with degrees \(n^m\) on both 
 \[
  W_m(T),\qquad |W_m(T)|=|T|^{1+n+\cdots+n^{m-1}} .
 \]
-For \(q=125\) this supplies actual étale self-spans of degrees \(250^m\) with \(1+250+\cdots+250^{m-1}\) copies of \(A_{250}\) in the right Galois closure.
+For \(q=125\) this supplies common self-covers of degrees \(250^m\) with \(1+250+\cdots+250^{m-1}\) copies of \(A_{250}\) in the right Galois closure.
 
 [Proof](../../Proofs/bolza/switching_branch_points_gives_full_wreath_monodromy.md#switched-chains)

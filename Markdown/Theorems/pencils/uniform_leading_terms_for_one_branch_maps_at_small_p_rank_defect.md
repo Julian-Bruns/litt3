@@ -5,7 +5,7 @@ Let \(X\) be smooth projective connected of genus \(g\ge2\) over an algebraicall
 * the \(p\)-rank is \(g-1\) or \(g-2\), and the \(a\)-number is one,
 * a generator \(\omega\) of the exact regular differentials has only zeros of order \(r\), where \(r=1\) in odd characteristic and \(r=2\) in characteristic two.
 
-At each zero use a parameter \(z\) with \(\omega=d(z^{r+1})\). On a connected finite étale level there is a one-branch map \(f\) with \(df=\omega\), poles exactly over these zeros, and
+At each zero use a parameter \(z\) with \(\omega=d(z^{r+1})\). On a cover there is a one-branch map \(f\) with \(df=\omega\), poles exactly over these zeros, and
 \[
                f=(a_P/z)^p+O(1),\qquad
                a_P^{r+1}\text{ constant and nonzero over all poles}.

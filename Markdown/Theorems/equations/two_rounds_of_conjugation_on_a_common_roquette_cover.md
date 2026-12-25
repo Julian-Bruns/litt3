@@ -31,6 +31,6 @@ In characteristic five the exceptional rank three requires \(r=5\). For \(r=5\) 
 \]
 It is unique, separating, and unramified at all but at most \((s-3)n\) points of \(W_q\). At \(q=125\) its degree is \(26n\), with \(\phi=u\) at all \(126n\) points of \(W_q\).
 
-For **any** such span with Bolza one can also arrange everywhere generation in the \(R_q\) round by changing the Bolza leg after an étale refinement of degree at most three over \(Z\). Thus the exceptional case constrains an individual span. Excluding just this case would leave the unrestricted common-cover question open.
+For **any** such common cover with Bolza one can also arrange everywhere generation in the \(R_q\) round by changing the Bolza leg after an étale refinement of degree at most three over \(Z\). Thus the exceptional case constrains an individual span. Excluding just this case would leave the unrestricted common-cover question open.
 
 [Proof](../../Proofs/equations/two_rounds_of_conjugation_on_a_common_roquette_cover.md)

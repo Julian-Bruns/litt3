@@ -29,7 +29,7 @@ The map \(V\to Q\) gives a family of the extensions above with first term \(Q\) 
 \[
         \int(4c_2-c_1^2)(\mathcal B)=4\deg Q+2\xi=0.
 \]
-Pass to a connected étale cover of \(D\) choosing the square root to fix the fibre determinants, using multiplication by two on \(J_Y\). The discriminant stays zero under twisting. For the normalized family \(\mathcal H\) its determinant is \(K_Y\) times a line from the covering curve of degree \(\beta\). Thus \(\int c_1^2=4\beta\) and \(\int c_2=\beta\).
+Pass to a cover of \(D\) choosing the square root to fix the fibre determinants, using multiplication by two on \(J_Y\). The discriminant stays zero under twisting. For the normalized family \(\mathcal H\) its determinant is \(K_Y\) times a line from the covering curve of degree \(\beta\). Thus \(\int c_1^2=4\beta\) and \(\int c_2=\beta\).
 
 For each fixed degree-zero \(N\) on \(Y\), the determinant section testing \(H^0(\mathcal H_d N^{-1})\ne0\) on this covering curve has degree zero by Riemann–Roch. Indeed \(\int\operatorname{ch}_2=\beta\) cancels \((1-g_Y)\beta\) in the relative Riemann–Roch formula. It vanishes identically or nowhere. Thus all fibres have the same set of sublines.
 

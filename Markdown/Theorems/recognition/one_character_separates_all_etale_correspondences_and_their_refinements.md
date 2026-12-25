@@ -4,7 +4,7 @@ Let \(X,Y\) be smooth projective connected curves of genus at least two over an 
 \[
            D=(X\xleftarrow{f} C\xrightarrow{g}Y)
 \]
-with \(C\) connected, \(f\) finite étale and \(g\) nonconstant. They include every common étale cover.
+with \(C\) connected, \(f\) finite étale and \(g\) nonconstant. They include every common cover.
 
 One character \(\chi\) of the target separates all these diagrams after [normalization of the joint image](../../Definitions/correspondences.md). There are two choices of setting.
 

@@ -29,11 +29,11 @@ More precisely, restriction along \(Q\subseteq G\) and inflation along \(G\to Q\
 
 ## Applying both bounds to the same source
 
-On the two legs of the given span use \(\delta_Z\ge t_f\delta_X\) and \(\gamma_Z-1\ge t_h(\gamma_Y-1)+c_h\). Their sum is bounded by \(\delta_Z+\gamma_Z-1=g_Z-1\).
+On the two legs of the given common cover use \(\delta_Z\ge t_f\delta_X\) and \(\gamma_Z-1\ge t_h(\gamma_Y-1)+c_h\). Their sum is bounded by \(\delta_Z+\gamma_Z-1=g_Z-1\).
 
 If \(g_X=2\), \(\gamma_X=0\), and \(f\) has degree \(p\ge3\), then \(g_Z=p+1\) and \(t_f\ge2\), giving \(\delta_Z\ge4\) and hence \(\gamma_Z\le p-3\). For \(p\in\{3,5\}\) and an étale map from \(Z\) to \(Y\) of genus at least two, the degree divides \(g_Z-1=p\). Degree one would force \(\gamma_Z=g_Z\) if \(Y\) were ordinary. Degree \(p\) would give \(g_Y=2\), and ordinarity would give \(\gamma_Z-1\ge2(\gamma_Y-1)=2\), i.e. \(\gamma_Z\ge3\), contradicting \(\gamma_Z\le p-3\le2\).
 
-For a span with the stated normal Sylow subgroups in any characteristic \(p\), let \(n_X,n_Y\) be the two degrees. Since \(\delta_X=2\) and \(\gamma_Y=g_Y\), the common-source inequality implies
+For a common cover with the stated normal Sylow subgroups in any characteristic \(p\), let \(n_X,n_Y\) be the two degrees. Since \(\delta_X=2\) and \(\gamma_Y=g_Y\), the common-source inequality implies
 \[
  2\frac{t_f}{n_X}+\frac{t_h}{n_Y}\le1.
 \]

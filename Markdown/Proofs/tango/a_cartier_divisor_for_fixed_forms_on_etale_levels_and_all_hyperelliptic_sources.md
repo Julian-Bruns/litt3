@@ -2,7 +2,7 @@
 
 [Statement](../../Theorems/tango/a_cartier_divisor_for_fixed_forms_on_etale_levels_and_all_hyperelliptic_sources.md). The root line is \(\mathcal O(A)\). Conversely choose a rational section of the root, take its \(p\)-th power and include into \(\omega_X\). Changing the isomorphism contributes only a constant. Cartier locally keeps exponents \(pj+p-1\) and replaces them by \(j\), so its order is at least \(A_P\). Multiplying by \(u^p\) adds \(\operatorname{div}u\) both to \(A\) and to \(\operatorname{div}(\mathcal C\alpha)\). The construction is natural for étale maps.
 
-On a realizing level we must have \(h=z^p\alpha\), suppressing pullbacks. The fixedness equation is exactly \(z^{p-1}=\mathcal C\alpha/\alpha\). The ratio has divisor \((p-1)(D_\alpha-A)\). Thus étaleness forces integrality, and the divisor of \(h\) forces effectivity. Conversely integrality gives an étale Kummer cover, since units have roots in the completed local rings. The same equation proves existence, factorization, and uniqueness up to \(\mathbf F_p^*\).
+On a realizing level we must have \(h=z^p\alpha\), suppressing pullbacks. The fixedness equation is exactly \(z^{p-1}=\mathcal C\alpha/\alpha\). The ratio has divisor \((p-1)(D_\alpha-A)\). Thus étaleness forces integrality, and the divisor of \(h\) forces effectivity. Conversely integrality gives a Kummer cover, since units have roots in the completed local rings. The same equation proves existence, factorization, and uniqueness up to \(\mathbf F_p^*\).
 
 ## The invariant class
 

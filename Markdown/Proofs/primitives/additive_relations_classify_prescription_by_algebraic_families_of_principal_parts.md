@@ -1,6 +1,6 @@
 # Proof by extracting independent coefficients and eliminating Frobenius
 
-[Statement](../../Theorems/primitives/additive_relations_classify_prescription_by_algebraic_families_of_principal_parts.md). Additive polynomial rows commute with the principal-parts boundary because taking a \(p\)-th power does. A base class dies on an étale level exactly when it is [Frobenius-stable](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#other-degrees-and-jets). These facts give necessity, taking the component of each successful choice in the disconnected case.
+[Statement](../../Theorems/primitives/additive_relations_classify_prescription_by_algebraic_families_of_principal_parts.md). Additive polynomial rows commute with the principal-parts boundary because taking a \(p\)-th power does. A base class dies on a cover exactly when it is [Frobenius-stable](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#other-degrees-and-jets). These facts give necessity, taking the component of each successful choice in the disconnected case.
 
 ## One irreducible family independent modulo powers
 

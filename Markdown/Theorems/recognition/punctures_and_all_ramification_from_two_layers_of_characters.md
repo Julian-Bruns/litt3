@@ -18,11 +18,11 @@ Quotient the \(\mathbf F_p\)-character space by its weight-zero subspace. Call a
 
 These data already follow from one characteristic quotient of \(\Pi\) which is an extension of an elementary abelian pro-\(p\) group by an elementary abelian pro-\(\ell\) group.
 
-## All finite étale covers of the open curve
+## All covers of the open curve
 
 Use the recipe on every open subgroup. For every connected finite étale \(V\to U\) it recovers the map of boundaries, every ramification index and every different exponent on completion. In a Galois cover it recovers each inertia subgroup and its entire lower and upper filtrations. For any one Galois cover it suffices to retain the indicated characteristic quotient of its kernel inside \(\Pi\), together with the extension by the given Galois group.
 
-In particular one recovers the conjugacy classes of the filtered absolute Galois groups at the punctures inside \(\Pi\), and the quotient \(\Pi\to\pi_1(X)\). An open subgroup gives an étale cover on completion precisely when its boundary size is the index times the original boundary size. This criterion applies on every level, including when both completions have small genus.
+In particular one recovers the conjugacy classes of the filtered absolute Galois groups at the punctures inside \(\Pi\), and the quotient \(\Pi\to\pi_1(X)\). An open subgroup gives a cover on completion precisely when its boundary size is the index times the original boundary size. This criterion applies on every level, including when both completions have small genus.
 
 For context, recovery of the topological type and tame quotient from the full group is classical. See [Tamagawa, introduction](https://library.slmath.org/books/Book41/files/tamagawa.pdf#page=1). Here we give the character formulas, the local filtrations and the quotient needed for each finite comparison.
 

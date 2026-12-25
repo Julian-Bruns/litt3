@@ -1,4 +1,4 @@
-# Marked curve and correspondence deformations
+# Marked curve and common cover deformations
 
 Let k be algebraically closed of characteristic p>0. A base A is a local
 Artinian W(k)-algebra with residue field k. A marked deformation of a
@@ -6,15 +6,15 @@ smooth proper k-curve C is a smooth proper A-curve together with a specified
 identification of its special fiber with C. Isomorphisms preserve this
 identification. Write Def(C)(A) for their isomorphism classes.
 
-For fixed finite etale maps f_i:Z→C_i, Def((f_i))(A) also includes lifts
+For fixed covers f_i:Z→C_i, Def((f_i))(A) also includes lifts
 of ALL these maps on the SAME marked source. The lifted maps are required
-to be finite etale. No target or source embedding may be changed when
+to be finite étale. No target or source embedding may be changed when
 comparing diagrams. All curves in the deformation statements have genus
 at least two, so marked deformations have no infinitesimal automorphisms.
 
-A refinement is a fixed connected finite etale h:W→Z, replacing every
+A refinement is a fixed cover h:W→Z, replacing every
 f_i by f_i h. The induced transformation of deformation functors lifts h
-by invariance of finite etale covers under nilpotent thickenings.
+by invariance of covers under nilpotent thickenings.
 
 For two legs, write T=Ω^(-1) in the
 [invariant-line notation](canonical_tensors.md). The joint tangent is

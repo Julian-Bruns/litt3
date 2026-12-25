@@ -6,7 +6,7 @@ Let \(X/k\) be a smooth projective connected curve over an algebraically closed 
 \]
 semilinear in both arguments with the inverse Frobenius on scalars. Rational primitives may be used. The result is independent of them, is regular, and commutes with separable pullback. On rational exact differentials it is nondegenerate over \(k(X)^p\), using the inverse Frobenius to identify the scalar field of the target.
 
-On a hyperelliptic curve the regular pairing is zero, so the rational span of the global Cartier kernel has dimension at most \((p-1)/2\). On any finite étale span with two pulled-back rational Lagrangians \(L_1,L_2\), the cross matrix has rank
+On a hyperelliptic curve the regular pairing is zero, so the rational span of the global Cartier kernel has dimension at most \((p-1)/2\). On any common cover with two pulled-back rational Lagrangians \(L_1,L_2\), the cross matrix has rank
 \[
 (p-1)/2-\dim_{k(Z)^p}\bigl(L_1\cap L_2\bigr).
 \]

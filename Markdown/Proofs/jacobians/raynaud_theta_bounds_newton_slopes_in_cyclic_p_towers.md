@@ -32,7 +32,7 @@ After stage \(m\) the slope estimate excludes this entire interval from each new
 
 ## Uniformity after prime-to-\(p\) twists
 
-Let \(W\to X\) be a connected abelian étale cover of degree prime to \(p\). Pull the tower for a primitive direction on \(X\) back to \(W\), giving a connected \(\mathbf Z_p\)-tower. The prime-to-\(p\) group acts on its Iwasawa module \(M\), commuting with \(F,V\) as semilinear maps. Split \(M=\bigoplus_\chi M_\chi\) by its character idempotents over \(W(k)\). These summands are free, and \(F,V\) permute the characters by \(p\)-th powering and its inverse.
+Let \(W\to X\) be a connected abelian cover of degree prime to \(p\). Pull the tower for a primitive direction on \(X\) back to \(W\), giving a connected \(\mathbf Z_p\)-tower. The prime-to-\(p\) group acts on its Iwasawa module \(M\), commuting with \(F,V\) as semilinear maps. Split \(M=\bigoplus_\chi M_\chi\) by its character idempotents over \(W(k)\). These summands are free, and \(F,V\) permute the characters by \(p\)-th powering and its inverse.
 
 At level \(n\), the Cartier kernel on each \(\chi\)-space is computed on \(X^{(1)}\) using \(\mathcal B\) tensored with the prime-to-\(p\) character line from \(W^{(1)}\) and the formal character modulo \(T^{p^n}\). This uses the projection formula and the commutativity of the étale fibre product with the Frobenius twist. The theta calculation therefore bounds the eventual dimension of each such kernel by \(E\). The module \(M/(FM+VM)\) modulo \(T^{p^n}\) is dual to this Cartier kernel, using the Dieudonné pairing between \(F\) and \(V\); duality only inverts the deck characters. It follows that its \(\chi\)-part over \(k[[T]]\) has finite length \(e_\chi\le E\).
 

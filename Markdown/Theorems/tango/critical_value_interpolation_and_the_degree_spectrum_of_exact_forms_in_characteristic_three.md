@@ -40,7 +40,7 @@ using \(\alpha=dt\) for \(u\equiv\infty\). As \(u\) varies, \(\alpha\) runs once
 
 ## Counting coincidences at a triple different
 
-Alternatively take **one** separable \(t:X\to\mathbf P^1\) whose different is \(3D\) with \(D\) reduced. Such maps exist on every tower by the [sharp degree theorem](symmetric_pencils_with_prescribed_poles_and_smallest_wild_different_on_etale_levels.md#exact-threshold-in-characteristic-three). The following formulas work on every connected finite étale level \(Z\), writing \(D,t\) for the pullbacks and \(n=\deg(t:Z\to\mathbf P^1)\).
+Alternatively take **one** separable \(t:X\to\mathbf P^1\) whose different is \(3D\) with \(D\) reduced. Such maps exist on every tower by the [sharp degree theorem](symmetric_pencils_with_prescribed_poles_and_smallest_wild_different_on_etale_levels.md#exact-threshold-in-characteristic-three). The following formulas work on every cover \(Z\), writing \(D,t\) for the pullbacks and \(n=\deg(t:Z\to\mathbf P^1)\).
 
 Allow every morphism \(u:Z\to\mathbf P^1\), including constants. Denote by \(\Gamma(f,g)\) the coincidence divisor with multiplicities. Put
 \[

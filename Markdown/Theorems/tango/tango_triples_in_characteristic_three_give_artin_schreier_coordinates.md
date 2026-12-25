@@ -6,7 +6,7 @@ Work over an algebraically closed field of characteristic three on smooth connec
 
 A connected finite étale **cubic** \(Y\to X\) with a Tango class not descending to \(X\) exists exactly for the following data.
 
-* Take \(X'=X\) or a connected étale double \(X'\to X\). Take a separating \(f\in k(X')\), anti-invariant under the involution in the double case.
+* Take \(X'=X\) or a degree 2 cover \(X'\to X\). Take a separating \(f\in k(X')\), anti-invariant under the involution in the double case.
 * The Artin–Schreier cover \(t^3-t=f\) is connected and étale over \(X'\). The form \(h=df/f\) is regular and
   \[
                  \operatorname{div}h\equiv (f)_\infty/3\pmod3 .
@@ -16,7 +16,7 @@ The choices give cyclic and non-Galois cubics respectively. The trace \(h\) desc
 
 A Tango class of orbit size divisible by three on any Galois level yields a moving triple on an intermediate cyclic cubic, allowing a new base in the tower. If \(X\) has three-rank at most one, every Tango class on a level with three-group monodromy descends to \(X\). When \(3\nmid(g(X)-1)\), all orbit sizes are divisible by three and no such level has a Tango class.
 
-These tests apply to the \(X\)-leg of any common finite étale cover with a Tango curve. They do not supply a second leg.
+These tests apply to the \(X\)-leg of any common cover with a Tango curve. They do not supply a second leg.
 
 [Proof](../../Proofs/tango/tango_triples_in_characteristic_three_give_artin_schreier_coordinates.md#triple-construction)
 

@@ -52,7 +52,7 @@ Over \(\mathbf F_3\) exactly six choices of \(L\) avoid the points, all giving t
 \[
                 H_1:\quad y^2=1+x^2+x^4-x^6 .
 \]
-Thus sharing a cover with the [Fermat quartic or quintic](../actions/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md) is equivalent to finding the six classes on some connected étale level with such a **prime-field** linear relation. A single choice \(L=-a-d\) suffices with suitable labels.
+Thus sharing a cover with the [Fermat quartic or quintic](../actions/fermat_quartic_and_quintic_in_characteristic_three_with_dense_jet_orbits.md) is equivalent to finding the six classes on some cover with such a **prime-field** linear relation. A single choice \(L=-a-d\) suffices with suitable labels.
 
 The two surface equations hold before imposing any linear relation on the fifth differential. Their existence alone gives no map to a fixed hyperplane section.
 

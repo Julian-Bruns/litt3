@@ -45,7 +45,7 @@ The right inequality is equality for covers with \(p\)-group monodromy. The comm
   =\lim_{Y/X}\frac{r_Y-g_Y}{g_Y-1}
   \quad\in[0,1]
 \]
-is unchanged by passing to any connected finite étale cover. The limits are over the directed system of all pointed covers. The first is an infimum, unchanged if computed only at degrees prime to \(p\).
+is unchanged by passing to any cover. The limits are over the directed system of all pointed covers. The first is an infimum, unchanged if computed only at degrees prime to \(p\).
 
 One presentation at any one level with at least two more generators than relators would therefore certify \(\mathcal B(X)<1\) and a positive linear lower bound on \(p\)-rank throughout its refinements. Conversely \(\mathcal B(X)<1\) forces such a presentation. The formula gives neither a general algorithm to construct minimal presentations nor a pair with different values.
 

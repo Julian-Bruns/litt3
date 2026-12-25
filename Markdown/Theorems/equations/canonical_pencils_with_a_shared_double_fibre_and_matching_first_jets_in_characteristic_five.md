@@ -4,7 +4,7 @@ Let \(X\) be smooth projective connected of genus at least two over an algebraic
 \[
                          \delta_X<2/27 .
 \]
-This holds for **every \(R_{5^n}\) with \(n\ge3\)**. On a connected finite étale level \(Z\to X\) there exist functions \(f,x,y\) and a reduced divisor \(D\) in any prescribed pulled-back theta characteristic such that
+This holds for **every \(R_{5^n}\) with \(n\ge3\)**. On a cover \(Z\to X\) there exist functions \(f,x,y\) and a reduced divisor \(D\) in any prescribed pulled-back theta characteristic such that
 \[
  \operatorname{div}(df)=2D,\qquad (f)_\infty=5D,\qquad
              f^2=y^5-x,\qquad (x)_\infty=(y)_\infty=2D .

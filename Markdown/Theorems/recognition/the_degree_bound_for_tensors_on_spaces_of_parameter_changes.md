@@ -16,6 +16,6 @@ Suppose \(w_i(x)\ge0\) bounds this order **from below** whenever the \(i\)-th po
 \]
 The same holds if several factors are grouped into one site. For line factors from other endpoints one can also use the canonical line identifications on \(J_n\).
 
-This holds without assuming a common étale cover. In particular a tensor built this way cannot force an overlap between two marked fibres just by these uniform local bounds and one high value. This restriction leaves open estimates using new sections on the source, relations across many fibres, or a constraint on the degrees of the maps.
+This holds without assuming a common cover. In particular a tensor built this way cannot force an overlap between two marked fibres just by these uniform local bounds and one high value. This restriction leaves open estimates using new sections on the source, relations across many fibres, or a constraint on the degrees of the maps.
 
 [Proof](../../Proofs/recognition/the_degree_bound_for_tensors_on_spaces_of_parameter_changes.md)

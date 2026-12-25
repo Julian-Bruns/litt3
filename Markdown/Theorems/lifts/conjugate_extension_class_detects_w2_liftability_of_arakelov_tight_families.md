@@ -13,7 +13,7 @@ Write \(F^*M\) for absolute Frobenius pullback, equivalently relative pullback o
 
 The vanishing holds if **the first pullback \(F^*E\) is semistable**, or if \(p\nmid r\) and \(\mu_{\min}(F^*E)>g-1\).
 
-If \(E\) is semistable, liftability with varying base is unchanged by passing to **any** connected finite étale cover of \(X\), and a lift, if it exists, is unique. This conclusion also holds if \(p\nmid r\) and \(\mu_{\min}(E)>0\), or if \(N=0\) or \(\mu_{\max}(N)<0\).
+If \(E\) is semistable, liftability with varying base is unchanged by passing to **any** cover of \(X\), and a lift, if it exists, is unique. This conclusion also holds if \(p\nmid r\) and \(\mu_{\min}(E)>0\), or if \(N=0\) or \(\mu_{\max}(N)<0\).
 
 **The formula without semistability.** For a fixed lift \(\widetilde X\) let \(\alpha\in H^1(S)\) be the obstruction to lifting the family and \(\delta\in H^1(F^*T_X)\) the Deligne–Illusie class. Then
 \[

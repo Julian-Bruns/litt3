@@ -23,6 +23,6 @@ Now use \(G=B_{1,C}\), \(L=K_C,\ q=3\). A family gives exact classes with reduce
 
 At \(c=1\), every class in the family descends along \(C\to Z^{(a)}\) to one with **one** point of remainder. The target satisfies the [moving single-remainder condition](a_moving_single_remainder_and_the_last_nonzero_cartier_power.md). Conversely a finite étale map to any such target gives a family of cost \(c=1\).
 
-The infimum of \(c\) over all these families for \(B_1\) on all connected finite étale levels \(C\to X\) is a common-cover invariant, with empty infimum \(+\infty\). It equals one exactly for towers sharing a cover with some curve satisfying the single-remainder condition. One can also fix \(h\) before taking the infimum. For [evaluation degree three](curves_of_pencils_and_their_first_unstable_frobenius_pullback.md#evaluation-degree-three) this gives a gap between the Fermat quartic class and all other towers.
+The infimum of \(c\) over all these families for \(B_1\) on all covers \(C\to X\) is a common-cover invariant, with empty infimum \(+\infty\). It equals one exactly for towers sharing a cover with some curve satisfying the single-remainder condition. One can also fix \(h\) before taking the infimum. For [evaluation degree three](curves_of_pencils_and_their_first_unstable_frobenius_pullback.md#evaluation-degree-three) this gives a gap between the Fermat quartic class and all other towers.
 
 [Proof](../../Proofs/tango/a_gap_for_complete_families_of_saturated_sublines_of_frobenius_pencils.md)

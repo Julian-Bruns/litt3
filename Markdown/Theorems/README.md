@@ -1,4 +1,4 @@
-# Common étale covers
+# Common covers
 
 Each paper includes the statements and proofs in its folder. Appendices contain all preceding results used in the proofs, recursively. You can start with any paper. The order below is useful for reading several without repeating the appendices. The common cover problem remains open.
 
@@ -6,9 +6,9 @@ Each paper includes the statements and proofs in its folder. Appendices contain 
 
 ## General results
 
-1. [Étale towers and common quotients](towers/README.md) · [PDF](../../Papers/towers.pdf)
+1. [Towers of covers and common quotients](towers/README.md) · [PDF](../../Papers/towers.pdf)
 
-2. [Cohomology and interpolation on étale covers](sections/README.md) · [PDF](../../Papers/sections.pdf)
+2. [Cohomology and interpolation on covers](sections/README.md) · [PDF](../../Papers/sections.pdf)
 
 3. [Common covers of hyperelliptic curves](partners/README.md) · [PDF](../../Papers/partners.pdf)
 
@@ -34,7 +34,7 @@ Each paper includes the statements and proofs in its folder. Appendices contain 
 
 10. [Exact classes in characteristic three](tango/README.md) · [PDF](../../Papers/tango.pdf)
 
-11. [Correspondences in characteristic two](involutions/README.md) · [PDF](../../Papers/involutions.pdf)
+11. [Common covers in characteristic two](involutions/README.md) · [PDF](../../Papers/involutions.pdf)
 
 ## Applications to Roquette curves
 
@@ -42,6 +42,6 @@ Each paper includes the statements and proofs in its folder. Appendices contain 
 
 13. [Differential equations for a second map](equations/README.md) · [PDF](../../Papers/equations.pdf)
 
-14. [The Bolza and Roquette correspondences](bolza/README.md) · [PDF](../../Papers/bolza.pdf)
+14. [The Bolza and Roquette common covers](bolza/README.md) · [PDF](../../Papers/bolza.pdf)
 
 15. [Symmetries and quaternionic monodromy](orbits/README.md) · [PDF](../../Papers/orbits.pdf)

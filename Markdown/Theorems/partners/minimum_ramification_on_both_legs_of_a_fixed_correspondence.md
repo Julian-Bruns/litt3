@@ -1,4 +1,4 @@
-# Least simultaneous ramification of lifts of a prescribed correspondence
+# Least simultaneous ramification of lifts of a prescribed common cover
 
 Version 5. Fix finite separating maps \(v_i:L\to T_i\) on the **same** smooth connected projective curve and finite separating covers \(a_i:V_i\to T_i\), for any finite nonempty list over an algebraically closed field. The covers can have arbitrary wild, nonuniform or non-Galois ramification. Form the normalized simultaneous pullback over \(L\). Write \(\chi(X)=2g(X)-2,\ k_i=\deg v_i/\deg a_i\), and let
 \[
@@ -9,7 +9,7 @@ over its connected components. Among all actual connected simultaneous lifts \(\
  \min\frac{\deg\operatorname{Diff}(h_i)}{\deg\rho}
        =\chi(L)+b-k_i\chi(V_i).
 \]
-**The same component realizes every minimum.** Every simultaneous lift adds the same nonnegative excess to all these numbers. Equality holds exactly for étale refinements of minimizing components. All legs can be étale precisely when every \(k_i\chi(V_i)=\chi(L)+b\). This decides lifts over the prescribed correspondence; the unmarked problem still ranges over possible \(L,v_i\).
+**The same component realizes every minimum.** Every simultaneous lift adds the same nonnegative excess to all these numbers. Equality holds exactly for étale refinements of minimizing components. All legs can be étale precisely when every \(k_i\chi(V_i)=\chi(L)+b\). This decides lifts over the prescribed common cover; the unmarked problem still ranges over possible \(L,v_i\).
 
 **Computing \(b\) with nonuniform sheets.** Use the finite Galois closure over \(k(L)\) of the specified pulled-back algebras. Its group acts on the product of their sheet sets. For each global orbit \(\Omega\), let \(I_{Q,r}\) be the lower ramification groups at \(Q\in L\) in this closure, \(I_{Q,0}\) the inertia. Then \(b\) is the least of
 \[
@@ -27,7 +27,7 @@ over those orbits. Only finitely many terms are nonzero. Tame inertia requires o
 \]
 In particular \(u\) is étale exactly when \(m\mid e\) everywhere. The other leg \(v\) is étale exactly when \(h\) is tame and \(e\mid m\) everywhere. Both are étale exactly when \(h\) is tame and \(e=m\) everywhere. These tests are independent of the component; étale refinement of \(C\) multiplies each displayed sum by the refinement degree.
 
-The [weighted canonical-degree criterion](../towers/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md) allows markings of the source as well. For a hyperbolic endpoint \(Y\), an actual common étale span with \(V\) exists exactly when some étale cover \(C\to Y\) carries such a separating \(h\) with \(m\mid e\) everywhere and
+The [weighted canonical-degree criterion](../towers/divisible_fibres_and_orbifold_canonical_degree_certify_etale_common_lifts.md) allows markings of the source as well. For a hyperbolic endpoint \(Y\), a common cover with \(V\) exists exactly when some cover \(C\to Y\) carries such a separating \(h\) with \(m\mid e\) everywhere and
 \[
  2g(C)-2=(\deg h)\left(2g(T)-2+\sum_{t\in T}(1-1/m_t)\right).
 \]

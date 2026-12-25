@@ -11,7 +11,7 @@ Let \(D\) normalize the resulting image curve in the space of basepoint-free pen
 * the \(n\)-th step of \(E\) is maximal,
 * there is a **finite étale map** \(C\to D^{(-n)}\). On the \(e\)-th twists the map to \(D\) is this étale map followed by relative Frobenius of degree \(p^{n-e}\).
 
-Conversely, any complete curve of basepoint-free pencils on \(Z\) with such a maximal step supplies such a family on \(D^{(-n)}\) and its étale covers, for each \(1\le e\le n\). At \(p=3,\ e=1\) one can always use \(G=B_{1,C}\), the plane of exact forms.
+Conversely, any complete curve of basepoint-free pencils on \(Z\) with such a maximal step supplies such a family on \(D^{(-n)}\) and its covers, for each \(1\le e\le n\). At \(p=3,\ e=1\) one can always use \(G=B_{1,C}\), the plane of exact forms.
 
 ## Evaluation degree three
 
@@ -32,7 +32,7 @@ In **characteristic three**, on a fixed \(C\) the possible costs with \(h=3\) fo
  \text{there is a family with } h=3,\quad t>0 .
  }
 \]
-Here \(t\) is the subline degree. Such a family has \(r=t=(g_C-1)/2\). Thus the infimum over étale levels with \(h=3\) equals one precisely on the Fermat quartic class, and is at least **seven** elsewhere.
+Here \(t\) is the subline degree. Such a family has \(r=t=(g_C-1)/2\). Thus the infimum over covers with \(h=3\) equals one precisely on the Fermat quartic class, and is at least **seven** elsewhere.
 
 All indices occur for individual families. On the smooth quartic
 \[

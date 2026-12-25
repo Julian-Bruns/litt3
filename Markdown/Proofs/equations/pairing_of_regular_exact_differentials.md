@@ -14,7 +14,7 @@ This vanishes in the indicated case. Alternation gives the other trace using a p
 
 ## A maximal system with short zero orders
 
-Over the Frobenius twist, the bundle of locally exact forms has local basis \(dt,t\,dt,\ldots,t^{p-2}dt\) in a parameter. Its pairing is perfect by the same calculation as over the field. Longer terms of an exact form have order at least \(p\). Thus the order condition says precisely that the \(m\) sections remain independent in each fibre. They generate a trivial Lagrangian subbundle, so a perpendicular regular section belongs to it and has constant coefficients. All the hypotheses persist on an étale level.
+Over the Frobenius twist, the bundle of locally exact forms has local basis \(dt,t\,dt,\ldots,t^{p-2}dt\) in a parameter. Its pairing is perfect by the same calculation as over the field. Longer terms of an exact form have order at least \(p\). Thus the order condition says precisely that the \(m\) sections remain independent in each fibre. They generate a trivial Lagrangian subbundle, so a perpendicular regular section belongs to it and has constant coefficients. All the hypotheses persist on a cover.
 
 On a hyperelliptic source, pull back the full canonical series of the superspecial target. It consists of exact forms by the vanishing of Cartier, is isotropic on the source, generates the canonical line and has zero orders at most \(2m-2\). It must exhaust the kernel. The target is hyperelliptic since its canonical ratios pull back to functions on the hyperelliptic line of the source. Thus its canonical image is rational and the canonical map has degree two.
 

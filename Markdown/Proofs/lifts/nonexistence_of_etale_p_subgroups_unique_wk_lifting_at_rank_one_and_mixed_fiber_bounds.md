@@ -6,7 +6,7 @@
 \]
 Thus \(\operatorname{Lie}(q^\vee)\) is surjective, impossible if its kernel contains the Lie algebra of a nonzero multiplicative \(p\)-group. The same proof works after étale base change and restriction to an open. A nonzero torsion section would generate a nonzero constant subgroup on some open.
 
-For the slope, the de Rham bundle has degree zero. Indeed the graded pieces of its conjugate filtration are the Frobenius pullbacks of the two Hodge graded pieces in reverse order, so its degree equals \(p\) times itself. Kodaira–Spencer identifies the second Hodge piece with \(E\otimes T_X\), giving the slope. To exclude a multiplicative subgroup, trivialize the dual of the \(p\)-torsion of a proposed multiplicative subgroup on a finite étale cover. Its Lie algebra would embed a trivial bundle of positive rank in the pullback of \(E^\vee\), whose maximal slope stays negative by étale descent of the Harder–Narasimhan filtration.
+For the slope, the de Rham bundle has degree zero. Indeed the graded pieces of its conjugate filtration are the Frobenius pullbacks of the two Hodge graded pieces in reverse order, so its degree equals \(p\) times itself. Kodaira–Spencer identifies the second Hodge piece with \(E\otimes T_X\), giving the slope. To exclude a multiplicative subgroup, trivialize the dual of the \(p\)-torsion of a proposed multiplicative subgroup on a cover. Its Lie algebra would embed a trivial bundle of positive rank in the pullback of \(E^\vee\), whose maximal slope stays negative by étale descent of the Harder–Narasimhan filtration.
 
 ## The two ordinary factors
 

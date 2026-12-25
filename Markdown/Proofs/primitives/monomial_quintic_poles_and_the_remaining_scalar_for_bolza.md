@@ -4,7 +4,7 @@
 
 ## A pencil of local primitives
 
-Fix \(\theta^2=K\) and take a line \(L\) of degree \(l=\rho b\), first clearing denominators by covers. Prime-to-five degrees are available by cyclic covers. For factors of five first obtain positive five-rank using an [ordinary Prym](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes), then use étale cyclic covers of degree five. The [exact-square theorem](the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) gives a section \(w\) of \(\theta L^{-5}\) with simple zeros \(J\) and \(C(w^2)=0\) in local frames. For \(R_q:y^2=x^q-x\), \(q=5^n\), the exact form \(dx/y=-2\,dy\) has order \(q-3\) at infinity and no other zeros or poles, giving \(\delta_X\le2/(q-3)\).
+Fix \(\theta^2=K\) and take a line \(L\) of degree \(l=\rho b\), first clearing denominators by covers. Prime-to-five degrees are available by cyclic covers. For factors of five first obtain positive five-rank using an [ordinary Prym](../sections/finite_etale_covers_kill_first_cohomology_of_positive_line_bundles.md#trivializing-infinitesimal-prym-classes), then use cyclic covers of degree five. The [exact-square theorem](the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md) gives a section \(w\) of \(\theta L^{-5}\) with simple zeros \(J\) and \(C(w^2)=0\) in local frames. For \(R_q:y^2=x^q-x\), \(q=5^n\), the exact form \(dx/y=-2\,dy\) has order \(q-3\) at infinity and no other zeros or poles, giving \(\delta_X\le2/(q-3)\).
 
 In a frame of \(L\) take a local regular primitive \(r\) of \(w^2\). The two sections
 \[

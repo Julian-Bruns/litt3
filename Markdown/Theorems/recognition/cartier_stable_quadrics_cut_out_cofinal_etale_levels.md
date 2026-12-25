@@ -17,7 +17,7 @@ The conditions concern three individual classes in \(J\). In particular the same
 
 ## Cofinal covers
 
-Over any algebraically closed field of characteristic \(p>0\), every smooth projective connected curve \(X\) of genus at least two has cofinally many connected finite étale covers \(D\to X\) with the following properties. Cofinal means that each given connected finite étale level is dominated by one of these covers.
+Over any algebraically closed field of characteristic \(p>0\), every smooth projective connected curve \(X\) of genus at least two has cofinally many covers \(D\to X\) with the following properties. Cofinal means that each given cover is dominated by one of these covers.
 
 1. The [Cartier-stable system](../../Definitions/cartier_quadrics.md) \(U(D)\) generates \(\omega_D\), embeds \(D\), and separates jets of length \(p\) at every point.
 2. The common zero set of \(Q(D)\) in \(\mathbf P(U(D)^\vee)\) is exactly \(D\), as a set over every algebraically closed extension.

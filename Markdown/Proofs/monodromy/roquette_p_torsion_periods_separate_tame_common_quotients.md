@@ -2,7 +2,7 @@
 
 By [complementation of the Dieudonné words](../partners/cartier_block_lengths_on_roquette_curves_and_their_separable_quotients.md#complementation-of-the-dieudonné-words), every dimension is \(2^{1+v_2(j)}\) times a divisor of the odd part of \(j\). This gives both assertions on dimensions.
 
-For a finite separating map \(X\to D\) of degree prime to \(p\), norm after pullback on Jacobians is multiplication by the degree. Hence \(JD[p]\) is a direct summand of \(JX[p]\). Distinct valuations give disjoint lists of indecomposable types, so a common such \(D\) has genus zero. For an actual cored span take the [common effective orbicurve](../../Theorems/towers/cored_orbifold_bridge.md) and its coarse curve \(D\). In the tame case its canonical degree is \(p\)-integral, since all its inertia orders are prime to \(p\). For \(p\ge5\) the canonical degree \(p^j-3\) of each endpoint is a unit at \(p\). The atlas degree formula then forces both degrees over \(D\) to be prime to \(p\).
+For a finite separating map \(X\to D\) of degree prime to \(p\), norm after pullback on Jacobians is multiplication by the degree. Hence \(JD[p]\) is a direct summand of \(JX[p]\). Distinct valuations give disjoint lists of indecomposable types, so a common such \(D\) has genus zero. For an actual cored common cover take the [common effective orbicurve](../../Theorems/towers/cored_orbifold_bridge.md) and its coarse curve \(D\). In the tame case its canonical degree is \(p\)-integral, since all its inertia orders are prime to \(p\). For \(p\ge5\) the canonical degree \(p^j-3\) of each endpoint is a unit at \(p\). The atlas degree formula then forces both degrees over \(D\) to be prime to \(p\).
 
 ## Mixed norms over a prime-to-characteristic Galois refinement
 

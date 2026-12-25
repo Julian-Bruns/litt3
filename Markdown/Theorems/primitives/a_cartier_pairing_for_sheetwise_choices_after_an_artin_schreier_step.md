@@ -4,7 +4,7 @@ Let \(X\) be a smooth projective connected hyperbolic curve in characteristic \(
 
 For every \(F\)-fixed class \(\chi\in H^1(\mathcal O_X(-D))\) there is a class \(\beta\in H^1(\mathcal O_X)\), well-defined modulo the stable part, with the following properties.
 
-1. On a connected finite étale cover one can represent the pullback of \(\beta\) by **one of the choices \(\mathbf F_p a_P\) on each sheet** over \(P\), with no other poles. One cyclic step of order at most \(p\), followed by an elementary abelian \(p\)-step, suffices.
+1. On a cover one can represent the pullback of \(\beta\) by **one of the choices \(\mathbf F_p a_P\) on each sheet** over \(P\), with no other poles. One cyclic step of order at most \(p\), followed by an elementary abelian \(p\)-step, suffices.
 2. For every regular \(\eta\) with \(C^m\eta=0\), \(m\ge1\), the Serre pairing is given by
 \[
            \langle\beta,\eta\rangle^{1/p^m}
@@ -20,7 +20,7 @@ Let \(L\) be a finite locally constant étale \(\mathbf F_p\)-sheaf, \(E=\mathca
 
 The same conclusions hold with the following conventions.
 
-* The allowed scalar principal parts are all contractions of the specified part with \(L_P^\vee\). First trivialize \(L\) on a connected finite étale cover. A further elementary abelian \(p\)-cover allows the simultaneous sheet choices and another kills a stable error.
+* The allowed scalar principal parts are all contractions of the specified part with \(L_P^\vee\). First trivialize \(L\) on a cover. A further elementary abelian \(p\)-cover allows the simultaneous sheet choices and another kills a stable error.
 * Take \(h\) with locally constant differences in \(k\otimes_{\mathbf F_p} L\). If the pole orders are at most \(p^m\), then \(C^m(h\eta)\) is a section of \(K_X(D)\otimes E\), by applying Cartier in constant frames. Use this range for the formula.
 
 The construction is simultaneous for a tuple of principal parts, using the same \(\chi\) and the same sheetwise contractions in all coordinates.

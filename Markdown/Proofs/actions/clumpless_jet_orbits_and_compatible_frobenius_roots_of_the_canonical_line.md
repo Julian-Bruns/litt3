@@ -152,10 +152,10 @@ Assume \(1<D<\infty\) and \(D+1\) free. The argument works also for an exponent 
 
 Choose a lift of \(z+z^{D+1}\) to \(H_\infty\). It has no quadratic term and \(f'^\lambda=1+c z^e+\cdots\) with \(c\ne0\). Thus \(f(z)^{je}=z^{je}+O(z^{(j+2)e})\). Acting on \(z^{je}\) gives a nonzero coefficient at \((j+1)e\) whenever in range. Scaling isolates the new monomial. Every nonzero stable subspace contains \(1\) by translation, so the indicated span is the smallest. Its dimension gives the claimed rank.
 
-## Projective spans
+## Projective common covers
 
-In a finite connected diagram of finite étale spans, every infinite orbit meets each vertex densely by finiteness of the legs and connectedness. One projective vertex \(V\) of genus different from one ensures that \([\omega]\) is non-torsion and \(h\le v_p(2g(V)-2)\) by degree. On every projective vertex \(W\) we obtain \(D\mid 2g(W)-2\).
+In a finite connected diagram of common covers, every infinite orbit meets each vertex densely by finiteness of the legs and connectedness. One projective vertex \(V\) of genus different from one ensures that \([\omega]\) is non-torsion and \(h\le v_p(2g(V)-2)\) by degree. On every projective vertex \(W\) we obtain \(D\mid 2g(W)-2\).
 
-For a single clumpless projective span the compatible lines are the [invariant line bundles of Krishnamoorthy, Definition 8.1](https://msp.org/ant/2018/12-5/ant-v12-n5-p05-p.pdf#page=31). The genus restriction is automatic. By [Riemann–Hurwitz](https://stacks.math.columbia.edu/tag/0C1D) the three genera are all zero, all one or all at least two. In genus zero the legs are isomorphisms. In genus one choose origins making both legs isogenies. Each orbit on the source lies in a coset of the sum of their two finite kernels. Both cases give finite orbits.
+For a single clumpless projective common cover the compatible lines are the [invariant line bundles of Krishnamoorthy, Definition 8.1](https://msp.org/ant/2018/12-5/ant-v12-n5-p05-p.pdf#page=31). The genus restriction is automatic. By [Riemann–Hurwitz](https://stacks.math.columbia.edu/tag/0C1D) the three genera are all zero, all one or all at least two. In genus zero the legs are isomorphisms. In genus one choose origins making both legs isogenies. Each orbit on the source lies in a coset of the sum of their two finite kernels. Both cases give finite orbits.
 
 The distinction for diagrams matters. The self-arrow \([p+1]\) on an elliptic curve is finite étale with infinite inverse orbits and preserves an invariant differential. Conversely the affine automorphisms of \(\mathbf A^1\) act transitively on nonzero tangent vectors. Their affine frames give \(H_n=\mathbf G_m\) at every order and \(h=\infty\).

@@ -8,7 +8,7 @@ Put \(b=g-1\). The maximum of \(b\operatorname{rk}Q-\deg Q\) over quotients incl
 
 The maximum is unchanged by Frobenius direct image. Indeed the direct image of a semistable factor is semistable by [Sun’s theorem](https://arxiv.org/abs/math/0611360), applied to its stable factors of equal slope. Its rank is multiplied by \(p\) and its slope becomes \(b+(\mu-b)/p\) by Riemann–Roch. Thus the transformed filtration is still the Harder–Narasimhan filtration and every contribution is unchanged. Direct image is exact.
 
-For the first hypothesis the maximum is strictly less than \(b\). Take a cyclic étale cover \(X_1\to X\) of prime degree \(d>(n+1)r\) outside the avoided primes and \(p\). Fix a point \(x\) of \(X_1\). For any quotient \(Q\) of the pullback of \(E\), of rank \(s>0\),
+For the first hypothesis the maximum is strictly less than \(b\). Take a cyclic cover \(X_1\to X\) of prime degree \(d>(n+1)r\) outside the avoided primes and \(p\). Fix a point \(x\) of \(X_1\). For any quotient \(Q\) of the pullback of \(E\), of rank \(s>0\),
 \[
  \deg Q-(s-1)(g_{X_1}-1)\ge d.
 \]

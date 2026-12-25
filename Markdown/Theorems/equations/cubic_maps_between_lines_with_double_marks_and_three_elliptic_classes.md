@@ -23,11 +23,11 @@ The three elliptic curves with
 \[
                  j=1\quad\text{or}\quad j^2+j+2=0
 \]
-admit simultaneous maps from one smooth connected genus-thirteen curve, each of degree 48 with one uniformly double fibre and no other ramification. In particular their [once-double-marked atlases](../partners/one_marked_elliptic_atlases_and_bolza.md) share a common finite étale cover. The same class is represented by the seven double marks
+admit simultaneous maps from one smooth connected genus-thirteen curve, each of degree 48 with one uniformly double fibre and no other ramification. In particular their [once-double-marked atlases](../partners/one_marked_elliptic_atlases_and_bolza.md) share a common cover. The same class is represented by the seven double marks
 \[
                   \{\infty\}\ \cup\ \{x:x^6+2x^4+2=0\}.
 \]
 
-Thus all three elliptic cases in this list admit the [two-step cycle at eight branch values](eight_branch_values_in_the_bolza_pencil_test.md) on an étale level. The elliptic joint image of that cycle still has \(j=1\). This does not decide whether the minimum is six.
+Thus all three elliptic cases in this list admit the [two-step cycle at eight branch values](eight_branch_values_in_the_bolza_pencil_test.md) on a cover. The elliptic joint image of that cycle still has \(j=1\). This does not decide whether the minimum is six.
 
 [Proof](../../Proofs/equations/cubic_maps_between_lines_with_double_marks_and_three_elliptic_classes.md)

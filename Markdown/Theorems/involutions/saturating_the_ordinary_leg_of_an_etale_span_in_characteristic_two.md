@@ -1,10 +1,10 @@
-# Saturating the ordinary leg of an étale span in characteristic two
+# Saturating the ordinary leg of a common cover in characteristic two
 
 Over an algebraically closed field of characteristic two, let
 \[
                 S\ \xleftarrow{\ n\ }\ C\ \xrightarrow{\ m\ }\ H
 \]
-be finite étale with smooth projective connected curves, \(S\) of genus two and two-rank zero, \(H\) ordinary hyperbolic of any genus. Factor out successive connected étale double covers from the target end of \(C\to H\) as long as possible. Denote the resulting ordinary target by \(H'\), and put \(r=\deg(C/H')\).
+be finite étale with smooth projective connected curves, \(S\) of genus two and two-rank zero, \(H\) ordinary hyperbolic of any genus. Factor out successive degree 2 covers from the target end of \(C\to H\) as long as possible. Denote the resulting ordinary target by \(H'\), and put \(r=\deg(C/H')\).
 
 * \(n\) is even and \(r\ge4\). In particular the ordinary leg cannot have degree \(2^a\) or \(3\cdot2^a\) **if the whole indicated power of two factors into doubles**.
 * If \(r\) is even, then
@@ -14,7 +14,7 @@ be finite étale with smooth projective connected curves, \(S\) of genus two and
   \]
   There is no restriction on either monodromy group.
 
-Consequently **every such span has \(n\ge8\)**. At eight both endpoints have genus two, neither leg factors through an étale double of its target, and the source has two-rank four or five.
+Consequently **every such common cover has \(n\ge8\)**. At eight both endpoints have genus two, neither leg factors through a degree 2 cover of its target, and the source has two-rank four or five.
 
 ## Trace bound in any characteristic
 

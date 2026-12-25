@@ -1,6 +1,6 @@
 # A common wild quotient for the Klein quartic, Fermat seven and an ordinary genus-two curve
 
-Over an algebraically closed field of characteristic two the following curves share a common finite étale cover. In fact each is a [curve atlas](../../Definitions/orbifolds.md) of the **same** quotient of the line.
+Over an algebraically closed field of characteristic two the following curves share a common cover. In fact each is a [curve atlas](../../Definitions/orbifolds.md) of the **same** quotient of the line.
 
 | Curve | Model | Degree to the quotient |
 |---|---|---|
@@ -15,7 +15,7 @@ The quotient is \([B/\mathrm{GL}_3(\mathbf F_2)]\). Its coarse coordinate \(R\) 
 \]
 On \(H_c\) take \(s=(t^2+t)/c,\ J=s^3+s,\ R=(J+1)^7/J^6\). For \(H=H_1\) this is also \(R=(I+1)^7/I^4\), \(I=(t^2+t+1)^3/(t^2+t)^2\). A single genus-29 source maps étale to each \(H_c\) in degree \(28\), to \(B,C_7\) in degree \(14\), and to Fermat seven in degree two.
 
-For **any** smooth projective connected hyperbolic \(Y\), sharing a cover with this class is equivalent to either requirement on some connected finite étale level over \(Y\).
+For **any** smooth projective connected hyperbolic \(Y\), sharing a cover with this class is equivalent to either requirement on some cover over \(Y\).
 
 * A separating map to the line with exactly the two stated completed fields on every sheet and no further ramification.
 * A map to the line ramified only over \(0,1,\infty\) with index seven on **every** sheet there.

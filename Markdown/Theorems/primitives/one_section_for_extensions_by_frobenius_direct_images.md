@@ -1,6 +1,6 @@
 # One section for extensions by Frobenius direct images
 
-Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field \(k\) of characteristic \(p>0\). Use absolute Frobenius. Write \(H^i_\infty\) for the limit over pointed connected finite étale levels and \(N=H^1_\infty(\mathcal O)\). Fix a positive line \(A\), powers \(q_i=p^{a_i}\ge1\) and classes
+Let \(X\) be smooth projective connected of genus at least two over an algebraically closed field \(k\) of characteristic \(p>0\). Use absolute Frobenius. Write \(H^i_\infty\) for the limit over pointed covers and \(N=H^1_\infty(\mathcal O)\). Fix a positive line \(A\), powers \(q_i=p^{a_i}\ge1\) and classes
 \[
         \beta_i\in H^1(X,A^{-q_i}),\qquad 1\le i\le r .
 \]

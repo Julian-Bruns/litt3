@@ -4,7 +4,7 @@
 
 One tower admits many choices of base curve. Its symmetries act both on the choices of base and on the local systems that come from families of abelian varieties. We first control stabilizers, then use Witt lifts and Frobenius fields to detect when two translates encode the same family. This gives bounds on possible degrees in the cases where those data can be compared.
 
-The PDF includes the necessary proofs from [Étale towers and common quotients](../towers/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Finite actions, jets and deformations](../actions/README.md), [Abelian schemes and Witt lifts](../lifts/README.md), [Differential equations for a second map](../equations/README.md), [The Bolza and Roquette correspondences](../bolza/README.md).
+The PDF includes the necessary proofs from [Towers of covers and common quotients](../towers/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Finite actions, jets and deformations](../actions/README.md), [Abelian schemes and Witt lifts](../lifts/README.md), [Differential equations for a second map](../equations/README.md), [The Bolza and Roquette common covers](../bolza/README.md).
 
 ## Fields, stabilizers and local groups
 

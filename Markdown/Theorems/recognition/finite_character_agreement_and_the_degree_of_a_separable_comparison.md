@@ -12,14 +12,14 @@ Write \(r\) for the genus of the curve with field \(k(X)\cap k(Y)\), setting \(r
 
 In particular for \(m_0>\sqrt{de}\), **all** characters from \(Y\) come from \(X\) on \(C\) exactly when \(g\) factors through \(f\). Equality of the two pulled-back character spaces then means the two targets are the same quotient up to isomorphism. For ordinary \(Y\) the one-sided test only needs \(m_0^2 m_p>de\). These tests hold on every étale change, using the degrees and ordinarity there. They apply even when a degree has a common factor with \(m\).
 
-## A finite test for extracting an étale span
+## A finite test for extracting a common cover
 
-Lift \(f,g\) to their largest intermediate étale covers of \(X,Y\), respectively. On the same source compare characters of these two lifted targets with any **invertible** \(m\) above the threshold for the lifted degrees.
+Lift \(f,g\) to their largest intermediate covers of \(X,Y\), respectively. On the same source compare characters of these two lifted targets with any **invertible** \(m\) above the threshold for the lifted degrees.
 
-* Equality detects exactly when the original maps factor together through a genuine common étale cover.
+* Equality detects exactly when the original maps factor together through a common cover.
 * Inclusion in the displayed direction detects exactly when the joint normalization is étale over \(X\).
 
-Thus invertible \(m>\sqrt{de}\) for the original degrees also suffices. If the original maps are themselves an étale span of **least genus**, no two proper intermediate quotients on the two sides can give either inclusion above the threshold. In fact for intermediate quotients \(A,B\) with \(A\to X,\ B\to Y\), inclusion of the characters from \(B\) in those from \(A\) forces \(A=C\).
+Thus invertible \(m>\sqrt{de}\) for the original degrees also suffices. If the original maps are themselves a common cover of **least genus**, no two proper intermediate quotients on the two sides can give either inclusion above the threshold. In fact for intermediate quotients \(A,B\) with \(A\to X,\ B\to Y\), inclusion of the characters from \(B\) in those from \(A\) forces \(A=C\).
 
 For [independent comparisons with arbitrarily small different](../pencils/arbitrarily_small_relative_different_from_two_branch_values.md), any fixed finite character agreement away from the characteristic can still be imposed after changing the source and equalizing the genera of the preliminary levels. The degree threshold changes with the source.
 

@@ -18,7 +18,7 @@ There are \(j(q+1)\) points over the source marks. Outside these, a tame index o
 
 For the additional Wronskian assertion on a full set, use the even-degree model with infinity off the marks. A basis over \(p\)-th powers is \(x^i\eta_q,\ 0\le i<b,\ \eta_q=dx/y\). Its Wronskian is a nonzero constant times \(\eta_q^b(dx)^c\) with \(c=\binom b2\). This has order \(c\) at each mark, zero at other finite points, and \(b(q-p)/2\) above infinity, divisible by \(p\).
 
-## A transverse space on the first double cover
+## A transverse space on the first degree 2 cover
 
 For a proper subfield, the branch marks of \(R_r\) form a proper subset of those of \(R_q\). The distinct quadratic fields have connected compositum. At a shared mark the unique tame quadratic local extension cancels; the projection to \(R_q\) is étale. The other projection ramifies over the two points above each of the \(q-r\) additional values. Put \(z=y_q/y_r\). Relative to \(\eta_q\) the spaces are \(L,zL\), where \(L\) has basis \(1,x,\dots,x^{b-1}\) over \(k(V)^p\). At an added mark \(x=c_0\) one has \(\operatorname{ord}(x-c_0)=2,\operatorname{ord}(z)=1\). In the translated monomial bases, possible valuation residues of the first space are \(0,2,\dots,p-3\); those of the second are \(1,3,\dots,p-2\). Distinct residues in each expansion prevent cancellation. The spaces therefore span \(p-1\) independent directions; this is the full rational Cartier kernel by the separating-parameter basis. Every direction in either basis is represented by a pulled-back global Cartier-killed form.
 
