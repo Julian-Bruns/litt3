@@ -9,7 +9,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on éta
 ## Degrees, slopes and rigidity
 
 - [Hodge degrees and Hasse multiplicities on an étale tower](normalized_hodge_higgs_spectra_of_abelian_schemes.md)
-- [Rigidity and finiteness in bounded dimension](rigidity_and_cartier_duality_of_arakelov_tight_abelian_schemes.md)
+- [Rigidity, unit-root dichotomy, and finiteness for Arakelov-tight abelian schemes](rigidity_and_cartier_duality_of_arakelov_tight_abelian_schemes.md)
 - [Slope bounds for a maximal Kodaira–Spencer map](hodge_bundle_semistability_and_crystalline_degeneration_for_arakelov_tight_families.md)
 - [Growth of every old Jacobian factor in alternating Galois closures](strict_growth_of_every_old_jacobian_factor_in_alternating_galois_closures.md)
 
