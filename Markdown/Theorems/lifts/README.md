@@ -4,7 +4,7 @@
 
 Pullback and Weil restriction transport a family of abelian varieties in opposite directions along an étale cover. This makes its normalized Hodge degree a test of the whole tower. At the maximal degree, lifting the family with its base imposes a condition at each nonordinary fibre. We derive the local obstruction and use it to compare the lifts supplied by different correspondences.
 
-The PDF includes the necessary proofs from [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md).
+The PDF includes the necessary proofs from [Cohomology and interpolation on étale covers](../sections/README.md), [Common covers of hyperelliptic curves](../partners/README.md), [Cyclic quotients and approximate covers](../pencils/README.md).
 
 ## Degrees, slopes and rigidity
 

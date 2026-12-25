@@ -122,7 +122,44 @@ For the explicit hyperelliptic family \(y^2=\prod_{i=1}^{g+3}(x-a_i)\prod_{j=1}^
 
 Work over \(k=\overline{\mathbf F}_2\).
 
-### Every genus \(g\ge2\)
+### Every curve of odd genus \(g=2m+1\ge3\) in \(\mathcal M_g(\overline{\mathbf F}_2)\)
+
+Fix an odd genus \(g=2m+1\ge3\) (\(m\ge1\)) and **any** smooth projective connected curve \(X\in\mathcal M_g(k)\) (hyperelliptic or non-hyperelliptic). By [triple ramification in characteristic two](../pencils/triple_ramification_by_elementary_modifications_in_characteristic_two.md), choosing \(d\ge21g+29\) with \(d\equiv a(X)+g-1\pmod2\), there exists a separable morphism \(\pi_0:X\to\mathbf P^1\) of degree \(d\) all of whose ramification points \(P_1,\dots,P_b\in X(k)\) have tame ramification index \(3\) and pairwise distinct branch values \(c_1,\dots,c_b\in\mathbf P^1(k)\). By Riemann–Hurwitz (each tame index-\(3\) point has different exponent \(2\)), \(2g-2=-2d+2b\), so \(b=d+g-1>m\). Applying \(\mathrm{PGL}_2(k)\), assume \(c_1,\dots,c_b\in\mathbf A^1(k)\).
+
+Fix an odd integer \(n\ge3\), let \(\mathcal W=\underline{\operatorname{Hom}}_{\mathcal M_g[n]}^d(\mathcal C,\mathbf P^1_{\mathcal M_g[n]})\) be the finite-type Hom-scheme with universal genus-\(g\) curve \(\mathcal X_{\mathcal W}\to\mathcal W\) and map \(\Pi:\mathcal X_{\mathcal W}\to\mathbf P^1_{\mathcal W}\), and pass to the \(b\)-fold fibre product \(\widetilde{\mathcal W}=\mathcal X_{\mathcal W}\times_{\mathcal W}\dots\times_{\mathcal W}\mathcal X_{\mathcal W}\) parameterizing \((X,\alpha_n,\pi,P_1,\dots,P_b)\). Let \(\widetilde{\mathcal W}^\circ\subseteq\widetilde{\mathcal W}\) be the open subscheme where \(\pi\) is fibrewise separable and the image sections \(c_i=\pi(P_i)\) (\(1\le i\le b\)) are pairwise disjoint, defining a morphism \(\beta:\widetilde{\mathcal W}^\circ\to U_b=(\mathbf P^1)^b\setminus\Delta\). Inside \(\widetilde{\mathcal W}^\circ\), let \(\mathcal W^{\mathrm{trip,ord}}\subseteq\widetilde{\mathcal W}^\circ\) be the **closed** subscheme defined by the equisingular triple-ramification conditions
+\[
+  \Pi^*\mathcal I_{c_i} \;\subseteq\; \mathcal I_{\mathcal P_i}^3 \qquad (1\le i\le b),
+\]
+cut out by the vanishing of the induced sections of the rank-\(3\) locally free sheaves \(p_*(\mathcal O_{\mathcal X}/\mathcal I_{\mathcal P_i}^3)\otimes(\Pi^*\mathcal I_{c_i}|_{\mathcal P_i})^\vee\). On every geometric fibre \(X_s\) of \(\mathcal W^{\mathrm{trip,ord}}\), each \(P_i\) has ramification index \(e_i\ge3\) (with different exponent \(\delta_{P_i}=2\) if \(e_i=3\), and \(\delta_{P_i}\ge3\) if \(e_i\ge4\), since \(e_i=4\) is wild with \(\delta\ge4\)). Because \(2b=2d+2g-2=\deg\operatorname{Diff}(\pi_s)=\sum_{Q\in X_s}\delta_Q(\pi_s)\ge\sum_{i=1}^b\delta_{P_i}(\pi_s)\ge2b\), equality holds everywhere: every \(P_i\) has exact ramification index \(3\) and \(\pi_s\) is automatically étale on \(X_s\setminus\{P_1,\dots,P_b\}\).
+
+We verify that \(\beta:\mathcal W^{\mathrm{trip,ord}}\to U_b\) is **étale** via the formal criterion. Let \(A'\twoheadrightarrow A\) be any surjection of \(k\)-algebras with square-zero kernel \(I\), let \((X_A,\alpha_{n,A},\pi_A,P_{1,A},\dots,P_{b,A})\in\mathcal W^{\mathrm{trip,ord}}(A)\), and let \((c_{1,A'},\dots,c_{b,A'})\in U_b(A')\) lift \((c_{1,A},\dots,c_{b,A})\).
+
+* Away from \(\mathcal B_{A'}=\bigsqcup_{i=1}^b c_{i,A'}\), \(\pi_A\) is finite étale and admits a unique finite étale lift over \(\mathbf P^1_{A'}\setminus\mathcal B_{A'}\) up to unique isomorphism.
+* Near a geometric point \(\bar y\) on \(c_{i,A}\) with local equation \(x_i=x-c_{i,A'}\), let \(R_A,R_{A'}\) be the strict henselizations of \(\mathbf P^1_A,\mathbf P^1_{A'}\) at \(\bar y\). Over \(R_A\), \(\pi_{A,*}\mathcal O_{X_A}\otimes R_A\) splits as \(d-3\) étale copies of \(R_A\) plus one finite free rank-\(3\) local \(R_A\)-algebra \(S_A\) equipped with a section ideal \(\mathcal I_A=(z_0)\) satisfying \(x_i\in\mathcal I_A^3\). The surjection \(S_A/x_iS_A\twoheadrightarrow S_A/\mathcal I_A^3\) between free rank-\(3\) \(A\)-modules is an isomorphism, so \(x_i=u z_0^3\) for a unit \(u\in S_A^\times\). Since \(3=1\in k^\times\) and \(S_A\) is strictly henselian, \(u=w^3\) for some \(w\in S_A^\times\); setting \(z=wz_0\) gives \(\mathcal I_A=(z)\) and \(S_A\cong R_A[z]/(z^3-x_i)\) by Nakayama's lemma.
+* Over \(R_{A'}\), \(S_{A'}:=R_{A'}[z]/(z^3-x_i)\) with \(\mathcal I_{A'}=(z)\) provides a smooth rank-\(3\) lift satisfying \(x_i\in\mathcal I_{A'}^3\). For any other smooth rank-\(3\) lift \((S'_{A'},\mathcal I'_{A'})\) with \(x_i\in(\mathcal I'_{A'})^3\), the same rank-\(3\) surjection gives \(x_iS'_{A'}=(\mathcal I'_{A'})^3\); picking a generator \(z'_0\in\mathcal I'_{A'}\) lifting \(z\) gives \(x_i=u'(z'_0)^3\) with \(u'=1+\delta\) (\(\delta\in I S'_{A'}\), \(\delta^2=0\)). Since \((1+\delta)^3=1+\delta\) in characteristic \(2\) modulo \(I^2=0\), setting \(z'=(1+\delta)z'_0\in\mathcal I'_{A'}\) gives \((z')^3=x_i\), \(\mathcal I'_{A'}=(z')\), and \(z'\equiv z\pmod{IS'_{A'}}\), yielding an isomorphism \((S_{A'},\mathcal I_{A'})\xrightarrow{\sim}(S'_{A'},\mathcal I'_{A'})\) lifting \(\mathrm{id}_{S_A}\). Finally, any \(R_{A'}\)-automorphism \(\phi\) of \(S_{A'}\) lifting \(\mathrm{id}_{S_A}\) has \(\phi(z)=z+a+bz+cz^2\) with \(a,b,c\in I R_{A'}\); cubing modulo \(I^2=0\) in characteristic \(2\) yields
+  \[
+    x_i = \phi(z)^3 = z^3 + z^2(a+bz+cz^2) = x_i + bx_i + cx_i z + a z^2,
+  \]
+  forcing \(a=0\) and \(bx_i=cx_i=0\) in \(I R_{A'}\). Since \(\mathbf P^1_{A'}/A'\) and \(R_{A'}/(x_i)\cong A'\) are flat over \(A'\), \(x_i\) is a non-zerodivisor on \(I R_{A'}\cong I\otimes_{A'}R_{A'}\), forcing \(b=c=0\) and \(\phi=\mathrm{id}\).
+
+By étale descent and unique lifting of the prime-to-\(2\) level-\(n\) structure \(\alpha_{n,A}\), \(\beta:\mathcal W^{\mathrm{trip,ord}}\to U_b\) is étale.
+
+Now choose any \(\lambda_1,\dots,\lambda_m\in k^\times\) and define \(\ell:\mathbf A^1_t\to(\mathbf P^1)^b\) by
+\[
+  \ell(t) = (c_1+\lambda_1 t,\dots,c_m+\lambda_m t,\,c_{m+1},\dots,c_b).
+\]
+Put \(S_0=\ell^{-1}(U_b)\subset\mathbf A^1_t\) (containing \(t=0\)), and let \(S\) be the connected component of \(S_0\times_{U_b}\mathcal W^{\mathrm{trip,ord}}\) through \(s_0=(0,(X,\alpha_n,\pi_0,P_1,\dots,P_b))\). Then \(S\) is a smooth irreducible curve over \(k=\overline{\mathbf F}_2\) with \(\mathcal X_{s_0}\cong X\), carrying \(\pi:\mathcal X\to\mathbf P^1_x\times S\) and pairwise disjoint ramification sections \(\mathcal P_1,\dots,\mathcal P_b\subset\mathcal X\) over \(b_j(t)=c_j+\lambda_j t\) (\(1\le j\le m\)) and \(b_j(t)=c_j\) (\(m+1\le j\le b\)). Put \(\mathcal D=2\mathcal P_1+\dots+2\mathcal P_m\) (fibre degree \(2m=g-1\)), and let \(\widetilde V_0\) be the unique meromorphic lift of \(\partial_t\) on \(\mathcal X\) killing \(x\).
+
+* Outside \(\bigcup_{j=1}^b\mathcal P_j\), \(\pi\) is étale, so \(\widetilde V_0\) is regular.
+* At \(Q\in\mathcal P_j\) over \((b_j(t_0),s)\), the local cube-root normalization above gives \(\widehat{\mathcal O}_{\mathcal X,Q}\cong k[[z_j,t-t_0]]\) with \(\pi^*(x)=b_j(t)+z_j^3\). Differentiating along \(\widetilde V_0\) in characteristic \(2\) yields \(0=b_j'(t)+z_j^2\widetilde V_0(z_j)\), so \(\widetilde V_0=\partial_t\) is regular for \(m+1\le j\le b\) (where \(b_j'(t)=0\)) and
+  \[
+    \widetilde V_0 = \partial_t + \frac{\lambda_j}{z_j^2}\partial_{z_j} \qquad (1\le j\le m)
+  \]
+  has exact pole order \(2\) along \(\mathcal P_j\).
+
+Thus \(\widetilde V_0\in H^0(\mathcal X,\mathcal E^{(\mathcal D)})\) is a global lift of \(\partial_t\) whose principal part on every fibre \(X_s\) (\(s\in S(k)\)) has exact pole divisor \(D_s=2P_1(s)+\dots+2P_m(s)\) of degree \(g-1\). By Part 1, the Kodaira–Spencer class \(v(s)=\mathrm{KS}(\partial_t)_s\) lies in \(\mathcal S_{X_s}^{\mathrm{tot}}\) (nonzero, with strictly and strongly semistable \(E_{v(s)}\)) at every \(s\in S(k)\), so \(\mu:S\to\mathcal M_g\) is unramified everywhere and Part 3 yields compactness of \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\) over \(K_0=\overline{\mathbf F_2(S)}\).
+
+### Every genus \(g\ge2\) in \(\mathcal H_g(\overline{\mathbf F}_2)\)
 
 Fix \(g\ge2\) and \(g\) distinct elements \(a_1,\dots,a_g\in k\), and set \(h(x)=\prod_{i=1}^g(x-a_i)\), \(p(x)=\prod_{i=1}^{g-1}(x-a_i)\), and \(r(x)=(x-a_g)^2h'(x)^2\). Over \(S=\mathbf A^1_t\setminus\{0\}\), consider the smooth projective hyperelliptic family
 \[
