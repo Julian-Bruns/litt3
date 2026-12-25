@@ -30,6 +30,7 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on cove
 - [Rank-one Cartier–Hasse solutions and nilpotent projective opers](explicit_bijection_between_simple_zero_cartier_hasse_solutions_and_nilpotent_pgl2_opers.md)
 - [Self-duality and slope bounds for Raynaud–Cartier bundles](weight_three_raynaud_cartier_duality_char_three_shimura_positivity_and_mochizuki_oper_bound.md)
 - [Crystalline uniqueness and the ordinarity test in characteristic three](crystalline_uniqueness_of_mochizuki_ordinary_liftings_and_mod_five_shimura_uniqueness_of_bolza.md)
+- [Existence of Mochizuki-ordinary $p$-divisible groups, unconditional crystalline freeness, and invariant adjoint trace fields](existence_of_mochizuki_ordinary_p_divisible_groups_and_crystalline_companions.md)
 
 ## Quaternionic families and their monodromy
 
