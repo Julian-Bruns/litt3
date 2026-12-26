@@ -37,4 +37,5 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on cove
 - [A unit differential on an approximate cover with no factor of bounded ramification](affine_covers_with_a_nowhere_vanishing_exact_differential_and_no_factor_of_bounded_ramification.md)
 - [Independence of affine pencils after all pullbacks of bounded ramification](independence_of_affine_pencils_after_all_pullbacks_of_bounded_ramification.md)
 - [Bounded-degree domination preserving connected covers of the target](primitive_bounded_degree_domination_of_etale_tails.md)
+- [Universal tame and wild elliptic-fibre domination of covers](universal_tame_and_wild_elliptic_fibre_domination_of_covers.md)
 - [Prescribed group actions on Jacobian factors and Cartier modules by bounded domination](galois_jacobian_summands_in_hyperelliptic_etale_tails.md)

@@ -1,0 +1,28 @@
+# Universal tame and wild elliptic-fibre domination of covers
+
+Let \(k=\overline{\mathbf F}_p\) for **any** prime \(p\ge2\), and let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\). Say that \(X\) has **bounded-degree tail domination** if \(X\) satisfies the \(\ell_0\)-elliptic-fibre criterion of [bounded-degree tail domination](primitive_bounded_degree_domination_of_etale_tails.md) for some \(\ell_0\in\{2,3\}\setminus\{p\}\). Whenever this holds, every cover \(X_0\to X\) admits covers \(Z\to X_0\) of arbitrarily large genus with \(\pi_1\)-surjective finite separable maps \(Z\to Y\) of uniformly bounded degree to **every** target curve \(Y/k\) with finite point and ramification avoidance, as well as universal [Galois Jacobian summands](galois_jacobian_summands_in_hyperelliptic_etale_tails.md), universal essentially finite, \(F\)-divided, and \(S\)-fundamental group schemes, universal adjoint trace fields, and universal fixed-set [Hodge–Higgs positivity](../lifts/normalized_hodge_higgs_spectra_of_abelian_schemes.md) \(\mathbf Q\cap(0,s_{X,T}]\subseteq\mathcal H_T(X)\) for every indefinite rational division quaternion algebra split at \(p\).
+
+## Universal tame elliptic-fibre criterion (all primes \(\ell\ne p\))
+
+1. **Arbitrary prime-to-\(p\) elliptic fibres.** Suppose \(X/k\) admits a cover \(X_1\to X\) and a separating map \(b:X_1\to E\) to an elliptic curve \(E/k\) (ordinary or supersingular) such that, for **some** prime \(\ell\ne p\) (not restricted to \(\{2,3\}\)), every ramification index in one fibre \(b^{-1}(e)\) is divisible by \(\ell\). Then \(X\) has **bounded-degree tail domination**.
+
+## Wild jump-one elliptic-fibre criteria in characteristics two and three
+
+2. **Wild jump-one contraction.** Let \(E/k\) be an elliptic curve with invariant regular differential \(\omega_E\) and translation-invariant local uniformizers \(t_P\) normalized by \(dt_P\equiv\omega_E\pmod{\mathfrak m_P\Omega^1_{E,P}}\). Suppose either
+   * \(p=2\) and \(E/k\) is **any** elliptic curve (ordinary or supersingular), or
+   * \(p=3\) and \(E/k\) is supersingular.
+
+   If \(X/k\) admits a cover \(X_1\to X\) and a separating map \(b:X_1\to E\) such that above one point \(e\in E(k)\), every local completion \(k(X_1)_Q/k(E)_e\) (\(Q\in b^{-1}(e)\)) contains a jump-\(1\) Artin–Schreier subextension \(z^p-z=c/t_e+u_Q\) (\(u_Q\in\mathcal O_{E,e}\)) with the **same** nonzero constant \(c\in k^\times\) (automatic whenever \(b\) is a degree-\(p\) Artin–Schreier approximate cover (not unramified) with a jump-\(1\) branch point—in particular whenever \(p=2\) and \(\deg(b)=2\) with a jump-\(1\) branch point—or whenever \(b\) is Galois with inertia group at \(e\) admitting a jump-\(1\) order-\(p\) quotient), then \(X\) has **bounded-degree tail domination**.
+
+## Comprehensive curve classes in every characteristic
+
+3. **Solvable, elliptic-Galois, Artin–Schreier, and characteristic-two hyperelliptic classes.** Bounded-degree tail domination holds for every smooth projective connected curve \(X/k\) of genus \(g\ge2\) admitting a cover mapping separably to any curve in the following classes:
+   * **All non-purely-wild Galois approximate covers of elliptic curves (every \(p\ge2\)):** every Galois approximate cover (not unramified) \(C\to E\) to an elliptic curve \(E/k\) having at least one branch point whose ramification index is not a power of \(p\) (or, when \(p=2\), whose inertia group admits a jump-\(1\) order-\(2\) quotient; or, when \(p=3\) and \(E\) is supersingular, a jump-\(1\) order-\(3\) quotient). This includes every bielliptic curve in odd characteristic \(p\ge3\) and every bielliptic curve with a jump-\(1\) branch point in characteristic \(2\).
+   * **All prime-to-\(p\) solvable Galois approximate covers of \(\mathbf P^1\) (every odd \(p\ge3\)):** every smooth projective connected curve \(C/k\) of genus \(g\ge2\) admitting a Galois approximate cover (not unramified) \(C\to\mathbf P^1\) whose Galois group is a finite solvable group of order prime to \(p\).
+   * **All genus-two curves, genus-three hyperelliptic curves, and ordinary hyperelliptic curves in characteristic two (\(p=2\)):**
+     1. **every** curve of genus \(2\) over \(\overline{\mathbf F}_2\) (ordinary, \(2\)-rank \(1\), and supersingular);
+     2. **every** hyperelliptic curve of genus \(3\) over \(\overline{\mathbf F}_2\) (all \(2\)-ranks, including supersingular);
+     3. **every** ordinary hyperelliptic curve of any genus \(g\ge2\) over \(\overline{\mathbf F}_2\), and more generally every hyperelliptic curve \(y^2+y=\sum_{i=1}^r P_i((x-a_i)^{-1})\) (\(\deg P_i=2k_i+1\)) admitting a subset \(I\subseteq\{1,\dots,r\}\) with \(\sum_{i\in I}(k_i+1)\in\{3,4\}\) (including every non-supersingular hyperelliptic curve of genus \(4\), and every hyperelliptic curve with at least three jump-\(1\) branch points, two jump-\(3\) branch points, both a jump-\(1\) and a jump-\(3\) branch point, or a jump-\(5\) or jump-\(7\) branch point).
+   * **Artin–Schreier curves in every odd characteristic (\(p\ge3\)):** every Artin–Schreier curve \(y^p-y=\sum_{i=1}^r P_i((x-a_i)^{-1})\) (\(\deg P_i=m_i\), \(p\nmid m_i\)) of genus \(g\ge2\) over \(\overline{\mathbf F}_p\) having either at least two jump-\(1\) branch points (in particular **every** ordinary Artin–Schreier curve of any genus \(g\ge2\)), or a jump-\(2\) branch point (when \(p\ge5\), or together with a jump-\(1\) branch point when \(p=3\)), or a monomial pole \(c(x-a_i)^{-3}\) (when \(p\ge5\)).
+
+[Proof](../../Proofs/pencils/universal_tame_and_wild_elliptic_fibre_domination_of_covers.md) · [Bounded-degree tail domination](primitive_bounded_degree_domination_of_etale_tails.md)

@@ -4,21 +4,21 @@ Let \(k=\overline{\mathbf F}_p\) for **any** prime \(p\ge2\), and fix \(\ell\in\
 
 ## Bounded-degree domination with point avoidance
 
-For any connected finite étale \(X_0\to X\), any smooth projective connected curve \(Y/k\), and any prescribed finite sets \(T\subset X_0(k)\) and \(S_Y\subset Y(k)\), there exist covers \(u:Z\to X_0\) of **arbitrarily large genus** (equivalently arbitrarily large degree over \(X_0\)) equipped with a separating map \(h:Z\to Y\) of uniformly bounded degree
+For any cover \(X_0\to X\), any smooth projective connected curve \(Y/k\), and any prescribed finite sets \(T\subset X_0(k)\) and \(S_Y\subset Y(k)\), there exist covers \(u:Z\to X_0\) of **arbitrarily large genus** (equivalently arbitrarily large degree over \(X_0\)) equipped with a separating map \(h:Z\to Y\) of uniformly bounded degree
 \[
   \deg(h)\;\le\;2\deg(b)\deg(X_0/X)
 \]
 satisfying all of the following simultaneously:
 
-* **Genuine ramification (\(\pi_1\)-surjectivity):** Every cover of \(Y\) pulls back connected to \(Z\). Equivalently, \(h_*:\pi_1(Z)\twoheadrightarrow\pi_1(Y)\) is surjective, so pullbacks along \(h\) preserve degrees and deck groups throughout the entire étale tower of \(Y\).
+* **Genuine ramification (\(\pi_1\)-surjectivity):** Every cover of \(Y\) pulls back connected to \(Z\). Equivalently, \(h_*:\pi_1(Z)\twoheadrightarrow\pi_1(Y)\) is surjective, so pullbacks along \(h\) preserve degrees and deck groups throughout the entire tower of covers of \(Y\).
 * **Finite point and ramification avoidance:** \(h\) is **unramified over \(S_Y\)**, and \(h\bigl(u^{-1}(T)\bigr)\cap S_Y=\varnothing\).
 
 ## Curve classes satisfying the \(\ell\)-elliptic-fibre criterion
 
 The \(\ell\)-elliptic-fibre criterion is inherited upward along arbitrary separable maps from covers: if some cover \(X_1\to X\) admits a separating map \(f:X_1\to C\) to a curve \(C/k\) satisfying the \(\ell\)-elliptic-fibre criterion with \(b_C:C_1\to E\), then \(X\) also satisfies it with \(\deg(b)\le\deg(f)\deg(b_C)\). In particular:
 
-* **Odd characteristic (\(p\ge3\)):** Every hyperelliptic curve \(X/k\) of genus at least two satisfies the \(\ell=2\) criterion with \(\deg(b)=2\) (and every ramification index of \(h\) divides \(4\)). More generally, **every** smooth projective connected curve \(X/k\) of genus at least two admitting a cyclic Galois cover \(X\to\mathbf P^1\) of **any** degree \(m\ge2\) prime to \(p\) (as well as every curve with a cover mapping separably to such a curve) satisfies the \(\ell\)-elliptic-fibre criterion for \(\ell=2\) or (when \(p\ge5\)) \(\ell=3\).
-* **Characteristic \(p\ne3\) (including \(p=2\)):** Every cyclic trigonal curve \(X/k\) of genus at least two satisfies the \(\ell=3\) criterion with \(\deg(b)=3\) (and every ramification index of \(h\) divides \(6\)). More generally, every cyclic \(3^a\)-cover of \(\mathbf P^1\) of genus at least two (\(a\ge1\)), including the ordinary genus-two curve \(y^2+y=x+1/x+1/(x+1)\) in characteristic two, as well as every curve with a cover mapping separably to one, satisfies the \(\ell=3\) criterion.
+* **Odd characteristic (\(p\ge3\)):** Every hyperelliptic curve \(X/k\) of genus at least two satisfies the \(\ell=2\) criterion with \(\deg(b)=2\) (and every ramification index of \(h\) divides \(4\)). More generally, **every** smooth projective connected curve \(X/k\) of genus at least two admitting a cyclic Galois approximate cover (not unramified) \(X\to\mathbf P^1\) of **any** degree \(m\ge2\) prime to \(p\) (as well as every curve with a cover mapping separably to such a curve) satisfies the \(\ell\)-elliptic-fibre criterion for \(\ell=2\) or (when \(p\ge5\)) \(\ell=3\).
+* **Characteristic \(p\ne3\) (including \(p=2\)):** Every cyclic trigonal curve \(X/k\) of genus at least two satisfies the \(\ell=3\) criterion with \(\deg(b)=3\) (and every ramification index of \(h\) divides \(6\)). More generally, every cyclic \(3^a\)-approximate cover (not unramified) of \(\mathbf P^1\) of genus at least two (\(a\ge1\)), including the ordinary genus-two curve \(y^2+y=x+1/x+1/(x+1)\) in characteristic two, as well as every curve with a cover mapping separably to one, satisfies the \(\ell=3\) criterion.
 
 In particular, any two curves over \(\overline{\mathbf F}_p\) satisfying the \(\ell\)-elliptic-fibre criterion (for possibly different primes \(\ell\in\{2,3\}\setminus\{p\}\)) have mutually surjective maps of étale fundamental groups after replacing each source group by an open subgroup. Thus every quotient-monotone invariant unchanged by passing to open subgroups takes the same value on all such curves.
 

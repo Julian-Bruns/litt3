@@ -1,4 +1,4 @@
-# Relators and the largest cohomology defect on the étale tower
+# Relators and the largest cohomology defect on the tower of covers
 
 Let \(X/k\) be a smooth projective connected curve of genus \(g\ge2\) over an algebraically closed field of characteristic \(p>0\). Write \(P=\pi_1(X)\), \(b=g-1\), \(\gamma=\dim H^1(P,\mathbf F_p)\). For nonzero continuous finite-dimensional discrete \(k\)-representations put
 \[
@@ -33,7 +33,7 @@ with deficiency \(\min(1,\gamma)\), and the kernel of any epimorphism from the p
 
 ## A bound that persists on every further cover
 
-For **every** connected finite étale \(Y\to X\),
+For **every** cover \(Y\to X\),
 \[
  \frac{g_Y-\gamma_Y}{g_Y-1}\ \le\
  \frac{B_Y}{g_Y-1}\ \le\ \frac{B_X}{g-1}.
