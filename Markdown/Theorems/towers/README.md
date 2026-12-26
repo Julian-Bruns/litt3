@@ -13,6 +13,7 @@ Replace a curve by the union of the function fields of its covers. Changing cove
 - [Wild Artin–Schreier branching along a clump preserves noncompactness](wild_branching_along_a_clump_preserves_noncompactness.md)
 - [Compactness for abelian towers and noncompactness of pro-$p$ towers of covers](compactness_for_abelian_towers_and_noncompactness_of_pro_p_etale_towers.md)
 - [Rigidity of bounded solvable and nilpotent towers and noncompactness of pro-$\ell$ towers](rigidity_of_bounded_solvable_and_nilpotent_towers_and_noncompactness_of_pro_ell_towers.md)
+- [Compactness and rigidity of bounded pro-$p$ and mixed pro-nilpotent towers](compactness_and_rigidity_of_bounded_pro_p_and_mixed_pro_nilpotent_towers.md)
 - [Recovering the common field from shared canonical tensors](cored_ring_and_marking_spectrum.md)
 - [Transferring a pointed group action through a common cover](pointed_finite_actions_on_common_covers.md)
 - [Every nontrivial finite group fixes a unique tower point](prime_power_groups_fix_one_point_on_etale_towers.md)
