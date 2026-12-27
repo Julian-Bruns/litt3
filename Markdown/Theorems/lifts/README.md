@@ -37,3 +37,4 @@ The PDF includes the necessary proofs from [Cohomology and interpolation on cove
 - [Recognizing a quaternionic Shimura curve by an abelian scheme](subquotient_closure_and_shimura_reduction_of_arakelov_tight_families.md)
 - [Ordinary Serre–Tate coordinates detect quaternionic Hecke blocks](ordinary_tori_on_etale_towers_detect_quaternionic_hecke_blocks.md)
 - [Distinct Witt lifts from discriminants six and fourteen](characteristic_five_collapse_of_shimura_curve_fourteen_into_bolza_class.md)
+- [Characteristic-three Shimura displacement and odd-cubic Roquette Hodge–Higgs spectra](characteristic_three_shimura_displacement_and_roquette_hodge_spectra_in_characteristic_five.md)
