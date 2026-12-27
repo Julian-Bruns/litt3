@@ -2,11 +2,7 @@
 
 [Do any two smooth projective connected curves of genus at least two over the algebraic closure of a finite field have a common cover?](https://www.problemsilike.com/3) The question is open.
 
-**Terminology:**
-- A **cover** of a curve is a connected finite étale cover. Adjectives before *cover* indicate additional properties (e.g., *Galois cover*, *degree 2 cover*, *abelian cover*).
-- A **common cover** of two curves is a curve that is a cover of both.
-- A **twin cover** of a curve is a common cover of the curve with itself.
-- An **approximate cover** is a map that fails one of the defining properties of a cover, with the failing property stated in parentheses when relevant (e.g., *approximate cover (not unramified)*, *approximate cover (not projective)*).
+
 
 [**All PDFs**](Papers/) · [Theorem index](Markdown/Theorems/README.md)
 
