@@ -26,6 +26,16 @@ Let \(V:\mathbb E\to F_{\overline S}^*\mathbb E\) be the \(\mathcal O_{\overline
      \]
      and in particular \(\operatorname{ord}_s(\det\theta_{\overline{\mathcal X}})\ge2a\) at every smooth superspecial fibre (\(a(X_s)=g\));
    * whenever \(g=2m\) is even and \(a=m\), \(\det(\theta_{\overline{\mathcal X}})=(-1)^m(\det B)^{\otimes2}\) for the holomorphic section \(\det B\in H^0\bigl(\overline S,(\det\mathbb E)^\vee\otimes(\Omega^1_{\overline S})^{\otimes m}\bigr)\), forcing \(\deg(\det\mathbb E)\le m(2g(\overline S)-2)\) whenever \(\det(\theta_{\overline{\mathcal X}})\not\equiv0\).
+3. **Logarithmic conjugate isomorphism and exact Cartier-kernel degree identity.** Passing to the minimal regular semistable model \(\widetilde{\mathcal X}\to\overline S\), the logarithmic Cartier isomorphism induces an exact sequence \(0\to F_{\overline S}^*\mathbb E^\vee\xrightarrow{F_{\mathrm{dR}}^*}\mathcal H_{\log}\xrightarrow{V_{\mathrm{dR}}^*}F_{\overline S}^*\mathbb E\to0\) on all of \(\overline S\) such that \(F_{\mathrm{dR}}^*\) restricts to a global vector-bundle isomorphism
+   \[
+     K_0 := \ker\bigl(F_{\mathrm{rel}}^*:F_{\overline S}^*\mathbb E^\vee\to\mathbb E^\vee\bigr)
+     \;\xrightarrow[\ \sim\ ]{\ F_{\mathrm{dR}}^*\ }\;
+     \ker\bigl(V:\mathbb E\to F_{\overline S}^*\mathbb E\bigr) = L_0.
+   \]
+   Consequently, putting \(W:=\operatorname{im}(V)^{\mathrm{sat}}\subset F_{\overline S}^*\mathbb E\) and \(d_{\mathrm{drop}}:=h^0(\overline S,W/\operatorname{im}(V))\ge0\) (supported strictly on \(\{s\in\overline S:\operatorname{rk}(V_s)<g-a\}\)), one has the exact degree identity
+   \[
+     (p+1)\deg(L_0) + (p-1)\deg(U) \;=\; d_{\mathrm{drop}} \;\ge\; 0.
+   \]
 
 ## Part 2: Unconditional compactness for non-ordinary genus-two families (all \(p\ge2\))
 
@@ -39,8 +49,15 @@ Now assume \(k=\overline{\mathbf F}_p\) (\(p\ge2\)) and let \(\overline{\mathcal
    \]
    and hence \(\deg(\det\mathbb E)+|S_{\mathrm{Sch}}\cup S_{\mathrm{ssp}}|\le 2g(\overline S)-2\). Consequently:
    * **Every** non-isotrivial semistable non-ordinary (\(\gamma(X_{\bar\eta})\le1\)) genus-two family over \(\mathbf P^1\) or an elliptic curve \(E\) (with arbitrarily many singular fibres \(D\)) satisfies \(\det(\theta_{\overline{\mathcal X}})\equiv0\) identically (everywhere tangent to the Schiffer conic \(C_{\mathrm{Sch}}\)) and has **compact \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\)**;
-   * **Every** non-isotrivial semistable \(p\)-rank-one genus-two family over a genus-two curve \(\overline S\) with \(\deg(\det\mathbb E)\ge3\), or with \(\deg(\det\mathbb E)=2\) and \(S_{\mathrm{Sch}}\cup S_{\mathrm{ssp}}\ne\varnothing\), or with \(|S_{\mathrm{Sch}}\cup S_{\mathrm{ssp}}|\ge2\), satisfies \(\det(\theta_{\overline{\mathcal X}})\equiv0\) identically and has **compact \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\)**.
-   The vanishing of \(\theta(L_0,L_0)\), holomorphicity of \(b\) at \(D^{(1)}\), vanishing of \(b\) at \(S_{\mathrm{ssp}}\), and existence of both \(b\not\equiv0\) and non-isotrivial \(b\equiv0\) families are sharp across characteristics \(2\), \(3\), and \(5\).
+   * **Every** non-isotrivial semistable \(p\)-rank-one genus-two family over a genus-two curve \(\overline S\) with \(\deg(\det\mathbb E)\ge3\), or with \(\deg(\det\mathbb E)=2\) and \(S_{\mathrm{Sch}}\cup S_{\mathrm{ssp}}\ne\varnothing\), or with \(|S_{\mathrm{Sch}}\cup S_{\mathrm{ssp}}|\ge2\), satisfies \(\det(\theta_{\overline{\mathcal X}})\equiv0\) identically and has **compact \(\operatorname{Aut}_{K_0}(M_{X_{\bar\eta}})\)**;
+   * **Mandatory supersingular locus and degree constraints (arbitrary base genus \(g(\overline S)\ge0\) and arbitrary \(D^{(1)}\)):** letting \(\overline S_{\mathrm{ss}}=\{s\in S\cup D^{(0)}:\gamma(\mathcal J_s)=0\}\) and \(\overline S_{\mathrm{ssp}}=\{s\in S\cup D^{(0)}:a(\mathcal J_s)=2\}\) denote the supersingular and superspecial loci (including compact-type boundary fibres \(D^{(0)}\)), the induced section \(h_1:U\xrightarrow{\bar V}F_{\overline S}^*\mathbb E\twoheadrightarrow U^{\otimes p}\) is nonzero everywhere on \(D^{(1)}\), vanishes strictly on \(\overline S_{\mathrm{ss}}\), and satisfies
+     \[
+       (p-1)\deg(U)=\sum_{s\in\overline S_{\mathrm{ss}}}\operatorname{ord}_s(h_1)\ge d_{\mathrm{drop}}=\sum_{s\in\overline S_{\mathrm{ssp}}}\operatorname{ord}_s(\bar V),
+       \qquad
+       (p+1)\deg(L_0)=d_{\mathrm{drop}}-\sum_{s\in\overline S_{\mathrm{ss}}}\operatorname{ord}_s(h_1)\le0.
+     \]
+     In particular, \(\deg(L_0)\le0\), \(\sum_{s\in\overline S_{\mathrm{ss}}}\operatorname{ord}_s(h_1)\ge(p-1)\deg(\det\mathbb E)\ge p-1\), and **no non-isotrivial semistable \(p\)-rank-one genus-two family over any smooth projective connected curve \(\overline S/k\) (even with arbitrarily many \(D^{(1)}\) boundary fibres) can avoid the supersingular locus** (\(\overline S_{\mathrm{ss}}\ne\varnothing\)). Moreover, whenever \(\overline S_{\mathrm{ssp}}=\varnothing\) (no smooth or compact-type superspecial fibres), \(\sum_{s\in\overline S_{\mathrm{ss}}}\operatorname{ord}_s(h_1)=\frac{p^2-1}{2}\deg(\det\mathbb E)\); in characteristic \(2\) this forces \(\deg(\det\mathbb E)\) to be even (equivalently, every non-isotrivial \(2\)-rank-one genus-two family with odd \(\deg(\det\mathbb E)\) satisfies \(\overline S_{\mathrm{ssp}}\ne\varnothing\)).
+   The vanishing of \(\theta(L_0,L_0)\), holomorphicity of \(b\) at \(D^{(1)}\), vanishing of \(b\) at \(S_{\mathrm{ssp}}\), the exact degree identity \((p+1)\deg(L_0)+(p-1)\deg(U)=d_{\mathrm{drop}}\) with \(D^{(1)}\ne\varnothing\), and existence of both \(b\not\equiv0\) and non-isotrivial \(b\equiv0\) families are sharp across characteristics \(2\), \(3\), and \(5\).
 
 ## Part 3: Smooth inseparable specializations, bad-reduction kernel structure, and ordinary-curve wild-inertia sharpness (all \(p\ge2\), all \(g\ge2\))
 
