@@ -1,0 +1,44 @@
+# Mumford-graph rigidity and Berkovich-topological compactness of common covers
+
+Let \(k\) be an algebraically closed field of characteristic \(p\ge0\), let \(R=k[[u]]\) with fraction field \(K=k((u))\) and algebraic closure \(\bar K\), and let \(\mathcal X^{\mathrm{st}}\to\operatorname{Spec}R\) be a Deligne–Mumford stable curve of genus \(g\ge2\) with smooth generic fibre \(X_K\), nodal special fibre \(X_0\), dual graph \(\Gamma_X=(V(\Gamma_X),E(\Gamma_X))\), and normalization \(\widetilde X_0=\bigsqcup_{v\in V(\Gamma_X)}(A_v,M_v)\) (where each \(A_v\) is a smooth projective connected curve over \(k\) with marked node-branch set \(M_v\subset A_v(k)\) satisfying \(2g(A_v)-2+|M_v|>0\)). Say that \(X_0\) satisfies the **tame point-stabilizer condition** if for every vertex \(v\in V(\Gamma_X)\) and every marked point \(P\in M_v\), the point stabilizer \(\operatorname{Stab}_{\operatorname{Aut}(A_v,M_v)}(P)\) has **order prime to \(p\)** (automatic when \(p=0\), automatic for every \(3\)-regular Mumford curve when \(p\ne2\), and automatic in every characteristic \(p\ge2\) whenever every marked component \((A_v,M_v)\) has \(p\nmid|\operatorname{Stab}_{\operatorname{Aut}(A_v,M_v)}(P)|\)).
+
+## Intrinsic leading node tensors and pure-graph common cover rigidity
+
+1. **Intrinsic leading node tensor (every characteristic \(p\ge0\)).** At every node \(e\in E(\Gamma_X)\) of \(X_0\) joining branches \((v_1,P_1)\) and \((v_2,P_2)\) with local node thickness \(a_e\in\mathbf Z_{>0}\) (\(\widehat{\mathcal O}_{\mathcal X^{\mathrm{st}},e}\cong k[[x,y,u]]/(xy-c_e(u))\) with \(c_e(u)=\lambda_e u^{a_e}+O(u^{a_e+1})\), \(\lambda_e\in k^\times\)), the leading cotangent tensor
+   \[
+     \delta_e(\mathcal X^{\mathrm{st}}) := \bigl[\lambda_e\,dx\otimes dy\bigr]
+     \in T_{P_1}^\vee A_{v_1}\otimes_k T_{P_2}^\vee A_{v_2}\otimes_k \bigl(\mathfrak m_R^{a_e}/\mathfrak m_R^{a_e+1}\bigr)
+   \]
+   is intrinsic to \(\mathcal X^{\mathrm{st}}/R\) (independent of the choice of formal coordinates \((x,y)\) on \(\mathcal X^{\mathrm{st}}\) restricting to the two branches at \(e\)), scales under any finite local extension \(R\hookrightarrow R'\) of ramification index \(m\) simply by replacing \(a_e\mapsto m a_e\) (preserving \(\lambda_e\)), and is preserved by every finite étale morphism \(\mathcal Z^{\mathrm{st}}\to\mathcal X^{\mathrm{st}}_{R'}\) of stable curves over \(R'\).
+2. **Unconditional coredness of pure-graph common covers (every characteristic \(p\ge0\)).** Let \(\mathcal X^{\mathrm{st}},\mathcal Y^{\mathrm{st}}/R\) be Deligne–Mumford stable curves of genera \(g_X,g_Y\ge2\) whose special fibres \(X_0,Y_0\) both satisfy the **tame point-stabilizer condition**. Let \(X_K\xleftarrow{f_K}Z_K\xrightarrow{h_K}Y_K\) be **any** common cover over \(K\) (with arbitrary monodromy groups, prime-to-\(p\) or divisible by \(p\)) whose stable models over some finite local extension \(R'/R\) fit into finite étale morphisms
+   \[
+     \mathcal X^{\mathrm{st}}_{R'}\xleftarrow{\ f\ }\mathcal Z^{\mathrm{st}}\xrightarrow{\ h\ }\mathcal Y^{\mathrm{st}}_{R'}
+   \]
+   that have **degree \(1\) on every irreducible component** of \(Z_0\) (automatic for **every** finite étale morphism \(\mathcal Z^{\mathrm{st}}\to\mathcal X^{\mathrm{st}}_{R'},\mathcal Y^{\mathrm{st}}_{R'}\) whenever \(X_0\) and \(Y_0\) are Mumford curves, i.e. \(g(A_v)=0\) for all \(v\)). Then \(X_K\leftarrow Z_K\to Y_K\) is **unconditionally cored**: in fact, it is dominated by a bi-Galois common cover \(W_{N,K'}\to X_{K'},Y_{K'}\) extending to finite étale morphisms \(\mathcal W_N\to\mathcal X^{\mathrm{st}}_{R'},\mathcal Y^{\mathrm{st}}_{R'}\) over \(R'\).
+
+## Berkovich-topological compactness and exact rigidity for Mumford curves
+
+Let \(X_K\) be a **Mumford curve** of genus \(g\ge2\) over \(K=k((u))\) (so every irreducible component \(A_v\) of \(X_0\) is isomorphic to \(\mathbf P^1_k\)), and let \(M_{X_K}^{\mathrm{top}}\subset M_{X_{\bar K}}\) be its **maximal topological étale field**, defined as the compositum over \(\bar K(X_K)\) of the function fields \(\bar K(Y_{\bar K})\) of all connected finite étale morphisms \(\mathcal Y\to\mathcal X^{\mathrm{st}}\) over \(R\) (equivalently, all covers of \(X_{\bar K}\) extending to finite étale morphisms over \(\mathcal X^{\mathrm{st}}_{R'}\) for some finite extension \(R'/R\), i.e. unramified on the Berkovich skeleton \(\Gamma_X\)). Its Galois group over \(\bar K(X_K)\) is canonically \(\widehat{\pi_1(\Gamma_X)}\).
+
+3. **Unconditional compactness, explicit index bound, and generic exact rigidity (every characteristic \(p\ge0\)).** Assume the Mumford special fibre \(X_0\) satisfies the **tame point-stabilizer condition** (in particular, **every** \(3\)-regular Mumford curve when \(p\ne2\), and **every** Mumford curve when \(p=0\)). On the universal covering tree \(\mathcal T\to\Gamma_X\) equipped with the pulled-back marked components \((A_v,M_v)\) and edge data \((a_e,\delta_e)\), let \(G_{\mathrm{tot}}\le\operatorname{Aut}(\mathcal T)\) be the group of pairs \((\alpha,\{\phi_v\}_{v\in V(\mathcal T)})\) of tree automorphisms together with marked-component isomorphisms \(\phi_v:(A_v,M_v)\xrightarrow{\sim}(A_{\alpha(v)},M_{\alpha(v)})\) matching \(\alpha\) on incident half-edges and preserving both \(a_e\) and \(\delta_e(\mathcal X^{\mathrm{st}})\) on every edge \(e\in E(\mathcal T)\). Then:
+   * \(G_{\mathrm{tot}}\) is a **discrete** subgroup of \(\operatorname{Aut}(\mathcal T)\) whose vertex stabilizers inject into \(\operatorname{Aut}(A_v,M_v)\), containing \(\pi_1(\Gamma_X)\) as a finite-index subgroup of index at most \(\sum_{v\in V(\Gamma_X)}|\operatorname{Aut}(A_v,M_v)|\) (at most \(12(g-1)\) for every \(3\)-regular Mumford curve when \(p\ne2\));
+   * letting \(N_{\mathrm{tot}}=\bigcap_{\gamma\in G_{\mathrm{tot}}}\gamma\pi_1(\Gamma_X)\gamma^{-1}\trianglelefteq G_{\mathrm{tot}}\) be the normal core of \(\pi_1(\Gamma_X)\) in \(G_{\mathrm{tot}}\), the compact open subgroup \(\widehat{N_{\mathrm{tot}}}\le\widehat{\pi_1(\Gamma_X)}\) is **normal in the entire group \(\operatorname{Aut}_{\bar K}(M_{X_K}^{\mathrm{top}})\)**, with quotient injecting into the finite group \(G_{\mathrm{tot}}/N_{\mathrm{tot}}\);
+   * consequently, \(\operatorname{Aut}_{\bar K}(M_{X_K}^{\mathrm{top}})\) is **unconditionally compact**, satisfying
+     \[
+       \Bigl[\operatorname{Aut}_{\bar K}\bigl(M_{X_K}^{\mathrm{top}}\bigr):\widehat{\pi_1(\Gamma_X)}\Bigr]
+       \;\le\; \bigl[G_{\mathrm{tot}}:\pi_1(\Gamma_X)\bigr]
+       \;\le\; \sum_{v\in V(\Gamma_X)}\bigl|\operatorname{Aut}(A_v,M_v)\bigr|
+       \;<\; \infty,
+     \]
+     and whenever \(G_{\mathrm{tot}}=\pi_1(\Gamma_X)\) (for example, whenever the node thicknesses \(a_e\) are pairwise distinct or the leading scalars \(\lambda_e\in k^\times\) are generic), exact topological rigidity holds:
+     \[
+       \operatorname{Aut}_{\bar K}\bigl(M_{X_K}^{\mathrm{top}}\bigr) \;=\; \widehat{\pi_1(\Gamma_X)}.
+     \]
+
+## Sharpness of both hypotheses
+
+4. **Sharpness of the tame point-stabilizer condition and the topological restriction.**
+   * **Failure when \(p\mid|\operatorname{Stab}_{\operatorname{Aut}(A_v,M_v)}(P)|\):** For every prime \(p\ge2\) and every \(p\)-power \(q=p^a\ge p\), any \(\mathcal D\)-elliptic sheaf Shimura curve \(X^D\) over \(\mathbf F_q(t)\) (for a quaternion division algebra \(D/\mathbf F_q(t)\) split at \(\infty\) and ramified at two finite places \(\mathfrak q_1,\mathfrak q_2\)) with torsion-free principal congruence level defines over \(K=k((u))\) (\(u=t^{-1}\)) a \((q+1)\)-regular Mumford curve whose components are \((\mathbf P^1,\mathbf P^1(\mathbf F_q))\) (with \(|\operatorname{Stab}_{\mathrm{PGL}_2(\mathbf F_q)}(\infty)|=q(q-1)\) divisible by \(p\), and in particular a **\(3\)-regular Mumford curve at \(p=q=2\)** where \(|\operatorname{Stab}_{S_3}(0)|=2=p\)) whose good Hecke correspondences \(T_{\mathfrak l}\) are **coreless** twin covers extending to finite étale morphisms over \(R\); hence \(\operatorname{Aut}_{\bar K}(M_{X_K}^{\mathrm{top}})\) is **noncompact**.
+   * **Failure for the full tower \(M_{X_{\bar K}}\) even on \(3\)-regular Mumford curves in odd characteristic:** In characteristic \(p=5\), the genus-two family \(C_{5,4,\lambda}/H:Y^2=w(w+1)(w-1)\bigl((\lambda+1)^2w^3+(2\lambda^2+3)w^2+\lambda w+(1-\lambda^2)\bigr)\) at \(\lambda=1\) (with \(u=\lambda-1\)) has special fibre \(Y^2=4w^2(w+1)^2(w-1)^2\), which is the \(3\)-regular theta Mumford curve (satisfying the tame point-stabilizer condition); thus \(\operatorname{Aut}_{\bar K}(M_{X_K}^{\mathrm{top}})\) is **compact** (of index at most \(12\)), whereas the full symmetry group \(\operatorname{Aut}_{\bar K}(M_{X_{\bar K}})\) is **noncompact** via the wild \(A_5\)-twin cover induced by \(Z_{5,4,\lambda}\) (which must therefore ramify at the nodes of the theta graph).
+
+[Proof](../../Proofs/actions/mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md).

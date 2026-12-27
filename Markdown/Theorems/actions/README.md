@@ -47,5 +47,6 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Prime-to-$p$ common cover moduli: clopen corelessness, finiteness, single-point compactness, and boundary thickness rigidity](prime_to_p_common_cover_moduli_finiteness_single_point_compactness_and_boundary_rigidity.md)
 - [Universal clopen corelessness, constant-$p$-rank specialization, and genus-two Jacobian compactness](universal_clopen_corelessness_constant_p_rank_specialization_and_genus_two_jacobian_compactness.md)
 - [Wild bad reduction destabilization, Galois inertia barriers, and genus-two toric-rank compactness](wild_bad_reduction_destabilization_solvable_inertia_barriers_and_genus_two_toric_compactness.md)
+- [Mumford-graph rigidity and Berkovich-topological compactness of common covers](mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)
