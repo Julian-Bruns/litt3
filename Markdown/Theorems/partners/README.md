@@ -10,7 +10,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 
 - [Explicit common covers of ordinary and supersingular hyperelliptic curves](ordinary_hyperelliptic_companions_and_minimal_four_point_atlases.md)
 - [Minimal hyperelliptic four-point atlases of degree q+1](four_point_hyperelliptic_atlases_of_degree_q_plus_one.md)
-- [One-parameter families with coreless common self-covers](one_parameter_families_with_coreless_etale_self_correspondences.md)
+- [One-parameter families with coreless twin covers](one_parameter_families_with_coreless_etale_self_correspondences.md)
 - [Higher-dimensional families of coreless common covers from additive polynomials](higher_dimensional_families_of_coreless_spans_from_additive_polynomials.md)
 - [Parametric wild Artin–Schreier clump families of coreless common covers](parametric_wild_clump_families_of_coreless_spans.md)
 - [Hyperelliptic curves with three totally ramified fibres at minimal degree](hyperelliptic_curves_with_three_totally_ramified_fibres_at_the_minimal_degree.md)

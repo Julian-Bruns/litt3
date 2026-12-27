@@ -25,7 +25,7 @@ and satisfies \(d_{\mathrm{comm}}(X)=1\iff X\sim X^{(p)}\). Since \(X\) and \(X^
      \]
    * In particular, for **every** \(X\in\mathcal M_g(\overline{\mathbf F}_p)\) with \(d_0(X)>L(g,p)\) (all but finitely many isomorphism classes of genus-\(g\) curves over \(\overline{\mathbf F}_p\)), at least one of the following holds:
      1. **\(X\not\sim X^{(p)}\)** (refuting universality in characteristic \(p\), with at least \(\lceil d_0(X)/L(g,p)\rceil\ge2\) distinct common-cover classes inside the Frobenius orbit \(\{X^{(p^r)}\}\));
-     2. **\(\operatorname{Aut}_k(M_X)\) is noncompact** (so \(X\) admits infinitely many genuinely distinct coreless common self-covers at a fixed finite set of primes).
+     2. **\(\operatorname{Aut}_k(M_X)\) is noncompact** (so \(X\) admits infinitely many genuinely distinct coreless twin covers at a fixed finite set of primes).
    * If \(|\mathcal C(p)|<\infty\) (in particular, if universality holds in characteristic \(p\)), then **all but finitely many** curves in \(\mathcal M_g(\overline{\mathbf F}_p)\) have **noncompact** \(\operatorname{Aut}_k(M_X)\). Equivalently, the existence of infinitely many curves in \(\mathcal M_g(\overline{\mathbf F}_p)\) with compact \(\operatorname{Aut}_k(M_X)\) forces \(|\mathcal C(p)|=\infty\) with \(\sup d_{\mathrm{comm}}(X)=\infty\).
 
 ## Uniform orbifold rigidity and exact threshold on a dense open of \(\mathcal M_g\)

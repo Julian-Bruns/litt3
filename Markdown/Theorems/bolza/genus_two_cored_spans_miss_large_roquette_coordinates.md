@@ -4,9 +4,9 @@
 
 For every smooth projective connected hyperbolic curve \(X\) over an algebraically closed field of characteristic zero, the [composition-factor group](composition_factors_give_an_etale_commensurability_invariant.md) satisfies \(\Lambda(X)=0\).
 
-In positive characteristic every common self-cover lifting over a mixed-characteristic discrete valuation ring with **one common lifted target** has zero vector. The same holds for any composition of such common self-covers, even with different lifts for different steps, taking arbitrary components and source refinements.
+In positive characteristic every twin cover lifting over a mixed-characteristic discrete valuation ring with **one common lifted target** has zero vector. The same holds for any composition of such twin covers, even with different lifts for different steps, taking arbitrary components and source refinements.
 
-In particular no nonzero [Roquette vector](alternating_reverse_monodromy_of_roquette_self_covers.md#independent-coordinates) on any common partner can be realized in this manner. The test allows clumps and imposes no bound on the degrees. It does not assert vanishing if the two endpoint lifts of a single common self-cover are allowed to differ.
+In particular no nonzero [Roquette vector](alternating_reverse_monodromy_of_roquette_self_covers.md#independent-coordinates) on any common partner can be realized in this manner. The test allows clumps and imposes no bound on the degrees. It does not assert vanishing if the two endpoint lifts of a single twin cover are allowed to differ.
 
 [Proof](../../Proofs/bolza/genus_two_cored_spans_miss_large_roquette_coordinates.md#characteristic-zero)
 
@@ -45,6 +45,6 @@ vanish in its [signed composition vector](composition_factors_give_an_etale_comm
 
 More generally, on coordinates \([A_j]\) with \(j\ge49\), this vector lies in the span of the projections of \([A_d]-[A_{d-1}]\) with \(d\ge56\) an integral ratio of two possible genus-two atlas degrees. The numerical set is given in the proof.
 
-Consequently any chain of cored common covers through genus-two endpoints, interspersed with [common self-covers lifting with a common target](#characteristic-zero), still misses these two coordinates on every component. If \(X\) has a common cover with \(R_q\), transporting the [degree-\(2q\) return](alternating_reverse_monodromy_of_roquette_self_covers.md#independent-coordinates) to \(X\) necessarily gives a coreless common self-cover. This applies unconditionally to Bolza for \(q=25\). This conclusion concerns the transported return. It does not assert that a connecting span to \(R_q\) must itself be coreless.
+Consequently any chain of cored common covers through genus-two endpoints, interspersed with [twin covers lifting with a common target](#characteristic-zero), still misses these two coordinates on every component. If \(X\) has a common cover with \(R_q\), transporting the [degree-\(2q\) return](alternating_reverse_monodromy_of_roquette_self_covers.md#independent-coordinates) to \(X\) necessarily gives a coreless twin cover. This applies unconditionally to Bolza for \(q=25\). This conclusion concerns the transported return. It does not assert that a connecting span to \(R_q\) must itself be coreless.
 
 [Proof](../../Proofs/bolza/genus_two_cored_spans_miss_large_roquette_coordinates.md#genus-two-cores)

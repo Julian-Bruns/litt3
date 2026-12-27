@@ -45,5 +45,6 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Strong semistability, Schiffer avoidance, and compact one-parameter families in $\mathcal M_g$](strong_semistability_schiffer_avoidance_and_compact_one_parameter_families.md)
 - [Unramified moduli and Frobenius-twist rigidity of common covers](unramified_moduli_and_frobenius_twist_rigidity_of_bi_etale_spans.md)
 - [Prime-to-$p$ common cover moduli: clopen corelessness, finiteness, single-point compactness, and boundary thickness rigidity](prime_to_p_common_cover_moduli_finiteness_single_point_compactness_and_boundary_rigidity.md)
+- [Universal clopen corelessness, constant-$p$-rank specialization, and genus-two Jacobian compactness](universal_clopen_corelessness_constant_p_rank_specialization_and_genus_two_jacobian_compactness.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)

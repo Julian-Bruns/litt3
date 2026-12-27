@@ -5,6 +5,7 @@
 **Terminology:**
 - A **cover** of a curve is a connected finite étale cover. Adjectives before *cover* indicate additional properties (e.g., *Galois cover*, *degree 2 cover*, *abelian cover*).
 - A **common cover** of two curves is a curve that is a cover of both.
+- A **twin cover** of a curve is a common cover of the curve with itself.
 - An **approximate cover** is a map that fails one of the defining properties of a cover, with the failing property stated in parentheses when relevant (e.g., *approximate cover (not unramified)*, *approximate cover (not projective)*).
 
 [**All PDFs**](Papers/) · [Theorem index](Markdown/Theorems/README.md)
@@ -33,6 +34,6 @@ A common cover identifies open subgroups of the two étale fundamental groups. H
 
 The construction problem asks for those relations on a single cover, with no common zero. Interpolation helps prescribe local values, but even very little ramification can prevent two maps from giving a common cover.
 
-For a counterexample it would suffice to find one curve with only finitely many distinct joint images of common covers with itself. The ramification bounds apply when the two maps have a common quotient. The papers on local coordinates, deformations and monodromy study what can still be controlled without one.
+For a counterexample it would suffice to find one curve with only finitely many distinct joint images of twin covers. The ramification bounds apply when the two maps have a common quotient. The papers on local coordinates, deformations and monodromy study what can still be controlled without one.
 
 These are AI-assisted research notes.

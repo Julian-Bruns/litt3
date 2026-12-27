@@ -31,7 +31,7 @@ This includes the [degree-two change to the Bolza source](etale_bolza_maps_on_qu
 
 Let \(q=p^a\), \(p\ge5,\ a\ge2,\ n=2q,\ T=A_n\). Use the [signed composition vector](composition_factors_give_an_etale_commensurability_invariant.md), the [Roquette class](alternating_reverse_monodromy_of_roquette_self_covers.md#independent-coordinates) \(v_q\) and the [wreath section heights](iterated_wreath_sections_bound_directional_tower_growth.md#directional-growth) \(b_T\).
 
-For every \(i,j\ge1\) there is a jointly minimal common self-cover of \(R_q\) on a smooth connected projective source with
+For every \(i,j\ge1\) there is a jointly minimal twin cover of \(R_q\) on a smooth connected projective source with
 \[
   \delta=(i-j)v_q,\qquad
   b_T(P_L)=j,\qquad b_T(P_R)=i,\qquad

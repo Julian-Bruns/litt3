@@ -12,7 +12,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Common Weierstrass fibres on abelian Roquette covers](one_weierstrass_fibre_on_abelian_roquette_covers.md)
 - [Alternating monodromy on the known common cover of Bolza and $B_{25}$](alternating_monodromy_of_the_roquette_bolza_control.md) · computation
 - [Signed multiplicities of composition factors give a tower invariant](composition_factors_give_an_etale_commensurability_invariant.md)
-- [Alternating monodromy in the reverse direction on Roquette common self-covers](alternating_reverse_monodromy_of_roquette_self_covers.md) · computation
+- [Alternating monodromy in the reverse direction on Roquette twin covers](alternating_reverse_monodromy_of_roquette_self_covers.md) · computation
 - [Additive weights from simultaneous subgroup indices](simultaneous_index_weights_for_alternating_groups.md)
 - [Which Roquette coordinates are missing from genus-two diagrams with a core?](genus_two_cored_spans_miss_large_roquette_coordinates.md)
 - [The action of the compact kernel on Roquette coordinates](roquette_abscissae_are_fixed_by_the_compact_tower_kernel.md)

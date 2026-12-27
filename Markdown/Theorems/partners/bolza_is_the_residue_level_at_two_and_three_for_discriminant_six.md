@@ -2,7 +2,7 @@
 
 Over \(k=\overline{\mathbf F}_5\) put \(B:y^2=x^5-x\). Let \(\mathcal N\) be the effective level-one quaternionic stack of discriminant six, of signature \((0;2,2,3,3)\). Its maximal connected abelian cover is \(B\to\mathcal N\), cyclic of degree six. It is a component of the cover obtained by choosing frames of the residue lines of the quaternionic Tate modules at two and three, up to simultaneous sign.
 
-Consequently for **every** prime \(\ell\ge7\) congruent to two or three modulo five there is a common self-cover
+Consequently for **every** prime \(\ell\ge7\) congruent to two or three modulo five there is a twin cover
 \[
  B\xleftarrow{a_\ell}H_\ell\xrightarrow{b_\ell}B
 \]

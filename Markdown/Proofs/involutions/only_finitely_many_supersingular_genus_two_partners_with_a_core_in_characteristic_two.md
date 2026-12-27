@@ -24,7 +24,7 @@ For \(W=P\) we get \(m(P-O)\sim0\). On \(S_c\) with \(c\ne0\) this forces \(P=O\
 
 On this endpoint \(R\sim rO\), hence \(J=H^m\) with \(H\) rational. The differential \(dH=H\,dJ/J\) has divisor \(2O\), so is proportional to \(dx\). If the wild point on \(S_0\) is \(O\) as well, the marked obstruction applies. Otherwise \(m=5\), and \(J\) is not a fifth power there since \(R-rP\sim2P-2O\) is nontrivial.
 
-On the actual common source above, \(H\) thus defines a map to the cyclic degree-five cover \(C=S_0(\sqrt[5]J)\), étale since the divisor of \(J\) is divisible by five. The map to \(C\) is finite étale by the tower law. Take a connected component of the fibre product of this map with its translate by a generator of the deck group of \(C/S_0\). Its two projections followed by the maps to \(S_c\) give two étale legs for which the derivatives of \(H\) differ by a primitive fifth root. Their zero sets agree, so the marked cubic coefficient on this common self-cover forces that root to have cube one, impossible.
+On the actual common source above, \(H\) thus defines a map to the cyclic degree-five cover \(C=S_0(\sqrt[5]J)\), étale since the divisor of \(J\) is divisible by five. The map to \(C\) is finite étale by the tower law. Take a connected component of the fibre product of this map with its translate by a generator of the deck group of \(C/S_0\). Its two projections followed by the maps to \(S_c\) give two étale legs for which the derivatives of \(H\) differ by a primitive fifth root. Their zero sets agree, so the marked cubic coefficient on this twin cover forces that root to have cube one, impossible.
 
 ### Three points and \(e=5gq,\ m=3g\)
 

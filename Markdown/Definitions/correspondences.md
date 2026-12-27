@@ -4,6 +4,7 @@ ID: `correspondences`. Uses [base conventions](base_conventions.md).
 
 A *common cover* is a diagram X <-f- Z -g-> Y where both maps are covers
 (connected finite étale covers of smooth projective connected curves). A
+*twin cover* of X is a common cover X <-f- Z -g-> X of X with itself. A
 *joint image* is the reduced integral image Gamma⊂X×Y. The common cover
 is *jointly minimal* when Z is the normalization of Gamma; on fields,
 k(Z)=f^*k(X)g^*k(Y).

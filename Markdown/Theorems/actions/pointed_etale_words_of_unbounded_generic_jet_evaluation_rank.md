@@ -1,6 +1,6 @@
 # Pointed étale words of unbounded generic jet evaluation rank
 
-Let \(X/\overline{\mathbf F}_p\) be smooth projective connected and hyperbolic, initially with \(p\) odd. Fix a point \(P\) and two common self-covers, each with a chosen source point over \((P,P)\). Suppose the two return germs pass the [third-jet tests](two_tame_rotations_force_dense_orbits_of_all_jets.md), either as two rotations or as two independent tangent returns.
+Let \(X/\overline{\mathbf F}_p\) be smooth projective connected and hyperbolic, initially with \(p\) odd. Fix a point \(P\) and two twin covers, each with a chosen source point over \((P,P)\). Suppose the two return germs pass the [third-jet tests](two_tame_rotations_force_dense_orbits_of_all_jets.md), either as two rotations or as two independent tangent returns.
 
 Use words in the common covers, taking **only the connected component through the specified path**. All words are defined over one finite field of definition of the pointed input data.
 

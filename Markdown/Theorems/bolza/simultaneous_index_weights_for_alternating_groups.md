@@ -14,7 +14,7 @@ In particular for \(T=A_n,\ n\ge5\), the action on \(n\) letters attains the ine
 
 ## Stable degree
 
-For a smooth projective connected hyperbolic curve \(X\) over an algebraically closed field, let \(\Lambda(X)\) be its [group of signed composition factors](composition_factors_give_an_etale_commensurability_invariant.md). For \(v\in\Lambda(X)\), write \(d_X(v)\) for the least degree on either side of a common self-cover realizing \(v\). Then
+For a smooth projective connected hyperbolic curve \(X\) over an algebraically closed field, let \(\Lambda(X)\) be its [group of signed composition factors](composition_factors_give_an_etale_commensurability_invariant.md). For \(v\in\Lambda(X)\), write \(d_X(v)\) for the least degree on either side of a twin cover realizing \(v\). Then
 \[
  \|v\|_X=\lim_{m\to\infty}\frac{\log d_X(mv)}m
         =\inf_{m\ge1}\frac{\log d_X(mv)}m

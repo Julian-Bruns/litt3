@@ -2,7 +2,7 @@
 
 ## Branch pairs
 
-Let \(q=p^a\), \(p\ge5\), \(R:y^2=x^q-x\) over \(k=\overline{\mathbf F}_p\), \(F=k(x)\), \(S=\mathbf P^1(\mathbf F_q)\). Choose any simple graph on \(S\) with edge set \(E\). For each pair \(e\in E\) take the [degree-\(2q\) common self-cover](one_weierstrass_fibre_on_abelian_roquette_covers.md) with its distinguished branch pair moved to \(e\), in the maximal étale field of \(R\). Write \(X_e\) for the second abscissa. Either orientation and any nontrivial phase may be used for each edge.
+Let \(q=p^a\), \(p\ge5\), \(R:y^2=x^q-x\) over \(k=\overline{\mathbf F}_p\), \(F=k(x)\), \(S=\mathbf P^1(\mathbf F_q)\). Choose any simple graph on \(S\) with edge set \(E\). For each pair \(e\in E\) take the [degree-\(2q\) twin cover](one_weierstrass_fibre_on_abelian_roquette_covers.md) with its distinguished branch pair moved to \(e\), in the maximal étale field of \(R\). Write \(X_e\) for the second abscissa. Either orientation and any nontrivial phase may be used for each edge.
 
 Identify even subsets of \(S\) with vectors over \(\mathbf F_2\). Put \(W=\langle S+e:e\in E\rangle\) and \(A=F(X_e:e\in E)\). Then
 \[
@@ -27,7 +27,7 @@ Let \(R=R_q:y^2=x^q-x\), \(q=p^a\), \(p\ge5\), over \(k=\overline{\mathbf F}_p\)
 \[
  U=\operatorname{Gal}(M/k(R)),\quad N=\operatorname{Gal}(M/k(x)),\quad K=N_G(U).
 \]
-Choose a single \(s\in G\) realizing the second embedding in a [degree-\(2q\) common self-cover](one_weierstrass_fibre_on_abelian_roquette_covers.md), with the Galois leg first. For every \(J\) containing \(K,s\), in particular the full group, the largest compact normal subgroup is
+Choose a single \(s\in G\) realizing the second embedding in a [degree-\(2q\) twin cover](one_weierstrass_fibre_on_abelian_roquette_covers.md), with the Galois leg first. For every \(J\) containing \(K,s\), in particular the full group, the largest compact normal subgroup is
 \[
  D=\operatorname{core}_J K=\operatorname{core}_J N=\operatorname{core}_J U .
 \]

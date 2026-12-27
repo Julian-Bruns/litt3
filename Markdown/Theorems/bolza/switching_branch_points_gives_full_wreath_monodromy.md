@@ -22,6 +22,6 @@ The full product is connected and jointly minimal, with degrees \(n^m\) on both 
 \[
  W_m(T),\qquad |W_m(T)|=|T|^{1+n+\cdots+n^{m-1}} .
 \]
-For \(q=125\) this supplies common self-covers of degrees \(250^m\) with \(1+250+\cdots+250^{m-1}\) copies of \(A_{250}\) in the right Galois closure.
+For \(q=125\) this supplies twin covers of degrees \(250^m\) with \(1+250+\cdots+250^{m-1}\) copies of \(A_{250}\) in the right Galois closure.
 
 [Proof](../../Proofs/bolza/switching_branch_points_gives_full_wreath_monodromy.md#switched-chains)

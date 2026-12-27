@@ -1,6 +1,6 @@
 # Displacing one exceptional set suffices for finite point avoidance
 
-Let \(C\) be smooth, projective and connected over an algebraically closed field. Suppose it admits common self-covers preserving a finite set \(S\) in both directions which can avoid any finite rectangle \(P\times Q\subset C\times C\) whenever one of \(P,Q\) is disjoint from \(S\). Then arbitrary finite rectangles can be avoided on actual spans between any two curves in its étale common-cover class **if and only if** a single common self-cover of \(C\) avoids \(S\times S\).
+Let \(C\) be smooth, projective and connected over an algebraically closed field. Suppose it admits twin covers preserving a finite set \(S\) in both directions which can avoid any finite rectangle \(P\times Q\subset C\times C\) whenever one of \(P,Q\) is disjoint from \(S\). Then arbitrary finite rectangles can be avoided on actual spans between any two curves in its étale common-cover class **if and only if** a single twin cover of \(C\) avoids \(S\times S\).
 
 Equivalently, given any finite list of curves in the class, each with a finite set, there is **one** smooth projective connected source with finite étale maps to them on which all the indicated inverse images are pairwise disjoint. Repetitions of endpoints and sets are allowed.
 

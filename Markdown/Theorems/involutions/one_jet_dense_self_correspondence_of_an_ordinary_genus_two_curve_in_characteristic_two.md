@@ -1,4 +1,4 @@
-# One jet-dense common self-cover of an ordinary genus-two curve in characteristic two
+# One jet-dense twin cover of an ordinary genus-two curve in characteristic two
 
 Over \(\overline{\mathbf F}_2\), the ordinary genus-two curve
 \[

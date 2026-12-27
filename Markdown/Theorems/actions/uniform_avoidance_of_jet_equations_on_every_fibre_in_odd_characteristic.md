@@ -1,6 +1,6 @@
 # Uniform avoidance of jet equations on every fibre
 
-Over \(\overline{\mathbf F}_p\) suppose a hyperbolic curve in a common-cover class admits two pointed common self-covers returning to a point. In odd characteristic assume their germs are [two incompatible tame rotations or two independent tangent returns](two_tame_rotations_force_dense_orbits_of_all_jets.md). For example this holds for the [three-mark classes](jet_dense_etale_correspondences_from_three_tame_fibres_in_every_odd_characteristic.md) of \(c^{q+2}=a(1-a)\) for every odd prime power \(q\ge5\).
+Over \(\overline{\mathbf F}_p\) suppose a hyperbolic curve in a common-cover class admits two pointed twin covers returning to a point. In odd characteristic assume their germs are [two incompatible tame rotations or two independent tangent returns](two_tame_rotations_force_dense_orbits_of_all_jets.md). For example this holds for the [three-mark classes](jet_dense_etale_correspondences_from_three_tame_fibres_in_every_odd_characteristic.md) of \(c^{q+2}=a(1-a)\) for every odd prime power \(q\ge5\).
 
 More generally in any characteristic it suffices that the pointed generators give dense jet orbits after every pointed finite étale change of level and that one word in them and their reverses have a return of infinite order at that point. Count only the components through the chosen lifts for the density hypothesis.
 

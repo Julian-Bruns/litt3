@@ -8,7 +8,7 @@ The action lifts uniquely to the maximal étale field of \(D\) fixing a chosen t
 
 When the intersection is constant, \(P\) and the deck group of \(X\) generate a noncompact, compactly generated open subgroup. Apply the [dichotomy for such subgroups](one_coreless_etale_correspondence_gives_infinitely_many_at_fixed_prime_support.md#a-larger-ambient-group).
 
-## Contact of the actual common self-cover
+## Contact of the actual twin cover
 
 Normalize the joint image of \(f:D\to X\) and \(f\circ s\) in \(X\times X\). Both maps and the map from \(D\) through this normalization \(R\) are finite étale, by multiplication of ramification indices. Their degrees over \(X\) are equal, say \(d_R\). Equality \(f\circ s=f\) would give a deck automorphism fixing \(d\), hence the identity. The branch at \(d\) is the graph of the original local action after the étale change of parameter \(f\).
 

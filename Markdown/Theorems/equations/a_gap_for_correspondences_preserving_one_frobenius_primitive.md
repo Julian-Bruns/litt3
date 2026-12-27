@@ -7,7 +7,7 @@ Let \(q\) be a power of the characteristic \(p\) of an algebraically closed fiel
 \]
 Require a representative vanishing to order \(m\) at each point of \(D\). For \(q=p\) the data amount to one regular exact differential with these zero orders. In that case the result holds more generally for **any regular differential** \(\omega\) of this divisor, using equality of the differential pullbacks.
 
-Sum the degrees over the first factor of **all distinct joint images** of common self-covers of \(X\) with equal pullbacks of \(\alpha\). Denote the sum by \(n(\alpha)\). Then
+Sum the degrees over the first factor of **all distinct joint images** of twin covers of \(X\) with equal pullbacks of \(\alpha\). Denote the sum by \(n(\alpha)\). Then
 \[
          n(\alpha)\le ms\qquad\text{or}\qquad
          q=2m+1,\quad n(\alpha)=qms .
