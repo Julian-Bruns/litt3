@@ -50,6 +50,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Cartier-kernel isotropicity, non-ordinary genus-two compactness, and wild-inertia boundaries](cartier_kernel_isotropicity_non_ordinary_genus_two_compactness_and_wild_inertia_boundaries.md)
 - [Two-legged Frobenius–Berkovich bundle dynamics, Bruhat–Tits slope barriers, and wild-inertia rigidity](two_legged_frobenius_berkovich_bundle_dynamics_and_wild_inertia_rigidity.md)
 - [Nodal morphism rigidity, Lange–Stühler pencils on zero-distance subgroups, and genus-two Frobenius-instability divisors](nodal_morphism_rigidity_lange_stuhler_pencils_and_genus_two_instability_divisors.md)
+- [Global zero-distance homomorphism, higher-order PGL2-torsor rigidity, and characteristic-two genus-two Frobenius dynamics](global_zero_distance_homomorphism_and_char_two_genus_two_frobenius_dynamics.md)
 - [Mumford-graph rigidity and Berkovich-topological compactness of common covers](mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)
