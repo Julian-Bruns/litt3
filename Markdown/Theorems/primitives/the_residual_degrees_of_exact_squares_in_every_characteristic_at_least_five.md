@@ -25,7 +25,7 @@ For \(m>0\) congruent to \(2\bmod p\), let \(E_m\) mean that some cover has a no
 \]
 Thus \(\delta_X=0\) is equivalent both to unbounded such orders and to realizing every such order. It propagates along any finite separable morphism \(v:Y\to C\) from a cover \(Y\to X\) whose different divisor \(\operatorname{Diff}(v)\) is divisible by \(p\) to any smooth projective connected curve \(C\) carrying a Tango structure on a cover (including every elliptic curve \(C\) in every characteristic \(p\ge5\), and Bolza and the Fermat quartic in characteristic five). In particular, \(\delta_X=0\) (and an actual Tango structure on a cover, hence \(\beta_X=1\)) holds for:
 
-* every cyclic \(m\)-cover of an elliptic curve with \(m\equiv1\pmod p\) whose branch points all have ramification index congruent to \(1\bmod p\) (giving arbitrarily high-dimensional moduli families of Tango curves in every characteristic \(p\ge5\)), and
+* every cyclic degree-\(m\) approximate cover (not unramified) of an elliptic curve with \(m\equiv1\pmod p\) whose branch points all have ramification index congruent to \(1\bmod p\) (giving arbitrarily high-dimensional moduli families of Tango curves in every characteristic \(p\ge5\)), and
 * **every characteristic-five Roquette curve \(R_{5^n}:y^2=x^{5^n}-x\) (\(n\ge1\))**, including \(R_{125}\) and its ordinary companion \(O_{63}\).
 
 [Proof](../../Proofs/primitives/the_residual_degrees_of_exact_squares_in_every_characteristic_at_least_five.md)
