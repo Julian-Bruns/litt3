@@ -53,6 +53,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Global zero-distance homomorphism, higher-order PGL2-torsor rigidity, and characteristic-two genus-two Frobenius dynamics](global_zero_distance_homomorphism_and_char_two_genus_two_frobenius_dynamics.md)
 - [Dormant-oper derangement compactness in M2 and noncompact D-elliptic sheaf Shimura curves](dormant_oper_derangement_compactness_and_d_elliptic_sheaf_shimura_curves.md)
 - [Pro-p formal pencil rigidity, single-point full-tower compactness, and universal compact curves](pro_p_formal_pencil_rigidity_single_point_compactness_and_universal_compact_curves.md)
+- [Universal separability of Lange-Stuhler pencils and generic single-point compactness](universal_separability_of_lange_stuhler_pencils_and_generic_single_point_compactness.md)
 - [Mumford-graph rigidity and Berkovich-topological compactness of common covers](mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)
