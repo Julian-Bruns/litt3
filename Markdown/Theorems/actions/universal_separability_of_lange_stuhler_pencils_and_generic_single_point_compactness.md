@@ -41,7 +41,7 @@ Let \(R=k[[t]]\), \(K=k((t))\), and let \(\mathcal X_R\to\operatorname{Spec} R\)
        p^{a_1(C)} \;\le\; (2p^r+2)(g_X-1) + 1
        \qquad \forall\,C\in\mathcal H_1(W_{x,Y});
      \]
-   * **all of \(G=\operatorname{Aut}_{\bar K}(M_{X_{\bar K}})\) is unconditionally compact (\(G=H=N_G(N)\))** whenever \(g(Y_{H,\bar K})\ge1\) (in particular whenever \(g(Y_H)\ge1\)).
+   * **all of \(G=\operatorname{Aut}_{\bar K}(M_{X_{\bar K}})\) is unconditionally compact (\(G=H=N_G(N)\))** whenever **either** \(g(Y_{H,\bar K})\ge1\) (in particular whenever \(g(Y_H)\ge1\)), **or** \(r=0\) and \(p\ge 4g_X-3\) (covering every étale-trivializable strongly semistable \(E_{v_X(0)}\) with arbitrary finite projective monodromy in \(\mathrm{PGL}_2(k)\), strictly stable or strictly semistable, with no hypothesis on \(Y_H\)).
 3. **Full-\(M\) single-point exact rigidity across \(U_g(\overline{\mathbf F}_p)\) (\(g\ge3, p>12(g-1)\)).** Let \(g\ge3\) and \(p>12(g-1)\), and let \(\mathcal X\to S\) be **any** smooth projective non-isotrivial one-parameter family of genus-\(g\) curves over \(k=\overline{\mathbf F}_p\). Suppose there exists **even one** closed point \(s_0\in S(k)\) such that \(X_{s_0}\in U_g(\overline{\mathbf F}_p)\) and \(v(s_0)\ne0\) has **strongly semistable** \(E_{v(s_0)}\) (strictly stable or strictly semistable, arbitrary \(r\ge0\), no Schiffer or theta hypothesis) admitting an ordinary Lange–Stühler cover \(Y_0\to X_{s_0}\). Then over both \(K=\widehat{k(S)}_{s_0}\) and \(K_0=\overline{k(S)}\), exact rigidity holds on all of \(M\):
    \[
      \operatorname{Aut}_{\bar K}(M_{X_{\bar K}}) \;=\; \pi_1(X_{\bar K})
