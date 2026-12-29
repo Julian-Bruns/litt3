@@ -63,6 +63,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Characteristic-two non-ordinary genus-two single-point compactness and universal supersingular rigidity](characteristic_two_non_ordinary_genus_two_single_point_compactness_and_universal_supersingular_rigidity.md)
 - [Constant-p-rank Frobenius-tower rigidity, exact-form invariants, and Göpel quartic degenerations](constant_p_rank_frobenius_tower_rigidity_exact_form_invariants_and_gopel_quartic_degenerations.md)
 - [Congruence-stabilization rigidity, constant-p-rank Göpel compactness, and perfectoid Cantor fibres](congruence_stabilization_rigidity_constant_p_rank_gopel_compactness_and_perfectoid_cantor_fibres.md)
+- [Bad-reduction Roquette tails and deep-subgroup splitting in Regime 1B-jump](bad_reduction_roquette_tails_and_deep_subgroup_splitting_in_regime_1b_jump.md)
 - [Mumford-graph rigidity and Berkovich-topological compactness of common covers](mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)
