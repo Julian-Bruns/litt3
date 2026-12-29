@@ -56,6 +56,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Universal separability of Lange-Stuhler pencils and generic single-point compactness](universal_separability_of_lange_stuhler_pencils_and_generic_single_point_compactness.md)
 - [Pro-p conjugation unipotency and unconditional tame single-point compactness](pro_p_conjugation_unipotency_and_tame_single_point_compactness.md)
 - [Global PGL2(C_t)-homomorphism, algebraization dichotomy, and semistable pro-p rigidity](global_pgl2_homomorphism_algebraization_dichotomy_and_semistable_pro_p_rigidity.md)
+- [Adjoint-ordinarity single-point compactness, supersingular full-tower rigidity, and Frobenius-factorization bounds](adjoint_ordinarity_single_point_compactness_supersingular_rigidity_and_frobenius_factorization_bounds.md)
 - [Mumford-graph rigidity and Berkovich-topological compactness of common covers](mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)
