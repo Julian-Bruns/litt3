@@ -1,6 +1,6 @@
 # Weierstrass bridge rigidity, Hensel factorization on \(\mathcal H_+\), and Prym trace bounds in Regime 1B-jump
 
-Work over \(k=\overline{\mathbf F}_p\) for an odd prime \(p\ge3\) in the Göpel \(V_4\) **Regime 1B-jump** setting of [bad-reduction Roquette tails in Regime 1B-jump](bad_reduction_roquette_tails_and_deep_subgroup_splitting_in_regime_1b_jump.md): \(\mathcal X_R/R\) (\(R=k[[t]]\)) is a smooth deformation of a bi-elliptic genus-\(2\) curve \(X_0:y^2=\prod_{i=1}^3(x^2-A_i)\) with supersingular \(E_{1,0}\) deforming to ordinary \(E_{1,\bar K}\) at \(m:=v_t(h_1(t))\ge2\), ordinary \(E_{2,0},E_{3,0}\), canonical plane quartic quotient \(\mathcal Q_R=\mathcal Y_R/\langle\tilde\iota\rangle\) degenerating to \(Q_0\xrightarrow{2:1}C_0\) (involution \(\bar\tau\), \(8\)-point Weierstrass locus \(W_8\)), and nonzero ordinary Prym obstructions \(d_2,d_3\ne0\). This theorem establishes an exact conic **Weierstrass bridge** at \(\{x=0\}\subset W_8\) on \(K_0(1^+)\) forcing **exact degree rigidity** \(N_-(\mathbf c)=N_+(\tau)=N_0\ge1\) across all \(\mathbf c\in\mathbf F_p^2\) and \(\tau\in\mathbf F_p^2\setminus\{0\}\), the sharp diagonal bound \(0\le N_+(0)\le 2N_0\), and scalar Jacobian action \(T^{(1)}(x)=(N_+(0)-N_0)\mathrm{id}\) on \(J(Q_{\bar K}^{(E_2,E_3)})\); unconditionally eliminates \(a_{\mathcal H_+(\tau)}\le1\) on \(K_0((1+\frac{1}{p})^+)\) and proves global Newton–Hensel Artin–Schreier factorization across \(\mathcal H_+(\tau)\) on \(K_0(2)\) when \(p\ge5\), \(2\le m<p-1\), \(d_1\ne0\); and computes the good-reduction Prym correspondence action on \(J(Q_{\bar K}^{(1)})_0\) at \(m=2\) to derive exact Lefschetz trace bounds and the separable diagonal floor \(N_+(0)\le\frac{2}{p}N_0\) when \(a_{\mathcal H_+(0)}=0\).
+Work over \(k=\overline{\mathbf F}_p\) for an odd prime \(p\ge3\) in the Göpel \(V_4\) **Regime 1B-jump** setting of [bad-reduction Roquette tails in Regime 1B-jump](bad_reduction_roquette_tails_and_deep_subgroup_splitting_in_regime_1b_jump.md): \(\mathcal X_R/R\) (\(R=k[[t]]\)) is a smooth deformation of a bi-elliptic genus-\(2\) curve \(X_0:y^2=\prod_{i=1}^3(x^2-A_i)\) with supersingular \(E_{1,0}\) deforming to ordinary \(E_{1,\bar K}\) at \(m:=v_t(h_1(t))\ge2\), ordinary \(E_{2,0},E_{3,0}\), canonical plane quartic quotient \(\mathcal Q_R=\mathcal Y_R/\langle\tilde\iota\rangle\) degenerating to \(Q_0\xrightarrow{2:1}C_0\) (involution \(\bar\tau\), \(8\)-point Weierstrass locus \(W_8\)), and nonzero ordinary Prym obstructions \(d_2,d_3\ne0\). This theorem establishes an exact conic **Weierstrass bridge** at \(\{x=0\}\subset W_8\) on \(K_0(1^+)\) forcing **exact degree rigidity** \(N_-(\mathbf c)=N_+(\tau)=N_0\ge1\) across all \(\mathbf c\in\mathbf F_p^2\) and \(\tau\in\mathbf F_p^2\setminus\{0\}\), the sharp diagonal bound \(0\le N_+(0)\le 2N_0\), and scalar Jacobian action \(T^{(1)}(x)=(N_+(0)-N_0)\mathrm{id}\) on \(J(Q_{\bar K}^{(E_2,E_3)})\); unconditionally eliminates \(a_{\mathcal H_+(\tau)}\le1\) on \(K_0((1+\frac{1}{p})^+)\) and proves global Newton–Hensel Artin–Schreier factorization across \(\mathcal H_+(\tau)\) on \(K_0(2)\) when \(p\ge5\), \(2\le m<p-1\), \(d_1\ne0\); and computes the good-reduction Prym correspondence action on \(J(Q_{\bar K}^{(1)})_0\) at \(m=2\), establishing exact Lefschetz trace bounds, the **exact Type-(b) Weierstrass bridge identity** \(N_+(0)^{(b)}=\frac{p-1}{p}N_0\) (for all \(p\ge5\)), and for all \(p\ge7\) the Kummer Roquette-disk factorization forcing \(m_{j,\sigma,a}=\frac{N_0}{p}\) (\(a\in\mathbf F_p^\times\)), \(m_{j,\sigma,0}=N_+(0)^{(a)}\le\frac{2}{p}N_0\), the sharp universal diagonal window \(\frac{p-1}{p}N_0\le N_+(0)\le\frac{p+1}{p}N_0\), and uniform scalar diagonal Prym action \((N_+(0)-N_0)\mathrm{id}\) on every \(J(V_{j,\sigma})\).
 
 ## Part 1: Weierstrass bridge rigidity, exact degree equality, and sharp diagonal bound on \(K_0(1^+)\)
 
@@ -62,12 +62,12 @@ Assume \(p\ge5\), \(2\le m<p-1\), and \(d_1,d_2,d_3\ne0\).
      \]
      vanishing at every zero \(P\in Q_0\setminus(W_8\cup\{R_j\})\) of order \(m_P\ge1\) with \(p\nmid(m_P+1)\) to sprout a genus-\(\frac{(p-1)m_P}{2}\) smooth Artin–Schreier component in \(C_{P,\tau}^{(\rho)}\) at \(v_t(x-x(P))=\frac{1}{(m_P+1)(p-1)}\).
 
-## Part 3: Good-reduction Prym block-diagonality, Lefschetz trace bounds on \(Q_{\bar K}^{(1)}\), and separable diagonal floor
+## Part 3: Good-reduction Prym block-diagonality, Type-(b) Weierstrass bridge, and Kummer Roquette-disk rigidity
 
-Assume \(p\ge5\), \(m=2\), and \(d_1,d_2,d_3\ne0\), and let \(x\in K_0(2)\setminus U_Q\). Let \(Q_{\bar K}^{(1)}=Q_{\bar K}^{(E_1,E_2,E_3)}\to Q_{\bar K}^{(E_2,E_3)}\) be the degree-\(p\) cover with \(\pi_1(Q_{\bar K}^{(1)})=U_Q^{[1]}=\ker(\chi_1)\cap U_Q^{(1)}\) and deck generator \(\zeta_1\), and let \(W_{x,Q}^{[1]}:=M/(U_Q^{[1]}\cap x^{-1}U_Q^{[1]}x)\rightrightarrows Q_{\bar K}^{(1)}\) have index \(r_x:=d^{(1)}/\deg(W_{x,Q}^{[1]}/Q_{\bar K}^{(1)})\in\{1,p\}\). Define the \(\zeta_1\)-invariant effective correspondence \(\widetilde W_x\) of bidegree \((d^{(1)},d^{(1)})\) on \(Q_{\bar K}^{(1)}\times Q_{\bar K}^{(1)}\) by \(\widetilde W_x:=W_{x,Q}^{[1]}\) if \(r_x=1\) and \(\widetilde W_x:=\bigsqcup_{a\in\mathbf F_p}(\zeta_1^a\times\zeta_1^a)(W_{x,Q}^{[1]})\) if \(r_x=p\), with induced endomorphism \(\widetilde T^{[1]}(x)\in\operatorname{End}(J(Q_{\bar K}^{(1)}))\).
+Assume \(p\ge5\), \(m=2\), and \(d_1,d_2,d_3\ne0\), and let \(x\in K_0(2)\setminus U_Q\). Let \(Q_{\bar K}^{(1)}=Q_{\bar K}^{(E_1,E_2,E_3)}\to Q_{\bar K}^{(E_2,E_3)}\) be the degree-\(p\) cover with \(\pi_1(Q_{\bar K}^{(1)})=U_Q^{[1]}=\ker(\chi_1)\cap U_Q^{(1)}\) and deck generator \(\zeta_1\), and let \(W_{x,Q}^{[1]}:=M/(U_Q^{[1]}\cap x^{-1}U_Q^{[1]}x)\rightrightarrows Q_{\bar K}^{(1)}\) have index \(r_x:=d^{(1)}/\deg(W_{x,Q}^{[1]}/Q_{\bar K}^{(1)})\in\{1,p\}\). Define the \(\zeta_1\)-invariant effective correspondence \(\widetilde W_x\) of bidegree \((d^{(1)},d^{(1)})\) on \(Q_{\bar K}^{(1)}\times Q_{\bar K}^{(1)}\) by \(\widetilde W_x:=W_{x,Q}^{[1]}\) if \(r_x=1\) and \(\widetilde W_x:=\bigsqcup_{a\in\mathbf F_p}(\zeta_1^a\times\zeta_1^a)(W_{x,Q}^{[1]})\) if \(r_x=p\), with induced endomorphism \(\widetilde T^{[1]}(x)\in\operatorname{End}(J(Q_{\bar K}^{(1)}))\). According to the universal Type-(a)/Type-(b) dichotomy of Part 2.3 of [bad-reduction Roquette tails](bad_reduction_roquette_tails_and_deep_subgroup_splitting_in_regime_1b_jump.md), split \(N_+(0)=N_+(0)^{(a)}+N_+(0)^{(b)}\) into the total degrees of Type-(a) (\(\rho_{C_+}\ge3,\tau_1=0\)) and Type-(b) (\(\rho_{C_+}=\frac{p}{p-1}\)) components of \(\mathcal H_+(0)\).
 
 1. **Exact congruence kernel.** One has \(U_Q\cap K_0(2)=U_Q(2)=U_Q^{[1]}\).
-2. **Good-reduction Prym block-diagonality and Type-\((-)\) vanishing.** On the compact-type special fibre Jacobian \(J(Q_{\bar K}^{(1)})_0=J((Q_0^{(E_2,E_3)})^{(-1)})\times\prod_{j=1}^4\prod_{\sigma\in\mathbf F_p^2}J(V_{j,\sigma})\) over \(R_1\), \(\widetilde T^{[1]}(x)\) preserves both \(\pi_1^*J(Q_{\bar K}^{(E_2,E_3)})\) (acting as \((N_+(0)-N_0)\mathrm{id}\)) and \(P_{\mathrm{Prym}}=\operatorname{Prym}(Q_{\bar K}^{(1)}/Q_{\bar K}^{(E_2,E_3)})\); on \(P_{\mathrm{Prym},0}=\prod_{j,\sigma}J(V_{j,\sigma})\), every Type-\((-)\) block \(J(V_{j,\sigma})\to J(V_{\bar\tau(j),\sigma'})\) vanishes identically, and each diagonal block \(J(V_{j,\sigma})\to J(V_{j,\sigma})\) is of the form
+2. **Good-reduction Prym block-diagonality and Type-\((-)\) vanishing.** On the compact-type special fibre Jacobian \(J(Q_{\bar K}^{(1)})_0=J((Q_0^{(E_2,E_3)})^{(-1)})\times\prod_{j=1}^4\prod_{\sigma\in\mathbf F_p^2}J(V_{j,\sigma})\) over \(R_1\), \(\widetilde T^{[1]}(x)\) preserves both \(\pi_1^*J(Q_{\bar K}^{(E_2,E_3)})\) (acting as \((N_+(0)-N_0)\mathrm{id}\)) and \(P_{\mathrm{Prym}}=\operatorname{Prym}(Q_{\bar K}^{(1)}/Q_{\bar K}^{(E_2,E_3)})\); on \(P_{\mathrm{Prym},0}=\prod_{j,\sigma}J(V_{j,\sigma})\), every Type-\((-)\) block \(J(V_{j,\sigma})\to J(V_{\bar\tau(j),\sigma'})\) vanishes identically, every off-diagonal Type-\((+)\) block \(J(V_{j,\sigma})\to J(V_{j,\sigma+\tau})\) (\(\tau\ne0\)) vanishes whenever \(q_\tau(s_0(R_j))\ne0\), and each diagonal block \(J(V_{j,\sigma})\to J(V_{j,\sigma})\) is of the form
    \[
      \widetilde T_0^{[1]}(x)\Big|_{J(V_{j,\sigma})} \;=\; \sum_{a\in\mathbf F_p} m_{j,\sigma,a}\,(\zeta_1^a)_*,
      \qquad
@@ -75,15 +75,40 @@ Assume \(p\ge5\), \(m=2\), and \(d_1,d_2,d_3\ne0\), and let \(x\in K_0(2)\setmin
      \qquad
      \sum_{a\in\mathbf F_p} m_{j,\sigma,a} \;=\; N_+(0).
    \]
-3. **Exact Lefschetz trace bounds and separable diagonal floor.** For every \(b\in\mathbf F_p\), intersecting \(\Gamma_{\widetilde W_x}\) with \(\Gamma_{\zeta_1^b}\) on \(Q_{\bar K}^{(1)}\times Q_{\bar K}^{(1)}\) yields
+3. **Exact Lefschetz trace bounds and Type-(b) Weierstrass bridge (all \(p\ge5\)).** For every \(b\in\mathbf F_p\), intersecting \(\Gamma_{\widetilde W_x}\) with \(\Gamma_{\zeta_1^b}\) on \(Q_{\bar K}^{(1)}\times Q_{\bar K}^{(1)}\) yields
    \[
      0 \;\le\; \Gamma_{\widetilde W_x}\cdot\Gamma_{\zeta_1^b} \;=\; 8p^2N_0 - p\sum_{j=1}^4\sum_{\sigma\in\mathbf F_p^2} m_{j,\sigma,b},
      \qquad\text{hence}\qquad
      \sum_{j=1}^4\sum_{\sigma\in\mathbf F_p^2} m_{j,\sigma,b} \;\le\; 8pN_0.
    \]
-   Every connected component \(U_u\) of \((f_1^{(1)})^{-1}(\mathcal D_{Q^{(E_2,E_3)}}(\bar R_{j,\sigma}))\) whose boundary lies entirely on separable components of \(\mathcal H_+(0)\) (in particular, every smooth preimage \(q\in C_+^\circ\cap(f_{1,0}^{(1)})^{-1}(\bar R_{j,\sigma})\) on a separable \(C_+\in\mathcal H_+(0)\)) contributes its full degree to \(m_{j,\sigma,0}\); consequently, whenever all components of \(\mathcal H_+(0)\) are separable (\(a_{\mathcal H_+(0)}=0\)), one has
+   Every connected component \(U_u\) of \((f_1^{(1)})^{-1}(\mathcal D_{Q^{(E_2,E_3)}}(\bar R_{j,\sigma}))\) whose boundary lies entirely on Type-(a) components of \(\mathcal H_+(0)\) (regardless of inseparability, and in particular every smooth preimage \(q\in C_+^\circ\cap(f_{1,0}^{(1)})^{-1}(\bar R_{j,\sigma})\) on a separable \(C_+\in\mathcal H_+(0)\)) contributes its full degree \(d_u\) to \(m_{j,\sigma,0}\). Moreover, over every \(P\in\{x=0\}\subset W_8\) and \(\sigma\in\mathbf F_p^2\), on the \(\tau=(0,0)\) subdomain \(\mathcal B_\varepsilon=\{w\in\mathcal U_0:v_t(x_1(w))\ge\frac{p}{2p-1}-\varepsilon,\;|\tilde g(w)|\ge|t|^{\frac{\varepsilon}{p-1}}\}\) (\(\tilde g:=t^{-\frac{1}{2p-1}}\widetilde G\)), the finite flat affinoid morphism \(\tilde g:\mathcal B_\varepsilon\to\{|t|^{\frac{\varepsilon}{p-1}}\le|\tilde g|\le|t|^{-\frac{\varepsilon}{p}}\}\) links all of \(\mathcal H_-(2\sigma)\) (outer circle, degree \(pD=N_0\)) to all Type-(b) components of \(\mathcal H_+(0)\) (inner circle, degree \((p-1)D=N_+(0)^{(b)}\)), proving the **exact universal identity**
    \[
-     N_+(0) \;\le\; \frac{2}{p}\,N_0.
+     N_+(0)^{(b)} \;=\; \frac{p-1}{p}\,N_0 \;\ge\; p-1,
+     \qquad\text{hence}\qquad
+     N_+(0) \;=\; N_+(0)^{(a)} + \frac{p-1}{p}\,N_0 \;\ge\; \frac{p-1}{p}\,N_0.
    \]
+4. **Kummer Roquette-disk factorization, sharp diagonal window, and uniform scalar Prym action (all \(p\ge7\)).** Assume \(p\ge7\). Over every branch point \(\bar R_{j,\sigma}\), on \(\mathcal U_{+,0}^{(1/2-\varepsilon)}(\bar R_{j,\sigma})=\{w\in\mathcal U_{+,0}(\bar R_{j,\sigma}):v_t(v_1(w))\ge\frac{1}{2}-\varepsilon\}\), the normalized function \(Y:=h_1(t)^{-\frac{1}{p-1}}\widetilde G\) satisfies
+   \[
+     Y^p + \bigl(a_j\tilde v^2 - 1\bigr)Y \;=\; E,
+     \qquad
+     \tilde v:=t^{-1/2}v_1,
+     \qquad
+     a_j\in k^\times,
+     \qquad
+     \|E\| \;\le\; |t|^{\frac{p-5}{2(p-1)}-\varepsilon} \;<\; 1,
+   \]
+   whose characteristic polynomial over \(\mathbf C_t\langle\tilde v\rangle\) reduces modulo \(\mathfrak m_{\mathbf C_t}\) to \(T^{N_+(0)^{(a)}}(T^{p-1}+a_j\tilde v^2-1)^{N_0/p}\). Evaluating at \(\tilde v=0\) yields, for **every** \((j,\sigma)\in\{1,2,3,4\}\times\mathbf F_p^2\):
+   \[
+     m_{j,\sigma,a} \;=\; \frac{N_0}{p} \quad (\forall\,a\in\mathbf F_p^\times),
+     \qquad
+     m_{j,\sigma,0} \;=\; N_+(0)^{(a)} \;\le\; \frac{2}{p}\,N_0,
+   \]
+   whence the **exact universal diagonal window**
+   \[
+     \frac{p-1}{p}\,N_0 \;\le\; N_+(0) \;\le\; \frac{p+1}{p}\,N_0,
+     \qquad
+     \frac{n_+}{n_-} \;\in\; \left[1-\frac{1}{p^3},\;1+\frac{1}{p^3}\right],
+   \]
+   and uniform scalar diagonal Prym action \(\widetilde T_0^{[1]}(x)|_{J(V_{j,\sigma})}=(N_+(0)-N_0)\mathrm{id}_{J(V_{j,\sigma})}\) matching the action on \(\pi_1^*J(Q_{\bar K}^{(E_2,E_3)})\).
 
 [Proof](../../Proofs/actions/weierstrass_bridge_rigidity_hensel_factorization_and_prym_trace_bounds_in_regime_1b_jump.md).

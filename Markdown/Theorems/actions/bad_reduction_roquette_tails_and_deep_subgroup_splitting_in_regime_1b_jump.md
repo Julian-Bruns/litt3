@@ -52,7 +52,9 @@ Keep the Göpel \(V_4\) Regime 1B-jump hypotheses of Part 3 of [constant-\(p\)-r
        \qquad (c_{2,j}\in k^\times),
      \]
      whose special fibre contains the genus-\(\frac{p-1}{2}\) Roquette curve \(V_{*,j,\sigma}:W^p-W=c_{2,j}\tilde u^2\) at \(v_t(v+\frac{t\gamma_{j,\sigma}}{2})=\frac{p}{p-1}\) (and when \(\gamma_{j,\sigma}=0\), \(W_{x,Q}^{[1]}\to W_{x,Q}^{(1)}\) splits completely over \(U_u^{(\rho)}\));
-   * on every separable diagonal horizontal component \(C_+\in\mathcal H_+(W_{x,Q}^{(1)})\) (\(a_{C_+}=0\)), one has \(f_{2,0}^{(1)}|_{C_+}=f_{1,0}^{(1)}|_{C_+}\) (\(\tau_+=(0,0)\)) and \(\rho_{C_+}=\operatorname{ord}_{C_+}(f_2-f_1)>\frac{2p}{p-1}\) with trivial \(E_1\)-sheet shift \(\tau_1=0\).
+   * every separable diagonal horizontal component \(C_+\in\mathcal H_+(W_{x,Q}^{(1)})\) (\(a_{C_+}=0\)) satisfies \(f_{2,0}^{(1)}|_{C_+}=f_{1,0}^{(1)}|_{C_+}\) (\(\tau_+=(0,0)\)); moreover, on **every** diagonal component \(C_+\in\mathcal H_+(0)\) (arbitrary inseparability \(a_{C_+}\ge0\)), setting \(\rho_{C_+}:=v_{C_+}(x_2-x_1)>0\), one has the exact dichotomy:
+     - **Type (a):** \(\rho_{C_+}\ge3\) (in particular \(\rho_{C_+}>\frac{2p}{p-1}\)) with trivial \(E_1\)-sheet shift \(\tau_1=0\), or
+     - **Type (b):** \(\rho_{C_+}=\frac{p}{p-1}\) with \(\widetilde G=g_{\mathrm{aff}}(f_2)-g_{\mathrm{aff}}(f_1)=t^{\frac{1}{p-1}}\beta+O(t^{(\frac{1}{p-1})^+})\) and \(\beta^{p-1}=-f_{1,0}^*(A)\) in \(k(\widetilde C_+)\), where \(A:=\tilde d_1 c\frac{q_{H_1}(s_0)\omega_1}{ds_0}\) has divisor \(2(R_1+R_2+R_3+R_4)-W_8\) on \(Q_0\); this forces \((p-1)\mid e_q(\bar f_{1,C_+})\) at every preimage of \(W_8^{(1)}\) and \(\frac{p-1}{2}\mid e_q(\bar f_{1,C_+})\) at every preimage of \(\{\bar R_{j,\sigma}\}\) (hence when \(a_{C_+}=0\), every preimage of \(W_8^{(1)}\cup\{\bar R_{j,\sigma}\}\) on \(C_+\) is a node of \(W_{x,Q,0}^{(1),\mathrm{st}}\)).
 
 ## Part 3: Good-reduction \(p\)-torsion Cartier-fixed obstruction on \(W_{x,Q}\)
 
