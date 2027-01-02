@@ -69,6 +69,7 @@ The PDF includes the necessary proofs from [Towers of covers and common quotient
 - [Non-FAb compactness, formal-arc algebraicity, and characteristic-five Regime 1B-jump reduction](non_fab_compactness_formal_arc_algebraicity_and_char_five_regime_1b_jump_reduction.md)
 - [Infinite-level dormant opers, Langton degeneration, and Type-(b) inseparability floors in Regime 1B-jump](infinite_level_dormant_opers_langton_degeneration_and_type_b_inseparability_floors_in_regime_1b_jump.md)
 - [Frobenius-invariant moduli curves, Langton peeling explosion, and local-field monodromy rigidity in Regime 1B-jump](frobenius_invariant_moduli_curves_langton_peeling_explosion_and_local_field_monodromy_rigidity_in_regime_1b_jump.md)
+- [Kummer-node contraction rigidity, Berkovich basin repulsion, and complete resolution of Wall A](kummer_node_contraction_rigidity_berkovich_basin_repulsion_and_complete_resolution_of_wall_a.md)
 - [Mumford-graph rigidity and Berkovich-topological compactness of common covers](mumford_graph_rigidity_and_berkovich_topological_compactness_of_common_covers.md)
 - [Frobenius instability and clump branching in four-point families](frobenius_instability_and_clump_branching_in_four_point_families.md)
 - [The clump size determines the uniformizing Higgs–de Rham flow period](the_clump_size_is_the_uniformizing_higgs_flow_period.md)
